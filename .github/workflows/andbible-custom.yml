@@ -1,0 +1,267 @@
+name: AndBible - Custom pilot
+
+# One manual feasibility run. This is separate from the measured repetitions.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: andbible-custom-pilot
+  cancel-in-progress: false
+
+jobs:
+  run-instrument-tests:
+    name: AndBible / Custom / API 31
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      SOURCE_SHA: f2d85453c5801d9464fcd9bad959bd3b418a1fe0
+
+    steps:
+      - name: Check out the verified AndBible revision
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          repository: AndBible/and-bible
+          ref: ${{ env.SOURCE_SHA }}
+          fetch-depth: 10
+          submodules: recursive
+          persist-credentials: false
+
+      - name: Verify source and record the pilot identity
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$SOURCE_SHA"
+          git submodule update --init --depth=1
+          mkdir -p pilot-evidence
+          {
+            echo "stage=feasibility"
+            echo "style=Custom"
+            echo "source=AndBible/and-bible"
+            echo "source_sha=$(git rev-parse HEAD)"
+            echo "workflow_repository=$GITHUB_REPOSITORY"
+            echo "workflow_sha=$GITHUB_SHA"
+            echo "run_url=$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+            echo "attempt=$GITHUB_RUN_ATTEMPT"
+            echo "runner_image=${ImageOS:-unknown} ${ImageVersion:-unknown}"
+            echo "api_level=31"
+            echo "requested_abi=x86_64"
+            echo "system_image_source=aosp"
+            echo "device_profile=Pixel 3"
+            echo "community_reference=53170715708/1"
+            echo "gmd_reference=53180139135/1"
+            echo "gradle_task=connectedStandardGooglePlayDebugAndroidTest"
+            echo "cache_policy=no shared Gradle cache"
+          } | tee pilot-evidence/run.txt
+          git submodule status --recursive > pilot-evidence/submodules.txt
+
+      - name: Set up Zulu JDK 17
+        uses: actions/setup-java@b6effb05e454b25005698d916606bdc6ffcbf961 # v5
+        with:
+          distribution: zulu
+          java-version: '17'
+
+      - name: Set up Node.js 24
+        uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '24'
+          package-manager-cache: false
+
+      - name: Enable KVM for the emulator
+        shell: bash
+        run: |
+          test -c /dev/kvm || { echo "::error::KVM unavailable on this runner"; exit 1; }
+          sudo chown "$(id -u)" /dev/kvm
+          sudo chmod u+rw /dev/kvm
+          test -r /dev/kvm && test -w /dev/kvm
+
+      # Same step boundaries as the other two pilots. The shell manages the AVD directly.
+      - name: Run instrumentation tests
+        shell: bash
+        run: |
+          set -euo pipefail
+          sdk="${ANDROID_HOME:-${ANDROID_SDK_ROOT:?Android SDK required}}"
+          export PATH="$sdk/cmdline-tools/latest/bin:$sdk/platform-tools:$sdk/emulator:$PATH"
+          export ANDROID_AVD_HOME="${ANDROID_AVD_HOME:-$HOME/.android/avd}"
+          mkdir -p "$ANDROID_AVD_HOME" pilot-evidence
+          avd=andbible_custom
+          image='system-images;android-31;default;x86_64'
+          serial=emulator-5554
+          log="$RUNNER_TEMP/andbible-emulator.log"
+          test "$(uname -m)" = x86_64
+          echo "Installing the Android SDK packages used by the Community pilot"
+          sdkmanager --install 'build-tools;37.0.0' platform-tools 'platforms;android-31' </dev/null
+          sdkmanager --install emulator --channel=0 </dev/null
+          sdkmanager --install "$image" --channel=0 </dev/null
+          test -f "$sdk/system-images/android-31/default/x86_64/system.img" || { echo "::error::API 31 AOSP x86_64 image missing"; exit 1; }
+          avdmanager create avd --force -n "$avd" --package "$image" --device pixel_3 <<< 'no'
+          ini="$ANDROID_AVD_HOME/$avd.avd/config.ini"
+          test -s "$ini"
+          # Use the same three AVD overrides that Community wrote. Record effective values below.
+          sed -i -E '/^(hw\.cpu\.ncore|hw\.heapSize|disk\.dataPartition\.size)[[:space:]]*=/d' "$ini"
+          printf '\nhw.cpu.ncore=2\nhw.heapSize=512M\ndisk.dataPartition.size=1500M\n' >> "$ini"
+          grep -E '^(hw\.device\.name|hw\.cpu\.|hw\.ramSize|hw\.heapSize|vm\.heapSize|disk\.dataPartition\.size|abi\.type|tag\.id|image\.sysdir\.1)' \
+            "$ini" > pilot-evidence/avd-settings.txt
+          grep -Fq 'system-images/android-31/default/x86_64' "$ini" || { echo "::error::Unexpected AVD image"; exit 1; }
+          if grep -Eq '^hw\.device\.name[[:space:]]*=' "$ini"; then
+            grep -Eiq '^hw\.device\.name[[:space:]]*=[[:space:]]*pixel[_ ]3[[:space:]]*$' "$ini" || { echo "::error::Unexpected AVD profile"; exit 1; }
+          fi
+          for pkg in emulator system-images/android-31/default/x86_64; do
+            if test -f "$sdk/$pkg/source.properties"; then
+              echo "[$pkg]"
+              grep -E '^Pkg\.(Revision|Desc)' "$sdk/$pkg/source.properties" || true
+            fi
+          done > pilot-evidence/sdk-versions.txt
+
+          adb start-server
+          "$sdk/emulator/emulator" -avd "$avd" -port 5554 -no-window -gpu swiftshader_indirect \
+            -no-snapshot -noaudio -no-boot-anim > "$log" 2>&1 &
+          pid=$!
+          finish_emulator() {
+            rc=$?
+            trap - EXIT
+            set +e
+            timeout 10s adb -s "$serial" emu kill >/dev/null 2>&1
+            for _ in {1..10}; do
+              kill -0 "$pid" 2>/dev/null || break
+              sleep 1
+            done
+            if kill -0 "$pid" 2>/dev/null; then
+              kill -TERM "$pid" 2>/dev/null
+              sleep 1
+              kill -KILL "$pid" 2>/dev/null
+            fi
+            wait "$pid" 2>/dev/null
+            grep -E 'Android emulator version|Found systemPath|PANIC[: ]|ERROR[ :|]|Boot completed' \
+              "$log" | tail -n 30 > pilot-evidence/emulator-status.txt
+            if ((rc != 0)); then cat pilot-evidence/emulator-status.txt; fi
+            exit "$rc"
+          }
+          trap finish_emulator EXIT
+          trap 'exit 130' INT
+          trap 'exit 143' TERM
+          device() { timeout 15s adb -s "$serial" "$@"; }
+          deadline=$((SECONDS + 600))
+          until [[ "$(device shell getprop sys.boot_completed 2>/dev/null | tr -d '\r' || true)" == 1 ]] &&
+                device shell pm path android 2>/dev/null | grep -q '^package:'; do
+            kill -0 "$pid" 2>/dev/null || { echo "::error::Emulator exited before boot"; exit 1; }
+            (( SECONDS < deadline )) || { echo "::error::Emulator boot timed out"; exit 1; }
+            sleep 2
+          done
+          device shell input keyevent 82
+          for setting in window_animation_scale transition_animation_scale animator_duration_scale; do
+            device shell settings put global "$setting" 0.0
+          done
+          api=$(device shell getprop ro.build.version.sdk | tr -d '\r')
+          abi=$(device shell getprop ro.product.cpu.abi | tr -d '\r')
+          {
+            echo "api_level=$api"
+            echo "abi=$abi"
+            echo "device_profile=pixel_3"
+            echo "image=$image"
+            for prop in ro.build.fingerprint ro.product.model dalvik.vm.heapsize; do
+              echo "$prop=$(device shell getprop "$prop" | tr -d '\r')"
+            done
+            device shell df -k /data
+          } | tee pilot-evidence/device.txt
+          [[ "$api" == 31 && "$abi" == x86_64 ]] || { echo "::error::Unexpected device API or ABI"; exit 1; }
+          # Only the pilot emulator may receive the connected test suite.
+          export ANDROID_SERIAL="$serial"
+          [[ "$(adb devices | awk '$2=="device"{print $1}')" == "$serial" ]] || { echo "::error::Expected one connected device"; exit 1; }
+          ./gradlew --console plain connectedStandardGooglePlayDebugAndroidTest
+
+      - name: Compare the Gradle report with Community and GMD
+        if: always()
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          from collections import Counter
+          from pathlib import Path
+          import json, os
+          import xml.etree.ElementTree as ET
+
+          out = Path("pilot-evidence")
+          out.mkdir(exist_ok=True)
+          # Both archived run attempts have this same list of class, method and skipped state.
+          # The list checks the results after the full variant has run. It never filters the tests.
+          expected = Counter([
+              ('net.bible.android.DatabasePatchingTests', 'testBasicDeletion', False),
+              ('net.bible.android.DatabasePatchingTests', 'testBasicUpdate', False),
+              ('net.bible.android.DatabasePatchingTests', 'testBookmarkToLabelIsAddedAgain', False),
+              ('net.bible.android.DatabasePatchingTests', 'testBookmarkToLabelIsAddedAgain1', False),
+              ('net.bible.android.DatabasePatchingTests', 'testBookmarkToLabelUpdates', False),
+              ('net.bible.android.DatabasePatchingTests', 'testClearedNoteStaysClearedWhenBookmarkComesBack', False),
+              ('net.bible.android.DatabasePatchingTests', 'testEveryCascadeIsDeclaredAsParent', False),
+              ('net.bible.android.DatabasePatchingTests', 'testMergingChanges', False),
+              ('net.bible.android.DatabasePatchingTests', 'testParentDeleteConflictsBibleBookmark', False),
+              ('net.bible.android.DatabasePatchingTests', 'testParentDeleteConflictsGenericBookmark', False),
+              ('net.bible.android.DatabasePatchingTests', 'testParentDeleteConflictsLabel', False),
+              ('net.bible.android.DatabasePatchingTests', 'testParentDeleteConflictsLlmProvider', False),
+              ('net.bible.android.DatabasePatchingTests', 'testParentDeleteConflictsMyDocument', False),
+              ('net.bible.android.DatabasePatchingTests', 'testParentDeleteConflictsWindow', False),
+              ('net.bible.android.DatabasePatchingTests', 'testParentDeleteConflictsWorkspace', False),
+              ('net.bible.android.DatabasePatchingTests', 'testSimplePatchFileWritingAndReading', False),
+              ('net.bible.android.DatabasePatchingTests', 'testSimultaneousUpdate', False),
+              ('net.bible.android.DatabasePatchingTests', 'testThreeDevices', False),
+              ('net.bible.android.DatabasePatchingTests', 'testThreeDevices1', False),
+              ('net.bible.android.DatabasePatchingTests', 'testWindowMoveDoesNotOverwriteUnsyncedVerseChange', False),
+              ('net.bible.android.MainBibleActivityTests', 'null', True)
+          ])
+          seen, cases, reports = Counter(), [], []
+          root = Path("app/build/outputs/androidTest-results/connected")
+          for path in sorted(root.rglob("*.xml")):
+              doc = ET.parse(path).getroot()
+              if doc.tag not in ("testsuite", "testsuites"):
+                  continue
+              reports.append(str(path))
+              for case in doc.iter("testcase"):
+                  cls, name = case.get("classname", ""), case.get("name", "")
+                  skipped = case.find("skipped") is not None
+                  failed = case.find("failure") is not None or case.find("error") is not None
+                  seen[cls, name, skipped] += 1
+                  cases.append(dict(classname=cls, name=name, skipped=skipped,
+                                    failed=failed, seconds=case.get("time")))
+
+          total = len(cases)
+          skips = sum(c["skipped"] for c in cases)
+          failed = sum(c["failed"] for c in cases)
+          match = seen == expected
+          device_path = out / "device.txt"
+          device = device_path.read_text().splitlines() if device_path.exists() else []
+          device_ok = all(x in device for x in ["api_level=31", "abi=x86_64",
+                                               "image=system-images;android-31;default;x86_64"])
+          comparison = dict(reference_attempts={"Community":[53170715708,1],"GMD":[53180139135,1]},
+                            matching_workload=match, device_check=device_ok, listed=total,
+                            executed=total-skips, skipped=skips, failed_or_error=failed,
+                            reports=reports, cases=cases, missing=list((expected-seen).elements()),
+                            extra=list((seen-expected).elements()))
+          (out / "comparison.json").write_text(json.dumps(comparison, indent=2) + "\n")
+          lines = [
+              "### AndBible Custom feasibility pilot",
+              f"Listed **{total}** · Executed **{total-skips}** · Skipped **{skips}** · Failed or error **{failed}**",
+              "Test identities and skips match Community and GMD." if match else "Check the missing or unexpected cases in comparison.json.",
+              "API 31 and x86_64 confirmed on the running device." if device_ok else "Device verification incomplete.",
+              "Feasibility only. Exclude from the measured repetitions.",
+          ]
+          summary = "\n\n".join(lines) + "\n"
+          print(summary)
+          (out / "summary.md").write_text(summary)
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
+              f.write(summary)
+          if not reports or not match or failed or not device_ok:
+              raise SystemExit("Review the instrumentation step and the saved evidence before proceeding.")
+          PY
+
+      - name: Save pilot evidence even if a test fails
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: andbible-custom-pilot-${{ github.run_id }}-${{ github.run_attempt }}
+          if-no-files-found: warn
+          retention-days: 30
+          path: |
+            pilot-evidence/
+            app/build/reports/androidTests/connected/
+            app/build/outputs/androidTest-results/connected/**/*.xml
