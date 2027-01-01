@@ -1,0 +1,164 @@
+name: AndBible - Community pilot
+
+# One manual feasibility run. This is separate from the measured repetitions.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: andbible-community-pilot
+  cancel-in-progress: false
+
+jobs:
+  run-instrument-tests:
+    name: AndBible / Community / API 31
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      SOURCE_SHA: f2d85453c5801d9464fcd9bad959bd3b418a1fe0
+
+    steps:
+      - name: Check out the verified AndBible revision
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          repository: AndBible/and-bible
+          ref: ${{ env.SOURCE_SHA }}
+          fetch-depth: 10
+          submodules: recursive
+          persist-credentials: false
+
+      - name: Verify source and record the pilot identity
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$SOURCE_SHA"
+          git submodule update --init --depth=1
+          mkdir -p pilot-evidence
+          {
+            echo "stage=feasibility"
+            echo "style=Community"
+            echo "source=AndBible/and-bible"
+            echo "source_sha=$(git rev-parse HEAD)"
+            echo "workflow_repository=$GITHUB_REPOSITORY"
+            echo "workflow_sha=$GITHUB_SHA"
+            echo "run_url=$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+            echo "attempt=$GITHUB_RUN_ATTEMPT"
+            echo "runner_image=${ImageOS:-unknown} ${ImageVersion:-unknown}"
+            echo "api_level=31"
+            echo "abi=x86_64"
+            echo "gradle_task=connectedStandardGooglePlayDebugAndroidTest"
+            echo "cache_policy=no shared Gradle cache"
+          } | tee pilot-evidence/run.txt
+          git submodule status --recursive > pilot-evidence/submodules.txt
+
+      - name: Set up Zulu JDK 17
+        uses: actions/setup-java@b6effb05e454b25005698d916606bdc6ffcbf961 # v5
+        with:
+          distribution: zulu
+          java-version: '17'
+
+      - name: Set up Node.js 24
+        uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '24'
+          package-manager-cache: false
+
+      - name: Enable KVM for the emulator
+        shell: bash
+        run: |
+          test -c /dev/kvm || { echo "::error::KVM unavailable on this runner"; exit 1; }
+          sudo chown "$(id -u)" /dev/kvm
+          sudo chmod u+rw /dev/kvm
+          test -r /dev/kvm && test -w /dev/kvm
+
+      # Same Community action revision, emulator settings and Gradle task as
+      # https://github.com/AndBible/and-bible/actions/runs/53131333012/job/164528296423
+      - name: Run instrumentation tests
+        uses: reactivecircus/android-emulator-runner@a421e43855164a8197daf9d8d40fe71c6996bb0d # v2
+        with:
+          api-level: 31
+          target: default
+          arch: x86_64
+          disable-animations: true
+          disk-size: 1500M
+          heap-size: 512M
+          script: ./gradlew --console plain connectedStandardGooglePlayDebugAndroidTest
+
+      - name: Compare the Gradle report with the reference suite
+        if: always()
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import os, re
+          from pathlib import Path
+
+          # A matching suite and a passing outcome are separate checks.
+          root = Path("app/build/reports/androidTests/connected")
+          reports = list(root.rglob("index.html"))
+          if len(reports) != 1:
+              raise SystemExit(f"Expected one connected-test report, found {len(reports)}. Check the emulator step.")
+          report = reports[0]
+          html = report.read_text(encoding="utf-8")
+          def count(key):
+              match = re.search(r'id="' + key + r'">\s*<div class="counter">(\d+)</div>', html)
+              if not match:
+                  raise SystemExit(f"Missing Gradle counter {key}. Inspect the report.")
+              return int(match[1])
+
+          total, skipped, failures = map(count, ["tests", "skipped", "failures"])
+          executed = total - skipped
+          # Executed test IDs from the reference Gradle report.
+          expected = set("""
+          testBasicDeletion
+          testBasicUpdate
+          testBookmarkToLabelIsAddedAgain
+          testBookmarkToLabelIsAddedAgain1
+          testBookmarkToLabelUpdates
+          testClearedNoteStaysClearedWhenBookmarkComesBack
+          testEveryCascadeIsDeclaredAsParent
+          testMergingChanges
+          testParentDeleteConflictsBibleBookmark
+          testParentDeleteConflictsGenericBookmark
+          testParentDeleteConflictsLabel
+          testParentDeleteConflictsLlmProvider
+          testParentDeleteConflictsMyDocument
+          testParentDeleteConflictsWindow
+          testParentDeleteConflictsWorkspace
+          testSimplePatchFileWritingAndReading
+          testSimultaneousUpdate
+          testThreeDevices
+          testThreeDevices1
+          testWindowMoveDoesNotOverwriteUnsyncedVerseChange
+          """.split())
+          case_file = report.with_name("net.bible.android.DatabasePatchingTests.html")
+          cases = case_file.read_text(encoding="utf-8") if case_file.exists() else ""
+          names = re.findall(r'<td>([^<]+)</td>\s*<td class="(?:success|failures?)">', cases)
+          match = (total, skipped, executed) == (21, 1, 20) and set(names) == expected
+          lines = [
+              "### AndBible Community pilot",
+              f"Listed **{total}** · Executed **{executed}** · Skipped **{skipped}** · Failures **{failures}**",
+              "Executed tests and counts match the reference." if match else "Review required. Test IDs or counts differ.",
+              "Feasibility run only. Exclude from the measured repetitions.",
+          ]
+          summary = "\n\n".join(lines) + "\n"
+          print(summary)
+          Path("pilot-evidence/summary.md").write_text(summary, encoding="utf-8")
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
+              f.write(summary)
+          if not match or failures:
+              raise SystemExit("Review the AndBible test reports before proceeding.")
+          PY
+
+      - name: Save pilot evidence even if a test fails
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: andbible-community-pilot-${{ github.run_id }}-${{ github.run_attempt }}
+          if-no-files-found: warn
+          retention-days: 30
+          path: |
+            pilot-evidence/
+            app/build/reports/androidTests/connected/
+            app/build/outputs/androidTest-results/connected/**/*.xml
