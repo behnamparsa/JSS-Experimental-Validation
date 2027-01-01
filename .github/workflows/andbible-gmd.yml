@@ -1,0 +1,226 @@
+name: AndBible - GMD pilot
+
+# One manual feasibility run. This is separate from the measured repetitions.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: andbible-gmd-pilot
+  cancel-in-progress: false
+
+jobs:
+  run-instrument-tests:
+    name: AndBible / GMD / API 31
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      SOURCE_SHA: f2d85453c5801d9464fcd9bad959bd3b418a1fe0
+
+    steps:
+      - name: Check out the verified AndBible revision
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          repository: AndBible/and-bible
+          ref: ${{ env.SOURCE_SHA }}
+          fetch-depth: 10
+          submodules: recursive
+          persist-credentials: false
+
+      - name: Verify source and record the pilot identity
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$SOURCE_SHA"
+          git submodule update --init --depth=1
+          test "$(uname -m)" = x86_64
+          mkdir -p pilot-evidence
+          {
+            echo "stage=feasibility"
+            echo "style=GMD"
+            echo "source=AndBible/and-bible"
+            echo "source_sha=$(git rev-parse HEAD)"
+            echo "workflow_repository=$GITHUB_REPOSITORY"
+            echo "workflow_sha=$GITHUB_SHA"
+            echo "run_url=$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+            echo "attempt=$GITHUB_RUN_ATTEMPT"
+            echo "runner_image=${ImageOS:-unknown} ${ImageVersion:-unknown}"
+            echo "api_level=31"
+            echo "requested_abi=x86_64"
+            echo "host_arch=$(uname -m)"
+            echo "system_image_source=aosp"
+            echo "device_profile=Pixel 3"
+            echo "reference_run_id=53170715708"
+            echo "reference_attempt=1"
+            echo "gradle_task=:app:emulatorStandardGoogleplayDebugAndroidTest"
+            echo "cache_policy=no shared Gradle cache"
+          } | tee pilot-evidence/run.txt
+          git submodule status --recursive > pilot-evidence/submodules.txt
+          # Configure the existing device for this invocation. Leave the checkout unchanged.
+          cat > "$RUNNER_TEMP/andbible-gmd.init.gradle" <<'GROOVY'
+          // This applies only to the pinned app for this Gradle invocation.
+          gradle.beforeProject { p ->
+              if (p.path == ':app' && p.rootDir.canonicalFile == new File(System.getenv('GITHUB_WORKSPACE')).canonicalFile) {
+                  p.pluginManager.withPlugin('com.android.application') {
+                      def components = p.extensions.getByName('androidComponents')
+                      components.finalizeDsl({ dsl ->
+                          def opts = dsl.testOptions
+                          def avd = opts.managedDevices.localDevices.getByName('emulator')
+                          if (avd.device != 'Pixel 3' || avd.apiLevel != 31 || avd.systemImageSource != 'aosp') {
+                              throw new GradleException('Unexpected AndBible managed device')
+                          }
+                          avd.require64Bit = true
+                          opts.animationsDisabled = true
+                          def details = "AndBible GMD: ${avd.device}, API ${avd.apiLevel}, ${avd.systemImageSource}, require64Bit=${avd.require64Bit}, animationsDisabled=${opts.animationsDisabled}"
+                          println(details)
+                          new File(p.rootDir, 'pilot-evidence/gmd-configured.txt').text = details
+                      } as org.gradle.api.Action)
+                  }
+              }
+          }
+          GROOVY
+          cp "$RUNNER_TEMP/andbible-gmd.init.gradle" pilot-evidence/
+
+      - name: Set up Zulu JDK 17
+        uses: actions/setup-java@b6effb05e454b25005698d916606bdc6ffcbf961 # v5
+        with:
+          distribution: zulu
+          java-version: '17'
+
+      - name: Set up Node.js 24
+        uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '24'
+          package-manager-cache: false
+
+      - name: Enable KVM for the emulator
+        shell: bash
+        run: |
+          test -c /dev/kvm || { echo "::error::KVM unavailable on this runner"; exit 1; }
+          sudo chown "$(id -u)" /dev/kvm
+          sudo chmod u+rw /dev/kvm
+          test -r /dev/kvm && test -w /dev/kvm
+
+      # Gradle owns emulator provisioning, test execution and cleanup in this step.
+      - name: Run instrumentation tests
+        shell: bash
+        run: |
+          set -euo pipefail
+          ./gradlew --console plain :app:emulatorStandardGoogleplayDebugAndroidTest \
+            --init-script "$RUNNER_TEMP/andbible-gmd.init.gradle" \
+            -Pandroid.testoptions.manageddevices.emulator.gpu=swiftshader_indirect
+
+      - name: Compare the Gradle report with the Community pilot
+        if: always()
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          from collections import Counter
+          import json, os
+          from pathlib import Path
+          import xml.etree.ElementTree as ET
+
+          out = Path("pilot-evidence")
+          out.mkdir(exist_ok=True)
+          # Snapshot of the Community XML from run 53170715708, attempt 1.
+          # Compare class, method and skip state, keeping duplicates visible.
+          expected = Counter([
+              ('net.bible.android.DatabasePatchingTests', 'testBasicDeletion', False),
+              ('net.bible.android.DatabasePatchingTests', 'testBasicUpdate', False),
+              ('net.bible.android.DatabasePatchingTests', 'testBookmarkToLabelIsAddedAgain', False),
+              ('net.bible.android.DatabasePatchingTests', 'testBookmarkToLabelIsAddedAgain1', False),
+              ('net.bible.android.DatabasePatchingTests', 'testBookmarkToLabelUpdates', False),
+              ('net.bible.android.DatabasePatchingTests', 'testClearedNoteStaysClearedWhenBookmarkComesBack', False),
+              ('net.bible.android.DatabasePatchingTests', 'testEveryCascadeIsDeclaredAsParent', False),
+              ('net.bible.android.DatabasePatchingTests', 'testMergingChanges', False),
+              ('net.bible.android.DatabasePatchingTests', 'testParentDeleteConflictsBibleBookmark', False),
+              ('net.bible.android.DatabasePatchingTests', 'testParentDeleteConflictsGenericBookmark', False),
+              ('net.bible.android.DatabasePatchingTests', 'testParentDeleteConflictsLabel', False),
+              ('net.bible.android.DatabasePatchingTests', 'testParentDeleteConflictsLlmProvider', False),
+              ('net.bible.android.DatabasePatchingTests', 'testParentDeleteConflictsMyDocument', False),
+              ('net.bible.android.DatabasePatchingTests', 'testParentDeleteConflictsWindow', False),
+              ('net.bible.android.DatabasePatchingTests', 'testParentDeleteConflictsWorkspace', False),
+              ('net.bible.android.DatabasePatchingTests', 'testSimplePatchFileWritingAndReading', False),
+              ('net.bible.android.DatabasePatchingTests', 'testSimultaneousUpdate', False),
+              ('net.bible.android.DatabasePatchingTests', 'testThreeDevices', False),
+              ('net.bible.android.DatabasePatchingTests', 'testThreeDevices1', False),
+              ('net.bible.android.DatabasePatchingTests', 'testWindowMoveDoesNotOverwriteUnsyncedVerseChange', False),
+              ('net.bible.android.MainBibleActivityTests', 'null', True)
+          ])
+          seen = Counter()
+          cases, reports = [], []
+          root = Path("app/build/outputs/androidTest-results")
+          for path in sorted(root.rglob("*.xml")):
+              doc = ET.parse(path).getroot()
+              if doc.tag not in ("testsuite", "testsuites"):
+                  continue
+              reports.append(str(path))
+              for case in doc.iter("testcase"):
+                  cls, name = case.get("classname", ""), case.get("name", "")
+                  skipped = case.find("skipped") is not None
+                  failed = case.find("failure") is not None or case.find("error") is not None
+                  seen[cls, name, skipped] += 1
+                  cases.append(dict(classname=cls, name=name, skipped=skipped,
+                                    failed=failed, seconds=case.get("time")))
+
+          # Capture only selected AVD settings, if the runner retained its configuration.
+          home = Path.home()
+          roots = {home / ".android", home / ".gradle" / "android", home / ".gradle" / "avd"}
+          for var in ("ANDROID_AVD_HOME", "ANDROID_USER_HOME", "ANDROID_EMULATOR_HOME"):
+              if os.getenv(var):
+                  roots.add(Path(os.environ[var]))
+          keys = {"hw.device.name", "abi.type", "hw.cpu.arch", "image.sysdir.1", "tag.id",
+                  "hw.cpu.ncore", "hw.ramSize", "hw.heapSize", "vm.heapSize",
+                  "disk.dataPartition.size", "hw.gpu.mode"}
+          configs = []
+          for path in sorted({p for d in roots if d.is_dir() for p in d.rglob("*.avd/config.ini")}):
+              settings = {}
+              for line in path.read_text(errors="replace").splitlines():
+                  k, sep, v = line.partition("=")
+                  if sep and k.strip() in keys:
+                      settings[k.strip()] = v.strip()
+              configs.append(dict(avd=path.parent.name, settings=settings))
+
+          total = len(cases)
+          skips = sum(c["skipped"] for c in cases)
+          failed = sum(c["failed"] for c in cases)
+          match = seen == expected
+          image = "system-images/android-31/default/x86_64"
+          image_seen = any(image in x["settings"].get("image.sysdir.1", "") for x in configs)
+          verified = (out / "gmd-configured.txt").exists()
+          comparison = dict(reference_run_id=53170715708, reference_attempt=1,
+                            matching_workload=match, listed=total, executed=total-skips,
+                            skipped=skips, failed_or_error=failed, reports=reports,
+                            missing=list((expected-seen).elements()), extra=list((seen-expected).elements()),
+                            cases=cases, avd_configs=configs, requested_image_seen=image_seen,
+                            gradle_settings_applied=verified)
+          (out / "comparison.json").write_text(json.dumps(comparison, indent=2) + "\n")
+          lines = [
+              "### AndBible GMD feasibility pilot",
+              f"Listed **{total}** · Executed **{total-skips}** · Skipped **{skips}** · Failed or error **{failed}**",
+              "Test identities and skips match Community." if match else "Review required. Test identities or skips differ, or results are missing.",
+              "The API 31 AOSP x86_64 image was found in the AVD settings." if image_seen else "Check the GMD log for the resolved image and ABI.",
+              "Feasibility only. Exclude from the measured repetitions.",
+          ]
+          summary = "\n\n".join(lines) + "\n"
+          print(summary)
+          (out / "summary.md").write_text(summary)
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
+              f.write(summary)
+          if not reports or not match or failed or not verified:
+              raise SystemExit("Inspect the Gradle step and pilot evidence before proceeding.")
+          PY
+
+      - name: Save pilot evidence even if a test fails
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: andbible-gmd-pilot-${{ github.run_id }}-${{ github.run_attempt }}
+          if-no-files-found: warn
+          retention-days: 30
+          path: |
+            pilot-evidence/
+            app/build/reports/androidTests/
+            app/build/outputs/androidTest-results/**/*.xml
