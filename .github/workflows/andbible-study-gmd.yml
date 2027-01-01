@@ -1,0 +1,171 @@
+name: AndBible study - GMD
+run-name: AndBible / GMD / ${{ inputs.slot }}
+
+on:
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: 'One new run for this repetition. Wait for the previous run to finish.'
+        required: true
+        type: choice
+        default: R1
+        options: [R1, R2, R3]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: jss-andbible-study-v1
+  cancel-in-progress: false
+
+env:
+  SOURCE_SHA: f2d85453c5801d9464fcd9bad959bd3b418a1fe0
+  SLOT: ${{ inputs.slot }}
+  STYLE: GMD
+
+jobs:
+  run-instrument-tests:
+    if: github.repository == 'behnamparsa/JSS-Experimental-Validation' && github.ref == 'refs/heads/main' && github.run_attempt == '1' && github.actor_id == '66279475'
+    name: AndBible / GMD / API 31
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Check out the verified AndBible revision
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          repository: AndBible/and-bible
+          ref: ${{ env.SOURCE_SHA }}
+          fetch-depth: 10
+          submodules: recursive
+          persist-credentials: false
+
+      - name: Verify source and record the study identity
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$SOURCE_SHA"
+          git submodule update --init --depth=1
+          test "$(uname -m)" = x86_64
+          mkdir -p evidence
+          {
+            echo "stage=study"
+            echo "slot=$SLOT"
+            echo "style=GMD"
+            echo "source=AndBible/and-bible"
+            echo "source_sha=$(git rev-parse HEAD)"
+            echo "workflow_repository=$GITHUB_REPOSITORY"
+            echo "workflow_sha=$GITHUB_SHA"
+            echo "run_url=$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+            echo "attempt=$GITHUB_RUN_ATTEMPT"
+            echo "runner_image=${ImageOS:-unknown} ${ImageVersion:-unknown}"
+            echo "api_level=31"
+            echo "requested_abi=x86_64"
+            echo "host_arch=$(uname -m)"
+            echo "system_image_source=aosp"
+            echo "device_profile=Pixel 3"
+            echo "reference_run_id=53170715708"
+            echo "reference_attempt=1"
+            echo "gradle_task=:app:emulatorStandardGoogleplayDebugAndroidTest"
+            echo "cache_policy=isolated Gradle cache per style"
+          } | tee evidence/run.txt
+          git submodule status --recursive > evidence/submodules.txt
+          # Configure the existing device for this invocation. Leave the checkout unchanged.
+          cat > "$RUNNER_TEMP/andbible-gmd.init.gradle" <<'GROOVY'
+          // This applies only to the pinned app for this Gradle invocation.
+          gradle.beforeProject { p ->
+              if (p.path == ':app' && p.rootDir.canonicalFile == new File(System.getenv('GITHUB_WORKSPACE')).canonicalFile) {
+                  p.pluginManager.withPlugin('com.android.application') {
+                      def components = p.extensions.getByName('androidComponents')
+                      components.finalizeDsl({ dsl ->
+                          def opts = dsl.testOptions
+                          def avd = opts.managedDevices.localDevices.getByName('emulator')
+                          if (avd.device != 'Pixel 3' || avd.apiLevel != 31 || avd.systemImageSource != 'aosp') {
+                              throw new GradleException('Unexpected AndBible managed device')
+                          }
+                          avd.require64Bit = true
+                          opts.animationsDisabled = true
+                          def details = "AndBible GMD: ${avd.device}, API ${avd.apiLevel}, ${avd.systemImageSource}, require64Bit=${avd.require64Bit}, animationsDisabled=${opts.animationsDisabled}"
+                          println(details)
+                          new File(p.rootDir, 'evidence/gmd-configured.txt').text = details
+                      } as org.gradle.api.Action)
+                  }
+              }
+          }
+          GROOVY
+          cp "$RUNNER_TEMP/andbible-gmd.init.gradle" evidence/
+
+      - name: Set up Zulu JDK 17
+        uses: actions/setup-java@b6effb05e454b25005698d916606bdc6ffcbf961 # v5
+        with:
+          distribution: zulu
+          java-version: '17'
+
+      - name: Set up Node.js 24
+        uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '24'
+          package-manager-cache: false
+
+      - name: Cache Gradle dependencies within this style
+        id: gradle
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: |
+            ~/.gradle/caches
+            ~/.gradle/wrapper
+            ~/.android/build-cache
+          key: jss-andbible-v1-${{ runner.os }}-${{ env.STYLE }}-${{ hashFiles('**/*.gradle*') }}
+          restore-keys: jss-andbible-v1-${{ runner.os }}-${{ env.STYLE }}-
+
+      - name: Record cache status
+        env:
+          CACHE_HIT: ${{ steps.gradle.outputs.cache-hit }}
+        run: |
+          printf 'cache_hit=%s\n' "${CACHE_HIT:-miss}" | tee -a evidence/run.txt
+          test ! -d app/build/outputs/androidTest-results
+
+
+      - name: Check out the study verifier at the controller revision
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          path: jss-tools
+          persist-credentials: false
+          sparse-checkout: study/andbible
+
+      - name: Enable KVM for the emulator
+        shell: bash
+        run: |
+          test -c /dev/kvm || { echo "::error::KVM unavailable on this runner"; exit 1; }
+          sudo chown "$(id -u)" /dev/kvm
+          sudo chmod u+rw /dev/kvm
+          test -r /dev/kvm && test -w /dev/kvm
+
+      # Gradle owns emulator provisioning, test execution and cleanup in this step.
+      - name: Run instrumentation tests
+        shell: bash
+        run: |
+          set -euo pipefail
+          ./gradlew --console plain :app:emulatorStandardGoogleplayDebugAndroidTest \
+            --init-script "$RUNNER_TEMP/andbible-gmd.init.gradle" \
+            -Pandroid.testoptions.manageddevices.emulator.gpu=swiftshader_indirect
+
+      - name: Check executed test identities, skips and outcome
+        if: always()
+        run: python3 jss-tools/study/andbible/verify_ftl.py app/build/outputs/androidTest-results evidence/cases.json
+
+      - name: Archive run evidence and Android reports
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: andbible-gmd-${{ inputs.slot }}-${{ github.run_id }}
+          if-no-files-found: error
+          retention-days: 30
+          path: |
+            evidence/
+            app/build/reports/androidTests/
+            app/build/outputs/androidTest-results/**/*.xml
+
+      - name: Prepare Gradle cache for saving
+        run: |
+          rm -f "$HOME/.gradle/caches/modules-2/modules-2.lock"
+          rm -rf "$HOME"/.gradle/caches/*/plugin-resolution/
