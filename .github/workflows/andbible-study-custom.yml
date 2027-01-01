@@ -1,0 +1,231 @@
+name: AndBible study - Custom
+run-name: AndBible / Custom / ${{ inputs.slot }}
+
+on:
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: 'One new run for this repetition. Wait for the previous run to finish.'
+        required: true
+        type: choice
+        default: R1
+        options: [R1, R2, R3]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: jss-andbible-study-v1
+  cancel-in-progress: false
+
+env:
+  SOURCE_SHA: f2d85453c5801d9464fcd9bad959bd3b418a1fe0
+  SLOT: ${{ inputs.slot }}
+  STYLE: Custom
+
+jobs:
+  run-instrument-tests:
+    if: github.repository == 'behnamparsa/JSS-Experimental-Validation' && github.ref == 'refs/heads/main' && github.run_attempt == '1' && github.actor_id == '66279475'
+    name: AndBible / Custom / API 31
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Check out the verified AndBible revision
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          repository: AndBible/and-bible
+          ref: ${{ env.SOURCE_SHA }}
+          fetch-depth: 10
+          submodules: recursive
+          persist-credentials: false
+
+      - name: Verify source and record the study identity
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$SOURCE_SHA"
+          git submodule update --init --depth=1
+          mkdir -p evidence
+          {
+            echo "stage=study"
+            echo "slot=$SLOT"
+            echo "style=Custom"
+            echo "source=AndBible/and-bible"
+            echo "source_sha=$(git rev-parse HEAD)"
+            echo "workflow_repository=$GITHUB_REPOSITORY"
+            echo "workflow_sha=$GITHUB_SHA"
+            echo "run_url=$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+            echo "attempt=$GITHUB_RUN_ATTEMPT"
+            echo "runner_image=${ImageOS:-unknown} ${ImageVersion:-unknown}"
+            echo "api_level=31"
+            echo "requested_abi=x86_64"
+            echo "system_image_source=aosp"
+            echo "device_profile=Pixel 3"
+            echo "community_reference=53170715708/1"
+            echo "gmd_reference=53180139135/1"
+            echo "gradle_task=connectedStandardGooglePlayDebugAndroidTest"
+            echo "cache_policy=isolated Gradle cache per style"
+          } | tee evidence/run.txt
+          git submodule status --recursive > evidence/submodules.txt
+
+      - name: Set up Zulu JDK 17
+        uses: actions/setup-java@b6effb05e454b25005698d916606bdc6ffcbf961 # v5
+        with:
+          distribution: zulu
+          java-version: '17'
+
+      - name: Set up Node.js 24
+        uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '24'
+          package-manager-cache: false
+
+      - name: Cache Gradle dependencies within this style
+        id: gradle
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: |
+            ~/.gradle/caches
+            ~/.gradle/wrapper
+            ~/.android/build-cache
+          key: jss-andbible-v1-${{ runner.os }}-${{ env.STYLE }}-${{ hashFiles('**/*.gradle*') }}
+          restore-keys: jss-andbible-v1-${{ runner.os }}-${{ env.STYLE }}-
+
+      - name: Record cache status
+        env:
+          CACHE_HIT: ${{ steps.gradle.outputs.cache-hit }}
+        run: |
+          printf 'cache_hit=%s\n' "${CACHE_HIT:-miss}" | tee -a evidence/run.txt
+          test ! -d app/build/outputs/androidTest-results
+
+
+      - name: Check out the study verifier at the controller revision
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          path: jss-tools
+          persist-credentials: false
+          sparse-checkout: study/andbible
+
+      - name: Enable KVM for the emulator
+        shell: bash
+        run: |
+          test -c /dev/kvm || { echo "::error::KVM unavailable on this runner"; exit 1; }
+          sudo chown "$(id -u)" /dev/kvm
+          sudo chmod u+rw /dev/kvm
+          test -r /dev/kvm && test -w /dev/kvm
+
+      # Same step boundaries as the other two pilots. The shell manages the AVD directly.
+      - name: Run instrumentation tests
+        shell: bash
+        run: |
+          set -euo pipefail
+          sdk="${ANDROID_HOME:-${ANDROID_SDK_ROOT:?Android SDK required}}"
+          export PATH="$sdk/cmdline-tools/latest/bin:$sdk/platform-tools:$sdk/emulator:$PATH"
+          export ANDROID_AVD_HOME="${ANDROID_AVD_HOME:-$HOME/.android/avd}"
+          mkdir -p "$ANDROID_AVD_HOME" evidence
+          avd=andbible_custom
+          image='system-images;android-31;default;x86_64'
+          serial=emulator-5554
+          log="$RUNNER_TEMP/andbible-emulator.log"
+          test "$(uname -m)" = x86_64
+          echo "Installing the Android SDK packages used by the Community pilot"
+          sdkmanager --install 'build-tools;37.0.0' platform-tools 'platforms;android-31' </dev/null
+          sdkmanager --install emulator --channel=0 </dev/null
+          sdkmanager --install "$image" --channel=0 </dev/null
+          test -f "$sdk/system-images/android-31/default/x86_64/system.img" || { echo "::error::API 31 AOSP x86_64 image missing"; exit 1; }
+          avdmanager create avd --force -n "$avd" --package "$image" --device pixel_3 <<< 'no'
+          ini="$ANDROID_AVD_HOME/$avd.avd/config.ini"
+          test -s "$ini"
+          # Use the same three AVD overrides that Community wrote. Record effective values below.
+          sed -i -E '/^(hw\.cpu\.ncore|hw\.heapSize|disk\.dataPartition\.size)[[:space:]]*=/d' "$ini"
+          printf '\nhw.cpu.ncore=2\nhw.heapSize=512M\ndisk.dataPartition.size=1500M\n' >> "$ini"
+          grep -E '^(hw\.device\.name|hw\.cpu\.|hw\.ramSize|hw\.heapSize|vm\.heapSize|disk\.dataPartition\.size|abi\.type|tag\.id|image\.sysdir\.1)' \
+            "$ini" > evidence/avd-settings.txt
+          grep -Fq 'system-images/android-31/default/x86_64' "$ini" || { echo "::error::Unexpected AVD image"; exit 1; }
+          if grep -Eq '^hw\.device\.name[[:space:]]*=' "$ini"; then
+            grep -Eiq '^hw\.device\.name[[:space:]]*=[[:space:]]*pixel[_ ]3[[:space:]]*$' "$ini" || { echo "::error::Unexpected AVD profile"; exit 1; }
+          fi
+          for pkg in emulator system-images/android-31/default/x86_64; do
+            if test -f "$sdk/$pkg/source.properties"; then
+              echo "[$pkg]"
+              grep -E '^Pkg\.(Revision|Desc)' "$sdk/$pkg/source.properties" || true
+            fi
+          done > evidence/sdk-versions.txt
+
+          adb start-server
+          "$sdk/emulator/emulator" -avd "$avd" -port 5554 -no-window -gpu swiftshader_indirect \
+            -no-snapshot -noaudio -no-boot-anim > "$log" 2>&1 &
+          pid=$!
+          finish_emulator() {
+            rc=$?
+            trap - EXIT
+            set +e
+            timeout 10s adb -s "$serial" emu kill >/dev/null 2>&1
+            for _ in {1..10}; do
+              kill -0 "$pid" 2>/dev/null || break
+              sleep 1
+            done
+            if kill -0 "$pid" 2>/dev/null; then
+              kill -TERM "$pid" 2>/dev/null
+              sleep 1
+              kill -KILL "$pid" 2>/dev/null
+            fi
+            wait "$pid" 2>/dev/null
+            grep -E 'Android emulator version|Found systemPath|PANIC[: ]|ERROR[ :|]|Boot completed' \
+              "$log" | tail -n 30 > evidence/emulator-status.txt
+            if ((rc != 0)); then cat evidence/emulator-status.txt; fi
+            exit "$rc"
+          }
+          trap finish_emulator EXIT
+          trap 'exit 130' INT
+          trap 'exit 143' TERM
+          device() { timeout 15s adb -s "$serial" "$@"; }
+          deadline=$((SECONDS + 600))
+          until [[ "$(device shell getprop sys.boot_completed 2>/dev/null | tr -d '\r' || true)" == 1 ]] &&
+                device shell pm path android 2>/dev/null | grep -q '^package:'; do
+            kill -0 "$pid" 2>/dev/null || { echo "::error::Emulator exited before boot"; exit 1; }
+            (( SECONDS < deadline )) || { echo "::error::Emulator boot timed out"; exit 1; }
+            sleep 2
+          done
+          device shell input keyevent 82
+          for setting in window_animation_scale transition_animation_scale animator_duration_scale; do
+            device shell settings put global "$setting" 0.0
+          done
+          api=$(device shell getprop ro.build.version.sdk | tr -d '\r')
+          abi=$(device shell getprop ro.product.cpu.abi | tr -d '\r')
+          {
+            echo "api_level=$api"
+            echo "abi=$abi"
+            echo "device_profile=pixel_3"
+            echo "image=$image"
+            for prop in ro.build.fingerprint ro.product.model dalvik.vm.heapsize; do
+              echo "$prop=$(device shell getprop "$prop" | tr -d '\r')"
+            done
+            device shell df -k /data
+          } | tee evidence/device.txt
+          [[ "$api" == 31 && "$abi" == x86_64 ]] || { echo "::error::Unexpected device API or ABI"; exit 1; }
+          # Only the study emulator may receive the connected test suite.
+          export ANDROID_SERIAL="$serial"
+          [[ "$(adb devices | awk '$2=="device"{print $1}')" == "$serial" ]] || { echo "::error::Expected one connected device"; exit 1; }
+          ./gradlew --console plain connectedStandardGooglePlayDebugAndroidTest
+
+      - name: Check executed test identities, skips and outcome
+        if: always()
+        run: python3 jss-tools/study/andbible/verify_ftl.py app/build/outputs/androidTest-results evidence/cases.json
+
+      - name: Archive run evidence and Android reports
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: andbible-custom-${{ inputs.slot }}-${{ github.run_id }}
+          if-no-files-found: error
+          retention-days: 30
+          path: |
+            evidence/
+            app/build/reports/androidTests/
+            app/build/outputs/androidTest-results/**/*.xml
+
+      - name: Prepare Gradle cache for saving
+        run: |
+          rm -f "$HOME/.gradle/caches/modules-2/modules-2.lock"
+          rm -rf "$HOME"/.gradle/caches/*/plugin-resolution/
