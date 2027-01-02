@@ -1,8 +1,8 @@
 # Instrumentation runs by project
 
-**10 of 20 projects complete** · 116 of 204 attempts archived
+**10 of 20 projects complete** · 117 of 204 attempts archived
 
-106 retained · 10 excluded
+107 retained · 10 excluded
 
 Each link opens a first attempt on GitHub. A dash means no audit has arrived yet. Check [Actions](https://github.com/behnamparsa/JSS-Experimental-Validation/actions) before interpreting a dash. An excluded attempt still counts toward the three planned repetitions.
 
@@ -52,7 +52,7 @@ Each link opens a first attempt on GitHub. A dash means no audit has arrived yet
 | 4 | [ConnectBot](https://github.com/connectbot/connectbot/blob/aa42e3bfce0d6eb22cdbe75ca45c94bed81c2153/.github/workflows/ci.yml) | 29 | Custom | — | — | — |
 | 4 | [ConnectBot](https://github.com/connectbot/connectbot/blob/aa42e3bfce0d6eb22cdbe75ca45c94bed81c2153/.github/workflows/ci.yml) | 29 | GMD | — | — | — |
 | 4 | [ConnectBot](https://github.com/connectbot/connectbot/blob/aa42e3bfce0d6eb22cdbe75ca45c94bed81c2153/.github/workflows/ci.yml) | 29 | Firebase | — | — | — |
-| 4 | [AntennaPod](https://github.com/AntennaPod/AntennaPod/blob/0c6697b26fb599ce3a8a4dc014bd86ceb0bec6a2/.github/workflows/checks.yml) | 36 | Community | — | — | — |
+| 4 | [AntennaPod](https://github.com/AntennaPod/AntennaPod/blob/0c6697b26fb599ce3a8a4dc014bd86ceb0bec6a2/.github/workflows/checks.yml) | 36 | Community | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53314104494) | — | — |
 | 4 | [AntennaPod](https://github.com/AntennaPod/AntennaPod/blob/0c6697b26fb599ce3a8a4dc014bd86ceb0bec6a2/.github/workflows/checks.yml) | 36 | Custom | — | — | — |
 | 4 | [AntennaPod](https://github.com/AntennaPod/AntennaPod/blob/0c6697b26fb599ce3a8a4dc014bd86ceb0bec6a2/.github/workflows/checks.yml) | 36 | GMD | — | — | — |
 | 4 | [AntennaPod](https://github.com/AntennaPod/AntennaPod/blob/0c6697b26fb599ce3a8a4dc014bd86ceb0bec6a2/.github/workflows/checks.yml) | 36 | Firebase | — | — | — |
