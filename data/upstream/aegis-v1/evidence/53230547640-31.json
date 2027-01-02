@@ -26,9 +26,7 @@
       "expired": false
     }
   ],
-  "issues": [
-    "Invalid or incomplete matrix evidence"
-  ],
+  "issues": [],
   "source_verified": true,
   "workload_match": true,
   "cases": [

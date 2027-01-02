@@ -1,0 +1,170 @@
+{
+  "project": "aegis",
+  "repetition": "R2",
+  "style": "Firebase",
+  "run_id": 53230719035,
+  "api": "31",
+  "controller_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf",
+  "source_sha": "d5b5246efee1fa2c0cf2466e3df87a4f8b33a2f8",
+  "artifacts": [
+    {
+      "id": 18441050743,
+      "name": "upstream-source-31-53230719035",
+      "digest": "sha256:5de563da58fc9b5b168cb9126582f7f9fb27d75d461801474b8e34ff3d265971",
+      "size_in_bytes": 682,
+      "created_at": "2027-01-02T02:32:21Z",
+      "expires_at": "2027-02-01T02:32:20Z",
+      "expired": false
+    },
+    {
+      "id": 18439874343,
+      "name": "upstream-aegis-matrix-api-31-R2-53230719035",
+      "digest": "sha256:1e7cb708b6b41eff9bbb7bdcac745d05fe120ab5a2e7a8fbecb2cf5d8197fca6",
+      "size_in_bytes": 1870,
+      "created_at": "2027-01-02T02:39:43Z",
+      "expires_at": "2027-02-01T02:39:42Z",
+      "expired": false
+    }
+  ],
+  "issues": [],
+  "source_verified": true,
+  "workload_match": true,
+  "cases": [
+    {
+      "id": "com.beemdevelopment.aegis.EmptySecretTest#testVaultEntryEmptySecret",
+      "status": "failed",
+      "reported_seconds": 2.236
+    },
+    {
+      "id": "com.beemdevelopment.aegis.OverallTest#testOverall",
+      "status": "failed",
+      "reported_seconds": 12.296
+    },
+    {
+      "id": "com.beemdevelopment.aegis.BackupExportTest#testPlainVaultExportPlainTxt",
+      "status": "unknown",
+      "reported_seconds": 6.794
+    },
+    {
+      "id": "com.beemdevelopment.aegis.BackupExportTest#testChangePasswordHavingBackupPassword",
+      "status": "unknown",
+      "reported_seconds": 16.584
+    },
+    {
+      "id": "com.beemdevelopment.aegis.BackupExportTest#testChangeBackupPassword",
+      "status": "unknown",
+      "reported_seconds": 17.941
+    },
+    {
+      "id": "com.beemdevelopment.aegis.BackupExportTest#testEncryptedVaultExportPlainJson",
+      "status": "unknown",
+      "reported_seconds": 6.305
+    },
+    {
+      "id": "com.beemdevelopment.aegis.BackupExportTest#testPlainVaultExportEncryptedJson",
+      "status": "unknown",
+      "reported_seconds": 8.208
+    },
+    {
+      "id": "com.beemdevelopment.aegis.BackupExportTest#testPlainVaultExportPlainJson",
+      "status": "unknown",
+      "reported_seconds": 5.623
+    },
+    {
+      "id": "com.beemdevelopment.aegis.BackupExportTest#testPlainVaultExportHtml",
+      "status": "unknown",
+      "reported_seconds": 6.6
+    },
+    {
+      "id": "com.beemdevelopment.aegis.BackupExportTest#testSeparateExportPassword",
+      "status": "unknown",
+      "reported_seconds": 11.302
+    },
+    {
+      "id": "com.beemdevelopment.aegis.BackupExportTest#testEncryptedVaultExportHtml",
+      "status": "unknown",
+      "reported_seconds": 6.866
+    },
+    {
+      "id": "com.beemdevelopment.aegis.BackupExportTest#testEncryptedVaultExportEncryptedJson",
+      "status": "unknown",
+      "reported_seconds": 3.888
+    },
+    {
+      "id": "com.beemdevelopment.aegis.BackupExportTest#testEncryptedVaultExportPlainTxt",
+      "status": "unknown",
+      "reported_seconds": 6.759
+    },
+    {
+      "id": "com.beemdevelopment.aegis.DeepLinkTest#testDeepLinkIntent",
+      "status": "unknown",
+      "reported_seconds": 7.911
+    },
+    {
+      "id": "com.beemdevelopment.aegis.DeepLinkTest#testDeepLinkIntent_Bad",
+      "status": "unknown",
+      "reported_seconds": 1.89
+    },
+    {
+      "id": "com.beemdevelopment.aegis.DeepLinkTest#testDeepLinkIntent_Empty",
+      "status": "unknown",
+      "reported_seconds": 1.616
+    },
+    {
+      "id": "com.beemdevelopment.aegis.IntroTest#testIntro_Import_Encrypted",
+      "status": "unknown",
+      "reported_seconds": 3.743
+    },
+    {
+      "id": "com.beemdevelopment.aegis.IntroTest#testIntro_Password",
+      "status": "unknown",
+      "reported_seconds": 7.092
+    },
+    {
+      "id": "com.beemdevelopment.aegis.IntroTest#testIntro_None",
+      "status": "unknown",
+      "reported_seconds": 2.923
+    },
+    {
+      "id": "com.beemdevelopment.aegis.IntroTest#testIntro_Import_Plain",
+      "status": "unknown",
+      "reported_seconds": 1.867
+    },
+    {
+      "id": "com.beemdevelopment.aegis.PanicTriggerTest#testPanicTriggerDisabled",
+      "status": "unknown",
+      "reported_seconds": 5.395
+    },
+    {
+      "id": "com.beemdevelopment.aegis.PanicTriggerTest#testPanicTriggerEnabled",
+      "status": "unknown",
+      "reported_seconds": 5.407
+    },
+    {
+      "id": "com.beemdevelopment.aegis.vault.VaultRepositoryTest#testToggleEncryption",
+      "status": "unknown",
+      "reported_seconds": 0.255
+    }
+  ],
+  "counts": {
+    "failed": 2,
+    "unknown": 21
+  },
+  "verdict": "failed",
+  "xml_match": null,
+  "matrix_id": "matrix-fbefzdqjjf0ra",
+  "matrix_outcome": "FAILURE",
+  "abi": "arm64-v8a",
+  "abi_basis": "Test Lab model",
+  "runner_image": "20261220.41.1",
+  "fixture_targets": {
+    "app/src/test/java/com/beemdevelopment/aegis/vectors/VaultEntries.java": "290d6ff545bcbddc5d174a6ad016935002ce6383",
+    "app/src/test/resources/com/beemdevelopment/aegis/importers/aegis_encrypted.json": "39b09604334c6f939657e41a1b37be9f197772a6",
+    "app/src/test/resources/com/beemdevelopment/aegis/importers/aegis_plain.json": "d473216c742ffba8b7f87c82fe0bcd141d8ece37"
+  },
+  "apk_sha256": {
+    "app.apk": "30addeec3877f81176c2e07b3725a28a4d96507f2aa547a750f8e5ebf45e62af",
+    "test.apk": "2d8e248f80308dea38bfce8fe5441b5ad0b52624e77b9fd09b137cbce3b4d9ea"
+  },
+  "execution_id": "matrix-fbefzdqjjf0ra_execution-7okcm3dp88tsa"
+}

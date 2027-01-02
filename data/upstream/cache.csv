@@ -45,3 +45,9 @@ migration,R3,Firebase,53230932351,164853024366,MigrationCodelab / test (29),succ
 migration,R3,Community,53230971559,164853878849,build,success,primary,,ubuntu-26.04,https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230971559/job/164853878849
 migration,R3,Community,53230971559,164854130462,test (29),success,primary,,ubuntu-26.04,https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230971559/job/164854130462
 migration,R3,Community,53230971559,164854130482,test (26),success,primary,,ubuntu-26.04,https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230971559/job/164854130482
+aegis,R2,GMD,53230650538,164854199765,test,success,primary,,ubuntu-26.04,https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230650538/job/164854199765
+aegis,R2,GMD,53230650538,164854200082,build,success,primary,,ubuntu-26.04,https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230650538/job/164854200082
+aegis,R2,Custom,53230685277,164857188379,build,success,primary,,ubuntu-26.04,https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230685277/job/164857188379
+aegis,R2,Custom,53230685277,164857188678,test,success,primary,,ubuntu-26.04,https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230685277/job/164857188678
+aegis,R2,Firebase,53230719035,164860565167,Aegis / build,success,primary,,ubuntu-26.04,https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230719035/job/164860565167
+aegis,R2,Firebase,53230719035,164860565575,Aegis / test,success,primary,,ubuntu-26.04,https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230719035/job/164860565575

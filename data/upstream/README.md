@@ -1,6 +1,6 @@
 # Android instrumentation results from upstream workflows
 
-**16 of 24 planned workflow slots** have one completed snapshot. GitHub reported 12 successful workflows. **12** also passed all evidence checks. Verified instrumentation outcomes cover **24 of 36** planned API entries.
+**19 of 24 planned workflow slots** have one completed snapshot. GitHub reported 14 successful workflows. **14** also passed all evidence checks. Verified instrumentation outcomes cover **26 of 36** planned API entries.
 
 Each workflow is one dispatch. MigrationCodelab targets API 26 and 29 in parallel. Aegis targets API 31, with an independent build that can fail even when instrumentation passes. Compare MigrationCodelab on API 29. Report API 26 separately, with its GMD job treated as a compatibility probe. The [protocol](../../experiment/README.md) and [planned order](../../experiment/plan.json) describe this series. Earlier shared-controller pilots are outside these counts.
 
@@ -25,6 +25,17 @@ Each workflow is one dispatch. MigrationCodelab targets API 26 and 29 in paralle
 | R3 | Firebase | [53230932351](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230932351/attempts/1) | success | success | 1819 | 1622 | 196 | [Aggregate pass · 13/13 · 145](migration-v1/evidence/53230932351-26.json) | [Aggregate pass · 13/13 · 142](migration-v1/evidence/53230932351-29.json) |
 | R3 | Community | [53230971559](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230971559/attempts/1) | success | success | 1968 | 1800 | 167 | [Pass · 13/13 · 110](migration-v1/evidence/53230971559-26.json) | [Pass · 13/13 · 105](migration-v1/evidence/53230971559-29.json) |
 
+### API 29 job spans
+
+Includes preparation and device work. The separate build job and the initial queue wait are outside this interval. Only verified passing API entries contribute timing. A failed parallel job remains visible in the workflow table. Three repetitions provide descriptive comparisons only.
+
+| Style | Verified / completed | Minimum (s) | Median (s) | Maximum (s) |
+| --- | ---: | ---: | ---: | ---: |
+| Community | 3 / 3 | 105 | 118 | 134 |
+| GMD | 3 / 3 | 128 | 135 | 147 |
+| Custom | 3 / 3 | 110 | 119 | 126 |
+| Firebase | 3 / 3 | 142 | 147 | 150 |
+
 ## Aegis
 
 [Upstream workflow](https://github.com/beemdevelopment/Aegis/blob/d5b5246efee1fa2c0cf2466e3df87a4f8b33a2f8/.github/workflows/build-app-workflow.yaml) · [Methods and files](../../experiment/upstream/Aegis.json) · [Summary](aegis-v1/summary.csv) · [Runs](aegis-v1/run_registry.csv) · [API entries](aegis-v1/api.csv) · [Jobs](aegis-v1/jobs.csv) · [Steps](aegis-v1/steps.csv) · [Methods](aegis-v1/cases.csv)
@@ -35,25 +46,37 @@ Each workflow is one dispatch. MigrationCodelab targets API 26 and 29 in paralle
 | R1 | Community | [53230467767](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230467767/attempts/1) | success | success | 1239 | 679 | 560 | [Pass · 23/23 · 559](aegis-v1/evidence/53230467767-31.json) |
 | R1 | Custom | [53230508661](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230508661/attempts/1) | success | success | 1703 | 1219 | 484 | [Pass · 23/23 · 484](aegis-v1/evidence/53230508661-31.json) |
 | R1 | Firebase | [53230547640](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230547640/attempts/1) | failure | failure | 2085 | 1694 | 390 | [Fail · 23/23 · 385](aegis-v1/evidence/53230547640-31.json) |
-| R2 | GMD | [53230650538](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230650538/attempts/1) | in progress | — | — | — | — | — |
-| R2 | Custom | [53230685277](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230685277/attempts/1) | pending | — | — | — | — | — |
-| R2 | Firebase | [53230719035](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230719035/attempts/1) | pending | — | — | — | — | — |
-| R2 | Community | [53230759610](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230759610/attempts/1) | pending | — | — | — | — | — |
+| R2 | GMD | [53230650538](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230650538/attempts/1) | success | success | 2546 | 2027 | 518 | [Pass · 23/23 · 518](aegis-v1/evidence/53230650538-31.json) |
+| R2 | Custom | [53230685277](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230685277/attempts/1) | success | success | 3115 | 2527 | 587 | [Pass · 23/23 · 587](aegis-v1/evidence/53230685277-31.json) |
+| R2 | Firebase | [53230719035](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230719035/attempts/1) | failure | success | 3626 | 3098 | 527 | [Fail · 23/23 · 527](aegis-v1/evidence/53230719035-31.json) |
+| R2 | Community | [53230759610](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230759610/attempts/1) | in progress | — | — | — | — | — |
 | R3 | Custom | [53230869721](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230869721/attempts/1) | pending | — | — | — | — | — |
 | R3 | Firebase | [53230915360](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230915360/attempts/1) | pending | — | — | — | — | — |
 | R3 | Community | [53230951424](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230951424/attempts/1) | pending | — | — | — | — | — |
 | R3 | GMD | [53230989807](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230989807/attempts/1) | pending | — | — | — | — | — |
 
+### API 31 job spans
+
+Includes preparation and device work. The separate build job and the initial queue wait are outside this interval. Only verified passing API entries contribute timing. A failed parallel job remains visible in the workflow table. Three repetitions provide descriptive comparisons only.
+
+| Style | Verified / completed | Minimum (s) | Median (s) | Maximum (s) |
+| --- | ---: | ---: | ---: | ---: |
+| Community | 1 / 1 | 559 | 559 | 559 |
+| GMD | 2 / 2 | 512 | 515 | 518 |
+| Custom | 2 / 2 | 484 | 535.5 | 587 |
+| Firebase | 0 / 2 | — | — | — |
+
 ## Review queue
 
-4 completed attempts need review. 8 planned slots have no completed snapshot. Duplicate slots after exclusions — 0. Excluded dispatches — 1.
+5 completed attempts need review. 5 planned slots have no completed snapshot. Duplicate slots after exclusions — 0. Excluded dispatches — 1.
 
 [Gradle rejected API 26 during GMD task creation](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230450690/job/164843398321). The workflow records the supported API 29 job independently. No experimental opt-in or API substitution was used in these 24 runs.
 
-- [53230450690](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230450690/attempts/1) · MigrationCodelab R1 GMD · Run instrumentation tests, Verify test sources after execution and compare JUnit method IDs
-- [53230736224](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230736224/attempts/1) · MigrationCodelab R2 GMD · Run instrumentation tests, Verify test sources after execution and compare JUnit method IDs
-- [53230851870](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230851870/attempts/1) · MigrationCodelab R3 GMD · Run instrumentation tests, Verify test sources after execution and compare JUnit method IDs
-- [53230547640](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230547640/attempts/1) · Aegis R1 Firebase · Build the app, Tests, Check matrix identity, case IDs and aggregate outcome
+- [53230450690](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230450690/attempts/1) · MigrationCodelab R1 GMD · API 26 unsupported by GMD
+- [53230736224](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230736224/attempts/1) · MigrationCodelab R2 GMD · API 26 unsupported by GMD
+- [53230851870](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230851870/attempts/1) · MigrationCodelab R3 GMD · API 26 unsupported by GMD
+- [53230547640](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230547640/attempts/1) · Aegis R1 Firebase · Robolectric download failure (HTTP 429). Failed methods EmptySecretTest#testVaultEntryEmptySecret, OverallTest#testOverall
+- [53230719035](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230719035/attempts/1) · Aegis R2 Firebase · Failed methods EmptySecretTest#testVaultEntryEmptySecret, OverallTest#testOverall
 
 ### Excluded attempts
 

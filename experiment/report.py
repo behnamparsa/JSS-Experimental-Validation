@@ -184,7 +184,11 @@ def firebase(files, row):
     row.update(abi='arm64-v8a', abi_basis='Test Lab model', execution_id=report['execution_id'])
     case_rows(report, row, True)
     if report['outcome'] == 'FAILURE':
+        check(report, aggregate_success=False, review='review_required')
+        require(row['workload_match'] and report['cli_exit_code'] != 0 and
+                any(c['status'] in ('failed','error') for c in row['cases']))
         row['verdict'] = 'failed'
+        return
     check(report, outcome='SUCCESS', cli_exit_code=0, aggregate_success=True, review='matched')
     require(row['workload_match'] and set(row['counts']) <= {'unknown', 'passed'})
     if row['counts'].get('unknown'):
@@ -324,7 +328,8 @@ def measured(snapshot, directory, incoming, reason):
                 'Reserve this repetition once', 'Check matrix identity, case IDs and aggregate outcome')):
             issues.append('Check Test Lab submission and review')
         if not (ev['source_verified'] and ev['workload_match'] and ev['verdict'] in ('passed', 'aggregate_passed')):
-            issues.append('Source, method set or verdict needs review')
+            issues.append('Matched test failure' if ev['source_verified'] and ev['workload_match']
+                          and ev['verdict']=='failed' else 'Source, method set or verdict needs review')
         for total, left, right in [(times['invocation_job_s'],'within_job_pre_s','within_job_post_s'),
                                    (timing['run_s'],'pre_s','post_s')]:
             parts = [times[left], times['window_s'], times[right]]
@@ -491,6 +496,8 @@ def report(root, incoming=None):
         levels = PLAN[p]['api_levels']
         summary = summaries(p, complete, devices)
         write_table(directory/'summary.csv', summary, 'project style scope')
+        rows = [a for a in summary if a['scope']==('29' if p=='migration' else '31')]
+        labels = ('29' if p=='migration' else '31')
         lines.extend([f'## {title}', '',
                       f"[Upstream workflow]({PLAN[p]['upstream']}) · [Methods and files](../../experiment/upstream/{title}.json) · "
                       + ' · '.join(f'[{label}]({path}/{name}.csv)' for label, name in
@@ -522,15 +529,37 @@ def report(root, incoming=None):
                         evidence_path = f"{path}/evidence/{rid}-{level}.json"
                         fields.append(f'[{label}]({evidence_path})' if (root/evidence_path).exists() else label)
                 lines.append('| ' + ' | '.join(fields) + ' |')
+        lines.extend(['', f'### API {labels} job spans', '',
+                      'Includes preparation and device work. The separate build job and the initial queue wait are outside this interval. '
+                      'Only verified passing API entries contribute timing. A failed parallel job remains visible in the workflow table. '
+                      'Three repetitions provide descriptive comparisons only.', '',
+                      '| Style | Verified / completed | Minimum (s) | Median (s) | Maximum (s) |',
+                      '| --- | ---: | ---: | ---: | ---: |'])
+        for stats in rows:
+            values = [stats['style'],f"{stats['verified']} / {stats['completed_snapshots']}"]
+            values += [show(stats.get(f'{fn}_api_job_span_s')) for fn in ('min','median','max')]
+            lines.append('| ' + ' | '.join(values) + ' |')
         lines.append('')
     lines.extend(['## Review queue', '',
                   f'{len(failed)} completed attempts need review. {len(progress)} planned slots have no completed snapshot. '
                   f'Duplicate slots after exclusions — {len(duplicate)}. Excluded dispatches — {len(excluded)}.', ''])
     lines.extend(['[Gradle rejected API 26 during GMD task creation](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230450690/job/164843398321). The workflow records the supported API 29 job independently. No experimental opt-in or API substitution was used in these 24 runs.', ''])
+    finding = defaultdict(list)
+    if (root/'cache.csv').exists():
+        with (root/'cache.csv').open(newline='') as file:
+            for observation in csv.DictReader(file):
+                if observation['log_finding'] in ('API 26 unsupported by GMD', 'Robolectric download failure',
+                                                  'Robolectric download failure (HTTP 429)'):
+                    finding[int(observation['run_id'])].append(observation['log_finding'])
     for row in failed:
         rid = row['run_id']
         errors = [s['name'] for j in snapshots[rid]['jobs'] for s in j['steps'] if s['conclusion']=='failure']
-        reason = ', '.join(errors[:3]) or 'Inspect the API evidence and workflow outcome.'
+        report_failures = sorted(set(c['id'].split('.')[-1] for c in cases if c['run_id']==rid and
+                                     c['status'] in ('failed','error')))
+        remarks = list(finding[rid])
+        if report_failures:
+            remarks.append('Failed methods ' + ', '.join(report_failures))
+        reason = '. '.join(remarks) or ', '.join(errors[:3]) or 'Inspect the API evidence and workflow outcome.'
         lines.append(f"- {runlink(row)} · {NAMES[row['project']]} {row['repetition']} {row['style']} · {reason}")
     for key in duplicate:
         lines.append('- Duplicate slot ' + ' / '.join(key) + ' · ' + ', '.join(map(runlink,by_slot[key])))
