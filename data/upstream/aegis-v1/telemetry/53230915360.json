@@ -1,0 +1,504 @@
+{
+  "project": "aegis",
+  "repetition": "R3",
+  "style": "Third-Party",
+  "include_in_measured_repetitions": false,
+  "review": "pending",
+  "run": {
+    "id": 53230915360,
+    "workflow_id": 477215209,
+    "run_number": 22,
+    "run_attempt": 1,
+    "display_title": "Upstream / aegis / R3 / Firebase",
+    "path": ".github/workflows/andbible-study-firebase.yml",
+    "head_branch": "main",
+    "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf",
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "failure",
+    "created_at": "2027-01-02T01:41:05Z",
+    "run_started_at": "2027-01-02T01:41:05Z",
+    "updated_at": "2027-01-02T03:04:11Z",
+    "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230915360"
+  },
+  "jobs": [
+    {
+      "id": 164868933019,
+      "name": "Aegis / build",
+      "run_id": 53230915360,
+      "run_attempt": 1,
+      "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T02:56:35Z",
+      "started_at": "2027-01-02T02:56:36Z",
+      "completed_at": "2027-01-02T03:00:30Z",
+      "duration_s": 234.0,
+      "created_to_start_s": 1.0,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T02:56:37Z",
+          "completed_at": "2027-01-02T02:56:38Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 2,
+          "name": "Checkout the code",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T02:56:38Z",
+          "completed_at": "2027-01-02T02:56:40Z",
+          "duration_s": 2.0
+        },
+        {
+          "number": 3,
+          "name": "Validate Gradle wrapper",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T02:56:40Z",
+          "completed_at": "2027-01-02T02:56:41Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 4,
+          "name": "Run actions/setup-java@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T02:56:41Z",
+          "completed_at": "2027-01-02T02:56:47Z",
+          "duration_s": 6.0
+        },
+        {
+          "number": 5,
+          "name": "Build the app",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T02:56:47Z",
+          "completed_at": "2027-01-02T03:00:26Z",
+          "duration_s": 219.0
+        },
+        {
+          "number": 6,
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:00:26Z",
+          "completed_at": "2027-01-02T03:00:28Z",
+          "duration_s": 2.0
+        },
+        {
+          "number": 11,
+          "name": "Post Run actions/setup-java@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:00:28Z",
+          "completed_at": "2027-01-02T03:00:28Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 12,
+          "name": "Post Checkout the code",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:00:28Z",
+          "completed_at": "2027-01-02T03:00:28Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 13,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:00:28Z",
+          "completed_at": "2027-01-02T03:00:28Z",
+          "duration_s": 0.0
+        }
+      ]
+    },
+    {
+      "id": 164868933279,
+      "name": "Aegis / test",
+      "run_id": 53230915360,
+      "run_attempt": 1,
+      "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T02:56:35Z",
+      "started_at": "2027-01-02T02:56:37Z",
+      "completed_at": "2027-01-02T02:58:10Z",
+      "duration_s": 93.0,
+      "created_to_start_s": 2.0,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T02:56:37Z",
+          "completed_at": "2027-01-02T02:56:39Z",
+          "duration_s": 2.0
+        },
+        {
+          "number": 2,
+          "name": "Checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T02:56:39Z",
+          "completed_at": "2027-01-02T02:56:41Z",
+          "duration_s": 2.0
+        },
+        {
+          "number": 3,
+          "name": "Run actions/setup-java@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T02:56:41Z",
+          "completed_at": "2027-01-02T02:56:48Z",
+          "duration_s": 7.0
+        },
+        {
+          "number": 4,
+          "name": "Load study evidence tools at this workflow revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T02:56:48Z",
+          "completed_at": "2027-01-02T02:56:49Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 5,
+          "name": "Verify upstream workflow, revision and all androidTest files",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T02:56:49Z",
+          "completed_at": "2027-01-02T02:56:49Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 6,
+          "name": "Build instrumentation APKs",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T02:56:49Z",
+          "completed_at": "2027-01-02T02:58:03Z",
+          "duration_s": 74.0
+        },
+        {
+          "number": 7,
+          "name": "Verify the source files and identify the two APKs",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T02:58:03Z",
+          "completed_at": "2027-01-02T02:58:03Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 8,
+          "name": "Send only this API entry's debug pair to the isolated Test Lab job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T02:58:03Z",
+          "completed_at": "2027-01-02T02:58:06Z",
+          "duration_s": 3.0
+        },
+        {
+          "number": 9,
+          "name": "Save the APK build receipt",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T02:58:06Z",
+          "completed_at": "2027-01-02T02:58:07Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 16,
+          "name": "Post Load study evidence tools at this workflow revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T02:58:07Z",
+          "completed_at": "2027-01-02T02:58:07Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 17,
+          "name": "Post Run actions/setup-java@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T02:58:07Z",
+          "completed_at": "2027-01-02T02:58:07Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 18,
+          "name": "Post Checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T02:58:07Z",
+          "completed_at": "2027-01-02T02:58:07Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 19,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T02:58:07Z",
+          "completed_at": "2027-01-02T02:58:07Z",
+          "duration_s": 0.0
+        }
+      ]
+    },
+    {
+      "id": 164868934289,
+      "name": "Firebase Test Lab / AndBible / API 31",
+      "run_id": 53230915360,
+      "run_attempt": 1,
+      "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf",
+      "status": "completed",
+      "conclusion": "skipped",
+      "created_at": "2027-01-02T02:56:35Z",
+      "started_at": "2027-01-02T02:56:35Z",
+      "completed_at": "2027-01-02T02:56:34Z",
+      "duration_s": null,
+      "created_to_start_s": 0.0,
+      "steps": []
+    },
+    {
+      "id": 164868934310,
+      "name": "MigrationCodelab",
+      "run_id": 53230915360,
+      "run_attempt": 1,
+      "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf",
+      "status": "completed",
+      "conclusion": "skipped",
+      "created_at": "2027-01-02T02:56:35Z",
+      "started_at": "2027-01-02T02:56:35Z",
+      "completed_at": "2027-01-02T02:56:34Z",
+      "duration_s": null,
+      "created_to_start_s": 0.0,
+      "steps": []
+    },
+    {
+      "id": 164868934339,
+      "name": "Build AndBible APKs",
+      "run_id": 53230915360,
+      "run_attempt": 1,
+      "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf",
+      "status": "completed",
+      "conclusion": "skipped",
+      "created_at": "2027-01-02T02:56:35Z",
+      "started_at": "2027-01-02T02:56:35Z",
+      "completed_at": "2027-01-02T02:56:34Z",
+      "duration_s": null,
+      "created_to_start_s": 0.0,
+      "steps": []
+    },
+    {
+      "id": 164870158046,
+      "name": "Firebase (31)",
+      "run_id": 53230915360,
+      "run_attempt": 1,
+      "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2027-01-02T03:00:30Z",
+      "started_at": "2027-01-02T03:00:32Z",
+      "completed_at": "2027-01-02T03:04:11Z",
+      "duration_s": 219.0,
+      "created_to_start_s": 2.0,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:00:32Z",
+          "completed_at": "2027-01-02T03:00:34Z",
+          "duration_s": 2.0
+        },
+        {
+          "number": 2,
+          "name": "Check out only the trusted study scripts",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:00:34Z",
+          "completed_at": "2027-01-02T03:00:35Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 3,
+          "name": "Validate the repository variable JSS_FTL_CONFIG",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:00:35Z",
+          "completed_at": "2027-01-02T03:00:35Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 4,
+          "name": "Download this run's APK pair without running project code",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:00:35Z",
+          "completed_at": "2027-01-02T03:00:37Z",
+          "duration_s": 2.0
+        },
+        {
+          "number": 5,
+          "name": "Set up Google Cloud CLI",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:00:37Z",
+          "completed_at": "2027-01-02T03:00:42Z",
+          "duration_s": 5.0
+        },
+        {
+          "number": 6,
+          "name": "Authenticate with a short-lived Google token",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:00:42Z",
+          "completed_at": "2027-01-02T03:00:42Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 7,
+          "name": "Verify Firebase access, device availability and any APK pair",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:00:42Z",
+          "completed_at": "2027-01-02T03:00:44Z",
+          "duration_s": 2.0
+        },
+        {
+          "number": 8,
+          "name": "Reserve this repetition once",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:00:44Z",
+          "completed_at": "2027-01-02T03:00:45Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 9,
+          "name": "Tests",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2027-01-02T03:00:45Z",
+          "completed_at": "2027-01-02T03:04:05Z",
+          "duration_s": 200.0
+        },
+        {
+          "number": 10,
+          "name": "Check matrix identity, case IDs and aggregate outcome",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2027-01-02T03:04:05Z",
+          "completed_at": "2027-01-02T03:04:05Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 11,
+          "name": "Save redacted build and matrix evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:04:05Z",
+          "completed_at": "2027-01-02T03:04:06Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 21,
+          "name": "Post Authenticate with a short-lived Google token",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:04:06Z",
+          "completed_at": "2027-01-02T03:04:06Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 22,
+          "name": "Post Check out only the trusted study scripts",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:04:06Z",
+          "completed_at": "2027-01-02T03:04:06Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 23,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:04:06Z",
+          "completed_at": "2027-01-02T03:04:06Z",
+          "duration_s": 0.0
+        }
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 18442051944,
+      "name": "upstream-aegis-matrix-api-31-R3-53230915360",
+      "digest": "sha256:28675908762fb8bb9f0a0c34ad134daabe0b57ee3f45aa5f711ded9a24efedbe",
+      "size_in_bytes": 1872,
+      "created_at": "2027-01-02T03:04:06Z",
+      "expires_at": "2027-02-01T03:04:05Z",
+      "expired": false
+    },
+    {
+      "id": 18441383920,
+      "name": "upstream-source-31-53230915360",
+      "digest": "sha256:64fb10f3b4bede5fc75a5ee080ad2f0260d2d819e58242b743f39d4ace8e0ff0",
+      "size_in_bytes": 681,
+      "created_at": "2027-01-02T02:58:07Z",
+      "expires_at": "2027-02-01T02:58:06Z",
+      "expired": false
+    },
+    {
+      "id": 18441174920,
+      "name": "upstream-apks-31-53230915360",
+      "digest": "sha256:a8dd15e7fcd69ea35186e006db458c64fad45a1145d8e26eb6092e256342534c",
+      "size_in_bytes": 22405090,
+      "created_at": "2027-01-02T02:58:05Z",
+      "expires_at": "2027-01-03T02:58:03Z",
+      "expired": false
+    },
+    {
+      "id": 18441023750,
+      "name": "apk",
+      "digest": "sha256:3c6fb6c3417099c2dc18be3b407303923a6e78c4ccc24bfd45ebb529d6097965",
+      "size_in_bytes": 15799363,
+      "created_at": "2027-01-02T03:00:28Z",
+      "expires_at": "2027-04-02T01:41:06Z",
+      "expired": false
+    }
+  ],
+  "timing": {
+    "created_to_start_s": 0.0,
+    "run_s": 4986.0,
+    "before_job_s": 4531.0,
+    "job_s": 455.0,
+    "after_job_s": 0.0,
+    "by_api": {
+      "31": {
+        "preparation_job_id": 164868933279,
+        "invocation_job_id": 164870158046,
+        "invocation_job_s": 219.0,
+        "pre_s": 4780.0,
+        "window_s": 200.0,
+        "post_s": 6.0,
+        "within_job_pre_s": 13.0,
+        "within_job_post_s": 6.0,
+        "implementation_s": 436.0,
+        "kvm_to_invocation_end_s": null,
+        "assembly_s": 74.0,
+        "handoff_s": 142.0
+      }
+    }
+  }
+}
