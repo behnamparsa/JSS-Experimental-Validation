@@ -1,0 +1,254 @@
+{
+  "schema_version": 3,
+  "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+  "source_repository": "nhirokinet/bluelineconsole",
+  "source_commit": "cce537636648c054cf8bc7627c8f553399260aa2",
+  "style": "GMD",
+  "phase": "study",
+  "repetition": "R3",
+  "include_in_measured_repetitions": true,
+  "attempt_api_url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/runs/53250777484/attempts/1",
+  "jobs_api_url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/runs/53250777484/attempts/1/jobs",
+  "run": {
+    "id": 53250777484,
+    "workflow_id": 477400555,
+    "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53250777484",
+    "head_sha": "cf0f6508c09f368f94b03b2760a5bbaa6fd0c2f0",
+    "head_branch": "main",
+    "event": "workflow_dispatch",
+    "run_number": 3,
+    "run_attempt": 1,
+    "name": "Blocks / bluelineconsole / R3 / GMD",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2027-01-02T04:54:02Z",
+    "run_started_at": "2027-01-02T04:54:02Z",
+    "updated_at": "2027-01-02T05:12:26Z",
+    "path": ".github/workflows/BlueLineConsole-GMD.yml",
+    "display_title": "Blocks / bluelineconsole / R3 / GMD"
+  },
+  "jobs": [
+    {
+      "id": 164911535954,
+      "name": "Android connectedCheck (36)",
+      "run_id": 53250777484,
+      "run_attempt": 1,
+      "head_sha": "cf0f6508c09f368f94b03b2760a5bbaa6fd0c2f0",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T05:07:23Z",
+      "started_at": "2027-01-02T05:07:25Z",
+      "completed_at": "2027-01-02T05:12:25Z",
+      "duration_s": 300,
+      "created_to_start_s": 2,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T05:07:25Z",
+          "completed_at": "2027-01-02T05:07:26Z",
+          "duration_s": 1
+        },
+        {
+          "number": 2,
+          "name": "checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T05:07:26Z",
+          "completed_at": "2027-01-02T05:07:28Z",
+          "duration_s": 2
+        },
+        {
+          "number": 3,
+          "name": "Enable KVM group perms",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T05:07:28Z",
+          "completed_at": "2027-01-02T05:07:28Z",
+          "duration_s": 0
+        },
+        {
+          "number": 4,
+          "name": "Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T05:07:28Z",
+          "completed_at": "2027-01-02T05:07:29Z",
+          "duration_s": 1
+        },
+        {
+          "number": 5,
+          "name": "Verify upstream test sources",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T05:07:29Z",
+          "completed_at": "2027-01-02T05:07:30Z",
+          "duration_s": 1
+        },
+        {
+          "number": 6,
+          "name": "Run instrumentation tests",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T05:07:30Z",
+          "completed_at": "2027-01-02T05:12:22Z",
+          "duration_s": 292
+        },
+        {
+          "number": 7,
+          "name": "Verify executed methods",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T05:12:22Z",
+          "completed_at": "2027-01-02T05:12:22Z",
+          "duration_s": 0
+        },
+        {
+          "number": 8,
+          "name": "Save study evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T05:12:22Z",
+          "completed_at": "2027-01-02T05:12:23Z",
+          "duration_s": 1
+        },
+        {
+          "number": 15,
+          "name": "Post Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T05:12:23Z",
+          "completed_at": "2027-01-02T05:12:23Z",
+          "duration_s": 0
+        },
+        {
+          "number": 16,
+          "name": "Post checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T05:12:23Z",
+          "completed_at": "2027-01-02T05:12:23Z",
+          "duration_s": 0
+        },
+        {
+          "number": 17,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T05:12:23Z",
+          "completed_at": "2027-01-02T05:12:23Z",
+          "duration_s": 0
+        }
+      ],
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53250777484/job/164911535954"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 18447033893,
+      "name": "block-bluelineconsole-R3-GMD-53250777484",
+      "digest": "sha256:9dd0502c15cd91ca503439bf9ec8eae80f66d6e36d54b732fac34cff013ae8c8",
+      "size_in_bytes": 2483,
+      "created_at": "2027-01-02T05:12:23Z",
+      "expires_at": "2027-02-01T05:12:22Z",
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53250777484/artifacts/18447033893"
+    }
+  ],
+  "configuration": {
+    "key": "bluelineconsole",
+    "root": ".",
+    "module": "app",
+    "variant": "Debug",
+    "workflow_blob": "d3461aa3fd3d3754df0fba76f8d183198962e519",
+    "api_levels": [
+      "36"
+    ],
+    "upstream_workflow": "https://github.com/nhirokinet/bluelineconsole/blob/cce537636648c054cf8bc7627c8f553399260aa2/.github/workflows/android-connectedcheck.yml",
+    "workflow_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/blob/cf0f6508c09f368f94b03b2760a5bbaa6fd0c2f0/.github/workflows/BlueLineConsole-GMD.yml"
+  },
+  "timing": {
+    "created_to_start_s": 0,
+    "run_s": 1104,
+    "before_job_s": 803,
+    "job_s": 300,
+    "after_job_s": 1
+  },
+  "instrumentation": {
+    "job_ids": [
+      164911535954
+    ],
+    "by_api": {
+      "36": {
+        "preparation_job_id": 164911535954,
+        "invocation_job_id": 164911535954,
+        "invocation_job_s": 300,
+        "api_job_span_s": 300,
+        "api_job_pre_s": 5,
+        "api_job_post_s": 3,
+        "pre_s": 808,
+        "window_s": 292,
+        "post_s": 4,
+        "within_job_pre_s": 5,
+        "within_job_post_s": 3,
+        "assembly_s": null,
+        "handoff_s": null,
+        "implementation_s": null,
+        "invocation_start": {
+          "job_id": 164911535954,
+          "step_number": 6,
+          "at": "2027-01-02T05:07:30Z"
+        },
+        "invocation_end": {
+          "job_id": 164911535954,
+          "step_number": 6,
+          "at": "2027-01-02T05:12:22Z"
+        },
+        "artifact_ids": [
+          18447033893
+        ]
+      }
+    }
+  },
+  "test_report": {
+    "basis": "Successful source and method verification steps and artifact metadata",
+    "artifact_contents_reviewed_by_collector": false
+  },
+  "registry": {
+    "source_repository": "nhirokinet/bluelineconsole",
+    "style": "GMD",
+    "phase": "study",
+    "repetition": "R3",
+    "include_in_measured_repetitions": "true",
+    "run_id": "53250777484",
+    "run_attempt": "1",
+    "run_conclusion": "success",
+    "run_started_at": "2027-01-02T04:54:02Z",
+    "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+    "workflow_id": "477400555",
+    "workflow_path": ".github/workflows/BlueLineConsole-GMD.yml",
+    "workflow_commit": "cf0f6508c09f368f94b03b2760a5bbaa6fd0c2f0",
+    "source_commit": "cce537636648c054cf8bc7627c8f553399260aa2",
+    "event": "workflow_dispatch",
+    "job_id": "164911535954",
+    "artifact_id": "18447033893",
+    "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53250777484",
+    "telemetry_path": "data/telemetry/53250777484/attempt-1.json"
+  },
+  "in_historical_dataset": false,
+  "inclusion": {
+    "scope": "within-project",
+    "technical_review": "CI verification passed",
+    "in_historical_dataset": false,
+    "pooled_inference": "pending study review"
+  },
+  "provenance": {
+    "series": "blocks-v1",
+    "block": 1,
+    "source_job": "https://github.com/nhirokinet/bluelineconsole/actions/runs/41219733811/job/124591599590",
+    "case_basis": "pinned_test_sources_and_upstream_log_count",
+    "expected_methods": 17,
+    "audit": "data/blocks/bluelineconsole/53250777484.json"
+  }
+}
