@@ -20,8 +20,10 @@ The first three projects have an earlier record in this repository. This series 
 
 ## Post-fix checks
 
-A full workflow dispatched after a setup fix uses a separate choice such as
-`R1-fix1-53314131973`. The last number identifies the excluded original run.
+The [R1 correction audit](../data/blocks/corrections/README.md) links the
+setup failures, full follow-ups and timings for ranks 14–16. Each follow-up
+used a one-time choice such as `R1-fix1-53314131973`. The last number identifies
+the excluded original run. These choices were removed after verification.
 The new run uses the same R1 project, source revision, workload and verification
 steps. GitHub assigns a new run ID. The recorder checks the original audit and
 writes a separate [correction record](../data/blocks/corrections) with the
