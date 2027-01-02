@@ -38,6 +38,19 @@ class SlotTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             validate(resolve("aegis / R1 / Firebase"), [], 3, "abc")
 
+    def test_only_reviewed_pretest_failure(self):
+        from slots import INITIAL, CONFIG_FAILURE
+        bad = dict(id=CONFIG_FAILURE, display_title="JSS / aegis / R1 / GMD", actor=dict(id=66279475),
+                   head_branch="main", head_sha=INITIAL, event="workflow_dispatch",
+                   run_attempt=1, conclusion="failure")
+        cfg = resolve("aegis / R1 / GMD")
+        validate(cfg, [bad], CONFIG_FAILURE + 1, "new")
+        fresh = {**bad, "id": CONFIG_FAILURE + 1, "head_sha": "new", "conclusion": "success"}
+        validate(resolve("aegis / R2 / GMD"), [bad, fresh], CONFIG_FAILURE + 2, "new")
+        for records in ([bad, fresh], [{**bad,"conclusion":"success"}], [{**bad,"head_sha":"other"}]):
+            with self.assertRaises(ValueError):
+                validate(cfg, records, CONFIG_FAILURE + 2, "new")
+
     def test_firebase_case_identity_and_aggregate(self):
         for key in PROJECTS:
             with TemporaryDirectory() as folder, patch.dict(os.environ, dict(

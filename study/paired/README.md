@@ -15,7 +15,7 @@ Run **JSS paired study** from main as the repository owner. The workflow uses th
 | Aegis | R2 | GMD | Custom | Firebase | Community |
 | Aegis | R3 | Custom | Firebase | Community | GMD |
 
-Each project has a separate serial queue. Retain actual ordering and queue delay. R2 and R3 require a successful preceding attempt of the same style at the same controller commit. If a slot fails, preserve it. Inspect the evidence before revising the protocol or assigning a new series. Firebase reserves each project and round once in private storage and submits one virtual device with no flaky retries. Device timeouts are five minutes for MigrationCodelab and ten for Aegis. No new cloud roles or credentials are needed.
+Each project has a separate serial queue. Retain actual ordering and queue delay. R2 and R3 require a successful preceding attempt of the same style at the same controller commit except for the exact unchanged predecessors documented below. If a slot fails, preserve it. Inspect the evidence before revising the protocol or assigning a new series. Firebase reserves each project and round once in private storage and submits one virtual device with no flaky retries. Device timeouts are five minutes for MigrationCodelab and ten for Aegis. No new cloud roles or credentials are needed.
 
 The recorder writes metadata to [the measurement branch](https://github.com/behnamparsa/JSS-Experimental-Validation/tree/study/paired-measurements-v1/data/extension). A successful workflow still needs evidence review. Inspect the matching run artifact for the build cache, runner image, API, actual ABI where available and case list. Preserve unknown individual outcomes even on a passing matrix. Export the evidence before 30 days. Debug APK artifacts last one day. Never commit credentials, logcat dumps or APKs to the results branch.
 
@@ -28,3 +28,9 @@ The recorder writes metadata to [the measurement branch](https://github.com/behn
 - Review raw run times, wait before the first job, the job interval and implementation interval separately. Deliberate serialization can add substantial pre-job wait. Use the job interval for queue-independent comparisons when the run clock includes waiting. The slot check is common overhead. Each project contributes three technical replicates per style.
 
 Run offline checks with `python3 -m unittest discover -s study/paired`.
+
+## Configuration incident
+
+[Run 53227708101](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53227708101) stopped while configuring Aegis GMD. The upstream Gradle setting is declared in uppercase but returned as `androidx_test_orchestrator`. The check failed before any instrumentation method ran. [Gradle task resolution](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53227959580) confirmed the lowercase spelling, the enabled package reset and the managed task on both projects. Only case normalization changes in the Aegis device check. Keep the first failure in the operational denominator and label any subsequent GMD R1 separately. Never interpret an unexecuted slot as a passing test.
+
+The initial configuration is [cacec16a](https://github.com/behnamparsa/JSS-Experimental-Validation/commit/cacec16a834794bfcf4d6750bbf8405cfa1e7c13). The case comparison change applies only to Aegis GMD. Aegis Community R1, MigrationCodelab Firebase and GMD R1, and both Firebase access checks use unchanged configurations. The guard recognizes only these specific first-attempt IDs across the change. Failed predecessors cannot qualify a later round. Record the controller commit per run and retain actual execution order alongside the planned sequence. Compare timing only for verified workloads.

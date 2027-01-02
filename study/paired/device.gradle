@@ -21,9 +21,14 @@ gradle.beforeProject { p ->
             if (dsl.namespace != spec.namespace || cfg.testInstrumentationRunner != spec.runner) {
                 throw new GradleException('Unexpected app namespace or test runner')
             }
-            if (key == 'aegis' && (opts.execution.toString() != 'ANDROIDX_TEST_ORCHESTRATOR' ||
-                    cfg.testInstrumentationRunnerArguments['clearPackageData'] != 'true')) {
-                throw new GradleException('Aegis requires orchestration and package data reset')
+            if (key == 'aegis') {
+                def execution = opts.execution.toString()
+                def clear = cfg.testInstrumentationRunnerArguments['clearPackageData']?.toString()
+                println("Aegis execution=${execution}, clearPackageData=${clear}")
+                def normalized = execution.toUpperCase(Locale.ROOT)
+                if (normalized != 'ANDROIDX_TEST_ORCHESTRATOR' || clear != 'true') {
+                    throw new GradleException('Aegis requires orchestration and package data reset')
+                }
             }
             def avd = opts.managedDevices.localDevices.create('jssDevice')
             avd.device = spec.device

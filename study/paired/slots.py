@@ -23,6 +23,19 @@ def resolve(selection):
                 jdk=spec["jdk"], distribution=spec["distribution"])
 
 
+# Only the original pre-test failure may be followed by a corrected GMD R1.
+# Existing checks and unchanged implementations retain their exact run IDs.
+INITIAL = "cacec16a834794bfcf4d6750bbf8405cfa1e7c13"
+CONFIG_FAILURE = 53227708101
+REVIEWED = {
+    ("aegis", "check", "Firebase"): 53227584914,
+    ("aegis", "R1", "Community"): 53227797173,
+    ("migration", "check", "Firebase"): 53227565902,
+    ("migration", "R1", "Firebase"): 53227658119,
+    ("migration", "R1", "GMD"): 53227780508,
+}
+
+
 def validate(config, runs, run_id, sha):
     project, slot, style = (config[k] for k in ("project", "slot", "style"))
     if slot == "check":
@@ -32,12 +45,20 @@ def validate(config, runs, run_id, sha):
                 r['display_title'] == f"JSS / {project} / {label} / {style}" and
                 r['actor']['id'] == OWNER and r["head_branch"] == "main" and
                 r['event'] == 'workflow_dispatch']
-    if earlier(slot):
+    records = earlier(slot)
+    config_error = ((project, slot, style) == ("aegis", "R1", "GMD") and
+                    len(records) == 1 and records[0]["id"] == CONFIG_FAILURE and
+                    records[0]["head_sha"] == INITIAL and records[0]["run_attempt"] == 1 and
+                    records[0]["conclusion"] == "failure")
+    if records and not config_error:
         raise ValueError("Earlier dispatch exists. Review it before changing the protocol.")
     predecessor = {"R2": "R1", "R3": "R2"}.get(slot, "check" if style == "Firebase" else None)
     if predecessor:
-        prev = earlier(predecessor)
-        if not prev or prev[0]['head_sha'] != sha or prev[0]['conclusion'] != 'success' or prev[0]['run_attempt'] != 1:
+        prev = sorted(earlier(predecessor), key=lambda r: r["id"], reverse=True)
+        reviewed = (prev and prev[0]["head_sha"] == INITIAL and
+                    prev[0]["id"] == REVIEWED.get((project, predecessor, style)))
+        if (not prev or (prev[0]["head_sha"] != sha and not reviewed)
+                or prev[0]["conclusion"] != "success" or prev[0]["run_attempt"] != 1):
             raise ValueError("Missing successful first attempt at this revision for " + predecessor)
 
 
