@@ -114,3 +114,4 @@ block,project,slot,style,run_id,workflow_result,retained,started_at,waiting_s,jo
 4,androidgifsearch,R3,Custom,53310615142,success,true,2027-01-02T14:28:21Z,1201,229,199,data/blocks/androidgifsearch/53310615142.json
 4,androidgifsearch,R3,Community,53310640157,success,true,2027-01-02T14:28:35Z,1419,258,173,data/blocks/androidgifsearch/53310640157.json
 5,amazefilemanager,R1,GMD,53314131973,failure,false,2027-01-02T14:59:12Z,3,183,117,data/blocks/amazefilemanager/53314131973.json
+5,amazefilemanager,R1,Custom,53314273724,failure,false,2027-01-02T15:00:25Z,115,75,11,data/blocks/amazefilemanager/53314273724.json
