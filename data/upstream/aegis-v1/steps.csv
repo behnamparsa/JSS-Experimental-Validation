@@ -212,3 +212,49 @@ aegis,R2,Firebase,53230719035,164861925288,Firebase (31),11,Save redacted build 
 aegis,R2,Firebase,53230719035,164861925288,Firebase (31),21,Post Authenticate with a short-lived Google token,success,0,False,completed,2027-01-02T02:39:43Z,2027-01-02T02:39:43Z
 aegis,R2,Firebase,53230719035,164861925288,Firebase (31),22,Post Check out only the trusted study scripts,success,0,False,completed,2027-01-02T02:39:43Z,2027-01-02T02:39:43Z
 aegis,R2,Firebase,53230719035,164861925288,Firebase (31),23,Complete job,success,0,False,completed,2027-01-02T02:39:43Z,2027-01-02T02:39:43Z
+aegis,R2,Community,53230759610,164863491937,build,1,Set up job,success,2,False,completed,2027-01-02T02:39:50Z,2027-01-02T02:39:52Z
+aegis,R2,Community,53230759610,164863491937,build,2,Checkout the code,success,2,False,completed,2027-01-02T02:39:52Z,2027-01-02T02:39:54Z
+aegis,R2,Community,53230759610,164863491937,build,3,Validate Gradle wrapper,success,2,False,completed,2027-01-02T02:39:54Z,2027-01-02T02:39:56Z
+aegis,R2,Community,53230759610,164863491937,build,4,Run actions/setup-java@v4,success,9,False,completed,2027-01-02T02:39:56Z,2027-01-02T02:40:05Z
+aegis,R2,Community,53230759610,164863491937,build,5,Build the app,success,250,False,completed,2027-01-02T02:40:05Z,2027-01-02T02:44:15Z
+aegis,R2,Community,53230759610,164863491937,build,6,Run actions/upload-artifact@v4,success,3,False,completed,2027-01-02T02:44:15Z,2027-01-02T02:44:18Z
+aegis,R2,Community,53230759610,164863491937,build,11,Post Run actions/setup-java@v4,success,0,False,completed,2027-01-02T02:44:18Z,2027-01-02T02:44:18Z
+aegis,R2,Community,53230759610,164863491937,build,12,Post Checkout the code,success,1,False,completed,2027-01-02T02:44:18Z,2027-01-02T02:44:19Z
+aegis,R2,Community,53230759610,164863491937,build,13,Complete job,success,0,False,completed,2027-01-02T02:44:19Z,2027-01-02T02:44:19Z
+aegis,R2,Community,53230759610,164863492246,test,1,Set up job,success,1,False,completed,2027-01-02T02:39:49Z,2027-01-02T02:39:50Z
+aegis,R2,Community,53230759610,164863492246,test,2,Checkout,success,1,False,completed,2027-01-02T02:39:50Z,2027-01-02T02:39:51Z
+aegis,R2,Community,53230759610,164863492246,test,3,Run actions/setup-java@v4,success,5,False,completed,2027-01-02T02:39:51Z,2027-01-02T02:39:56Z
+aegis,R2,Community,53230759610,164863492246,test,4,Enable KVM group perms,success,0,False,completed,2027-01-02T02:39:56Z,2027-01-02T02:39:56Z
+aegis,R2,Community,53230759610,164863492246,test,5,Load study evidence tools at this workflow revision,success,2,False,completed,2027-01-02T02:39:56Z,2027-01-02T02:39:58Z
+aegis,R2,Community,53230759610,164863492246,test,6,"Verify upstream workflow, revision and all androidTest files",success,0,False,completed,2027-01-02T02:39:58Z,2027-01-02T02:39:58Z
+aegis,R2,Community,53230759610,164863492246,test,7,Tests,success,448,False,completed,2027-01-02T02:39:58Z,2027-01-02T02:47:26Z
+aegis,R2,Community,53230759610,164863492246,test,8,Run actions/upload-artifact@v4,success,2,False,completed,2027-01-02T02:47:26Z,2027-01-02T02:47:28Z
+aegis,R2,Community,53230759610,164863492246,test,9,Verify test sources after execution and compare JUnit method IDs,success,0,False,completed,2027-01-02T02:47:28Z,2027-01-02T02:47:28Z
+aegis,R2,Community,53230759610,164863492246,test,10,Preserve execution evidence,success,1,False,completed,2027-01-02T02:47:28Z,2027-01-02T02:47:29Z
+aegis,R2,Community,53230759610,164863492246,test,18,Post Load study evidence tools at this workflow revision,success,0,False,completed,2027-01-02T02:47:29Z,2027-01-02T02:47:29Z
+aegis,R2,Community,53230759610,164863492246,test,19,Post Run actions/setup-java@v4,success,0,False,completed,2027-01-02T02:47:29Z,2027-01-02T02:47:29Z
+aegis,R2,Community,53230759610,164863492246,test,20,Post Checkout,success,0,False,completed,2027-01-02T02:47:29Z,2027-01-02T02:47:29Z
+aegis,R2,Community,53230759610,164863492246,test,21,Complete job,success,0,False,completed,2027-01-02T02:47:29Z,2027-01-02T02:47:29Z
+aegis,R3,Custom,53230869721,164866017294,test,1,Set up job,success,2,False,completed,2027-01-02T02:47:33Z,2027-01-02T02:47:35Z
+aegis,R3,Custom,53230869721,164866017294,test,2,Checkout,success,1,False,completed,2027-01-02T02:47:35Z,2027-01-02T02:47:36Z
+aegis,R3,Custom,53230869721,164866017294,test,3,Run actions/setup-java@v4,success,6,False,completed,2027-01-02T02:47:36Z,2027-01-02T02:47:42Z
+aegis,R3,Custom,53230869721,164866017294,test,4,Enable KVM group perms,success,1,False,completed,2027-01-02T02:47:42Z,2027-01-02T02:47:43Z
+aegis,R3,Custom,53230869721,164866017294,test,5,Load study evidence tools at this workflow revision,success,1,False,completed,2027-01-02T02:47:43Z,2027-01-02T02:47:44Z
+aegis,R3,Custom,53230869721,164866017294,test,6,"Verify upstream workflow, revision and all androidTest files",success,0,False,completed,2027-01-02T02:47:44Z,2027-01-02T02:47:44Z
+aegis,R3,Custom,53230869721,164866017294,test,7,Tests,success,526,False,completed,2027-01-02T02:47:44Z,2027-01-02T02:56:30Z
+aegis,R3,Custom,53230869721,164866017294,test,8,Run actions/upload-artifact@v4,success,1,False,completed,2027-01-02T02:56:30Z,2027-01-02T02:56:31Z
+aegis,R3,Custom,53230869721,164866017294,test,9,Verify test sources after execution and compare JUnit method IDs,success,0,False,completed,2027-01-02T02:56:31Z,2027-01-02T02:56:31Z
+aegis,R3,Custom,53230869721,164866017294,test,10,Preserve execution evidence,success,1,False,completed,2027-01-02T02:56:31Z,2027-01-02T02:56:32Z
+aegis,R3,Custom,53230869721,164866017294,test,18,Post Load study evidence tools at this workflow revision,success,0,False,completed,2027-01-02T02:56:32Z,2027-01-02T02:56:32Z
+aegis,R3,Custom,53230869721,164866017294,test,19,Post Run actions/setup-java@v4,success,0,False,completed,2027-01-02T02:56:32Z,2027-01-02T02:56:32Z
+aegis,R3,Custom,53230869721,164866017294,test,20,Post Checkout,success,1,False,completed,2027-01-02T02:56:32Z,2027-01-02T02:56:33Z
+aegis,R3,Custom,53230869721,164866017294,test,21,Complete job,success,0,False,completed,2027-01-02T02:56:33Z,2027-01-02T02:56:33Z
+aegis,R3,Custom,53230869721,164866017472,build,1,Set up job,success,2,False,completed,2027-01-02T02:47:44Z,2027-01-02T02:47:46Z
+aegis,R3,Custom,53230869721,164866017472,build,2,Checkout the code,success,2,False,completed,2027-01-02T02:47:46Z,2027-01-02T02:47:48Z
+aegis,R3,Custom,53230869721,164866017472,build,3,Validate Gradle wrapper,success,1,False,completed,2027-01-02T02:47:48Z,2027-01-02T02:47:49Z
+aegis,R3,Custom,53230869721,164866017472,build,4,Run actions/setup-java@v4,success,4,False,completed,2027-01-02T02:47:49Z,2027-01-02T02:47:53Z
+aegis,R3,Custom,53230869721,164866017472,build,5,Build the app,failure,137,False,completed,2027-01-02T02:47:53Z,2027-01-02T02:50:10Z
+aegis,R3,Custom,53230869721,164866017472,build,6,Run actions/upload-artifact@v4,skipped,0,False,completed,2027-01-02T02:50:10Z,2027-01-02T02:50:10Z
+aegis,R3,Custom,53230869721,164866017472,build,11,Post Run actions/setup-java@v4,success,0,False,completed,2027-01-02T02:50:10Z,2027-01-02T02:50:10Z
+aegis,R3,Custom,53230869721,164866017472,build,12,Post Checkout the code,success,0,False,completed,2027-01-02T02:50:10Z,2027-01-02T02:50:10Z
+aegis,R3,Custom,53230869721,164866017472,build,13,Complete job,success,0,False,completed,2027-01-02T02:50:10Z,2027-01-02T02:50:10Z

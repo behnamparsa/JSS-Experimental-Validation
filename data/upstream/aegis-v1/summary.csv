@@ -1,9 +1,9 @@
 project,style,scope,planned,completed_snapshots,successful,verified,n_run_s,min_run_s,median_run_s,max_run_s,n_before_job_s,min_before_job_s,median_before_job_s,max_before_job_s,n_job_s,min_job_s,median_job_s,max_job_s,n_window_s,min_window_s,median_window_s,max_window_s,n_invocation_job_s,min_invocation_job_s,median_invocation_job_s,max_invocation_job_s,n_api_job_span_s,min_api_job_span_s,median_api_job_span_s,max_api_job_span_s
-aegis,Community,workflow,3,1,1,1,1,1239,1239,1239,1,679,679,679,1,560,560,560,,,,,,,,,,,,
-aegis,Community,31,3,1,1,1,,,,,,,,,,,,,1,546,546,546,1,559,559,559,1,559,559,559
+aegis,Community,workflow,3,2,2,2,2,1239,2653,4067,2,679,2141.5,3604,2,462,511,560,,,,,,,,,,,,
+aegis,Community,31,3,2,2,2,,,,,,,,,,,,,2,448,497,546,2,462,510.5,559,2,462,510.5,559
 aegis,GMD,workflow,3,2,2,2,2,698,1622,2546,2,185,1106,2027,2,512,515,518,,,,,,,,,,,,
 aegis,GMD,31,3,2,2,2,,,,,,,,,,,,,2,491,496,501,2,512,515,518,2,512,515,518
-aegis,Custom,workflow,3,2,2,2,2,1703,2409,3115,2,1219,1873,2527,2,484,535.5,587,,,,,,,,,,,,
-aegis,Custom,31,3,2,2,2,,,,,,,,,,,,,2,466,517.5,569,2,484,535.5,587,2,484,535.5,587
+aegis,Custom,workflow,3,3,2,2,2,1703,2409,3115,2,1219,1873,2527,2,484,535.5,587,,,,,,,,,,,,
+aegis,Custom,31,3,3,3,3,,,,,,,,,,,,,3,466,526,569,3,484,541,587,3,484,541,587
 aegis,Firebase,workflow,3,2,0,0,0,,,,0,,,,0,,,,,,,,,,,,,,,
 aegis,Firebase,31,3,2,0,0,,,,,,,,,,,,,0,,,,0,,,,0,,,
