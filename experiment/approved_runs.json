@@ -1,0 +1,146 @@
+{
+  "53230086872": {
+    "project": "migration",
+    "repetition": "R1",
+    "style": "Firebase",
+    "head_sha": "c1e12e4f9b3c4aae7f85adef3d3a2e9da6a403ee"
+  },
+  "53230431759": {
+    "project": "aegis",
+    "repetition": "R1",
+    "style": "GMD",
+    "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf"
+  },
+  "53230450690": {
+    "project": "migration",
+    "repetition": "R1",
+    "style": "GMD",
+    "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf"
+  },
+  "53230467767": {
+    "project": "aegis",
+    "repetition": "R1",
+    "style": "Community",
+    "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf"
+  },
+  "53230488185": {
+    "project": "migration",
+    "repetition": "R1",
+    "style": "Community",
+    "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf"
+  },
+  "53230508661": {
+    "project": "aegis",
+    "repetition": "R1",
+    "style": "Custom",
+    "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf"
+  },
+  "53230528548": {
+    "project": "migration",
+    "repetition": "R1",
+    "style": "Custom",
+    "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf"
+  },
+  "53230547640": {
+    "project": "aegis",
+    "repetition": "R1",
+    "style": "Firebase",
+    "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf"
+  },
+  "53230634055": {
+    "project": "migration",
+    "repetition": "R2",
+    "style": "Custom",
+    "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf"
+  },
+  "53230650538": {
+    "project": "aegis",
+    "repetition": "R2",
+    "style": "GMD",
+    "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf"
+  },
+  "53230667679": {
+    "project": "migration",
+    "repetition": "R2",
+    "style": "Firebase",
+    "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf"
+  },
+  "53230685277": {
+    "project": "aegis",
+    "repetition": "R2",
+    "style": "Custom",
+    "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf"
+  },
+  "53230700744": {
+    "project": "migration",
+    "repetition": "R2",
+    "style": "Community",
+    "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf"
+  },
+  "53230719035": {
+    "project": "aegis",
+    "repetition": "R2",
+    "style": "Firebase",
+    "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf"
+  },
+  "53230736224": {
+    "project": "migration",
+    "repetition": "R2",
+    "style": "GMD",
+    "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf"
+  },
+  "53230759610": {
+    "project": "aegis",
+    "repetition": "R2",
+    "style": "Community",
+    "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf"
+  },
+  "53230851870": {
+    "project": "migration",
+    "repetition": "R3",
+    "style": "GMD",
+    "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf"
+  },
+  "53230869721": {
+    "project": "aegis",
+    "repetition": "R3",
+    "style": "Custom",
+    "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf"
+  },
+  "53230890498": {
+    "project": "migration",
+    "repetition": "R3",
+    "style": "Custom",
+    "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf"
+  },
+  "53230915360": {
+    "project": "aegis",
+    "repetition": "R3",
+    "style": "Firebase",
+    "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf"
+  },
+  "53230932351": {
+    "project": "migration",
+    "repetition": "R3",
+    "style": "Firebase",
+    "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf"
+  },
+  "53230951424": {
+    "project": "aegis",
+    "repetition": "R3",
+    "style": "Community",
+    "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf"
+  },
+  "53230971559": {
+    "project": "migration",
+    "repetition": "R3",
+    "style": "Community",
+    "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf"
+  },
+  "53230989807": {
+    "project": "aegis",
+    "repetition": "R3",
+    "style": "GMD",
+    "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf"
+  }
+}

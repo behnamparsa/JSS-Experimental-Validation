@@ -1,0 +1,493 @@
+{
+  "schema_version": 2,
+  "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+  "source_repository": "AndBible/and-bible",
+  "source_commit": "f2d85453c5801d9464fcd9bad959bd3b418a1fe0",
+  "style": "Community",
+  "phase": "study",
+  "repetition": "R3",
+  "include_in_measured_repetitions": true,
+  "in_historical_dataset": false,
+  "registry": {
+    "source_repository": "AndBible/and-bible",
+    "style": "Community",
+    "phase": "study",
+    "repetition": "R3",
+    "include_in_measured_repetitions": "true",
+    "run_id": "53223981171",
+    "run_attempt": "1",
+    "run_conclusion": "success",
+    "run_started_at": "2027-01-02T00:37:19Z",
+    "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+    "workflow_id": "477215207",
+    "workflow_path": ".github/workflows/andbible-study-community.yml",
+    "workflow_commit": "9c293ca987cde8bb551298ac1d90ba596aa4814b",
+    "source_commit": "f2d85453c5801d9464fcd9bad959bd3b418a1fe0",
+    "event": "workflow_dispatch",
+    "job_id": "164821076763",
+    "artifact_id": "18434733804",
+    "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53223981171",
+    "telemetry_path": "data/telemetry/53223981171/attempt-1.json"
+  },
+  "attempt_api_url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/runs/53223981171/attempts/1",
+  "jobs_api_url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/runs/53223981171/attempts/1/jobs",
+  "run": {
+    "name": "AndBible / Community / R3",
+    "display_title": "AndBible / Community / R3",
+    "id": 53223981171,
+    "workflow_id": 477215207,
+    "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53223981171",
+    "head_sha": "9c293ca987cde8bb551298ac1d90ba596aa4814b",
+    "head_branch": "main",
+    "event": "workflow_dispatch",
+    "run_number": 3,
+    "run_attempt": 1,
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2027-01-02T00:37:19Z",
+    "run_started_at": "2027-01-02T00:37:19Z",
+    "updated_at": "2027-01-02T00:41:17Z",
+    "path": ".github/workflows/andbible-study-community.yml"
+  },
+  "jobs": [
+    {
+      "id": 164821076763,
+      "run_id": 53223981171,
+      "run_attempt": 1,
+      "name": "AndBible / Community / API 31",
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53223981171/job/164821076763",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T00:37:21Z",
+      "started_at": "2027-01-02T00:37:42Z",
+      "completed_at": "2027-01-02T00:41:16Z",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "duration_s": 214,
+      "runner_image": "20261214.36.1",
+      "runner_os": "ubuntu-26.04",
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T00:37:43Z",
+          "completed_at": "2027-01-02T00:37:45Z",
+          "duration_s": 2
+        },
+        {
+          "number": 2,
+          "name": "Check out the verified AndBible revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T00:37:45Z",
+          "completed_at": "2027-01-02T00:38:06Z",
+          "duration_s": 21
+        },
+        {
+          "number": 3,
+          "name": "Verify source and record the study identity",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T00:38:06Z",
+          "completed_at": "2027-01-02T00:38:06Z",
+          "duration_s": 0
+        },
+        {
+          "number": 4,
+          "name": "Set up Zulu JDK 17",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T00:38:06Z",
+          "completed_at": "2027-01-02T00:38:11Z",
+          "duration_s": 5
+        },
+        {
+          "number": 5,
+          "name": "Set up Node.js 24",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T00:38:11Z",
+          "completed_at": "2027-01-02T00:38:16Z",
+          "duration_s": 5
+        },
+        {
+          "number": 6,
+          "name": "Cache Gradle dependencies within this style",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T00:38:16Z",
+          "completed_at": "2027-01-02T00:38:42Z",
+          "duration_s": 26
+        },
+        {
+          "number": 7,
+          "name": "Record cache status",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T00:38:42Z",
+          "completed_at": "2027-01-02T00:38:42Z",
+          "duration_s": 0
+        },
+        {
+          "number": 8,
+          "name": "Check out the study verifier at the controller revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T00:38:42Z",
+          "completed_at": "2027-01-02T00:38:43Z",
+          "duration_s": 1
+        },
+        {
+          "number": 9,
+          "name": "Enable KVM for the emulator",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T00:38:43Z",
+          "completed_at": "2027-01-02T00:38:43Z",
+          "duration_s": 0
+        },
+        {
+          "number": 10,
+          "name": "Run instrumentation tests",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T00:38:43Z",
+          "completed_at": "2027-01-02T00:41:08Z",
+          "duration_s": 145
+        },
+        {
+          "number": 11,
+          "name": "Check executed test identities, skips and outcome",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T00:41:08Z",
+          "completed_at": "2027-01-02T00:41:08Z",
+          "duration_s": 0
+        },
+        {
+          "number": 12,
+          "name": "Archive run evidence and Android reports",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T00:41:08Z",
+          "completed_at": "2027-01-02T00:41:10Z",
+          "duration_s": 2
+        },
+        {
+          "number": 13,
+          "name": "Prepare Gradle cache for saving",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T00:41:10Z",
+          "completed_at": "2027-01-02T00:41:10Z",
+          "duration_s": 0
+        },
+        {
+          "number": 22,
+          "name": "Post Check out the study verifier at the controller revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T00:41:10Z",
+          "completed_at": "2027-01-02T00:41:10Z",
+          "duration_s": 0
+        },
+        {
+          "number": 23,
+          "name": "Post Cache Gradle dependencies within this style",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T00:41:10Z",
+          "completed_at": "2027-01-02T00:41:12Z",
+          "duration_s": 2
+        },
+        {
+          "number": 24,
+          "name": "Post Set up Node.js 24",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T00:41:12Z",
+          "completed_at": "2027-01-02T00:41:12Z",
+          "duration_s": 0
+        },
+        {
+          "number": 25,
+          "name": "Post Set up Zulu JDK 17",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T00:41:12Z",
+          "completed_at": "2027-01-02T00:41:13Z",
+          "duration_s": 1
+        },
+        {
+          "number": 26,
+          "name": "Post Check out the verified AndBible revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T00:41:13Z",
+          "completed_at": "2027-01-02T00:41:13Z",
+          "duration_s": 0
+        },
+        {
+          "number": 27,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T00:41:13Z",
+          "completed_at": "2027-01-02T00:41:13Z",
+          "duration_s": 0
+        }
+      ]
+    }
+  ],
+  "instrumentation": {
+    "job_ids": [
+      164821076763
+    ],
+    "invocation_start": {
+      "job_id": 164821076763,
+      "step_number": 10
+    },
+    "invocation_end": {
+      "job_id": 164821076763,
+      "step_number": 10
+    },
+    "implementation_start": {
+      "job_id": 164821076763,
+      "step_number": 9
+    }
+  },
+  "configuration": {
+    "runner_image": "ubuntu26 20261214.36.1",
+    "api_level": 31,
+    "abi": "x86_64",
+    "variant": "standardGoogleplayDebug",
+    "cache_policy": "isolated Gradle cache per style",
+    "cache_hit": "true",
+    "system_image_target": "default",
+    "gradle_task": "connectedStandardGooglePlayDebugAndroidTest"
+  },
+  "test_report": {
+    "reference_job_url": "https://github.com/AndBible/and-bible/actions/runs/53131333012/job/164528296423",
+    "test_ids_match_reference": true,
+    "listed": 21,
+    "executed": 20,
+    "skipped": 1,
+    "failures": 0,
+    "errors": 0,
+    "suite_seconds": null,
+    "verdict": "passed",
+    "workload_match": true,
+    "counts": {
+      "passed": 20,
+      "skipped": 1
+    },
+    "cases": [
+      {
+        "id": "net.bible.android.DatabasePatchingTests#testParentDeleteConflictsWindow",
+        "class": "net.bible.android.DatabasePatchingTests",
+        "name": "testParentDeleteConflictsWindow",
+        "status": "passed",
+        "seconds": 1.598
+      },
+      {
+        "id": "net.bible.android.DatabasePatchingTests#testMergingChanges",
+        "class": "net.bible.android.DatabasePatchingTests",
+        "name": "testMergingChanges",
+        "status": "passed",
+        "seconds": 0.203
+      },
+      {
+        "id": "net.bible.android.DatabasePatchingTests#testParentDeleteConflictsBibleBookmark",
+        "class": "net.bible.android.DatabasePatchingTests",
+        "name": "testParentDeleteConflictsBibleBookmark",
+        "status": "passed",
+        "seconds": 1.532
+      },
+      {
+        "id": "net.bible.android.DatabasePatchingTests#testParentDeleteConflictsWorkspace",
+        "class": "net.bible.android.DatabasePatchingTests",
+        "name": "testParentDeleteConflictsWorkspace",
+        "status": "passed",
+        "seconds": 1.182
+      },
+      {
+        "id": "net.bible.android.DatabasePatchingTests#testBasicUpdate",
+        "class": "net.bible.android.DatabasePatchingTests",
+        "name": "testBasicUpdate",
+        "status": "passed",
+        "seconds": 0.177
+      },
+      {
+        "id": "net.bible.android.DatabasePatchingTests#testSimultaneousUpdate",
+        "class": "net.bible.android.DatabasePatchingTests",
+        "name": "testSimultaneousUpdate",
+        "status": "passed",
+        "seconds": 0.228
+      },
+      {
+        "id": "net.bible.android.DatabasePatchingTests#testParentDeleteConflictsLlmProvider",
+        "class": "net.bible.android.DatabasePatchingTests",
+        "name": "testParentDeleteConflictsLlmProvider",
+        "status": "passed",
+        "seconds": 1.306
+      },
+      {
+        "id": "net.bible.android.DatabasePatchingTests#testBookmarkToLabelUpdates",
+        "class": "net.bible.android.DatabasePatchingTests",
+        "name": "testBookmarkToLabelUpdates",
+        "status": "passed",
+        "seconds": 0.228
+      },
+      {
+        "id": "net.bible.android.DatabasePatchingTests#testParentDeleteConflictsGenericBookmark",
+        "class": "net.bible.android.DatabasePatchingTests",
+        "name": "testParentDeleteConflictsGenericBookmark",
+        "status": "passed",
+        "seconds": 1.507
+      },
+      {
+        "id": "net.bible.android.DatabasePatchingTests#testBookmarkToLabelIsAddedAgain",
+        "class": "net.bible.android.DatabasePatchingTests",
+        "name": "testBookmarkToLabelIsAddedAgain",
+        "status": "passed",
+        "seconds": 0.303
+      },
+      {
+        "id": "net.bible.android.DatabasePatchingTests#testSimplePatchFileWritingAndReading",
+        "class": "net.bible.android.DatabasePatchingTests",
+        "name": "testSimplePatchFileWritingAndReading",
+        "status": "passed",
+        "seconds": 0.152
+      },
+      {
+        "id": "net.bible.android.DatabasePatchingTests#testThreeDevices1",
+        "class": "net.bible.android.DatabasePatchingTests",
+        "name": "testThreeDevices1",
+        "status": "passed",
+        "seconds": 0.528
+      },
+      {
+        "id": "net.bible.android.DatabasePatchingTests#testParentDeleteConflictsMyDocument",
+        "class": "net.bible.android.DatabasePatchingTests",
+        "name": "testParentDeleteConflictsMyDocument",
+        "status": "passed",
+        "seconds": 0.98
+      },
+      {
+        "id": "net.bible.android.DatabasePatchingTests#testThreeDevices",
+        "class": "net.bible.android.DatabasePatchingTests",
+        "name": "testThreeDevices",
+        "status": "passed",
+        "seconds": 0.528
+      },
+      {
+        "id": "net.bible.android.DatabasePatchingTests#testWindowMoveDoesNotOverwriteUnsyncedVerseChange",
+        "class": "net.bible.android.DatabasePatchingTests",
+        "name": "testWindowMoveDoesNotOverwriteUnsyncedVerseChange",
+        "status": "passed",
+        "seconds": 0.227
+      },
+      {
+        "id": "net.bible.android.DatabasePatchingTests#testBasicDeletion",
+        "class": "net.bible.android.DatabasePatchingTests",
+        "name": "testBasicDeletion",
+        "status": "passed",
+        "seconds": 0.202
+      },
+      {
+        "id": "net.bible.android.DatabasePatchingTests#testEveryCascadeIsDeclaredAsParent",
+        "class": "net.bible.android.DatabasePatchingTests",
+        "name": "testEveryCascadeIsDeclaredAsParent",
+        "status": "passed",
+        "seconds": 0.177
+      },
+      {
+        "id": "net.bible.android.DatabasePatchingTests#testClearedNoteStaysClearedWhenBookmarkComesBack",
+        "class": "net.bible.android.DatabasePatchingTests",
+        "name": "testClearedNoteStaysClearedWhenBookmarkComesBack",
+        "status": "passed",
+        "seconds": 0.528
+      },
+      {
+        "id": "net.bible.android.DatabasePatchingTests#testBookmarkToLabelIsAddedAgain1",
+        "class": "net.bible.android.DatabasePatchingTests",
+        "name": "testBookmarkToLabelIsAddedAgain1",
+        "status": "passed",
+        "seconds": 0.277
+      },
+      {
+        "id": "net.bible.android.DatabasePatchingTests#testParentDeleteConflictsLabel",
+        "class": "net.bible.android.DatabasePatchingTests",
+        "name": "testParentDeleteConflictsLabel",
+        "status": "passed",
+        "seconds": 1.456
+      },
+      {
+        "id": "net.bible.android.MainBibleActivityTests#null",
+        "class": "net.bible.android.MainBibleActivityTests",
+        "name": "null",
+        "status": "skipped",
+        "seconds": null
+      }
+    ],
+    "xml_match": true
+  },
+  "artifacts": [
+    {
+      "id": 18434733804,
+      "name": "andbible-community-R3-53223981171",
+      "digest": "sha256:33c65a1ba53fbdfb623de532100732f72872664db743304ec3cbc1fdb3b7e80f",
+      "size_in_bytes": 9896,
+      "created_at": "2027-01-02T00:41:10Z",
+      "expires_at": "2027-02-01T00:41:08Z"
+    }
+  ],
+  "timing": {
+    "run_s": 238,
+    "before_job_s": 23,
+    "job_s": 214,
+    "after_job_s": 1,
+    "pre_s": 84,
+    "window_s": 145,
+    "post_s": 9,
+    "implementation_s": 145,
+    "cache_restore_s": 26,
+    "cache_save_s": 2,
+    "handoff_s": 0,
+    "assembly_s": null,
+    "remote_job_s": null,
+    "build_job_s": null,
+    "window_pct": 60.92,
+    "created_to_start_s": 0
+  },
+  "workflow_blob_sha": "1e874cd0776f7620b3cccc177838c5654639f098",
+  "inclusion": {
+    "scope": "within-project",
+    "technical_review": "matched",
+    "in_andbible_comparison": true,
+    "in_historical_dataset": false,
+    "pooled_inference": "pending study review"
+  },
+  "provenance": {
+    "series": "andbible-v1",
+    "order": 10,
+    "measurements_commit": "2b9a044c1b29a0b6149cfc61d4bade3d552f84dc",
+    "bundle_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/tree/2b9a044c1b29a0b6149cfc61d4bade3d552f84dc/data/extension/andbible-v1",
+    "manifest_sha256": "8ff9b1b1dfac0d65066e423b5a06dcb1fa050ef192ab0ca53f27f5fba2bea9da",
+    "source_sha256": {
+      "telemetry/53223981171.json": "cc5f96d9082a2ab28d1faffb87f86ab883ef58500832f92ac4838740f1701a7a",
+      "evidence/53223981171.json": "f845c4dcefdc8d8fa2a50583d9735ee3193e07a7c6b21d4f29e9402fcb591988",
+      "timing.csv": "6165fd0d6e8489065481aa14118b49dfd88e89f064e8703789d162a5e27b4b10",
+      "cases.csv": "db4d376a1665aee82adc8c62f0678aa9cd515445fa5d12f68bf3242f268386ec",
+      "inclusion.csv": "e859f3b11a8bf2dc2aee3d4665544d61b02b7da7907f2d6e4f47d6f37f85c260",
+      "run_registry.csv": "9243d9bb4a69bfeb6e93b0ee67d44cfa8f23a16fe59f40609a05032324d067b2"
+    },
+    "original_export_include_in_measured_repetitions": false,
+    "inclusion_source": "inclusion.csv",
+    "evidence_artifact_id": 18434733804,
+    "evidence_sha256": "sha256:33c65a1ba53fbdfb623de532100732f72872664db743304ec3cbc1fdb3b7e80f"
+  }
+}

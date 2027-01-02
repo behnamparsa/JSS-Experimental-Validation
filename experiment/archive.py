@@ -147,7 +147,8 @@ def archive(rid):
     # Deliberately omit the file SHA. GitHub will refuse any replacement.
     api("contents/" + dest, {"branch": BRANCH, "message": f"Record upstream study run {rid}",
                              "content": base64.b64encode(raw.encode()).decode()})
-    print(f"Recorded {dest} on {BRANCH}. Workload review pending.")
+    print(f"Recorded {dest} on {BRANCH}. Audit snapshot retained.")
+    return snapshot
 
 
 if __name__ == "__main__":

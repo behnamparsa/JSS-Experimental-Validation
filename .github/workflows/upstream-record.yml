@@ -44,11 +44,16 @@ jobs:
         with:
           ref: ${{ github.sha }}
           persist-credentials: false
-          sparse-checkout: experiment/archive.py
+          sparse-checkout: |
+            experiment/archive.py
+            experiment/registry_feed.py
+            experiment/retention.py
+            experiment/approved_runs.json
+            experiment/plan.json
           sparse-checkout-cone-mode: false
 
-      - name: Create a run snapshot on the results branch
+      - name: Archive the attempt and retain eligible results in the study registry
         env:
           GH_TOKEN: ${{ github.token }}
           MEASURED_RUN: ${{ github.event.workflow_run.id }}
-        run: python3 -I experiment/archive.py
+        run: python3 -I experiment/registry_feed.py

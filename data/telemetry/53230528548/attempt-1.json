@@ -1,0 +1,634 @@
+{
+  "schema_version": 2,
+  "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+  "source_repository": "android/codelab-android-compose",
+  "source_commit": "11b4c9d97d6bb0b2676b1fed6f0a8f2653a6a18c",
+  "style": "Custom",
+  "phase": "study",
+  "repetition": "R1",
+  "include_in_measured_repetitions": true,
+  "attempt_api_url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/runs/53230528548/attempts/1",
+  "jobs_api_url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/runs/53230528548/attempts/1/jobs",
+  "run": {
+    "id": 53230528548,
+    "workflow_id": 477316538,
+    "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230528548",
+    "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf",
+    "head_branch": "main",
+    "event": "workflow_dispatch",
+    "run_number": 1,
+    "run_attempt": 1,
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2027-01-02T01:37:32Z",
+    "run_started_at": "2027-01-02T01:37:32Z",
+    "updated_at": "2027-01-02T01:49:37Z",
+    "path": ".github/workflows/MigrationCodelab-Custom.yml",
+    "display_title": "Upstream / migration / R1 / Custom",
+    "name": "MigrationCodelab - Custom"
+  },
+  "jobs": [
+    {
+      "id": 164845255653,
+      "name": "build",
+      "run_id": 53230528548,
+      "run_attempt": 1,
+      "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T01:46:09Z",
+      "started_at": "2027-01-02T01:46:11Z",
+      "completed_at": "2027-01-02T01:46:59Z",
+      "duration_s": 48.0,
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230528548/job/164845255653",
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:46:12Z",
+          "completed_at": "2027-01-02T01:46:15Z",
+          "duration_s": 3.0
+        },
+        {
+          "number": 2,
+          "name": "Checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:46:15Z",
+          "completed_at": "2027-01-02T01:46:17Z",
+          "duration_s": 2.0
+        },
+        {
+          "number": 3,
+          "name": "Copy CI gradle.properties",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:46:17Z",
+          "completed_at": "2027-01-02T01:46:17Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 4,
+          "name": "Set up JDK 17",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:46:17Z",
+          "completed_at": "2027-01-02T01:46:22Z",
+          "duration_s": 5.0
+        },
+        {
+          "number": 5,
+          "name": "Run gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:46:22Z",
+          "completed_at": "2027-01-02T01:46:28Z",
+          "duration_s": 6.0
+        },
+        {
+          "number": 6,
+          "name": "Build project",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:46:28Z",
+          "completed_at": "2027-01-02T01:46:47Z",
+          "duration_s": 19.0
+        },
+        {
+          "number": 7,
+          "name": "Upload build outputs (APKs)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:46:47Z",
+          "completed_at": "2027-01-02T01:46:49Z",
+          "duration_s": 2.0
+        },
+        {
+          "number": 8,
+          "name": "Upload build reports",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:46:49Z",
+          "completed_at": "2027-01-02T01:46:50Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 14,
+          "name": "Post Run gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:46:50Z",
+          "completed_at": "2027-01-02T01:46:56Z",
+          "duration_s": 6.0
+        },
+        {
+          "number": 15,
+          "name": "Post Set up JDK 17",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:46:56Z",
+          "completed_at": "2027-01-02T01:46:56Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 16,
+          "name": "Post Checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:46:56Z",
+          "completed_at": "2027-01-02T01:46:57Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 17,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:46:57Z",
+          "completed_at": "2027-01-02T01:46:57Z",
+          "duration_s": 0.0
+        }
+      ]
+    },
+    {
+      "id": 164845532553,
+      "name": "test (29)",
+      "run_id": 53230528548,
+      "run_attempt": 1,
+      "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T01:46:59Z",
+      "started_at": "2027-01-02T01:47:01Z",
+      "completed_at": "2027-01-02T01:48:51Z",
+      "duration_s": 110.0,
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230528548/job/164845532553",
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:47:01Z",
+          "completed_at": "2027-01-02T01:47:03Z",
+          "duration_s": 2.0
+        },
+        {
+          "number": 2,
+          "name": "Enable KVM group perms",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:47:03Z",
+          "completed_at": "2027-01-02T01:47:03Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 3,
+          "name": "Checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:47:03Z",
+          "completed_at": "2027-01-02T01:47:04Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 4,
+          "name": "Copy CI gradle.properties",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:47:04Z",
+          "completed_at": "2027-01-02T01:47:04Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 5,
+          "name": "Set up JDK 17",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:47:04Z",
+          "completed_at": "2027-01-02T01:47:08Z",
+          "duration_s": 4.0
+        },
+        {
+          "number": 6,
+          "name": "Run gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:47:08Z",
+          "completed_at": "2027-01-02T01:47:13Z",
+          "duration_s": 5.0
+        },
+        {
+          "number": 7,
+          "name": "Load study evidence tools at this workflow revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:47:13Z",
+          "completed_at": "2027-01-02T01:47:15Z",
+          "duration_s": 2.0
+        },
+        {
+          "number": 8,
+          "name": "Verify upstream workflow, revision and all androidTest files",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:47:15Z",
+          "completed_at": "2027-01-02T01:47:15Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 9,
+          "name": "Run instrumentation tests",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:47:15Z",
+          "completed_at": "2027-01-02T01:48:42Z",
+          "duration_s": 87.0
+        },
+        {
+          "number": 10,
+          "name": "Upload test reports",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:48:42Z",
+          "completed_at": "2027-01-02T01:48:43Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 11,
+          "name": "Verify test sources after execution and compare JUnit method IDs",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:48:43Z",
+          "completed_at": "2027-01-02T01:48:43Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 12,
+          "name": "Preserve execution evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:48:43Z",
+          "completed_at": "2027-01-02T01:48:44Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 21,
+          "name": "Post Load study evidence tools at this workflow revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:48:44Z",
+          "completed_at": "2027-01-02T01:48:44Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 22,
+          "name": "Post Run gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:48:44Z",
+          "completed_at": "2027-01-02T01:48:49Z",
+          "duration_s": 5.0
+        },
+        {
+          "number": 23,
+          "name": "Post Set up JDK 17",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:48:49Z",
+          "completed_at": "2027-01-02T01:48:49Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 24,
+          "name": "Post Checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:48:49Z",
+          "completed_at": "2027-01-02T01:48:49Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 25,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:48:49Z",
+          "completed_at": "2027-01-02T01:48:49Z",
+          "duration_s": 0.0
+        }
+      ]
+    },
+    {
+      "id": 164845532543,
+      "name": "test (26)",
+      "run_id": 53230528548,
+      "run_attempt": 1,
+      "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T01:46:59Z",
+      "started_at": "2027-01-02T01:47:02Z",
+      "completed_at": "2027-01-02T01:49:36Z",
+      "duration_s": 154.0,
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230528548/job/164845532543",
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:47:03Z",
+          "completed_at": "2027-01-02T01:47:05Z",
+          "duration_s": 2.0
+        },
+        {
+          "number": 2,
+          "name": "Enable KVM group perms",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:47:05Z",
+          "completed_at": "2027-01-02T01:47:05Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 3,
+          "name": "Checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:47:05Z",
+          "completed_at": "2027-01-02T01:47:06Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 4,
+          "name": "Copy CI gradle.properties",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:47:06Z",
+          "completed_at": "2027-01-02T01:47:06Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 5,
+          "name": "Set up JDK 17",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:47:06Z",
+          "completed_at": "2027-01-02T01:47:11Z",
+          "duration_s": 5.0
+        },
+        {
+          "number": 6,
+          "name": "Run gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:47:11Z",
+          "completed_at": "2027-01-02T01:47:19Z",
+          "duration_s": 8.0
+        },
+        {
+          "number": 7,
+          "name": "Load study evidence tools at this workflow revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:47:19Z",
+          "completed_at": "2027-01-02T01:47:20Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 8,
+          "name": "Verify upstream workflow, revision and all androidTest files",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:47:20Z",
+          "completed_at": "2027-01-02T01:47:20Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 9,
+          "name": "Run instrumentation tests",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:47:20Z",
+          "completed_at": "2027-01-02T01:49:21Z",
+          "duration_s": 121.0
+        },
+        {
+          "number": 10,
+          "name": "Upload test reports",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:49:21Z",
+          "completed_at": "2027-01-02T01:49:23Z",
+          "duration_s": 2.0
+        },
+        {
+          "number": 11,
+          "name": "Verify test sources after execution and compare JUnit method IDs",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:49:23Z",
+          "completed_at": "2027-01-02T01:49:23Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 12,
+          "name": "Preserve execution evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:49:23Z",
+          "completed_at": "2027-01-02T01:49:24Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 21,
+          "name": "Post Load study evidence tools at this workflow revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:49:24Z",
+          "completed_at": "2027-01-02T01:49:25Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 22,
+          "name": "Post Run gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:49:25Z",
+          "completed_at": "2027-01-02T01:49:33Z",
+          "duration_s": 8.0
+        },
+        {
+          "number": 23,
+          "name": "Post Set up JDK 17",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:49:33Z",
+          "completed_at": "2027-01-02T01:49:33Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 24,
+          "name": "Post Checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:49:33Z",
+          "completed_at": "2027-01-02T01:49:33Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 25,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:49:33Z",
+          "completed_at": "2027-01-02T01:49:33Z",
+          "duration_s": 0.0
+        }
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 18438542796,
+      "name": "upstream-migration-Custom-R1-api-26-53230528548",
+      "digest": "sha256:89d782e7c77c6dc8fe42236df414590ef1fff2de103ad0789f966e3f043b8a05",
+      "size_in_bytes": 3238,
+      "created_at": "2027-01-02T01:49:24Z",
+      "expires_at": "2027-02-01T01:49:23Z",
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230528548/artifacts/18438542796"
+    },
+    {
+      "id": 18437663090,
+      "name": "upstream-migration-Custom-R1-api-29-53230528548",
+      "digest": "sha256:383caf49d3179035e291872f8d05b32eea1239c959fbc43d55d21c99c2051ab8",
+      "size_in_bytes": 3227,
+      "created_at": "2027-01-02T01:48:43Z",
+      "expires_at": "2027-02-01T01:48:43Z",
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230528548/artifacts/18437663090"
+    }
+  ],
+  "timing": {
+    "created_to_start_s": 0.0,
+    "run_s": 725.0,
+    "before_job_s": 519.0,
+    "job_s": 205.0,
+    "after_job_s": 1.0
+  },
+  "instrumentation": {
+    "job_ids": [
+      164845532553,
+      164845532543
+    ],
+    "by_api": {
+      "26": {
+        "preparation_job_id": 164845532543,
+        "invocation_job_id": 164845532543,
+        "invocation_job_s": 154.0,
+        "pre_s": 588.0,
+        "window_s": 121.0,
+        "post_s": 16.0,
+        "within_job_pre_s": 18.0,
+        "within_job_post_s": 15.0,
+        "implementation_s": null,
+        "kvm_to_invocation_end_s": 136.0,
+        "assembly_s": null,
+        "handoff_s": null,
+        "invocation_start": {
+          "job_id": 164845532543,
+          "step_number": 9,
+          "at": "2027-01-02T01:47:20Z"
+        },
+        "invocation_end": {
+          "job_id": 164845532543,
+          "step_number": 9,
+          "at": "2027-01-02T01:49:21Z"
+        },
+        "api_job_span_s": 154.0,
+        "artifact_ids": [
+          18438542796
+        ],
+        "offline_review_path": "data/upstream/migration-v1/evidence/53230528548-26.json"
+      },
+      "29": {
+        "preparation_job_id": 164845532553,
+        "invocation_job_id": 164845532553,
+        "invocation_job_s": 110.0,
+        "pre_s": 583.0,
+        "window_s": 87.0,
+        "post_s": 55.0,
+        "within_job_pre_s": 14.0,
+        "within_job_post_s": 9.0,
+        "implementation_s": null,
+        "kvm_to_invocation_end_s": 99.0,
+        "assembly_s": null,
+        "handoff_s": null,
+        "invocation_start": {
+          "job_id": 164845532553,
+          "step_number": 9,
+          "at": "2027-01-02T01:47:15Z"
+        },
+        "invocation_end": {
+          "job_id": 164845532553,
+          "step_number": 9,
+          "at": "2027-01-02T01:48:42Z"
+        },
+        "api_job_span_s": 110.0,
+        "artifact_ids": [
+          18437663090
+        ],
+        "offline_review_path": "data/upstream/migration-v1/evidence/53230528548-29.json"
+      }
+    }
+  },
+  "configuration": {
+    "api_levels": [
+      "26",
+      "29"
+    ],
+    "upstream_workflow": "https://github.com/android/codelab-android-compose/blob/11b4c9d97d6bb0b2676b1fed6f0a8f2653a6a18c/.github/workflows/MigrationCodelab.yaml",
+    "workflow_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/blob/1a1ba9c27f6f9372b870a6e54ea71667422db2cf/.github/workflows/MigrationCodelab-Custom.yml"
+  },
+  "test_report": {
+    "basis": "Successful pinned CI verification steps and GitHub artifact metadata",
+    "offline_review_branch": "study/upstream-measurements-v1",
+    "snapshot_path": "data/upstream/migration-v1/telemetry/53230528548.json",
+    "artifact_contents_reviewed_by_collector": false
+  },
+  "registry": {
+    "source_repository": "android/codelab-android-compose",
+    "style": "Custom",
+    "phase": "study",
+    "repetition": "R1",
+    "include_in_measured_repetitions": "true",
+    "run_id": "53230528548",
+    "run_attempt": "1",
+    "run_conclusion": "success",
+    "run_started_at": "2027-01-02T01:37:32Z",
+    "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+    "workflow_id": "477316538",
+    "workflow_path": ".github/workflows/MigrationCodelab-Custom.yml",
+    "workflow_commit": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf",
+    "source_commit": "11b4c9d97d6bb0b2676b1fed6f0a8f2653a6a18c",
+    "event": "workflow_dispatch",
+    "job_id": "164845255653|164845532553|164845532543",
+    "artifact_id": "18438542796|18437663090",
+    "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230528548",
+    "telemetry_path": "data/telemetry/53230528548/attempt-1.json"
+  },
+  "in_historical_dataset": false,
+  "inclusion": {
+    "scope": "within-project",
+    "technical_review": "CI verification passed",
+    "in_historical_dataset": false,
+    "pooled_inference": "pending study review"
+  },
+  "provenance": {
+    "series": "upstream-v1",
+    "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+    "source_job": "https://github.com/android/codelab-android-compose/actions/runs/47298734664/job/144926138083"
+  }
+}
