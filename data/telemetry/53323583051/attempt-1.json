@@ -1,0 +1,480 @@
+{
+  "schema_version": 3,
+  "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+  "source_repository": "AntennaPod/AntennaPod",
+  "source_commit": "0c6697b26fb599ce3a8a4dc014bd86ceb0bec6a2",
+  "style": "Third-Party",
+  "phase": "study",
+  "repetition": "R3",
+  "include_in_measured_repetitions": true,
+  "attempt_api_url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/runs/53323583051/attempts/1",
+  "jobs_api_url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/runs/53323583051/attempts/1/jobs",
+  "run": {
+    "id": 53323583051,
+    "workflow_id": 477215209,
+    "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53323583051",
+    "head_sha": "60ba9d6bb7e0e42c07ae160395776270ee0a36f4",
+    "head_branch": "main",
+    "event": "workflow_dispatch",
+    "run_number": 56,
+    "run_attempt": 1,
+    "name": "antennapod / R3 / Firebase",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2027-01-02T16:18:43Z",
+    "run_started_at": "2027-01-02T16:18:43Z",
+    "updated_at": "2027-01-02T16:33:39Z",
+    "path": ".github/workflows/andbible-study-firebase.yml",
+    "display_title": "antennapod / R3 / Firebase"
+  },
+  "jobs": [
+    {
+      "id": 165140174260,
+      "name": "AntennaPod / Emulator Test API 36 release",
+      "run_id": 53323583051,
+      "run_attempt": 1,
+      "head_sha": "60ba9d6bb7e0e42c07ae160395776270ee0a36f4",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T16:25:07Z",
+      "started_at": "2027-01-02T16:25:09Z",
+      "completed_at": "2027-01-02T16:30:32Z",
+      "duration_s": 323,
+      "created_to_start_s": 2,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:25:10Z",
+          "completed_at": "2027-01-02T16:25:13Z",
+          "duration_s": 3
+        },
+        {
+          "number": 2,
+          "name": "Remove unused packages to save space",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:25:13Z",
+          "completed_at": "2027-01-02T16:25:35Z",
+          "duration_s": 22
+        },
+        {
+          "number": 3,
+          "name": "Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:25:35Z",
+          "completed_at": "2027-01-02T16:25:37Z",
+          "duration_s": 2
+        },
+        {
+          "number": 4,
+          "name": "Set up JDK 21",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:25:37Z",
+          "completed_at": "2027-01-02T16:25:37Z",
+          "duration_s": 0
+        },
+        {
+          "number": 5,
+          "name": "Set up Gradle",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:25:37Z",
+          "completed_at": "2027-01-02T16:25:45Z",
+          "duration_s": 8
+        },
+        {
+          "number": 6,
+          "name": "Configure parallel build",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:25:45Z",
+          "completed_at": "2027-01-02T16:25:45Z",
+          "duration_s": 0
+        },
+        {
+          "number": 7,
+          "name": "Create keystore for the release build",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:25:45Z",
+          "completed_at": "2027-01-02T16:25:46Z",
+          "duration_s": 1
+        },
+        {
+          "number": 8,
+          "name": "Build with Gradle (release)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:25:46Z",
+          "completed_at": "2027-01-02T16:29:24Z",
+          "duration_s": 218
+        },
+        {
+          "number": 9,
+          "name": "Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:29:24Z",
+          "completed_at": "2027-01-02T16:29:26Z",
+          "duration_s": 2
+        },
+        {
+          "number": 10,
+          "name": "Verify upstream test sources",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:29:26Z",
+          "completed_at": "2027-01-02T16:29:26Z",
+          "duration_s": 0
+        },
+        {
+          "number": 11,
+          "name": "Build instrumentation APKs",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:29:26Z",
+          "completed_at": "2027-01-02T16:30:08Z",
+          "duration_s": 42
+        },
+        {
+          "number": 12,
+          "name": "Verify APK source identity",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:30:08Z",
+          "completed_at": "2027-01-02T16:30:08Z",
+          "duration_s": 0
+        },
+        {
+          "number": 13,
+          "name": "Stage one Play release pair for isolated submission",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:30:08Z",
+          "completed_at": "2027-01-02T16:30:10Z",
+          "duration_s": 2
+        },
+        {
+          "number": 14,
+          "name": "Save study evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:30:10Z",
+          "completed_at": "2027-01-02T16:30:11Z",
+          "duration_s": 1
+        },
+        {
+          "number": 25,
+          "name": "Post Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:30:11Z",
+          "completed_at": "2027-01-02T16:30:12Z",
+          "duration_s": 1
+        },
+        {
+          "number": 26,
+          "name": "Post Set up Gradle",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:30:12Z",
+          "completed_at": "2027-01-02T16:30:29Z",
+          "duration_s": 17
+        },
+        {
+          "number": 27,
+          "name": "Post Set up JDK 21",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:30:29Z",
+          "completed_at": "2027-01-02T16:30:29Z",
+          "duration_s": 0
+        },
+        {
+          "number": 28,
+          "name": "Post Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:30:29Z",
+          "completed_at": "2027-01-02T16:30:29Z",
+          "duration_s": 0
+        },
+        {
+          "number": 29,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:30:29Z",
+          "completed_at": "2027-01-02T16:30:30Z",
+          "duration_s": 1
+        }
+      ],
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53323583051/job/165140174260"
+    },
+    {
+      "id": 165142268911,
+      "name": "Test Lab - antennapod",
+      "run_id": 53323583051,
+      "run_attempt": 1,
+      "head_sha": "60ba9d6bb7e0e42c07ae160395776270ee0a36f4",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T16:30:32Z",
+      "started_at": "2027-01-02T16:30:34Z",
+      "completed_at": "2027-01-02T16:33:39Z",
+      "duration_s": 185,
+      "created_to_start_s": 2,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:30:35Z",
+          "completed_at": "2027-01-02T16:30:37Z",
+          "duration_s": 2
+        },
+        {
+          "number": 2,
+          "name": "Check out only the trusted study scripts",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:30:38Z",
+          "completed_at": "2027-01-02T16:30:39Z",
+          "duration_s": 1
+        },
+        {
+          "number": 3,
+          "name": "Validate the repository variable JSS_FTL_CONFIG",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:30:39Z",
+          "completed_at": "2027-01-02T16:30:39Z",
+          "duration_s": 0
+        },
+        {
+          "number": 4,
+          "name": "Download this run's APK pair without running project code",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:30:39Z",
+          "completed_at": "2027-01-02T16:30:41Z",
+          "duration_s": 2
+        },
+        {
+          "number": 5,
+          "name": "Set up Google Cloud CLI",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:30:41Z",
+          "completed_at": "2027-01-02T16:30:46Z",
+          "duration_s": 5
+        },
+        {
+          "number": 6,
+          "name": "Authenticate with a short-lived Google token",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:30:46Z",
+          "completed_at": "2027-01-02T16:30:46Z",
+          "duration_s": 0
+        },
+        {
+          "number": 7,
+          "name": "Verify Firebase access, device availability and any APK pair",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:30:46Z",
+          "completed_at": "2027-01-02T16:30:49Z",
+          "duration_s": 3
+        },
+        {
+          "number": 8,
+          "name": "Reserve this repetition once",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:30:49Z",
+          "completed_at": "2027-01-02T16:30:51Z",
+          "duration_s": 2
+        },
+        {
+          "number": 9,
+          "name": "Run instrumentation tests",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:30:51Z",
+          "completed_at": "2027-01-02T16:33:32Z",
+          "duration_s": 161
+        },
+        {
+          "number": 10,
+          "name": "Verify executed methods",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:33:32Z",
+          "completed_at": "2027-01-02T16:33:34Z",
+          "duration_s": 2
+        },
+        {
+          "number": 11,
+          "name": "Save cloud evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:33:34Z",
+          "completed_at": "2027-01-02T16:33:35Z",
+          "duration_s": 1
+        },
+        {
+          "number": 21,
+          "name": "Post Authenticate with a short-lived Google token",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:33:35Z",
+          "completed_at": "2027-01-02T16:33:35Z",
+          "duration_s": 0
+        },
+        {
+          "number": 22,
+          "name": "Post Check out only the trusted study scripts",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:33:35Z",
+          "completed_at": "2027-01-02T16:33:35Z",
+          "duration_s": 0
+        },
+        {
+          "number": 23,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:33:35Z",
+          "completed_at": "2027-01-02T16:33:35Z",
+          "duration_s": 0
+        }
+      ],
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53323583051/job/165142268911"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 18476197498,
+      "name": "block-antennapod-R3-Firebase-53323583051",
+      "digest": "sha256:41eea890dddf751ca8a163ebf8cea8337e709b5d34a4790100e6b33f446cc692",
+      "size_in_bytes": 544,
+      "created_at": "2027-01-02T16:30:11Z",
+      "expires_at": "2027-02-01T16:30:10Z",
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53323583051/artifacts/18476197498"
+    },
+    {
+      "id": 18475639564,
+      "name": "block-cloud-antennapod-R3-53323583051",
+      "digest": "sha256:541cfae135854027eeace96a2f530d0f3c3484363317fb8241d6989117d591b6",
+      "size_in_bytes": 2586,
+      "created_at": "2027-01-02T16:33:35Z",
+      "expires_at": "2027-02-01T16:33:34Z",
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53323583051/artifacts/18475639564"
+    }
+  ],
+  "configuration": {
+    "key": "antennapod",
+    "root": ".",
+    "module": "app",
+    "variant": "PlayRelease",
+    "workflow_blob": "74c04a1c307d6f09b3677fa3b0a67c9e512501b1",
+    "api_levels": [
+      "36"
+    ],
+    "upstream_workflow": "https://github.com/AntennaPod/AntennaPod/blob/0c6697b26fb599ce3a8a4dc014bd86ceb0bec6a2/.github/workflows/checks.yml",
+    "workflow_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/blob/60ba9d6bb7e0e42c07ae160395776270ee0a36f4/.github/workflows/andbible-study-firebase.yml"
+  },
+  "timing": {
+    "created_to_start_s": 0,
+    "run_s": 896,
+    "before_job_s": 386,
+    "job_s": 510,
+    "after_job_s": 0
+  },
+  "instrumentation": {
+    "job_ids": [
+      165140174260,
+      165142268911
+    ],
+    "by_api": {
+      "36": {
+        "preparation_job_id": 165140174260,
+        "invocation_job_id": 165142268911,
+        "invocation_job_s": 185,
+        "api_job_span_s": 510,
+        "api_job_pre_s": 342,
+        "api_job_post_s": 7,
+        "pre_s": 728,
+        "window_s": 161,
+        "post_s": 7,
+        "within_job_pre_s": 17,
+        "within_job_post_s": 7,
+        "assembly_s": 42,
+        "handoff_s": 2,
+        "implementation_s": 246,
+        "invocation_start": {
+          "job_id": 165142268911,
+          "step_number": 9,
+          "at": "2027-01-02T16:30:51Z"
+        },
+        "invocation_end": {
+          "job_id": 165142268911,
+          "step_number": 9,
+          "at": "2027-01-02T16:33:32Z"
+        },
+        "artifact_ids": [
+          18476197498,
+          18475639564
+        ]
+      }
+    }
+  },
+  "test_report": {
+    "basis": "Successful source and method verification steps and artifact metadata",
+    "artifact_contents_reviewed_by_collector": false
+  },
+  "registry": {
+    "source_repository": "AntennaPod/AntennaPod",
+    "style": "Third-Party",
+    "phase": "study",
+    "repetition": "R3",
+    "include_in_measured_repetitions": "true",
+    "run_id": "53323583051",
+    "run_attempt": "1",
+    "run_conclusion": "success",
+    "run_started_at": "2027-01-02T16:18:43Z",
+    "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+    "workflow_id": "477215209",
+    "workflow_path": ".github/workflows/andbible-study-firebase.yml",
+    "workflow_commit": "60ba9d6bb7e0e42c07ae160395776270ee0a36f4",
+    "source_commit": "0c6697b26fb599ce3a8a4dc014bd86ceb0bec6a2",
+    "event": "workflow_dispatch",
+    "job_id": "165140174260|165142268911",
+    "artifact_id": "18476197498|18475639564",
+    "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53323583051",
+    "telemetry_path": "data/telemetry/53323583051/attempt-1.json"
+  },
+  "in_historical_dataset": false,
+  "inclusion": {
+    "scope": "within-project",
+    "technical_review": "CI verification passed",
+    "in_historical_dataset": false,
+    "pooled_inference": "pending study review"
+  },
+  "provenance": {
+    "series": "blocks-v1",
+    "block": 4,
+    "source_job": "https://github.com/AntennaPod/AntennaPod/actions/runs/52974342535/job/164020201330",
+    "case_basis": "pinned_test_sources_and_upstream_log_count",
+    "expected_methods": 59,
+    "audit": "data/blocks/antennapod/53323583051.json"
+  }
+}
