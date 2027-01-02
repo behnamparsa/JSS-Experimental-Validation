@@ -119,3 +119,141 @@ migration,R1,GMD,53230450690,164843398321,test (26),24,Post Run gradle/actions/s
 migration,R1,GMD,53230450690,164843398321,test (26),25,Post Set up JDK 17,success,0,False,completed,2027-01-02T01:41:25Z,2027-01-02T01:41:25Z
 migration,R1,GMD,53230450690,164843398321,test (26),26,Post Checkout,success,0,False,completed,2027-01-02T01:41:25Z,2027-01-02T01:41:25Z
 migration,R1,GMD,53230450690,164843398321,test (26),27,Complete job,success,0,False,completed,2027-01-02T01:41:25Z,2027-01-02T01:41:25Z
+migration,R1,Community,53230488185,164844261525,build,1,Set up job,success,2,False,completed,2027-01-02T01:43:14Z,2027-01-02T01:43:16Z
+migration,R1,Community,53230488185,164844261525,build,2,Checkout,success,1,False,completed,2027-01-02T01:43:16Z,2027-01-02T01:43:17Z
+migration,R1,Community,53230488185,164844261525,build,3,Copy CI gradle.properties,success,0,False,completed,2027-01-02T01:43:17Z,2027-01-02T01:43:17Z
+migration,R1,Community,53230488185,164844261525,build,4,Set up JDK 17,success,5,False,completed,2027-01-02T01:43:17Z,2027-01-02T01:43:22Z
+migration,R1,Community,53230488185,164844261525,build,5,Run gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c,success,4,False,completed,2027-01-02T01:43:22Z,2027-01-02T01:43:26Z
+migration,R1,Community,53230488185,164844261525,build,6,Build project,success,18,False,completed,2027-01-02T01:43:26Z,2027-01-02T01:43:44Z
+migration,R1,Community,53230488185,164844261525,build,7,Upload build outputs (APKs),success,1,False,completed,2027-01-02T01:43:44Z,2027-01-02T01:43:45Z
+migration,R1,Community,53230488185,164844261525,build,8,Upload build reports,success,1,False,completed,2027-01-02T01:43:45Z,2027-01-02T01:43:46Z
+migration,R1,Community,53230488185,164844261525,build,14,Post Run gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c,success,5,False,completed,2027-01-02T01:43:46Z,2027-01-02T01:43:51Z
+migration,R1,Community,53230488185,164844261525,build,15,Post Set up JDK 17,success,0,False,completed,2027-01-02T01:43:51Z,2027-01-02T01:43:51Z
+migration,R1,Community,53230488185,164844261525,build,16,Post Checkout,success,0,False,completed,2027-01-02T01:43:51Z,2027-01-02T01:43:51Z
+migration,R1,Community,53230488185,164844261525,build,17,Complete job,success,0,False,completed,2027-01-02T01:43:51Z,2027-01-02T01:43:51Z
+migration,R1,Community,53230488185,164844488652,test (29),1,Set up job,success,4,False,completed,2027-01-02T01:43:56Z,2027-01-02T01:44:00Z
+migration,R1,Community,53230488185,164844488652,test (29),2,Enable KVM group perms,success,0,False,completed,2027-01-02T01:44:00Z,2027-01-02T01:44:00Z
+migration,R1,Community,53230488185,164844488652,test (29),3,Checkout,success,2,False,completed,2027-01-02T01:44:00Z,2027-01-02T01:44:02Z
+migration,R1,Community,53230488185,164844488652,test (29),4,Copy CI gradle.properties,success,0,False,completed,2027-01-02T01:44:02Z,2027-01-02T01:44:02Z
+migration,R1,Community,53230488185,164844488652,test (29),5,Set up JDK 17,success,4,False,completed,2027-01-02T01:44:02Z,2027-01-02T01:44:06Z
+migration,R1,Community,53230488185,164844488652,test (29),6,Run gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c,success,7,False,completed,2027-01-02T01:44:06Z,2027-01-02T01:44:13Z
+migration,R1,Community,53230488185,164844488652,test (29),7,Load study evidence tools at this workflow revision,success,2,False,completed,2027-01-02T01:44:13Z,2027-01-02T01:44:15Z
+migration,R1,Community,53230488185,164844488652,test (29),8,"Verify upstream workflow, revision and all androidTest files",success,0,False,completed,2027-01-02T01:44:15Z,2027-01-02T01:44:15Z
+migration,R1,Community,53230488185,164844488652,test (29),9,Run instrumentation tests,success,101,False,completed,2027-01-02T01:44:15Z,2027-01-02T01:45:56Z
+migration,R1,Community,53230488185,164844488652,test (29),10,Upload test reports,success,1,False,completed,2027-01-02T01:45:56Z,2027-01-02T01:45:57Z
+migration,R1,Community,53230488185,164844488652,test (29),11,Verify test sources after execution and compare JUnit method IDs,success,1,False,completed,2027-01-02T01:45:57Z,2027-01-02T01:45:58Z
+migration,R1,Community,53230488185,164844488652,test (29),12,Preserve execution evidence,success,1,False,completed,2027-01-02T01:45:58Z,2027-01-02T01:45:59Z
+migration,R1,Community,53230488185,164844488652,test (29),21,Post Load study evidence tools at this workflow revision,success,0,False,completed,2027-01-02T01:45:59Z,2027-01-02T01:45:59Z
+migration,R1,Community,53230488185,164844488652,test (29),22,Post Run gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c,success,8,False,completed,2027-01-02T01:45:59Z,2027-01-02T01:46:07Z
+migration,R1,Community,53230488185,164844488652,test (29),23,Post Set up JDK 17,success,0,False,completed,2027-01-02T01:46:07Z,2027-01-02T01:46:07Z
+migration,R1,Community,53230488185,164844488652,test (29),24,Post Checkout,success,0,False,completed,2027-01-02T01:46:07Z,2027-01-02T01:46:07Z
+migration,R1,Community,53230488185,164844488652,test (29),25,Complete job,success,0,False,completed,2027-01-02T01:46:07Z,2027-01-02T01:46:07Z
+migration,R1,Community,53230488185,164844488745,test (26),1,Set up job,success,3,False,completed,2027-01-02T01:44:01Z,2027-01-02T01:44:04Z
+migration,R1,Community,53230488185,164844488745,test (26),2,Enable KVM group perms,success,0,False,completed,2027-01-02T01:44:04Z,2027-01-02T01:44:04Z
+migration,R1,Community,53230488185,164844488745,test (26),3,Checkout,success,2,False,completed,2027-01-02T01:44:04Z,2027-01-02T01:44:06Z
+migration,R1,Community,53230488185,164844488745,test (26),4,Copy CI gradle.properties,success,0,False,completed,2027-01-02T01:44:06Z,2027-01-02T01:44:06Z
+migration,R1,Community,53230488185,164844488745,test (26),5,Set up JDK 17,success,4,False,completed,2027-01-02T01:44:06Z,2027-01-02T01:44:10Z
+migration,R1,Community,53230488185,164844488745,test (26),6,Run gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c,success,7,False,completed,2027-01-02T01:44:10Z,2027-01-02T01:44:17Z
+migration,R1,Community,53230488185,164844488745,test (26),7,Load study evidence tools at this workflow revision,success,1,False,completed,2027-01-02T01:44:17Z,2027-01-02T01:44:18Z
+migration,R1,Community,53230488185,164844488745,test (26),8,"Verify upstream workflow, revision and all androidTest files",success,0,False,completed,2027-01-02T01:44:18Z,2027-01-02T01:44:18Z
+migration,R1,Community,53230488185,164844488745,test (26),9,Run instrumentation tests,success,80,False,completed,2027-01-02T01:44:18Z,2027-01-02T01:45:38Z
+migration,R1,Community,53230488185,164844488745,test (26),10,Upload test reports,success,2,False,completed,2027-01-02T01:45:38Z,2027-01-02T01:45:40Z
+migration,R1,Community,53230488185,164844488745,test (26),11,Verify test sources after execution and compare JUnit method IDs,success,0,False,completed,2027-01-02T01:45:40Z,2027-01-02T01:45:40Z
+migration,R1,Community,53230488185,164844488745,test (26),12,Preserve execution evidence,success,1,False,completed,2027-01-02T01:45:40Z,2027-01-02T01:45:41Z
+migration,R1,Community,53230488185,164844488745,test (26),21,Post Load study evidence tools at this workflow revision,success,1,False,completed,2027-01-02T01:45:41Z,2027-01-02T01:45:42Z
+migration,R1,Community,53230488185,164844488745,test (26),22,Post Run gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c,success,7,False,completed,2027-01-02T01:45:42Z,2027-01-02T01:45:49Z
+migration,R1,Community,53230488185,164844488745,test (26),23,Post Set up JDK 17,success,0,False,completed,2027-01-02T01:45:49Z,2027-01-02T01:45:49Z
+migration,R1,Community,53230488185,164844488745,test (26),24,Post Checkout,success,0,False,completed,2027-01-02T01:45:49Z,2027-01-02T01:45:49Z
+migration,R1,Community,53230488185,164844488745,test (26),25,Complete job,success,0,False,completed,2027-01-02T01:45:49Z,2027-01-02T01:45:49Z
+migration,R1,Custom,53230528548,164845255653,build,1,Set up job,success,3,False,completed,2027-01-02T01:46:12Z,2027-01-02T01:46:15Z
+migration,R1,Custom,53230528548,164845255653,build,2,Checkout,success,2,False,completed,2027-01-02T01:46:15Z,2027-01-02T01:46:17Z
+migration,R1,Custom,53230528548,164845255653,build,3,Copy CI gradle.properties,success,0,False,completed,2027-01-02T01:46:17Z,2027-01-02T01:46:17Z
+migration,R1,Custom,53230528548,164845255653,build,4,Set up JDK 17,success,5,False,completed,2027-01-02T01:46:17Z,2027-01-02T01:46:22Z
+migration,R1,Custom,53230528548,164845255653,build,5,Run gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c,success,6,False,completed,2027-01-02T01:46:22Z,2027-01-02T01:46:28Z
+migration,R1,Custom,53230528548,164845255653,build,6,Build project,success,19,False,completed,2027-01-02T01:46:28Z,2027-01-02T01:46:47Z
+migration,R1,Custom,53230528548,164845255653,build,7,Upload build outputs (APKs),success,2,False,completed,2027-01-02T01:46:47Z,2027-01-02T01:46:49Z
+migration,R1,Custom,53230528548,164845255653,build,8,Upload build reports,success,1,False,completed,2027-01-02T01:46:49Z,2027-01-02T01:46:50Z
+migration,R1,Custom,53230528548,164845255653,build,14,Post Run gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c,success,6,False,completed,2027-01-02T01:46:50Z,2027-01-02T01:46:56Z
+migration,R1,Custom,53230528548,164845255653,build,15,Post Set up JDK 17,success,0,False,completed,2027-01-02T01:46:56Z,2027-01-02T01:46:56Z
+migration,R1,Custom,53230528548,164845255653,build,16,Post Checkout,success,1,False,completed,2027-01-02T01:46:56Z,2027-01-02T01:46:57Z
+migration,R1,Custom,53230528548,164845255653,build,17,Complete job,success,0,False,completed,2027-01-02T01:46:57Z,2027-01-02T01:46:57Z
+migration,R1,Custom,53230528548,164845532543,test (26),1,Set up job,success,2,False,completed,2027-01-02T01:47:03Z,2027-01-02T01:47:05Z
+migration,R1,Custom,53230528548,164845532543,test (26),2,Enable KVM group perms,success,0,False,completed,2027-01-02T01:47:05Z,2027-01-02T01:47:05Z
+migration,R1,Custom,53230528548,164845532543,test (26),3,Checkout,success,1,False,completed,2027-01-02T01:47:05Z,2027-01-02T01:47:06Z
+migration,R1,Custom,53230528548,164845532543,test (26),4,Copy CI gradle.properties,success,0,False,completed,2027-01-02T01:47:06Z,2027-01-02T01:47:06Z
+migration,R1,Custom,53230528548,164845532543,test (26),5,Set up JDK 17,success,5,False,completed,2027-01-02T01:47:06Z,2027-01-02T01:47:11Z
+migration,R1,Custom,53230528548,164845532543,test (26),6,Run gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c,success,8,False,completed,2027-01-02T01:47:11Z,2027-01-02T01:47:19Z
+migration,R1,Custom,53230528548,164845532543,test (26),7,Load study evidence tools at this workflow revision,success,1,False,completed,2027-01-02T01:47:19Z,2027-01-02T01:47:20Z
+migration,R1,Custom,53230528548,164845532543,test (26),8,"Verify upstream workflow, revision and all androidTest files",success,0,False,completed,2027-01-02T01:47:20Z,2027-01-02T01:47:20Z
+migration,R1,Custom,53230528548,164845532543,test (26),9,Run instrumentation tests,success,121,False,completed,2027-01-02T01:47:20Z,2027-01-02T01:49:21Z
+migration,R1,Custom,53230528548,164845532543,test (26),10,Upload test reports,success,2,False,completed,2027-01-02T01:49:21Z,2027-01-02T01:49:23Z
+migration,R1,Custom,53230528548,164845532543,test (26),11,Verify test sources after execution and compare JUnit method IDs,success,0,False,completed,2027-01-02T01:49:23Z,2027-01-02T01:49:23Z
+migration,R1,Custom,53230528548,164845532543,test (26),12,Preserve execution evidence,success,1,False,completed,2027-01-02T01:49:23Z,2027-01-02T01:49:24Z
+migration,R1,Custom,53230528548,164845532543,test (26),21,Post Load study evidence tools at this workflow revision,success,1,False,completed,2027-01-02T01:49:24Z,2027-01-02T01:49:25Z
+migration,R1,Custom,53230528548,164845532543,test (26),22,Post Run gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c,success,8,False,completed,2027-01-02T01:49:25Z,2027-01-02T01:49:33Z
+migration,R1,Custom,53230528548,164845532543,test (26),23,Post Set up JDK 17,success,0,False,completed,2027-01-02T01:49:33Z,2027-01-02T01:49:33Z
+migration,R1,Custom,53230528548,164845532543,test (26),24,Post Checkout,success,0,False,completed,2027-01-02T01:49:33Z,2027-01-02T01:49:33Z
+migration,R1,Custom,53230528548,164845532543,test (26),25,Complete job,success,0,False,completed,2027-01-02T01:49:33Z,2027-01-02T01:49:33Z
+migration,R1,Custom,53230528548,164845532553,test (29),1,Set up job,success,2,False,completed,2027-01-02T01:47:01Z,2027-01-02T01:47:03Z
+migration,R1,Custom,53230528548,164845532553,test (29),2,Enable KVM group perms,success,0,False,completed,2027-01-02T01:47:03Z,2027-01-02T01:47:03Z
+migration,R1,Custom,53230528548,164845532553,test (29),3,Checkout,success,1,False,completed,2027-01-02T01:47:03Z,2027-01-02T01:47:04Z
+migration,R1,Custom,53230528548,164845532553,test (29),4,Copy CI gradle.properties,success,0,False,completed,2027-01-02T01:47:04Z,2027-01-02T01:47:04Z
+migration,R1,Custom,53230528548,164845532553,test (29),5,Set up JDK 17,success,4,False,completed,2027-01-02T01:47:04Z,2027-01-02T01:47:08Z
+migration,R1,Custom,53230528548,164845532553,test (29),6,Run gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c,success,5,False,completed,2027-01-02T01:47:08Z,2027-01-02T01:47:13Z
+migration,R1,Custom,53230528548,164845532553,test (29),7,Load study evidence tools at this workflow revision,success,2,False,completed,2027-01-02T01:47:13Z,2027-01-02T01:47:15Z
+migration,R1,Custom,53230528548,164845532553,test (29),8,"Verify upstream workflow, revision and all androidTest files",success,0,False,completed,2027-01-02T01:47:15Z,2027-01-02T01:47:15Z
+migration,R1,Custom,53230528548,164845532553,test (29),9,Run instrumentation tests,success,87,False,completed,2027-01-02T01:47:15Z,2027-01-02T01:48:42Z
+migration,R1,Custom,53230528548,164845532553,test (29),10,Upload test reports,success,1,False,completed,2027-01-02T01:48:42Z,2027-01-02T01:48:43Z
+migration,R1,Custom,53230528548,164845532553,test (29),11,Verify test sources after execution and compare JUnit method IDs,success,0,False,completed,2027-01-02T01:48:43Z,2027-01-02T01:48:43Z
+migration,R1,Custom,53230528548,164845532553,test (29),12,Preserve execution evidence,success,1,False,completed,2027-01-02T01:48:43Z,2027-01-02T01:48:44Z
+migration,R1,Custom,53230528548,164845532553,test (29),21,Post Load study evidence tools at this workflow revision,success,0,False,completed,2027-01-02T01:48:44Z,2027-01-02T01:48:44Z
+migration,R1,Custom,53230528548,164845532553,test (29),22,Post Run gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c,success,5,False,completed,2027-01-02T01:48:44Z,2027-01-02T01:48:49Z
+migration,R1,Custom,53230528548,164845532553,test (29),23,Post Set up JDK 17,success,0,False,completed,2027-01-02T01:48:49Z,2027-01-02T01:48:49Z
+migration,R1,Custom,53230528548,164845532553,test (29),24,Post Checkout,success,0,False,completed,2027-01-02T01:48:49Z,2027-01-02T01:48:49Z
+migration,R1,Custom,53230528548,164845532553,test (29),25,Complete job,success,0,False,completed,2027-01-02T01:48:49Z,2027-01-02T01:48:49Z
+migration,R2,Custom,53230634055,164846403044,build,1,Set up job,success,2,False,completed,2027-01-02T01:49:39Z,2027-01-02T01:49:41Z
+migration,R2,Custom,53230634055,164846403044,build,2,Checkout,success,1,False,completed,2027-01-02T01:49:41Z,2027-01-02T01:49:42Z
+migration,R2,Custom,53230634055,164846403044,build,3,Copy CI gradle.properties,success,0,False,completed,2027-01-02T01:49:42Z,2027-01-02T01:49:42Z
+migration,R2,Custom,53230634055,164846403044,build,4,Set up JDK 17,success,5,False,completed,2027-01-02T01:49:42Z,2027-01-02T01:49:47Z
+migration,R2,Custom,53230634055,164846403044,build,5,Run gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c,success,6,False,completed,2027-01-02T01:49:47Z,2027-01-02T01:49:53Z
+migration,R2,Custom,53230634055,164846403044,build,6,Build project,success,26,False,completed,2027-01-02T01:49:53Z,2027-01-02T01:50:19Z
+migration,R2,Custom,53230634055,164846403044,build,7,Upload build outputs (APKs),success,1,False,completed,2027-01-02T01:50:19Z,2027-01-02T01:50:20Z
+migration,R2,Custom,53230634055,164846403044,build,8,Upload build reports,success,1,False,completed,2027-01-02T01:50:20Z,2027-01-02T01:50:21Z
+migration,R2,Custom,53230634055,164846403044,build,14,Post Run gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c,success,5,False,completed,2027-01-02T01:50:21Z,2027-01-02T01:50:26Z
+migration,R2,Custom,53230634055,164846403044,build,15,Post Set up JDK 17,success,0,False,completed,2027-01-02T01:50:26Z,2027-01-02T01:50:26Z
+migration,R2,Custom,53230634055,164846403044,build,16,Post Checkout,success,0,False,completed,2027-01-02T01:50:26Z,2027-01-02T01:50:26Z
+migration,R2,Custom,53230634055,164846403044,build,17,Complete job,success,0,False,completed,2027-01-02T01:50:26Z,2027-01-02T01:50:26Z
+migration,R2,Custom,53230634055,164846690319,test (26),1,Set up job,success,2,False,completed,2027-01-02T01:50:31Z,2027-01-02T01:50:33Z
+migration,R2,Custom,53230634055,164846690319,test (26),2,Enable KVM group perms,success,0,False,completed,2027-01-02T01:50:33Z,2027-01-02T01:50:33Z
+migration,R2,Custom,53230634055,164846690319,test (26),3,Checkout,success,2,False,completed,2027-01-02T01:50:33Z,2027-01-02T01:50:35Z
+migration,R2,Custom,53230634055,164846690319,test (26),4,Copy CI gradle.properties,success,0,False,completed,2027-01-02T01:50:35Z,2027-01-02T01:50:35Z
+migration,R2,Custom,53230634055,164846690319,test (26),5,Set up JDK 17,success,6,False,completed,2027-01-02T01:50:35Z,2027-01-02T01:50:41Z
+migration,R2,Custom,53230634055,164846690319,test (26),6,Run gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c,success,8,False,completed,2027-01-02T01:50:41Z,2027-01-02T01:50:49Z
+migration,R2,Custom,53230634055,164846690319,test (26),7,Load study evidence tools at this workflow revision,success,1,False,completed,2027-01-02T01:50:49Z,2027-01-02T01:50:50Z
+migration,R2,Custom,53230634055,164846690319,test (26),8,"Verify upstream workflow, revision and all androidTest files",success,0,False,completed,2027-01-02T01:50:50Z,2027-01-02T01:50:50Z
+migration,R2,Custom,53230634055,164846690319,test (26),9,Run instrumentation tests,success,121,False,completed,2027-01-02T01:50:50Z,2027-01-02T01:52:51Z
+migration,R2,Custom,53230634055,164846690319,test (26),10,Upload test reports,success,1,False,completed,2027-01-02T01:52:51Z,2027-01-02T01:52:52Z
+migration,R2,Custom,53230634055,164846690319,test (26),11,Verify test sources after execution and compare JUnit method IDs,success,0,False,completed,2027-01-02T01:52:52Z,2027-01-02T01:52:52Z
+migration,R2,Custom,53230634055,164846690319,test (26),12,Preserve execution evidence,success,2,False,completed,2027-01-02T01:52:52Z,2027-01-02T01:52:54Z
+migration,R2,Custom,53230634055,164846690319,test (26),21,Post Load study evidence tools at this workflow revision,success,0,False,completed,2027-01-02T01:52:54Z,2027-01-02T01:52:54Z
+migration,R2,Custom,53230634055,164846690319,test (26),22,Post Run gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c,success,4,False,completed,2027-01-02T01:52:54Z,2027-01-02T01:52:58Z
+migration,R2,Custom,53230634055,164846690319,test (26),23,Post Set up JDK 17,success,0,False,completed,2027-01-02T01:52:58Z,2027-01-02T01:52:58Z
+migration,R2,Custom,53230634055,164846690319,test (26),24,Post Checkout,success,1,False,completed,2027-01-02T01:52:58Z,2027-01-02T01:52:59Z
+migration,R2,Custom,53230634055,164846690319,test (26),25,Complete job,success,0,False,completed,2027-01-02T01:52:59Z,2027-01-02T01:52:59Z
+migration,R2,Custom,53230634055,164846690334,test (29),1,Set up job,success,3,False,completed,2027-01-02T01:50:31Z,2027-01-02T01:50:34Z
+migration,R2,Custom,53230634055,164846690334,test (29),2,Enable KVM group perms,success,0,False,completed,2027-01-02T01:50:34Z,2027-01-02T01:50:34Z
+migration,R2,Custom,53230634055,164846690334,test (29),3,Checkout,success,2,False,completed,2027-01-02T01:50:34Z,2027-01-02T01:50:36Z
+migration,R2,Custom,53230634055,164846690334,test (29),4,Copy CI gradle.properties,success,0,False,completed,2027-01-02T01:50:36Z,2027-01-02T01:50:36Z
+migration,R2,Custom,53230634055,164846690334,test (29),5,Set up JDK 17,success,5,False,completed,2027-01-02T01:50:36Z,2027-01-02T01:50:41Z
+migration,R2,Custom,53230634055,164846690334,test (29),6,Run gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c,success,6,False,completed,2027-01-02T01:50:41Z,2027-01-02T01:50:47Z
+migration,R2,Custom,53230634055,164846690334,test (29),7,Load study evidence tools at this workflow revision,success,2,False,completed,2027-01-02T01:50:47Z,2027-01-02T01:50:49Z
+migration,R2,Custom,53230634055,164846690334,test (29),8,"Verify upstream workflow, revision and all androidTest files",success,0,False,completed,2027-01-02T01:50:49Z,2027-01-02T01:50:49Z
+migration,R2,Custom,53230634055,164846690334,test (29),9,Run instrumentation tests,success,92,False,completed,2027-01-02T01:50:49Z,2027-01-02T01:52:21Z
+migration,R2,Custom,53230634055,164846690334,test (29),10,Upload test reports,success,1,False,completed,2027-01-02T01:52:21Z,2027-01-02T01:52:22Z
+migration,R2,Custom,53230634055,164846690334,test (29),11,Verify test sources after execution and compare JUnit method IDs,success,0,False,completed,2027-01-02T01:52:22Z,2027-01-02T01:52:22Z
+migration,R2,Custom,53230634055,164846690334,test (29),12,Preserve execution evidence,success,1,False,completed,2027-01-02T01:52:22Z,2027-01-02T01:52:23Z
+migration,R2,Custom,53230634055,164846690334,test (29),21,Post Load study evidence tools at this workflow revision,success,0,False,completed,2027-01-02T01:52:23Z,2027-01-02T01:52:23Z
+migration,R2,Custom,53230634055,164846690334,test (29),22,Post Run gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c,success,4,False,completed,2027-01-02T01:52:23Z,2027-01-02T01:52:27Z
+migration,R2,Custom,53230634055,164846690334,test (29),23,Post Set up JDK 17,success,0,False,completed,2027-01-02T01:52:27Z,2027-01-02T01:52:27Z
+migration,R2,Custom,53230634055,164846690334,test (29),24,Post Checkout,success,0,False,completed,2027-01-02T01:52:27Z,2027-01-02T01:52:27Z
+migration,R2,Custom,53230634055,164846690334,test (29),25,Complete job,success,0,False,completed,2027-01-02T01:52:27Z,2027-01-02T01:52:27Z

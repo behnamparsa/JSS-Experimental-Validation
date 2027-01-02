@@ -208,7 +208,18 @@ def evidence(snapshot, level, directory, incoming):
         check(old, **header)
         for a in old['artifacts']:
             require(a in snapshot['artifacts'] and a['name'] in names)
-        if not incoming or len(old['artifacts']) == len(names):
+        if not incoming or not all((incoming / str(rid) / (n + '.zip')).is_file() for n in names):
+            if old['source_verified'] and old['workload_match'] and not old['issues']:
+                require(sorted(a['name'] for a in old['artifacts']) == sorted(names))
+                require(Counter(c['id'] for c in old['cases']) == expected(key))
+                counts = Counter(c['status'] for c in old['cases'])
+                require(dict(counts) == old['counts'])
+                if old['verdict'] in ('passed', 'aggregate_passed'):
+                    require(set(counts) <= ({'passed', 'unknown'} if cloud else {'passed'}))
+                    require(old['verdict'] == ('aggregate_passed' if counts['unknown'] else 'passed'))
+                    require(old['matrix_outcome']=='SUCCESS' if cloud else old['xml_match'] is True)
+                    if key == 'aegis':
+                        require(old['fixture_targets'] == FIXTURES)
             return old
     row = dict(**header, artifacts=[], issues=[], source_verified=False, workload_match=False, cases=[],
                counts={}, verdict='unverified', xml_match=None, matrix_id='', matrix_outcome='',
@@ -298,6 +309,9 @@ def measured(snapshot, directory, incoming, reason):
         issues = list(ev['issues'])
         prep = by_id.get(times['preparation_job_id'], {})
         job = by_id.get(times['invocation_job_id'], {})
+        api_span = archive.elapsed(prep.get('started_at'), job.get('completed_at'))
+        if api_span is None:
+            issues.append('Incomplete API job span')
         inv_name = 'Run instrumentation tests' if project == 'migration' else 'Tests'
         inv = [s for s in job.get('steps', []) if s['name'] == inv_name and s['conclusion'] != 'skipped']
         invocation = inv[0]['conclusion'] if len(inv) == 1 else 'missing'
@@ -319,7 +333,7 @@ def measured(snapshot, directory, incoming, reason):
                 break
         entry = {k: v for k, v in ev.items() if k not in ('cases','artifacts','issues','counts','apk_sha256','fixture_targets')}
         entry.update(excluded=bool(reason), reason=reason, workflow=row['workflow'], invocation=invocation,
-                     comparison_api=level != '26', compatibility_probe=(level == '26' and style == 'GMD'),
+                     api_job_span_s=api_span, comparison_api=level != '26', compatibility_probe=(level == '26' and style == 'GMD'),
                      method_records_available=bool(ev['cases']),
                      job_conclusion=job.get('conclusion'), observed=len(ev['cases']), expected=len(expected(project)),
                      issues=' | '.join(issues), verified=not issues,
@@ -356,7 +370,7 @@ def summaries(project, workflows, devices):
             else:
                 sample = [d for d in devices if d['run_id'] in run_ids and d['api'] == api]
                 outcome, flag = 'invocation', 'verified'
-                metrics = ('window_s','invocation_job_s')
+                metrics = ('window_s','invocation_job_s','api_job_span_s')
             row = dict(project=project, style=style, scope=api, planned=3, completed_snapshots=len(sample),
                        successful=sum(x[outcome] == 'success' for x in sample),
                        verified=sum(x[flag] for x in sample))
@@ -460,8 +474,8 @@ def report(root, incoming=None):
              '**Times are in seconds.** Raw runs from GitHub’s workflow start to its last update. '
              'Wait covers the interval before the first active job starts, including any serialization delay and runner scheduling. '
              'Job span runs from the first active job start to the last job finish. It includes handoffs and counts overlapping jobs once. '
-             'API columns give the observed verdict, method count and invocation window. '
-             'Firebase assembles APKs before its invocation. Its window excludes assembly and handoff. '
+             'API columns show the verdict, method count and API job span. The span runs from the start of the API preparation job through the invocation job finish, including any Firebase handoff. It excludes the separate project build job. '
+             'The invocation windows in the CSVs are diagnostic only. Firebase assembles APKs outside its invocation window. '
              'No interval isolates time inside test methods. A failed invocation with no method records '
              'may reflect provisioning and contributes no method timing.', '']
     for p, title in NAMES.items():
@@ -502,9 +516,9 @@ def report(root, incoming=None):
                                    'unverified':'Unverified'}[entry['verdict']]
                         if not entry['verified'] and verdict not in ('Fail', 'Unverified'):
                             verdict += ' (review)'
-                        label = f"{verdict} · {entry['observed']}/{entry['expected']} · {show(entry['window_s'])}"
+                        label = f"{verdict} · {entry['observed']}/{entry['expected']} · {show(entry['api_job_span_s'])}"
                         if entry['compatibility_probe'] and not entry['observed'] and entry['invocation'] == 'failure':
-                            label = 'Setup failed · no tests'
+                            label = 'Failed · no method records'
                         evidence_path = f"{path}/evidence/{rid}-{level}.json"
                         fields.append(f'[{label}]({evidence_path})' if (root/evidence_path).exists() else label)
                 lines.append('| ' + ' | '.join(fields) + ' |')
@@ -532,6 +546,10 @@ def report(root, incoming=None):
                   'Inspect the API tables for verification issues, matrix IDs, devices and separate timing windows. '
                   'MigrationCodelab enables KVM before checkout, so its KVM-to-end interval includes toolchain setup. '
                   'Upstream caches can be shared across styles. Round alone cannot identify a cache hit.', '',
+                  '[Gradle cache observations](cache.csv) come from the build and test preparation job logs. '
+                  'A primary hit, a restore-key hit, a reported miss and a restoration of unknown type are distinguished. '
+                  'A Gradle home restoration may reuse another job’s cache. Unknown means the log supplied no recognized signal. '
+                  'Each row links to its job. Cloud device jobs do not use Gradle. These observations are archived separately from the ZIP-based tables.', '',
                   'Summary CSVs show a separate denominator for every timing measure. '
                   'The workflow row uses fully verified workflows. Each API row counts verified instrumentation '
                   'even if a parallel job failed. Success counts refer to the workflow or invocation step respectively. '

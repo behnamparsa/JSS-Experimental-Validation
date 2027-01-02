@@ -23,3 +23,27 @@ aegis,R1,GMD,53230128347,164841029706,build,6,Run actions/upload-artifact@v4,suc
 aegis,R1,GMD,53230128347,164841029706,build,11,Post Run actions/setup-java@v4,success,5,True,completed,2027-01-02T01:39:34Z,2027-01-02T01:39:39Z
 aegis,R1,GMD,53230128347,164841029706,build,12,Post Checkout the code,success,0,True,completed,2027-01-02T01:39:39Z,2027-01-02T01:39:39Z
 aegis,R1,GMD,53230128347,164841029706,build,13,Complete job,success,0,True,completed,2027-01-02T01:39:39Z,2027-01-02T01:39:39Z
+aegis,R1,GMD,53230431759,164843029029,test,1,Set up job,success,1,False,completed,2027-01-02T01:39:44Z,2027-01-02T01:39:45Z
+aegis,R1,GMD,53230431759,164843029029,test,2,Checkout,success,1,False,completed,2027-01-02T01:39:45Z,2027-01-02T01:39:46Z
+aegis,R1,GMD,53230431759,164843029029,test,3,Run actions/setup-java@v4,success,9,False,completed,2027-01-02T01:39:46Z,2027-01-02T01:39:55Z
+aegis,R1,GMD,53230431759,164843029029,test,4,Enable KVM group perms,success,1,False,completed,2027-01-02T01:39:55Z,2027-01-02T01:39:56Z
+aegis,R1,GMD,53230431759,164843029029,test,5,Load study evidence tools at this workflow revision,success,1,False,completed,2027-01-02T01:39:56Z,2027-01-02T01:39:57Z
+aegis,R1,GMD,53230431759,164843029029,test,6,"Verify upstream workflow, revision and all androidTest files",success,0,False,completed,2027-01-02T01:39:57Z,2027-01-02T01:39:57Z
+aegis,R1,GMD,53230431759,164843029029,test,7,Tests,success,491,False,completed,2027-01-02T01:39:57Z,2027-01-02T01:48:08Z
+aegis,R1,GMD,53230431759,164843029029,test,8,Run actions/upload-artifact@v4,success,2,False,completed,2027-01-02T01:48:08Z,2027-01-02T01:48:10Z
+aegis,R1,GMD,53230431759,164843029029,test,9,Record the selected Gradle device image if available,success,0,False,completed,2027-01-02T01:48:10Z,2027-01-02T01:48:10Z
+aegis,R1,GMD,53230431759,164843029029,test,10,Verify test sources after execution and compare JUnit method IDs,success,0,False,completed,2027-01-02T01:48:10Z,2027-01-02T01:48:10Z
+aegis,R1,GMD,53230431759,164843029029,test,11,Preserve execution evidence,success,2,False,completed,2027-01-02T01:48:10Z,2027-01-02T01:48:12Z
+aegis,R1,GMD,53230431759,164843029029,test,20,Post Load study evidence tools at this workflow revision,success,0,False,completed,2027-01-02T01:48:12Z,2027-01-02T01:48:12Z
+aegis,R1,GMD,53230431759,164843029029,test,21,Post Run actions/setup-java@v4,success,0,False,completed,2027-01-02T01:48:12Z,2027-01-02T01:48:12Z
+aegis,R1,GMD,53230431759,164843029029,test,22,Post Checkout,success,0,False,completed,2027-01-02T01:48:12Z,2027-01-02T01:48:12Z
+aegis,R1,GMD,53230431759,164843029029,test,23,Complete job,success,1,False,completed,2027-01-02T01:48:12Z,2027-01-02T01:48:13Z
+aegis,R1,GMD,53230431759,164843029304,build,1,Set up job,success,2,False,completed,2027-01-02T01:39:43Z,2027-01-02T01:39:45Z
+aegis,R1,GMD,53230431759,164843029304,build,2,Checkout the code,success,1,False,completed,2027-01-02T01:39:45Z,2027-01-02T01:39:46Z
+aegis,R1,GMD,53230431759,164843029304,build,3,Validate Gradle wrapper,success,2,False,completed,2027-01-02T01:39:46Z,2027-01-02T01:39:48Z
+aegis,R1,GMD,53230431759,164843029304,build,4,Run actions/setup-java@v4,success,5,False,completed,2027-01-02T01:39:48Z,2027-01-02T01:39:53Z
+aegis,R1,GMD,53230431759,164843029304,build,5,Build the app,success,197,False,completed,2027-01-02T01:39:53Z,2027-01-02T01:43:10Z
+aegis,R1,GMD,53230431759,164843029304,build,6,Run actions/upload-artifact@v4,success,2,False,completed,2027-01-02T01:43:10Z,2027-01-02T01:43:12Z
+aegis,R1,GMD,53230431759,164843029304,build,11,Post Run actions/setup-java@v4,success,0,False,completed,2027-01-02T01:43:12Z,2027-01-02T01:43:12Z
+aegis,R1,GMD,53230431759,164843029304,build,12,Post Checkout the code,success,0,False,completed,2027-01-02T01:43:12Z,2027-01-02T01:43:12Z
+aegis,R1,GMD,53230431759,164843029304,build,13,Complete job,success,0,False,completed,2027-01-02T01:43:12Z,2027-01-02T01:43:12Z

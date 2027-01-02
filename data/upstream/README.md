@@ -1,10 +1,10 @@
 # Android instrumentation results from upstream workflows
 
-**2 of 24 planned workflow slots** have one completed snapshot. GitHub reported 1 successful workflows. **1** also passed all evidence checks. Verified instrumentation outcomes cover **3 of 36** planned API entries.
+**6 of 24 planned workflow slots** have one completed snapshot. GitHub reported 5 successful workflows. **5** also passed all evidence checks. Verified instrumentation outcomes cover **10 of 36** planned API entries.
 
 Each workflow is one dispatch. MigrationCodelab targets API 26 and 29 in parallel. Aegis targets API 31, with an independent build that can fail even when instrumentation passes. Compare MigrationCodelab on API 29. Report API 26 separately, with its GMD job treated as a compatibility probe. The [protocol](../../experiment/README.md) and [planned order](../../experiment/plan.json) describe this series. Earlier shared-controller pilots are outside these counts.
 
-**Times are in seconds.** Raw runs from GitHub’s workflow start to its last update. Wait covers the interval before the first active job starts, including any serialization delay and runner scheduling. Job span runs from the first active job start to the last job finish. It includes handoffs and counts overlapping jobs once. API columns give the observed verdict, method count and invocation window. Firebase assembles APKs before its invocation. Its window excludes assembly and handoff. No interval isolates time inside test methods. A failed invocation with no method records may reflect provisioning and contributes no method timing.
+**Times are in seconds.** Raw runs from GitHub’s workflow start to its last update. Wait covers the interval before the first active job starts, including any serialization delay and runner scheduling. Job span runs from the first active job start to the last job finish. It includes handoffs and counts overlapping jobs once. API columns show the verdict, method count and API job span. The span runs from the start of the API preparation job through the invocation job finish, including any Firebase handoff. It excludes the separate project build job. The invocation windows in the CSVs are diagnostic only. Firebase assembles APKs outside its invocation window. No interval isolates time inside test methods. A failed invocation with no method records may reflect provisioning and contributes no method timing.
 
 ## MigrationCodelab
 
@@ -12,12 +12,12 @@ Each workflow is one dispatch. MigrationCodelab targets API 26 and 29 in paralle
 
 | Round | Style | Run | Workflow | Build | Raw | Wait | Job span | API 26 | API 29 |
 | --- | --- | --- | --- | --- | ---: | ---: | ---: | --- | --- |
-| R1 | Firebase | [53230086872](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230086872/attempts/1) | success | success | 394 | 3 | 390 | [Aggregate pass · 13/13 · 87](migration-v1/evidence/53230086872-26.json) | [Aggregate pass · 13/13 · 63](migration-v1/evidence/53230086872-29.json) |
-| R1 | GMD | [53230450690](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230450690/attempts/1) | failure | success | 384 | 188 | 195 | [Setup failed · no tests](migration-v1/evidence/53230450690-26.json) | [Pass · 13/13 · 117](migration-v1/evidence/53230450690-29.json) |
-| R1 | Community | [53230488185](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230488185/attempts/1) | in progress | — | — | — | — | — | — |
-| R1 | Custom | [53230528548](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230528548/attempts/1) | pending | — | — | — | — | — | — |
-| R2 | Custom | [53230634055](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230634055/attempts/1) | pending | — | — | — | — | — | — |
-| R2 | Firebase | [53230667679](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230667679/attempts/1) | pending | — | — | — | — | — | — |
+| R1 | Firebase | [53230086872](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230086872/attempts/1) | success | success | 394 | 3 | 390 | [Aggregate pass · 13/13 · 183](migration-v1/evidence/53230086872-26.json) | [Aggregate pass · 13/13 · 147](migration-v1/evidence/53230086872-29.json) |
+| R1 | GMD | [53230450690](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230450690/attempts/1) | failure | success | 384 | 188 | 195 | [Failed · no method records](migration-v1/evidence/53230450690-26.json) | [Pass · 13/13 · 147](migration-v1/evidence/53230450690-29.json) |
+| R1 | Community | [53230488185](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230488185/attempts/1) | success | success | 540 | 364 | 176 | [Pass · 13/13 · 113](migration-v1/evidence/53230488185-26.json) | [Pass · 13/13 · 134](migration-v1/evidence/53230488185-29.json) |
+| R1 | Custom | [53230528548](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230528548/attempts/1) | success | success | 725 | 519 | 205 | [Pass · 13/13 · 154](migration-v1/evidence/53230528548-26.json) | [Pass · 13/13 · 110](migration-v1/evidence/53230528548-29.json) |
+| R2 | Custom | [53230634055](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230634055/attempts/1) | success | success | 870 | 666 | 203 | [Pass · 13/13 · 151](migration-v1/evidence/53230634055-26.json) | [Pass · 13/13 · 119](migration-v1/evidence/53230634055-29.json) |
+| R2 | Firebase | [53230667679](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230667679/attempts/1) | in progress | — | — | — | — | — | — |
 | R2 | Community | [53230700744](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230700744/attempts/1) | pending | — | — | — | — | — | — |
 | R2 | GMD | [53230736224](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230736224/attempts/1) | pending | — | — | — | — | — | — |
 | R3 | GMD | [53230851870](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230851870/attempts/1) | pending | — | — | — | — | — | — |
@@ -31,8 +31,8 @@ Each workflow is one dispatch. MigrationCodelab targets API 26 and 29 in paralle
 
 | Round | Style | Run | Workflow | Build | Raw | Wait | Job span | API 31 |
 | --- | --- | --- | --- | --- | ---: | ---: | ---: | --- |
-| R1 | GMD | [53230431759](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230431759/attempts/1) | in progress | — | — | — | — | — |
-| R1 | Community | [53230467767](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230467767/attempts/1) | pending | — | — | — | — | — |
+| R1 | GMD | [53230431759](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230431759/attempts/1) | success | success | 698 | 185 | 512 | [Pass · 23/23 · 512](aegis-v1/evidence/53230431759-31.json) |
+| R1 | Community | [53230467767](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230467767/attempts/1) | in progress | — | — | — | — | — |
 | R1 | Custom | [53230508661](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230508661/attempts/1) | pending | — | — | — | — | — |
 | R1 | Firebase | [53230547640](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230547640/attempts/1) | pending | — | — | — | — | — |
 | R2 | GMD | [53230650538](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230650538/attempts/1) | pending | — | — | — | — | — |
@@ -46,7 +46,7 @@ Each workflow is one dispatch. MigrationCodelab targets API 26 and 29 in paralle
 
 ## Review queue
 
-1 completed attempts need review. 22 planned slots have no completed snapshot. Duplicate slots after exclusions — 0. Excluded dispatches — 1.
+1 completed attempts need review. 18 planned slots have no completed snapshot. Duplicate slots after exclusions — 0. Excluded dispatches — 1.
 
 [Gradle rejected API 26 during GMD task creation](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230450690/job/164843398321). The workflow records the supported API 29 job independently. No experimental opt-in or API substitution was used in these 24 runs.
 
@@ -59,6 +59,8 @@ Each workflow is one dispatch. MigrationCodelab targets API 26 and 29 in paralle
 ## Evidence and reproduction
 
 Checks cover the workflow path and revision, first attempt, source receipt, Android test tree, artifact size and SHA-256, invocation and the exact method identities. Emulator checks compare the case report with the JUnit XML. An aggregate pass on Test Lab preserves unknown individual outcomes in the method table. Inspect the API tables for verification issues, matrix IDs, devices and separate timing windows. MigrationCodelab enables KVM before checkout, so its KVM-to-end interval includes toolchain setup. Upstream caches can be shared across styles. Round alone cannot identify a cache hit.
+
+[Gradle cache observations](cache.csv) come from the build and test preparation job logs. A primary hit, a restore-key hit, a reported miss and a restoration of unknown type are distinguished. A Gradle home restoration may reuse another job’s cache. Unknown means the log supplied no recognized signal. Each row links to its job. Cloud device jobs do not use Gradle. These observations are archived separately from the ZIP-based tables.
 
 Summary CSVs show a separate denominator for every timing measure. The workflow row uses fully verified workflows. Each API row counts verified instrumentation even if a parallel job failed. Success counts refer to the workflow or invocation step respectively. These are descriptive observations with at most three repetitions per style.
 
