@@ -1,8 +1,8 @@
 # Instrumentation runs by project
 
-**15 of 20 projects complete** · 168 of 204 attempts archived
+**15 of 20 projects complete** · 169 of 204 attempts archived
 
-153 retained · 15 excluded
+154 retained · 15 excluded
 
 Each link opens a first attempt on GitHub. A dash means no audit has arrived yet. Check [Actions](https://github.com/behnamparsa/JSS-Experimental-Validation/actions) before interpreting a dash. An excluded attempt still counts toward the three planned repetitions.
 
@@ -68,7 +68,7 @@ Each link opens a first attempt on GitHub. A dash means no audit has arrived yet
 | 6 | [Wire](https://github.com/square/wire/blob/a898bbe7e14eeba2292917d39d7e857b06721d77/.github/workflows/build.yml) | 24 | Community | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53334811056) | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53336385376) | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53337962114) |
 | 6 | [Wire](https://github.com/square/wire/blob/a898bbe7e14eeba2292917d39d7e857b06721d77/.github/workflows/build.yml) | 24 | Custom | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53334785549) | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53336010228) | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53337085307) |
 | 6 | [Kfswatch](https://github.com/irgaly/kfswatch/blob/5ca5cfee96626076fe2b8444b7b5666ece14b2ae/.github/workflows/build-test.yml) | 29 | Community | — | — | — |
-| 6 | [Kfswatch](https://github.com/irgaly/kfswatch/blob/5ca5cfee96626076fe2b8444b7b5666ece14b2ae/.github/workflows/build-test.yml) | 29 | Custom | — | — | — |
+| 6 | [Kfswatch](https://github.com/irgaly/kfswatch/blob/5ca5cfee96626076fe2b8444b7b5666ece14b2ae/.github/workflows/build-test.yml) | 29 | Custom | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53341471955) | — | — |
 | 6 | [Kfswatch](https://github.com/irgaly/kfswatch/blob/5ca5cfee96626076fe2b8444b7b5666ece14b2ae/.github/workflows/build-test.yml) | 29 | GMD | — | — | — |
 | 6 | [Geto](https://github.com/T31n/Geto/blob/5242167692c14f79d9e097ee180a748c9583a1ba/.github/workflows/Build.yml) | 35 | Community | — | — | — |
 | 6 | [Geto](https://github.com/T31n/Geto/blob/5242167692c14f79d9e097ee180a748c9583a1ba/.github/workflows/Build.yml) | 35 | Custom | — | — | — |
