@@ -1,0 +1,453 @@
+{
+  "schema_version": 3,
+  "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+  "source_repository": "grote/Transportr",
+  "source_commit": "35bbbd6fd7f948f879595d90a4f249118727bbd1",
+  "style": "Third-Party",
+  "phase": "study",
+  "repetition": "R2",
+  "include_in_measured_repetitions": true,
+  "attempt_api_url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/runs/53283826383/attempts/1",
+  "jobs_api_url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/runs/53283826383/attempts/1/jobs",
+  "run": {
+    "id": 53283826383,
+    "workflow_id": 477215209,
+    "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53283826383",
+    "head_sha": "dc2b90681407c4247057aa74fe16dfd9efc840fd",
+    "head_branch": "main",
+    "event": "workflow_dispatch",
+    "run_number": 43,
+    "run_attempt": 1,
+    "name": "transportr / R2 / Firebase",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2027-01-02T10:20:07Z",
+    "run_started_at": "2027-01-02T10:20:07Z",
+    "updated_at": "2027-01-02T10:45:35Z",
+    "path": ".github/workflows/andbible-study-firebase.yml",
+    "display_title": "transportr / R2 / Firebase"
+  },
+  "jobs": [
+    {
+      "id": 165019108939,
+      "name": "Transportr / build (29)",
+      "run_id": 53283826383,
+      "run_attempt": 1,
+      "head_sha": "dc2b90681407c4247057aa74fe16dfd9efc840fd",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T10:39:45Z",
+      "started_at": "2027-01-02T10:39:47Z",
+      "completed_at": "2027-01-02T10:44:00Z",
+      "duration_s": 253,
+      "created_to_start_s": 2,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:39:48Z",
+          "completed_at": "2027-01-02T10:39:50Z",
+          "duration_s": 2
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:39:50Z",
+          "completed_at": "2027-01-02T10:39:51Z",
+          "duration_s": 1
+        },
+        {
+          "number": 3,
+          "name": "Run actions/setup-java@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:39:51Z",
+          "completed_at": "2027-01-02T10:39:52Z",
+          "duration_s": 1
+        },
+        {
+          "number": 4,
+          "name": "Gradle cache",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:39:52Z",
+          "completed_at": "2027-01-02T10:39:58Z",
+          "duration_s": 6
+        },
+        {
+          "number": 5,
+          "name": "Get AVD arch",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:39:58Z",
+          "completed_at": "2027-01-02T10:39:58Z",
+          "duration_s": 0
+        },
+        {
+          "number": 6,
+          "name": "Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:39:58Z",
+          "completed_at": "2027-01-02T10:39:59Z",
+          "duration_s": 1
+        },
+        {
+          "number": 7,
+          "name": "Verify upstream test sources",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:39:59Z",
+          "completed_at": "2027-01-02T10:40:00Z",
+          "duration_s": 1
+        },
+        {
+          "number": 8,
+          "name": "Build instrumentation APKs",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:40:00Z",
+          "completed_at": "2027-01-02T10:43:39Z",
+          "duration_s": 219
+        },
+        {
+          "number": 9,
+          "name": "Verify APK source identity",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:43:39Z",
+          "completed_at": "2027-01-02T10:43:39Z",
+          "duration_s": 0
+        },
+        {
+          "number": 10,
+          "name": "Stage one debug pair for isolated submission",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:43:39Z",
+          "completed_at": "2027-01-02T10:43:41Z",
+          "duration_s": 2
+        },
+        {
+          "number": 11,
+          "name": "Save study evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:43:41Z",
+          "completed_at": "2027-01-02T10:43:42Z",
+          "duration_s": 1
+        },
+        {
+          "number": 19,
+          "name": "Post Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:43:42Z",
+          "completed_at": "2027-01-02T10:43:42Z",
+          "duration_s": 0
+        },
+        {
+          "number": 20,
+          "name": "Post Gradle cache",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:43:42Z",
+          "completed_at": "2027-01-02T10:43:58Z",
+          "duration_s": 16
+        },
+        {
+          "number": 21,
+          "name": "Post Run actions/setup-java@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:43:58Z",
+          "completed_at": "2027-01-02T10:43:58Z",
+          "duration_s": 0
+        },
+        {
+          "number": 22,
+          "name": "Post Run actions/checkout@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:43:58Z",
+          "completed_at": "2027-01-02T10:43:58Z",
+          "duration_s": 0
+        },
+        {
+          "number": 23,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:43:58Z",
+          "completed_at": "2027-01-02T10:43:58Z",
+          "duration_s": 0
+        }
+      ],
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53283826383/job/165019108939"
+    },
+    {
+      "id": 165020485992,
+      "name": "Test Lab - transportr",
+      "run_id": 53283826383,
+      "run_attempt": 1,
+      "head_sha": "dc2b90681407c4247057aa74fe16dfd9efc840fd",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T10:44:00Z",
+      "started_at": "2027-01-02T10:44:02Z",
+      "completed_at": "2027-01-02T10:45:34Z",
+      "duration_s": 92,
+      "created_to_start_s": 2,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:44:03Z",
+          "completed_at": "2027-01-02T10:44:04Z",
+          "duration_s": 1
+        },
+        {
+          "number": 2,
+          "name": "Check out only the trusted study scripts",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:44:04Z",
+          "completed_at": "2027-01-02T10:44:05Z",
+          "duration_s": 1
+        },
+        {
+          "number": 3,
+          "name": "Validate the repository variable JSS_FTL_CONFIG",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:44:05Z",
+          "completed_at": "2027-01-02T10:44:05Z",
+          "duration_s": 0
+        },
+        {
+          "number": 4,
+          "name": "Download this run's APK pair without running project code",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:44:05Z",
+          "completed_at": "2027-01-02T10:44:06Z",
+          "duration_s": 1
+        },
+        {
+          "number": 5,
+          "name": "Set up Google Cloud CLI",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:44:06Z",
+          "completed_at": "2027-01-02T10:44:11Z",
+          "duration_s": 5
+        },
+        {
+          "number": 6,
+          "name": "Authenticate with a short-lived Google token",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:44:11Z",
+          "completed_at": "2027-01-02T10:44:12Z",
+          "duration_s": 1
+        },
+        {
+          "number": 7,
+          "name": "Verify Firebase access, device availability and any APK pair",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:44:12Z",
+          "completed_at": "2027-01-02T10:44:13Z",
+          "duration_s": 1
+        },
+        {
+          "number": 8,
+          "name": "Reserve this repetition once",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:44:13Z",
+          "completed_at": "2027-01-02T10:44:15Z",
+          "duration_s": 2
+        },
+        {
+          "number": 9,
+          "name": "Run instrumentation tests",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:44:15Z",
+          "completed_at": "2027-01-02T10:45:29Z",
+          "duration_s": 74
+        },
+        {
+          "number": 10,
+          "name": "Verify executed methods",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:45:29Z",
+          "completed_at": "2027-01-02T10:45:30Z",
+          "duration_s": 1
+        },
+        {
+          "number": 11,
+          "name": "Save cloud evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:45:30Z",
+          "completed_at": "2027-01-02T10:45:31Z",
+          "duration_s": 1
+        },
+        {
+          "number": 21,
+          "name": "Post Authenticate with a short-lived Google token",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:45:31Z",
+          "completed_at": "2027-01-02T10:45:31Z",
+          "duration_s": 0
+        },
+        {
+          "number": 22,
+          "name": "Post Check out only the trusted study scripts",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:45:31Z",
+          "completed_at": "2027-01-02T10:45:31Z",
+          "duration_s": 0
+        },
+        {
+          "number": 23,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:45:31Z",
+          "completed_at": "2027-01-02T10:45:31Z",
+          "duration_s": 0
+        }
+      ],
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53283826383/job/165020485992"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 18461755173,
+      "name": "block-transportr-R2-Firebase-53283826383",
+      "digest": "sha256:5d6876f030206207baa8461f3db43efc23ac10ca93816d1c2defb4760c528c14",
+      "size_in_bytes": 491,
+      "created_at": "2027-01-02T10:43:42Z",
+      "expires_at": "2027-02-01T10:43:41Z",
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53283826383/artifacts/18461755173"
+    },
+    {
+      "id": 18460714543,
+      "name": "block-cloud-transportr-R2-53283826383",
+      "digest": "sha256:b2f6a10db31f5f45a0886ec61d295ab46f4b3ecbbd0980b77c920598be71b123",
+      "size_in_bytes": 1653,
+      "created_at": "2027-01-02T10:45:31Z",
+      "expires_at": "2027-02-01T10:45:30Z",
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53283826383/artifacts/18460714543"
+    }
+  ],
+  "configuration": {
+    "key": "transportr",
+    "root": ".",
+    "module": "app",
+    "variant": "Debug",
+    "workflow_blob": "cdca7ae9da47c1a60be6e3232d3429392d14061b",
+    "api_levels": [
+      "29"
+    ],
+    "upstream_workflow": "https://github.com/grote/Transportr/blob/35bbbd6fd7f948f879595d90a4f249118727bbd1/.github/workflows/build.yml",
+    "workflow_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/blob/dc2b90681407c4247057aa74fe16dfd9efc840fd/.github/workflows/andbible-study-firebase.yml"
+  },
+  "timing": {
+    "created_to_start_s": 0,
+    "run_s": 1528,
+    "before_job_s": 1180,
+    "job_s": 347,
+    "after_job_s": 1
+  },
+  "instrumentation": {
+    "job_ids": [
+      165019108939,
+      165020485992
+    ],
+    "by_api": {
+      "29": {
+        "preparation_job_id": 165019108939,
+        "invocation_job_id": 165020485992,
+        "invocation_job_s": 92,
+        "api_job_span_s": 347,
+        "api_job_pre_s": 268,
+        "api_job_post_s": 5,
+        "pre_s": 1448,
+        "window_s": 74,
+        "post_s": 6,
+        "within_job_pre_s": 13,
+        "within_job_post_s": 5,
+        "assembly_s": 219,
+        "handoff_s": 2,
+        "implementation_s": 329,
+        "invocation_start": {
+          "job_id": 165020485992,
+          "step_number": 9,
+          "at": "2027-01-02T10:44:15Z"
+        },
+        "invocation_end": {
+          "job_id": 165020485992,
+          "step_number": 9,
+          "at": "2027-01-02T10:45:29Z"
+        },
+        "artifact_ids": [
+          18461755173,
+          18460714543
+        ]
+      }
+    }
+  },
+  "test_report": {
+    "basis": "Successful source and method verification steps and artifact metadata",
+    "artifact_contents_reviewed_by_collector": false
+  },
+  "registry": {
+    "source_repository": "grote/Transportr",
+    "style": "Third-Party",
+    "phase": "study",
+    "repetition": "R2",
+    "include_in_measured_repetitions": "true",
+    "run_id": "53283826383",
+    "run_attempt": "1",
+    "run_conclusion": "success",
+    "run_started_at": "2027-01-02T10:20:07Z",
+    "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+    "workflow_id": "477215209",
+    "workflow_path": ".github/workflows/andbible-study-firebase.yml",
+    "workflow_commit": "dc2b90681407c4247057aa74fe16dfd9efc840fd",
+    "source_commit": "35bbbd6fd7f948f879595d90a4f249118727bbd1",
+    "event": "workflow_dispatch",
+    "job_id": "165019108939|165020485992",
+    "artifact_id": "18461755173|18460714543",
+    "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53283826383",
+    "telemetry_path": "data/telemetry/53283826383/attempt-1.json"
+  },
+  "in_historical_dataset": false,
+  "inclusion": {
+    "scope": "within-project",
+    "technical_review": "CI verification passed",
+    "in_historical_dataset": false,
+    "pooled_inference": "pending study review"
+  },
+  "provenance": {
+    "series": "blocks-v1",
+    "block": 3,
+    "source_job": "https://github.com/grote/Transportr/actions/runs/41106785928/job/124238585440",
+    "case_basis": "pinned_test_sources_and_upstream_log_count",
+    "expected_methods": 15,
+    "audit": "data/blocks/transportr/53283826383.json"
+  }
+}
