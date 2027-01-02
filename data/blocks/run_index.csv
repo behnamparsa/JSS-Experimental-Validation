@@ -150,3 +150,4 @@ block,project,slot,style,run_id,workflow_result,retained,started_at,waiting_s,jo
 5,jodatimeandroid,R1,GMD,53334489341,failure,false,2027-01-02T17:48:51Z,247,61,11,data/blocks/jodatimeandroid/53334489341.json
 5,jodatimeandroid,R1,Custom,53334516477,failure,false,2027-01-02T17:49:05Z,297,77,18,data/blocks/jodatimeandroid/53334516477.json
 6,wire,R1,Custom,53334785549,success,true,2027-01-02T17:51:19Z,4,397,366,data/blocks/wire/53334785549.json
+5,shioriandroidclient,R1,GMD,53334641198,success,true,2027-01-02T17:50:09Z,3,696,633,data/blocks/shioriandroidclient/53334641198.json
