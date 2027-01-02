@@ -86,3 +86,4 @@ block,project,slot,style,run_id,workflow_result,retained,started_at,waiting_s,jo
 3,exiferaser,R1,Community,53291155344,success,true,2027-01-02T11:30:14Z,5,320,264,data/blocks/exiferaser/53291155344.json
 3,exiferaser,R1,GMD,53291208587,success,true,2027-01-02T11:30:41Z,300,169,112,data/blocks/exiferaser/53291208587.json
 3,exiferaser,R1,Custom,53291221703,success,true,2027-01-02T11:30:47Z,478,148,107,data/blocks/exiferaser/53291221703.json
+3,exiferaser,R1,Firebase,53291234168,success,true,2027-01-02T11:30:53Z,623,175,75,data/blocks/exiferaser/53291234168.json

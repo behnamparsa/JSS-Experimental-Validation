@@ -1,0 +1,444 @@
+{
+  "schema_version": 3,
+  "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+  "source_repository": "Tommy-Geenexus/exif-eraser",
+  "source_commit": "d4db3783adcc879039d8747afba706fd5932d811",
+  "style": "Third-Party",
+  "phase": "study",
+  "repetition": "R1",
+  "include_in_measured_repetitions": true,
+  "attempt_api_url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/runs/53291234168/attempts/1",
+  "jobs_api_url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/runs/53291234168/attempts/1/jobs",
+  "run": {
+    "id": 53291234168,
+    "workflow_id": 477215209,
+    "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53291234168",
+    "head_sha": "919b084affdb59dc717f2ee3b951d0ab8baf062c",
+    "head_branch": "main",
+    "event": "workflow_dispatch",
+    "run_number": 45,
+    "run_attempt": 1,
+    "name": "exiferaser / R1 / Firebase",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2027-01-02T11:30:53Z",
+    "run_started_at": "2027-01-02T11:30:53Z",
+    "updated_at": "2027-01-02T11:44:12Z",
+    "path": ".github/workflows/andbible-study-firebase.yml",
+    "display_title": "exiferaser / R1 / Firebase"
+  },
+  "jobs": [
+    {
+      "id": 165039347405,
+      "name": "ExifEraser / instrumentation-tests (29)",
+      "run_id": 53291234168,
+      "run_attempt": 1,
+      "head_sha": "919b084affdb59dc717f2ee3b951d0ab8baf062c",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T11:41:14Z",
+      "started_at": "2027-01-02T11:41:16Z",
+      "completed_at": "2027-01-02T11:42:12Z",
+      "duration_s": 56,
+      "created_to_start_s": 2,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:41:17Z",
+          "completed_at": "2027-01-02T11:41:20Z",
+          "duration_s": 3
+        },
+        {
+          "number": 2,
+          "name": "Checkout code",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:41:20Z",
+          "completed_at": "2027-01-02T11:41:21Z",
+          "duration_s": 1
+        },
+        {
+          "number": 3,
+          "name": "Setup JDK 17",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:41:21Z",
+          "completed_at": "2027-01-02T11:41:26Z",
+          "duration_s": 5
+        },
+        {
+          "number": 4,
+          "name": "Gradle cache",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:41:26Z",
+          "completed_at": "2027-01-02T11:41:33Z",
+          "duration_s": 7
+        },
+        {
+          "number": 5,
+          "name": "Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:41:33Z",
+          "completed_at": "2027-01-02T11:41:35Z",
+          "duration_s": 2
+        },
+        {
+          "number": 6,
+          "name": "Verify upstream test sources",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:41:35Z",
+          "completed_at": "2027-01-02T11:41:35Z",
+          "duration_s": 0
+        },
+        {
+          "number": 7,
+          "name": "Build instrumentation APKs",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:41:35Z",
+          "completed_at": "2027-01-02T11:41:55Z",
+          "duration_s": 20
+        },
+        {
+          "number": 8,
+          "name": "Verify APK source identity",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:41:55Z",
+          "completed_at": "2027-01-02T11:41:55Z",
+          "duration_s": 0
+        },
+        {
+          "number": 9,
+          "name": "Stage one debug pair for isolated submission",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:41:55Z",
+          "completed_at": "2027-01-02T11:41:57Z",
+          "duration_s": 2
+        },
+        {
+          "number": 10,
+          "name": "Save study evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:41:57Z",
+          "completed_at": "2027-01-02T11:41:58Z",
+          "duration_s": 1
+        },
+        {
+          "number": 17,
+          "name": "Post Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:41:58Z",
+          "completed_at": "2027-01-02T11:41:58Z",
+          "duration_s": 0
+        },
+        {
+          "number": 18,
+          "name": "Post Gradle cache",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:41:58Z",
+          "completed_at": "2027-01-02T11:42:09Z",
+          "duration_s": 11
+        },
+        {
+          "number": 19,
+          "name": "Post Setup JDK 17",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:42:09Z",
+          "completed_at": "2027-01-02T11:42:09Z",
+          "duration_s": 0
+        },
+        {
+          "number": 20,
+          "name": "Post Checkout code",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:42:09Z",
+          "completed_at": "2027-01-02T11:42:09Z",
+          "duration_s": 0
+        },
+        {
+          "number": 21,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:42:09Z",
+          "completed_at": "2027-01-02T11:42:09Z",
+          "duration_s": 0
+        }
+      ],
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53291234168/job/165039347405"
+    },
+    {
+      "id": 165039678987,
+      "name": "Test Lab - exiferaser",
+      "run_id": 53291234168,
+      "run_attempt": 1,
+      "head_sha": "919b084affdb59dc717f2ee3b951d0ab8baf062c",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T11:42:13Z",
+      "started_at": "2027-01-02T11:42:34Z",
+      "completed_at": "2027-01-02T11:44:11Z",
+      "duration_s": 97,
+      "created_to_start_s": 21,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:42:35Z",
+          "completed_at": "2027-01-02T11:42:37Z",
+          "duration_s": 2
+        },
+        {
+          "number": 2,
+          "name": "Check out only the trusted study scripts",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:42:37Z",
+          "completed_at": "2027-01-02T11:42:39Z",
+          "duration_s": 2
+        },
+        {
+          "number": 3,
+          "name": "Validate the repository variable JSS_FTL_CONFIG",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:42:39Z",
+          "completed_at": "2027-01-02T11:42:39Z",
+          "duration_s": 0
+        },
+        {
+          "number": 4,
+          "name": "Download this run's APK pair without running project code",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:42:39Z",
+          "completed_at": "2027-01-02T11:42:43Z",
+          "duration_s": 4
+        },
+        {
+          "number": 5,
+          "name": "Set up Google Cloud CLI",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:42:43Z",
+          "completed_at": "2027-01-02T11:42:47Z",
+          "duration_s": 4
+        },
+        {
+          "number": 6,
+          "name": "Authenticate with a short-lived Google token",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:42:47Z",
+          "completed_at": "2027-01-02T11:42:47Z",
+          "duration_s": 0
+        },
+        {
+          "number": 7,
+          "name": "Verify Firebase access, device availability and any APK pair",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:42:47Z",
+          "completed_at": "2027-01-02T11:42:49Z",
+          "duration_s": 2
+        },
+        {
+          "number": 8,
+          "name": "Reserve this repetition once",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:42:49Z",
+          "completed_at": "2027-01-02T11:42:51Z",
+          "duration_s": 2
+        },
+        {
+          "number": 9,
+          "name": "Run instrumentation tests",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:42:51Z",
+          "completed_at": "2027-01-02T11:44:06Z",
+          "duration_s": 75
+        },
+        {
+          "number": 10,
+          "name": "Verify executed methods",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:44:06Z",
+          "completed_at": "2027-01-02T11:44:06Z",
+          "duration_s": 0
+        },
+        {
+          "number": 11,
+          "name": "Save cloud evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:44:06Z",
+          "completed_at": "2027-01-02T11:44:08Z",
+          "duration_s": 2
+        },
+        {
+          "number": 21,
+          "name": "Post Authenticate with a short-lived Google token",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:44:08Z",
+          "completed_at": "2027-01-02T11:44:08Z",
+          "duration_s": 0
+        },
+        {
+          "number": 22,
+          "name": "Post Check out only the trusted study scripts",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:44:08Z",
+          "completed_at": "2027-01-02T11:44:08Z",
+          "duration_s": 0
+        },
+        {
+          "number": 23,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:44:08Z",
+          "completed_at": "2027-01-02T11:44:08Z",
+          "duration_s": 0
+        }
+      ],
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53291234168/job/165039678987"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 18462843184,
+      "name": "block-exiferaser-R1-Firebase-53291234168",
+      "digest": "sha256:b8a5965dcd48c952a939588f764b8062df0847b5225dd46389361091b36592e8",
+      "size_in_bytes": 498,
+      "created_at": "2027-01-02T11:41:58Z",
+      "expires_at": "2027-02-01T11:41:57Z",
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53291234168/artifacts/18462843184"
+    },
+    {
+      "id": 18462304821,
+      "name": "block-cloud-exiferaser-R1-53291234168",
+      "digest": "sha256:f9d772593621ce2543db49505b8712b575183b3fffc807b9d9d169b82bee828e",
+      "size_in_bytes": 1579,
+      "created_at": "2027-01-02T11:44:07Z",
+      "expires_at": "2027-02-01T11:44:06Z",
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53291234168/artifacts/18462304821"
+    }
+  ],
+  "configuration": {
+    "key": "exiferaser",
+    "root": ".",
+    "module": "app",
+    "variant": "Debug",
+    "workflow_blob": "5e0224a2fed157e9c6162070aba2120dfc130f5c",
+    "api_levels": [
+      "29"
+    ],
+    "upstream_workflow": "https://github.com/Tommy-Geenexus/exif-eraser/blob/d4db3783adcc879039d8747afba706fd5932d811/.github/workflows/tests_instrumented.yml",
+    "workflow_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/blob/919b084affdb59dc717f2ee3b951d0ab8baf062c/.github/workflows/andbible-study-firebase.yml"
+  },
+  "timing": {
+    "created_to_start_s": 0,
+    "run_s": 799,
+    "before_job_s": 623,
+    "job_s": 175,
+    "after_job_s": 1
+  },
+  "instrumentation": {
+    "job_ids": [
+      165039347405,
+      165039678987
+    ],
+    "by_api": {
+      "29": {
+        "preparation_job_id": 165039347405,
+        "invocation_job_id": 165039678987,
+        "invocation_job_s": 97,
+        "api_job_span_s": 175,
+        "api_job_pre_s": 95,
+        "api_job_post_s": 5,
+        "pre_s": 718,
+        "window_s": 75,
+        "post_s": 6,
+        "within_job_pre_s": 17,
+        "within_job_post_s": 5,
+        "assembly_s": 20,
+        "handoff_s": 22,
+        "implementation_s": 151,
+        "invocation_start": {
+          "job_id": 165039678987,
+          "step_number": 9,
+          "at": "2027-01-02T11:42:51Z"
+        },
+        "invocation_end": {
+          "job_id": 165039678987,
+          "step_number": 9,
+          "at": "2027-01-02T11:44:06Z"
+        },
+        "artifact_ids": [
+          18462843184,
+          18462304821
+        ]
+      }
+    }
+  },
+  "test_report": {
+    "basis": "Successful source and method verification steps and artifact metadata",
+    "artifact_contents_reviewed_by_collector": false
+  },
+  "registry": {
+    "source_repository": "Tommy-Geenexus/exif-eraser",
+    "style": "Third-Party",
+    "phase": "study",
+    "repetition": "R1",
+    "include_in_measured_repetitions": "true",
+    "run_id": "53291234168",
+    "run_attempt": "1",
+    "run_conclusion": "success",
+    "run_started_at": "2027-01-02T11:30:53Z",
+    "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+    "workflow_id": "477215209",
+    "workflow_path": ".github/workflows/andbible-study-firebase.yml",
+    "workflow_commit": "919b084affdb59dc717f2ee3b951d0ab8baf062c",
+    "source_commit": "d4db3783adcc879039d8747afba706fd5932d811",
+    "event": "workflow_dispatch",
+    "job_id": "165039347405|165039678987",
+    "artifact_id": "18462843184|18462304821",
+    "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53291234168",
+    "telemetry_path": "data/telemetry/53291234168/attempt-1.json"
+  },
+  "in_historical_dataset": false,
+  "inclusion": {
+    "scope": "within-project",
+    "technical_review": "CI verification passed",
+    "in_historical_dataset": false,
+    "pooled_inference": "pending study review"
+  },
+  "provenance": {
+    "series": "blocks-v1",
+    "block": 3,
+    "source_job": "https://github.com/Tommy-Geenexus/exif-eraser/actions/runs/44060988269/job/133962500826",
+    "case_basis": "pinned_test_sources_and_upstream_log_count",
+    "expected_methods": 5,
+    "audit": "data/blocks/exiferaser/53291234168.json"
+  }
+}
