@@ -186,3 +186,4 @@ block,project,slot,style,run_id,workflow_result,retained,started_at,waiting_s,jo
 6,kfswatch,R3,GMD,53344039978,success,true,2027-01-02T19:07:28Z,206,141,99,data/blocks/kfswatch/53344039978.json
 6,geto,R3,GMD,53343871087,success,true,2027-01-02T19:06:06Z,287,242,169,data/blocks/geto/53343871087.json
 6,kfswatch,R3,Community,53344266380,success,true,2027-01-02T19:09:19Z,238,116,75,data/blocks/kfswatch/53344266380.json
+6,geto,R3,Community,53344202937,success,true,2027-01-02T19:08:47Z,382,149,95,data/blocks/geto/53344202937.json
