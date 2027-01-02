@@ -96,3 +96,4 @@ block,project,slot,style,run_id,workflow_result,retained,started_at,waiting_s,jo
 3,exiferaser,R3,Custom,53291369502,success,true,2027-01-02T11:32:07Z,1471,118,92,data/blocks/exiferaser/53291369502.json
 3,exiferaser,R3,Firebase,53291380714,success,true,2027-01-02T11:32:13Z,1586,179,69,data/blocks/exiferaser/53291380714.json
 3,datepickertimeline,R1,Firebase,53297530950,success,true,2027-01-02T12:29:40Z,3,614,80,data/blocks/datepickertimeline/53297530950.json
+3,datepickertimeline,R1,Community,53297540953,success,true,2027-01-02T12:29:45Z,614,589,166,data/blocks/datepickertimeline/53297540953.json
