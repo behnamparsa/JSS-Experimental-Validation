@@ -1,6 +1,6 @@
 # Instrumentation runs by project
 
-**50 archived attempts · 43 retained · 7 excluded**
+**51 archived attempts · 44 retained · 7 excluded**
 
 Each link opens a first attempt on GitHub. A dash means no audit has arrived yet. Check [Actions](https://github.com/behnamparsa/JSS-Experimental-Validation/actions) before interpreting a dash. An excluded attempt still counts toward the three planned repetitions.
 
@@ -30,7 +30,7 @@ Each link opens a first attempt on GitHub. A dash means no audit has arrived yet
 | 2 | [Diaguard](https://github.com/Faltenreich/Diaguard/blob/132438a83bb77aa1d9ee0ebcfb675cb7b5b6cb52/.github/workflows/verify.yml) | 36 | Firebase | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53254345724) | — | — |
 | 2 | [Twire](https://github.com/twireapp/Twire/blob/76a18e27ad73f4f75c41fc77562b86b70fc7d867/.github/workflows/ci.yml) | 30 | Community | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53254349300) | — | — |
 | 2 | [Twire](https://github.com/twireapp/Twire/blob/76a18e27ad73f4f75c41fc77562b86b70fc7d867/.github/workflows/ci.yml) | 30 | Custom | [failure](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53254329693) | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53261189622) | — |
-| 2 | [Twire](https://github.com/twireapp/Twire/blob/76a18e27ad73f4f75c41fc77562b86b70fc7d867/.github/workflows/ci.yml) | 30 | GMD | [failure](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53254319645) | — | — |
+| 2 | [Twire](https://github.com/twireapp/Twire/blob/76a18e27ad73f4f75c41fc77562b86b70fc7d867/.github/workflows/ci.yml) | 30 | GMD | [failure](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53254319645) | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53261200458) | — |
 | 2 | [Twire](https://github.com/twireapp/Twire/blob/76a18e27ad73f4f75c41fc77562b86b70fc7d867/.github/workflows/ci.yml) | 30 | Firebase | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53254338834) | — | — |
 | 3 | [Transportr](https://github.com/grote/Transportr/blob/35bbbd6fd7f948f879595d90a4f249118727bbd1/.github/workflows/build.yml) | 29 | Community | — | — | — |
 | 3 | [Transportr](https://github.com/grote/Transportr/blob/35bbbd6fd7f948f879595d90a4f249118727bbd1/.github/workflows/build.yml) | 29 | Custom | — | — | — |
