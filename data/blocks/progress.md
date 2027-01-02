@@ -1,6 +1,6 @@
 # Instrumentation runs by project
 
-**7 archived attempts · 5 retained · 2 excluded**
+**8 archived attempts · 6 retained · 2 excluded**
 
 Each link opens a first attempt on GitHub. A dash means no audit has arrived yet. Check [Actions](https://github.com/behnamparsa/JSS-Experimental-Validation/actions) before interpreting a dash. An excluded attempt still counts toward the three planned repetitions.
 
@@ -16,7 +16,7 @@ Each link opens a first attempt on GitHub. A dash means no audit has arrived yet
 | 1 | [BlueLineConsole](https://github.com/nhirokinet/bluelineconsole/blob/cce537636648c054cf8bc7627c8f553399260aa2/.github/workflows/android-connectedcheck.yml) | 36 | Custom | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53243065416) | — | — |
 | 1 | [BlueLineConsole](https://github.com/nhirokinet/bluelineconsole/blob/cce537636648c054cf8bc7627c8f553399260aa2/.github/workflows/android-connectedcheck.yml) | 36 | GMD | [failure](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53243060595) | — | — |
 | 1 | [BlueLineConsole](https://github.com/nhirokinet/bluelineconsole/blob/cce537636648c054cf8bc7627c8f553399260aa2/.github/workflows/android-connectedcheck.yml) | 36 | Firebase | [failure](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53243481523) | — | — |
-| 1 | [PrivacyFriendlyTodoList](https://github.com/SecUSo/privacy-friendly-todo-list/blob/09ddc74a74628775b593fac5480efd31cc9f6f40/.github/workflows/android-test.yml) | 36 | Community | — | — | — |
+| 1 | [PrivacyFriendlyTodoList](https://github.com/SecUSo/privacy-friendly-todo-list/blob/09ddc74a74628775b593fac5480efd31cc9f6f40/.github/workflows/android-test.yml) | 36 | Community | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53243486477) | — | — |
 | 1 | [PrivacyFriendlyTodoList](https://github.com/SecUSo/privacy-friendly-todo-list/blob/09ddc74a74628775b593fac5480efd31cc9f6f40/.github/workflows/android-test.yml) | 36 | Custom | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53243060553) | — | — |
 | 1 | [PrivacyFriendlyTodoList](https://github.com/SecUSo/privacy-friendly-todo-list/blob/09ddc74a74628775b593fac5480efd31cc9f6f40/.github/workflows/android-test.yml) | 36 | GMD | — | — | — |
 | 1 | [PrivacyFriendlyTodoList](https://github.com/SecUSo/privacy-friendly-todo-list/blob/09ddc74a74628775b593fac5480efd31cc9f6f40/.github/workflows/android-test.yml) | 36 | Firebase | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53243183599) | — | — |
