@@ -4,3 +4,4 @@ block,project,slot,style,run_id,workflow_result,retained,started_at,waiting_s,jo
 1,bluelineconsole,R1,Custom,53243065416,success,true,2027-01-02T03:37:25Z,263,234,229,data/blocks/bluelineconsole/53243065416.json
 1,persiancalendar,R1,Community,53243014754,success,true,2027-01-02T03:36:56Z,3,523,306,data/blocks/persiancalendar/53243014754.json
 1,privacyfriendlytodolist,R1,Firebase,53243183599,success,true,2027-01-02T03:38:35Z,294,317,85,data/blocks/privacyfriendlytodolist/53243183599.json
+1,bluelineconsole,R1,Firebase,53243481523,failure,false,2027-01-02T03:41:30Z,254,259,142,data/blocks/bluelineconsole/53243481523.json
