@@ -1,0 +1,175 @@
+project,repetition,style,run_id,job_id,job,number,name,status,conclusion,started_at,completed_at,duration_s
+aegis,R1,GMD,53227708101,164833178679,Check slot,1,Set up job,completed,success,2027-01-02T01:11:24Z,2027-01-02T01:11:25Z,1.0
+aegis,R1,GMD,53227708101,164833178679,Check slot,2,Check out study tools,completed,success,2027-01-02T01:11:25Z,2027-01-02T01:11:25Z,0.0
+aegis,R1,GMD,53227708101,164833178679,Check slot,3,"Check plan, duplicate slots and prerequisites",completed,success,2027-01-02T01:11:25Z,2027-01-02T01:11:26Z,1.0
+aegis,R1,GMD,53227708101,164833178679,Check slot,6,Post Check out study tools,completed,success,2027-01-02T01:11:26Z,2027-01-02T01:11:26Z,0.0
+aegis,R1,GMD,53227708101,164833178679,Check slot,7,Complete job,completed,success,2027-01-02T01:11:26Z,2027-01-02T01:11:26Z,0.0
+aegis,R1,GMD,53227708101,164833227810,Build Aegis,1,Set up job,completed,success,2027-01-02T01:11:32Z,2027-01-02T01:11:32Z,0.0
+aegis,R1,GMD,53227708101,164833227810,Build Aegis,2,Check out study tools,completed,success,2027-01-02T01:11:32Z,2027-01-02T01:11:34Z,2.0
+aegis,R1,GMD,53227708101,164833227810,Build Aegis,3,Prepare upstream build,completed,success,2027-01-02T01:11:34Z,2027-01-02T01:11:39Z,5.0
+aegis,R1,GMD,53227708101,164833227810,Build Aegis,4,Build the app,completed,success,2027-01-02T01:11:39Z,2027-01-02T01:16:12Z,273.0
+aegis,R1,GMD,53227708101,164833227810,Build Aegis,5,Upload debug APK,completed,success,2027-01-02T01:16:12Z,2027-01-02T01:16:13Z,1.0
+aegis,R1,GMD,53227708101,164833227810,Build Aegis,6,Save build environment,completed,success,2027-01-02T01:16:13Z,2027-01-02T01:16:14Z,1.0
+aegis,R1,GMD,53227708101,164833227810,Build Aegis,11,Post Prepare upstream build,completed,success,2027-01-02T01:16:14Z,2027-01-02T01:16:18Z,4.0
+aegis,R1,GMD,53227708101,164833227810,Build Aegis,12,Post Check out study tools,completed,success,2027-01-02T01:16:18Z,2027-01-02T01:16:19Z,1.0
+aegis,R1,GMD,53227708101,164833227810,Build Aegis,13,Complete job,completed,success,2027-01-02T01:16:19Z,2027-01-02T01:16:19Z,0.0
+aegis,R1,GMD,53227708101,164833228478,Instrumentation,1,Set up job,completed,success,2027-01-02T01:11:32Z,2027-01-02T01:11:34Z,2.0
+aegis,R1,GMD,53227708101,164833228478,Instrumentation,2,Check out study tools,completed,success,2027-01-02T01:11:34Z,2027-01-02T01:11:35Z,1.0
+aegis,R1,GMD,53227708101,164833228478,Instrumentation,3,Prepare upstream instrumentation,completed,success,2027-01-02T01:11:35Z,2027-01-02T01:11:40Z,5.0
+aegis,R1,GMD,53227708101,164833228478,Instrumentation,4,Reject stale test outputs,completed,success,2027-01-02T01:11:40Z,2027-01-02T01:11:40Z,0.0
+aegis,R1,GMD,53227708101,164833228478,Instrumentation,5,Enable KVM for the emulator,completed,success,2027-01-02T01:11:40Z,2027-01-02T01:11:40Z,0.0
+aegis,R1,GMD,53227708101,164833228478,Instrumentation,6,Run instrumentation tests,completed,skipped,2027-01-02T01:11:40Z,2027-01-02T01:11:40Z,0.0
+aegis,R1,GMD,53227708101,164833228478,Instrumentation,7,Run instrumentation tests,completed,skipped,2027-01-02T01:11:40Z,2027-01-02T01:11:40Z,0.0
+aegis,R1,GMD,53227708101,164833228478,Instrumentation,8,Run instrumentation tests,completed,skipped,2027-01-02T01:11:40Z,2027-01-02T01:11:40Z,0.0
+aegis,R1,GMD,53227708101,164833228478,Instrumentation,9,Run instrumentation tests,completed,failure,2027-01-02T01:11:40Z,2027-01-02T01:12:09Z,29.0
+aegis,R1,GMD,53227708101,164833228478,Instrumentation,10,Record managed device settings when available,completed,success,2027-01-02T01:12:09Z,2027-01-02T01:12:09Z,0.0
+aegis,R1,GMD,53227708101,164833228478,Instrumentation,11,Check exact method IDs and JUnit verdict,completed,failure,2027-01-02T01:12:09Z,2027-01-02T01:12:10Z,1.0
+aegis,R1,GMD,53227708101,164833228478,Instrumentation,12,Build instrumentation APKs,completed,skipped,2027-01-02T01:12:10Z,2027-01-02T01:12:10Z,0.0
+aegis,R1,GMD,53227708101,164833228478,Instrumentation,13,Record APK provenance,completed,skipped,2027-01-02T01:12:10Z,2027-01-02T01:12:10Z,0.0
+aegis,R1,GMD,53227708101,164833228478,Instrumentation,14,Transfer the APK pair,completed,skipped,2027-01-02T01:12:10Z,2027-01-02T01:12:10Z,0.0
+aegis,R1,GMD,53227708101,164833228478,Instrumentation,15,Archive instrumentation context and reports,completed,success,2027-01-02T01:12:10Z,2027-01-02T01:12:11Z,1.0
+aegis,R1,GMD,53227708101,164833228478,Instrumentation,29,Post Prepare upstream instrumentation,completed,success,2027-01-02T01:12:11Z,2027-01-02T01:12:11Z,0.0
+aegis,R1,GMD,53227708101,164833228478,Instrumentation,30,Post Check out study tools,completed,success,2027-01-02T01:12:11Z,2027-01-02T01:12:11Z,0.0
+aegis,R1,GMD,53227708101,164833228478,Instrumentation,31,Complete job,completed,success,2027-01-02T01:12:11Z,2027-01-02T01:12:11Z,0.0
+aegis,R1,Community,53227797173,164834948464,Check slot,1,Set up job,completed,success,2027-01-02T01:16:23Z,2027-01-02T01:16:24Z,1.0
+aegis,R1,Community,53227797173,164834948464,Check slot,2,Check out study tools,completed,success,2027-01-02T01:16:24Z,2027-01-02T01:16:25Z,1.0
+aegis,R1,Community,53227797173,164834948464,Check slot,3,"Check plan, duplicate slots and prerequisites",completed,success,2027-01-02T01:16:25Z,2027-01-02T01:16:25Z,0.0
+aegis,R1,Community,53227797173,164834948464,Check slot,6,Post Check out study tools,completed,success,2027-01-02T01:16:25Z,2027-01-02T01:16:25Z,0.0
+aegis,R1,Community,53227797173,164834948464,Check slot,7,Complete job,completed,success,2027-01-02T01:16:25Z,2027-01-02T01:16:25Z,0.0
+aegis,R1,Community,53227797173,164834986839,Build Aegis,1,Set up job,completed,success,2027-01-02T01:16:37Z,2027-01-02T01:16:39Z,2.0
+aegis,R1,Community,53227797173,164834986839,Build Aegis,2,Check out study tools,completed,success,2027-01-02T01:16:39Z,2027-01-02T01:16:40Z,1.0
+aegis,R1,Community,53227797173,164834986839,Build Aegis,3,Prepare upstream build,completed,success,2027-01-02T01:16:40Z,2027-01-02T01:16:44Z,4.0
+aegis,R1,Community,53227797173,164834986839,Build Aegis,4,Build the app,completed,failure,2027-01-02T01:16:44Z,2027-01-02T01:18:55Z,131.0
+aegis,R1,Community,53227797173,164834986839,Build Aegis,5,Upload debug APK,completed,skipped,2027-01-02T01:18:55Z,2027-01-02T01:18:55Z,0.0
+aegis,R1,Community,53227797173,164834986839,Build Aegis,6,Save build environment,completed,success,2027-01-02T01:18:55Z,2027-01-02T01:18:56Z,1.0
+aegis,R1,Community,53227797173,164834986839,Build Aegis,11,Post Prepare upstream build,completed,success,2027-01-02T01:18:56Z,2027-01-02T01:18:56Z,0.0
+aegis,R1,Community,53227797173,164834986839,Build Aegis,12,Post Check out study tools,completed,success,2027-01-02T01:18:56Z,2027-01-02T01:18:56Z,0.0
+aegis,R1,Community,53227797173,164834986839,Build Aegis,13,Complete job,completed,success,2027-01-02T01:18:56Z,2027-01-02T01:18:56Z,0.0
+aegis,R1,Community,53227797173,164834987442,Instrumentation,1,Set up job,completed,success,2027-01-02T01:16:29Z,2027-01-02T01:16:30Z,1.0
+aegis,R1,Community,53227797173,164834987442,Instrumentation,2,Check out study tools,completed,success,2027-01-02T01:16:30Z,2027-01-02T01:16:31Z,1.0
+aegis,R1,Community,53227797173,164834987442,Instrumentation,3,Prepare upstream instrumentation,completed,success,2027-01-02T01:16:31Z,2027-01-02T01:16:36Z,5.0
+aegis,R1,Community,53227797173,164834987442,Instrumentation,4,Reject stale test outputs,completed,success,2027-01-02T01:16:36Z,2027-01-02T01:16:36Z,0.0
+aegis,R1,Community,53227797173,164834987442,Instrumentation,5,Enable KVM for the emulator,completed,success,2027-01-02T01:16:36Z,2027-01-02T01:16:36Z,0.0
+aegis,R1,Community,53227797173,164834987442,Instrumentation,6,Run instrumentation tests,completed,skipped,2027-01-02T01:16:36Z,2027-01-02T01:16:36Z,0.0
+aegis,R1,Community,53227797173,164834987442,Instrumentation,7,Run instrumentation tests,completed,success,2027-01-02T01:16:36Z,2027-01-02T01:25:39Z,543.0
+aegis,R1,Community,53227797173,164834987442,Instrumentation,8,Run instrumentation tests,completed,skipped,2027-01-02T01:25:39Z,2027-01-02T01:25:39Z,0.0
+aegis,R1,Community,53227797173,164834987442,Instrumentation,9,Run instrumentation tests,completed,skipped,2027-01-02T01:25:39Z,2027-01-02T01:25:39Z,0.0
+aegis,R1,Community,53227797173,164834987442,Instrumentation,10,Record managed device settings when available,completed,skipped,2027-01-02T01:25:39Z,2027-01-02T01:25:39Z,0.0
+aegis,R1,Community,53227797173,164834987442,Instrumentation,11,Check exact method IDs and JUnit verdict,completed,success,2027-01-02T01:25:39Z,2027-01-02T01:25:39Z,0.0
+aegis,R1,Community,53227797173,164834987442,Instrumentation,12,Build instrumentation APKs,completed,skipped,2027-01-02T01:25:39Z,2027-01-02T01:25:39Z,0.0
+aegis,R1,Community,53227797173,164834987442,Instrumentation,13,Record APK provenance,completed,skipped,2027-01-02T01:25:39Z,2027-01-02T01:25:39Z,0.0
+aegis,R1,Community,53227797173,164834987442,Instrumentation,14,Transfer the APK pair,completed,skipped,2027-01-02T01:25:39Z,2027-01-02T01:25:39Z,0.0
+aegis,R1,Community,53227797173,164834987442,Instrumentation,15,Archive instrumentation context and reports,completed,success,2027-01-02T01:25:39Z,2027-01-02T01:25:40Z,1.0
+aegis,R1,Community,53227797173,164834987442,Instrumentation,29,Post Prepare upstream instrumentation,completed,success,2027-01-02T01:25:40Z,2027-01-02T01:25:44Z,4.0
+aegis,R1,Community,53227797173,164834987442,Instrumentation,30,Post Check out study tools,completed,success,2027-01-02T01:25:44Z,2027-01-02T01:25:44Z,0.0
+aegis,R1,Community,53227797173,164834987442,Instrumentation,31,Complete job,completed,success,2027-01-02T01:25:44Z,2027-01-02T01:25:44Z,0.0
+aegis,R1,GMD,53228404177,164838251464,Check slot,1,Set up job,completed,success,2027-01-02T01:25:48Z,2027-01-02T01:25:49Z,1.0
+aegis,R1,GMD,53228404177,164838251464,Check slot,2,Check out study tools,completed,success,2027-01-02T01:25:49Z,2027-01-02T01:25:50Z,1.0
+aegis,R1,GMD,53228404177,164838251464,Check slot,3,"Check plan, duplicate slots and prerequisites",completed,success,2027-01-02T01:25:50Z,2027-01-02T01:25:51Z,1.0
+aegis,R1,GMD,53228404177,164838251464,Check slot,6,Post Check out study tools,completed,success,2027-01-02T01:25:51Z,2027-01-02T01:25:51Z,0.0
+aegis,R1,GMD,53228404177,164838251464,Check slot,7,Complete job,completed,success,2027-01-02T01:25:51Z,2027-01-02T01:25:51Z,0.0
+aegis,R1,GMD,53228404177,164838294270,Build Aegis,1,Set up job,completed,success,2027-01-02T01:25:56Z,2027-01-02T01:25:57Z,1.0
+aegis,R1,GMD,53228404177,164838294270,Build Aegis,2,Check out study tools,completed,success,2027-01-02T01:25:57Z,2027-01-02T01:25:59Z,2.0
+aegis,R1,GMD,53228404177,164838294270,Build Aegis,3,Prepare upstream build,completed,success,2027-01-02T01:25:59Z,2027-01-02T01:26:13Z,14.0
+aegis,R1,GMD,53228404177,164838294270,Build Aegis,4,Build the app,completed,success,2027-01-02T01:26:13Z,2027-01-02T01:29:44Z,211.0
+aegis,R1,GMD,53228404177,164838294270,Build Aegis,5,Upload debug APK,completed,success,2027-01-02T01:29:44Z,2027-01-02T01:29:47Z,3.0
+aegis,R1,GMD,53228404177,164838294270,Build Aegis,6,Save build environment,completed,success,2027-01-02T01:29:47Z,2027-01-02T01:29:48Z,1.0
+aegis,R1,GMD,53228404177,164838294270,Build Aegis,11,Post Prepare upstream build,completed,success,2027-01-02T01:29:48Z,2027-01-02T01:29:48Z,0.0
+aegis,R1,GMD,53228404177,164838294270,Build Aegis,12,Post Check out study tools,completed,success,2027-01-02T01:29:48Z,2027-01-02T01:29:49Z,1.0
+aegis,R1,GMD,53228404177,164838294270,Build Aegis,13,Complete job,completed,success,2027-01-02T01:29:49Z,2027-01-02T01:29:49Z,0.0
+aegis,R1,GMD,53228404177,164838294916,Instrumentation,1,Set up job,completed,success,2027-01-02T01:26:13Z,2027-01-02T01:26:15Z,2.0
+aegis,R1,GMD,53228404177,164838294916,Instrumentation,2,Check out study tools,completed,success,2027-01-02T01:26:15Z,2027-01-02T01:26:16Z,1.0
+aegis,R1,GMD,53228404177,164838294916,Instrumentation,3,Prepare upstream instrumentation,completed,success,2027-01-02T01:26:16Z,2027-01-02T01:26:19Z,3.0
+aegis,R1,GMD,53228404177,164838294916,Instrumentation,4,Reject stale test outputs,completed,success,2027-01-02T01:26:19Z,2027-01-02T01:26:19Z,0.0
+aegis,R1,GMD,53228404177,164838294916,Instrumentation,5,Enable KVM for the emulator,completed,success,2027-01-02T01:26:19Z,2027-01-02T01:26:19Z,0.0
+aegis,R1,GMD,53228404177,164838294916,Instrumentation,6,Run instrumentation tests,completed,skipped,2027-01-02T01:26:19Z,2027-01-02T01:26:19Z,0.0
+aegis,R1,GMD,53228404177,164838294916,Instrumentation,7,Run instrumentation tests,completed,skipped,2027-01-02T01:26:19Z,2027-01-02T01:26:19Z,0.0
+aegis,R1,GMD,53228404177,164838294916,Instrumentation,8,Run instrumentation tests,completed,skipped,2027-01-02T01:26:19Z,2027-01-02T01:26:19Z,0.0
+aegis,R1,GMD,53228404177,164838294916,Instrumentation,9,Run instrumentation tests,completed,success,2027-01-02T01:26:19Z,2027-01-02T01:34:18Z,479.0
+aegis,R1,GMD,53228404177,164838294916,Instrumentation,10,Record managed device settings when available,completed,success,2027-01-02T01:34:18Z,2027-01-02T01:34:18Z,0.0
+aegis,R1,GMD,53228404177,164838294916,Instrumentation,11,Check exact method IDs and JUnit verdict,completed,success,2027-01-02T01:34:18Z,2027-01-02T01:34:18Z,0.0
+aegis,R1,GMD,53228404177,164838294916,Instrumentation,12,Build instrumentation APKs,completed,skipped,2027-01-02T01:34:18Z,2027-01-02T01:34:18Z,0.0
+aegis,R1,GMD,53228404177,164838294916,Instrumentation,13,Record APK provenance,completed,skipped,2027-01-02T01:34:18Z,2027-01-02T01:34:18Z,0.0
+aegis,R1,GMD,53228404177,164838294916,Instrumentation,14,Transfer the APK pair,completed,skipped,2027-01-02T01:34:18Z,2027-01-02T01:34:18Z,0.0
+aegis,R1,GMD,53228404177,164838294916,Instrumentation,15,Archive instrumentation context and reports,completed,success,2027-01-02T01:34:18Z,2027-01-02T01:34:19Z,1.0
+aegis,R1,GMD,53228404177,164838294916,Instrumentation,29,Post Prepare upstream instrumentation,completed,success,2027-01-02T01:34:19Z,2027-01-02T01:34:23Z,4.0
+aegis,R1,GMD,53228404177,164838294916,Instrumentation,30,Post Check out study tools,completed,success,2027-01-02T01:34:23Z,2027-01-02T01:34:23Z,0.0
+aegis,R1,GMD,53228404177,164838294916,Instrumentation,31,Complete job,completed,success,2027-01-02T01:34:23Z,2027-01-02T01:34:23Z,0.0
+aegis,R1,Custom,53228521786,164841252451,Check slot,1,Set up job,completed,success,2027-01-02T01:34:42Z,2027-01-02T01:34:44Z,2.0
+aegis,R1,Custom,53228521786,164841252451,Check slot,2,Check out study tools,completed,success,2027-01-02T01:34:44Z,2027-01-02T01:34:45Z,1.0
+aegis,R1,Custom,53228521786,164841252451,Check slot,3,"Check plan, duplicate slots and prerequisites",completed,success,2027-01-02T01:34:45Z,2027-01-02T01:34:46Z,1.0
+aegis,R1,Custom,53228521786,164841252451,Check slot,6,Post Check out study tools,completed,success,2027-01-02T01:34:46Z,2027-01-02T01:34:46Z,0.0
+aegis,R1,Custom,53228521786,164841252451,Check slot,7,Complete job,completed,success,2027-01-02T01:34:46Z,2027-01-02T01:34:46Z,0.0
+aegis,R1,Custom,53228521786,164841377241,Build Aegis,1,Set up job,completed,success,2027-01-02T01:35:01Z,2027-01-02T01:35:02Z,1.0
+aegis,R1,Custom,53228521786,164841377241,Build Aegis,2,Check out study tools,completed,success,2027-01-02T01:35:02Z,2027-01-02T01:35:03Z,1.0
+aegis,R1,Custom,53228521786,164841377241,Build Aegis,3,Prepare upstream build,completed,success,2027-01-02T01:35:03Z,2027-01-02T01:35:07Z,4.0
+aegis,R1,Custom,53228521786,164841377241,Build Aegis,4,Build the app,completed,failure,2027-01-02T01:35:07Z,2027-01-02T01:38:39Z,212.0
+aegis,R1,Custom,53228521786,164841377241,Build Aegis,5,Upload debug APK,completed,skipped,2027-01-02T01:38:39Z,2027-01-02T01:38:39Z,0.0
+aegis,R1,Custom,53228521786,164841377241,Build Aegis,6,Save build environment,completed,success,2027-01-02T01:38:39Z,2027-01-02T01:38:40Z,1.0
+aegis,R1,Custom,53228521786,164841377241,Build Aegis,11,Post Prepare upstream build,completed,success,2027-01-02T01:38:40Z,2027-01-02T01:38:40Z,0.0
+aegis,R1,Custom,53228521786,164841377241,Build Aegis,12,Post Check out study tools,completed,success,2027-01-02T01:38:40Z,2027-01-02T01:38:40Z,0.0
+aegis,R1,Custom,53228521786,164841377241,Build Aegis,13,Complete job,completed,success,2027-01-02T01:38:40Z,2027-01-02T01:38:40Z,0.0
+aegis,R1,Custom,53228521786,164841377612,Instrumentation,1,Set up job,completed,success,2027-01-02T01:34:50Z,2027-01-02T01:34:51Z,1.0
+aegis,R1,Custom,53228521786,164841377612,Instrumentation,2,Check out study tools,completed,success,2027-01-02T01:34:51Z,2027-01-02T01:34:52Z,1.0
+aegis,R1,Custom,53228521786,164841377612,Instrumentation,3,Prepare upstream instrumentation,completed,success,2027-01-02T01:34:52Z,2027-01-02T01:34:55Z,3.0
+aegis,R1,Custom,53228521786,164841377612,Instrumentation,4,Reject stale test outputs,completed,success,2027-01-02T01:34:55Z,2027-01-02T01:34:55Z,0.0
+aegis,R1,Custom,53228521786,164841377612,Instrumentation,5,Enable KVM for the emulator,completed,success,2027-01-02T01:34:55Z,2027-01-02T01:34:55Z,0.0
+aegis,R1,Custom,53228521786,164841377612,Instrumentation,6,Run instrumentation tests,completed,skipped,2027-01-02T01:34:55Z,2027-01-02T01:34:55Z,0.0
+aegis,R1,Custom,53228521786,164841377612,Instrumentation,7,Run instrumentation tests,completed,skipped,2027-01-02T01:34:55Z,2027-01-02T01:34:55Z,0.0
+aegis,R1,Custom,53228521786,164841377612,Instrumentation,8,Run instrumentation tests,completed,success,2027-01-02T01:34:55Z,2027-01-02T01:44:44Z,589.0
+aegis,R1,Custom,53228521786,164841377612,Instrumentation,9,Run instrumentation tests,completed,skipped,2027-01-02T01:44:44Z,2027-01-02T01:44:44Z,0.0
+aegis,R1,Custom,53228521786,164841377612,Instrumentation,10,Record managed device settings when available,completed,skipped,2027-01-02T01:44:44Z,2027-01-02T01:44:44Z,0.0
+aegis,R1,Custom,53228521786,164841377612,Instrumentation,11,Check exact method IDs and JUnit verdict,completed,success,2027-01-02T01:44:44Z,2027-01-02T01:44:45Z,1.0
+aegis,R1,Custom,53228521786,164841377612,Instrumentation,12,Build instrumentation APKs,completed,skipped,2027-01-02T01:44:45Z,2027-01-02T01:44:45Z,0.0
+aegis,R1,Custom,53228521786,164841377612,Instrumentation,13,Record APK provenance,completed,skipped,2027-01-02T01:44:45Z,2027-01-02T01:44:45Z,0.0
+aegis,R1,Custom,53228521786,164841377612,Instrumentation,14,Transfer the APK pair,completed,skipped,2027-01-02T01:44:45Z,2027-01-02T01:44:45Z,0.0
+aegis,R1,Custom,53228521786,164841377612,Instrumentation,15,Archive instrumentation context and reports,completed,success,2027-01-02T01:44:45Z,2027-01-02T01:44:45Z,0.0
+aegis,R1,Custom,53228521786,164841377612,Instrumentation,29,Post Prepare upstream instrumentation,completed,success,2027-01-02T01:44:45Z,2027-01-02T01:44:50Z,5.0
+aegis,R1,Custom,53228521786,164841377612,Instrumentation,30,Post Check out study tools,completed,success,2027-01-02T01:44:50Z,2027-01-02T01:44:50Z,0.0
+aegis,R1,Custom,53228521786,164841377612,Instrumentation,31,Complete job,completed,success,2027-01-02T01:44:50Z,2027-01-02T01:44:50Z,0.0
+aegis,R1,Third-Party,53228551919,164844815036,Check slot,1,Set up job,completed,success,2027-01-02T01:44:54Z,2027-01-02T01:44:54Z,0.0
+aegis,R1,Third-Party,53228551919,164844815036,Check slot,2,Check out study tools,completed,success,2027-01-02T01:44:54Z,2027-01-02T01:44:55Z,1.0
+aegis,R1,Third-Party,53228551919,164844815036,Check slot,3,"Check plan, duplicate slots and prerequisites",completed,success,2027-01-02T01:44:55Z,2027-01-02T01:44:56Z,1.0
+aegis,R1,Third-Party,53228551919,164844815036,Check slot,6,Post Check out study tools,completed,success,2027-01-02T01:44:56Z,2027-01-02T01:44:56Z,0.0
+aegis,R1,Third-Party,53228551919,164844815036,Check slot,7,Complete job,completed,success,2027-01-02T01:44:56Z,2027-01-02T01:44:56Z,0.0
+aegis,R1,Third-Party,53228551919,164844849029,Build Aegis,1,Set up job,completed,success,2027-01-02T01:45:18Z,2027-01-02T01:45:20Z,2.0
+aegis,R1,Third-Party,53228551919,164844849029,Build Aegis,2,Check out study tools,completed,success,2027-01-02T01:45:20Z,2027-01-02T01:45:21Z,1.0
+aegis,R1,Third-Party,53228551919,164844849029,Build Aegis,3,Prepare upstream build,completed,success,2027-01-02T01:45:21Z,2027-01-02T01:45:26Z,5.0
+aegis,R1,Third-Party,53228551919,164844849029,Build Aegis,4,Build the app,completed,failure,2027-01-02T01:45:26Z,2027-01-02T01:47:33Z,127.0
+aegis,R1,Third-Party,53228551919,164844849029,Build Aegis,5,Upload debug APK,completed,skipped,2027-01-02T01:47:33Z,2027-01-02T01:47:33Z,0.0
+aegis,R1,Third-Party,53228551919,164844849029,Build Aegis,6,Save build environment,completed,success,2027-01-02T01:47:33Z,2027-01-02T01:47:35Z,2.0
+aegis,R1,Third-Party,53228551919,164844849029,Build Aegis,11,Post Prepare upstream build,completed,success,2027-01-02T01:47:35Z,2027-01-02T01:47:35Z,0.0
+aegis,R1,Third-Party,53228551919,164844849029,Build Aegis,12,Post Check out study tools,completed,success,2027-01-02T01:47:35Z,2027-01-02T01:47:35Z,0.0
+aegis,R1,Third-Party,53228551919,164844849029,Build Aegis,13,Complete job,completed,success,2027-01-02T01:47:35Z,2027-01-02T01:47:35Z,0.0
+aegis,R1,Third-Party,53228551919,164844849419,Instrumentation,1,Set up job,completed,success,2027-01-02T01:45:00Z,2027-01-02T01:45:02Z,2.0
+aegis,R1,Third-Party,53228551919,164844849419,Instrumentation,2,Check out study tools,completed,success,2027-01-02T01:45:02Z,2027-01-02T01:45:03Z,1.0
+aegis,R1,Third-Party,53228551919,164844849419,Instrumentation,3,Prepare upstream instrumentation,completed,success,2027-01-02T01:45:03Z,2027-01-02T01:45:09Z,6.0
+aegis,R1,Third-Party,53228551919,164844849419,Instrumentation,4,Reject stale test outputs,completed,success,2027-01-02T01:45:09Z,2027-01-02T01:45:09Z,0.0
+aegis,R1,Third-Party,53228551919,164844849419,Instrumentation,5,Enable KVM for the emulator,completed,skipped,2027-01-02T01:45:09Z,2027-01-02T01:45:09Z,0.0
+aegis,R1,Third-Party,53228551919,164844849419,Instrumentation,6,Run instrumentation tests,completed,skipped,2027-01-02T01:45:09Z,2027-01-02T01:45:09Z,0.0
+aegis,R1,Third-Party,53228551919,164844849419,Instrumentation,7,Run instrumentation tests,completed,skipped,2027-01-02T01:45:09Z,2027-01-02T01:45:09Z,0.0
+aegis,R1,Third-Party,53228551919,164844849419,Instrumentation,8,Run instrumentation tests,completed,skipped,2027-01-02T01:45:09Z,2027-01-02T01:45:09Z,0.0
+aegis,R1,Third-Party,53228551919,164844849419,Instrumentation,9,Run instrumentation tests,completed,skipped,2027-01-02T01:45:09Z,2027-01-02T01:45:09Z,0.0
+aegis,R1,Third-Party,53228551919,164844849419,Instrumentation,10,Record managed device settings when available,completed,skipped,2027-01-02T01:45:09Z,2027-01-02T01:45:09Z,0.0
+aegis,R1,Third-Party,53228551919,164844849419,Instrumentation,11,Check exact method IDs and JUnit verdict,completed,skipped,2027-01-02T01:45:09Z,2027-01-02T01:45:09Z,0.0
+aegis,R1,Third-Party,53228551919,164844849419,Instrumentation,12,Build instrumentation APKs,completed,success,2027-01-02T01:45:09Z,2027-01-02T01:47:17Z,128.0
+aegis,R1,Third-Party,53228551919,164844849419,Instrumentation,13,Record APK provenance,completed,success,2027-01-02T01:47:17Z,2027-01-02T01:47:17Z,0.0
+aegis,R1,Third-Party,53228551919,164844849419,Instrumentation,14,Transfer the APK pair,completed,success,2027-01-02T01:47:17Z,2027-01-02T01:47:19Z,2.0
+aegis,R1,Third-Party,53228551919,164844849419,Instrumentation,15,Archive instrumentation context and reports,completed,success,2027-01-02T01:47:19Z,2027-01-02T01:47:20Z,1.0
+aegis,R1,Third-Party,53228551919,164844849419,Instrumentation,29,Post Prepare upstream instrumentation,completed,success,2027-01-02T01:47:20Z,2027-01-02T01:47:24Z,4.0
+aegis,R1,Third-Party,53228551919,164844849419,Instrumentation,30,Post Check out study tools,completed,success,2027-01-02T01:47:24Z,2027-01-02T01:47:24Z,0.0
+aegis,R1,Third-Party,53228551919,164844849419,Instrumentation,31,Complete job,completed,success,2027-01-02T01:47:24Z,2027-01-02T01:47:24Z,0.0
+aegis,R1,Third-Party,53228551919,164845679344,Firebase Test Lab,1,Set up job,completed,success,2027-01-02T01:47:28Z,2027-01-02T01:47:29Z,1.0
+aegis,R1,Third-Party,53228551919,164845679344,Firebase Test Lab,2,Check out study tools,completed,success,2027-01-02T01:47:29Z,2027-01-02T01:47:30Z,1.0
+aegis,R1,Third-Party,53228551919,164845679344,Firebase Test Lab,3,Validate the repository variable JSS_FTL_CONFIG,completed,success,2027-01-02T01:47:30Z,2027-01-02T01:47:30Z,0.0
+aegis,R1,Third-Party,53228551919,164845679344,Firebase Test Lab,4,Download this run's APK pair without running project code,completed,success,2027-01-02T01:47:30Z,2027-01-02T01:47:31Z,1.0
+aegis,R1,Third-Party,53228551919,164845679344,Firebase Test Lab,5,Set up Google Cloud CLI,completed,success,2027-01-02T01:47:31Z,2027-01-02T01:47:36Z,5.0
+aegis,R1,Third-Party,53228551919,164845679344,Firebase Test Lab,6,Authenticate with a short-lived Google token,completed,success,2027-01-02T01:47:36Z,2027-01-02T01:47:36Z,0.0
+aegis,R1,Third-Party,53228551919,164845679344,Firebase Test Lab,7,"Verify Firebase access, device availability and any APK pair",completed,success,2027-01-02T01:47:36Z,2027-01-02T01:47:38Z,2.0
+aegis,R1,Third-Party,53228551919,164845679344,Firebase Test Lab,8,Reserve this repetition once,completed,success,2027-01-02T01:47:38Z,2027-01-02T01:47:40Z,2.0
+aegis,R1,Third-Party,53228551919,164845679344,Firebase Test Lab,9,Run instrumentation tests,completed,failure,2027-01-02T01:47:40Z,2027-01-02T01:51:07Z,207.0
+aegis,R1,Third-Party,53228551919,164845679344,Firebase Test Lab,10,"Check matrix identity, case IDs and aggregate outcome",completed,failure,2027-01-02T01:51:07Z,2027-01-02T01:51:08Z,1.0
+aegis,R1,Third-Party,53228551919,164845679344,Firebase Test Lab,11,Save redacted build and matrix evidence,completed,success,2027-01-02T01:51:08Z,2027-01-02T01:51:08Z,0.0
+aegis,R1,Third-Party,53228551919,164845679344,Firebase Test Lab,21,Post Authenticate with a short-lived Google token,completed,success,2027-01-02T01:51:08Z,2027-01-02T01:51:08Z,0.0
+aegis,R1,Third-Party,53228551919,164845679344,Firebase Test Lab,22,Post Check out study tools,completed,success,2027-01-02T01:51:08Z,2027-01-02T01:51:09Z,1.0
+aegis,R1,Third-Party,53228551919,164845679344,Firebase Test Lab,23,Complete job,completed,success,2027-01-02T01:51:09Z,2027-01-02T01:51:09Z,0.0

@@ -1,0 +1,99 @@
+{
+  "run_id": 53227658119,
+  "project": "migration",
+  "style": "Third-Party",
+  "repetition": "R1",
+  "controller_sha": "cacec16a834794bfcf4d6750bbf8405cfa1e7c13",
+  "source_sha": "11b4c9d97d6bb0b2676b1fed6f0a8f2653a6a18c",
+  "api": "29",
+  "invocation": "success",
+  "issues": [],
+  "artifacts": {
+    "build": {
+      "id": 18436634677,
+      "digest": "sha256:7ce549fc94c46bfd146a48c9b9c163339695a0c935e499dd1fa7db564c42a8da"
+    },
+    "test": {
+      "id": 18436882527,
+      "digest": "sha256:be459fb2f3f32602bef5f66dc3a73cb0c0d49d4f632ba2aea2b8b77d682b4dcd"
+    },
+    "cloud": {
+      "id": 18437390635,
+      "digest": "sha256:689969bec9fade6e25fb8b5317c48137d5b5b6b47e3dcb2aebac70e9611e47c7"
+    }
+  },
+  "workload_match": true,
+  "verdict": "aggregate_passed",
+  "counts": {
+    "unknown": 13
+  },
+  "cases": [
+    {
+      "id": "com.google.samples.apps.sunflower.GardenActivityTest#clickAddPlant_OpensPlantList",
+      "status": "unknown"
+    },
+    {
+      "id": "com.google.samples.apps.sunflower.PlantDetailFragmentTest#testPlantName",
+      "status": "unknown"
+    },
+    {
+      "id": "com.google.samples.apps.sunflower.PlantDetailFragmentTest#testShareTextIntent",
+      "status": "unknown"
+    },
+    {
+      "id": "com.google.samples.apps.sunflower.data.GardenPlantingDaoTest#testGetGardenPlantingForPlant",
+      "status": "unknown"
+    },
+    {
+      "id": "com.google.samples.apps.sunflower.data.GardenPlantingDaoTest#testGetGardenPlantingForPlant_notFound",
+      "status": "unknown"
+    },
+    {
+      "id": "com.google.samples.apps.sunflower.data.GardenPlantingDaoTest#testDeleteGardenPlanting",
+      "status": "unknown"
+    },
+    {
+      "id": "com.google.samples.apps.sunflower.data.GardenPlantingDaoTest#testGetGardenPlantings",
+      "status": "unknown"
+    },
+    {
+      "id": "com.google.samples.apps.sunflower.data.GardenPlantingDaoTest#testGetPlantAndGardenPlantings",
+      "status": "unknown"
+    },
+    {
+      "id": "com.google.samples.apps.sunflower.data.PlantDaoTest#testGetPlant",
+      "status": "unknown"
+    },
+    {
+      "id": "com.google.samples.apps.sunflower.data.PlantDaoTest#testGetPlantsWithGrowZoneNumber",
+      "status": "unknown"
+    },
+    {
+      "id": "com.google.samples.apps.sunflower.data.PlantDaoTest#testGetPlants",
+      "status": "unknown"
+    },
+    {
+      "id": "com.google.samples.apps.sunflower.viewmodels.PlantDetailViewModelTest#testDefaultValues",
+      "status": "unknown"
+    },
+    {
+      "id": "com.google.samples.apps.sunflower.worker.RefreshMainDataWorkTest#testRefreshMainDataWork",
+      "status": "unknown"
+    }
+  ],
+  "xml_match": null,
+  "build_cache_hit": "miss",
+  "test_cache_hit": "true",
+  "matrix_id": "matrix-1dwxjb3ditx20",
+  "runner_image": "20261214.36.1",
+  "build_runner_image": "20261220.41.1",
+  "abi": "arm64-v8a",
+  "run_conclusion": "success",
+  "matrix_outcome": "SUCCESS",
+  "apk_sha256": {
+    "app.apk": "30c106ba32ffa195429e92bc8654319b3e2329c4563e4bf7395b2cb701636db4",
+    "test.apk": "ab7b008b72441485525198c9748204663fb44fc53a3fef07ac554ae672fc904d"
+  },
+  "execution_id": "matrix-1dwxjb3ditx20_execution-2i4wohrk8a55m",
+  "ok": true
+}

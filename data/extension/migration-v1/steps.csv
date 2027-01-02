@@ -1,0 +1,147 @@
+project,repetition,style,run_id,job_id,job,number,name,status,conclusion,started_at,completed_at,duration_s
+migration,R1,Third-Party,53227658119,164833020699,Check slot,1,Set up job,completed,success,2027-01-02T01:10:56Z,2027-01-02T01:10:57Z,1.0
+migration,R1,Third-Party,53227658119,164833020699,Check slot,2,Check out study tools,completed,success,2027-01-02T01:10:57Z,2027-01-02T01:10:58Z,1.0
+migration,R1,Third-Party,53227658119,164833020699,Check slot,3,"Check plan, duplicate slots and prerequisites",completed,success,2027-01-02T01:10:59Z,2027-01-02T01:10:59Z,0.0
+migration,R1,Third-Party,53227658119,164833020699,Check slot,6,Post Check out study tools,completed,success,2027-01-02T01:10:59Z,2027-01-02T01:10:59Z,0.0
+migration,R1,Third-Party,53227658119,164833020699,Check slot,7,Complete job,completed,success,2027-01-02T01:10:59Z,2027-01-02T01:10:59Z,0.0
+migration,R1,Third-Party,53227658119,164833057370,Build and lint MigrationCodelab,1,Set up job,completed,success,2027-01-02T01:11:03Z,2027-01-02T01:11:04Z,1.0
+migration,R1,Third-Party,53227658119,164833057370,Build and lint MigrationCodelab,2,Check out study tools,completed,success,2027-01-02T01:11:04Z,2027-01-02T01:11:05Z,1.0
+migration,R1,Third-Party,53227658119,164833057370,Build and lint MigrationCodelab,3,Prepare upstream build,completed,success,2027-01-02T01:11:05Z,2027-01-02T01:11:15Z,10.0
+migration,R1,Third-Party,53227658119,164833057370,Build and lint MigrationCodelab,4,Build project,completed,success,2027-01-02T01:11:15Z,2027-01-02T01:14:45Z,210.0
+migration,R1,Third-Party,53227658119,164833057370,Build and lint MigrationCodelab,5,Upload build outputs,completed,success,2027-01-02T01:14:45Z,2027-01-02T01:14:47Z,2.0
+migration,R1,Third-Party,53227658119,164833057370,Build and lint MigrationCodelab,6,Upload build reports,completed,success,2027-01-02T01:14:47Z,2027-01-02T01:14:49Z,2.0
+migration,R1,Third-Party,53227658119,164833057370,Build and lint MigrationCodelab,7,Save build environment,completed,success,2027-01-02T01:14:49Z,2027-01-02T01:14:50Z,1.0
+migration,R1,Third-Party,53227658119,164833057370,Build and lint MigrationCodelab,13,Post Prepare upstream build,completed,success,2027-01-02T01:14:50Z,2027-01-02T01:14:56Z,6.0
+migration,R1,Third-Party,53227658119,164833057370,Build and lint MigrationCodelab,14,Post Check out study tools,completed,success,2027-01-02T01:14:56Z,2027-01-02T01:14:56Z,0.0
+migration,R1,Third-Party,53227658119,164833057370,Build and lint MigrationCodelab,15,Complete job,completed,success,2027-01-02T01:14:56Z,2027-01-02T01:14:57Z,1.0
+migration,R1,Third-Party,53227658119,164834460340,Instrumentation,1,Set up job,completed,success,2027-01-02T01:15:20Z,2027-01-02T01:15:22Z,2.0
+migration,R1,Third-Party,53227658119,164834460340,Instrumentation,2,Check out study tools,completed,success,2027-01-02T01:15:22Z,2027-01-02T01:15:22Z,0.0
+migration,R1,Third-Party,53227658119,164834460340,Instrumentation,3,Prepare upstream instrumentation,completed,success,2027-01-02T01:15:22Z,2027-01-02T01:15:36Z,14.0
+migration,R1,Third-Party,53227658119,164834460340,Instrumentation,4,Reject stale test outputs,completed,success,2027-01-02T01:15:36Z,2027-01-02T01:15:36Z,0.0
+migration,R1,Third-Party,53227658119,164834460340,Instrumentation,5,Enable KVM for the emulator,completed,skipped,2027-01-02T01:15:36Z,2027-01-02T01:15:36Z,0.0
+migration,R1,Third-Party,53227658119,164834460340,Instrumentation,6,Run instrumentation tests,completed,skipped,2027-01-02T01:15:36Z,2027-01-02T01:15:36Z,0.0
+migration,R1,Third-Party,53227658119,164834460340,Instrumentation,7,Run instrumentation tests,completed,skipped,2027-01-02T01:15:36Z,2027-01-02T01:15:36Z,0.0
+migration,R1,Third-Party,53227658119,164834460340,Instrumentation,8,Run instrumentation tests,completed,skipped,2027-01-02T01:15:36Z,2027-01-02T01:15:36Z,0.0
+migration,R1,Third-Party,53227658119,164834460340,Instrumentation,9,Run instrumentation tests,completed,skipped,2027-01-02T01:15:36Z,2027-01-02T01:15:36Z,0.0
+migration,R1,Third-Party,53227658119,164834460340,Instrumentation,10,Record managed device settings when available,completed,skipped,2027-01-02T01:15:36Z,2027-01-02T01:15:36Z,0.0
+migration,R1,Third-Party,53227658119,164834460340,Instrumentation,11,Check exact method IDs and JUnit verdict,completed,skipped,2027-01-02T01:15:36Z,2027-01-02T01:15:36Z,0.0
+migration,R1,Third-Party,53227658119,164834460340,Instrumentation,12,Build instrumentation APKs,completed,success,2027-01-02T01:15:36Z,2027-01-02T01:16:17Z,41.0
+migration,R1,Third-Party,53227658119,164834460340,Instrumentation,13,Record APK provenance,completed,success,2027-01-02T01:16:17Z,2027-01-02T01:16:17Z,0.0
+migration,R1,Third-Party,53227658119,164834460340,Instrumentation,14,Transfer the APK pair,completed,success,2027-01-02T01:16:17Z,2027-01-02T01:16:18Z,1.0
+migration,R1,Third-Party,53227658119,164834460340,Instrumentation,15,Archive instrumentation context and reports,completed,success,2027-01-02T01:16:18Z,2027-01-02T01:16:19Z,1.0
+migration,R1,Third-Party,53227658119,164834460340,Instrumentation,29,Post Prepare upstream instrumentation,completed,success,2027-01-02T01:16:19Z,2027-01-02T01:16:20Z,1.0
+migration,R1,Third-Party,53227658119,164834460340,Instrumentation,30,Post Check out study tools,completed,success,2027-01-02T01:16:20Z,2027-01-02T01:16:20Z,0.0
+migration,R1,Third-Party,53227658119,164834460340,Instrumentation,31,Complete job,completed,success,2027-01-02T01:16:20Z,2027-01-02T01:16:20Z,0.0
+migration,R1,Third-Party,53227658119,164834953576,Firebase Test Lab,1,Set up job,completed,success,2027-01-02T01:16:24Z,2027-01-02T01:16:27Z,3.0
+migration,R1,Third-Party,53227658119,164834953576,Firebase Test Lab,2,Check out study tools,completed,success,2027-01-02T01:16:27Z,2027-01-02T01:16:28Z,1.0
+migration,R1,Third-Party,53227658119,164834953576,Firebase Test Lab,3,Validate the repository variable JSS_FTL_CONFIG,completed,success,2027-01-02T01:16:28Z,2027-01-02T01:16:28Z,0.0
+migration,R1,Third-Party,53227658119,164834953576,Firebase Test Lab,4,Download this run's APK pair without running project code,completed,success,2027-01-02T01:16:28Z,2027-01-02T01:16:30Z,2.0
+migration,R1,Third-Party,53227658119,164834953576,Firebase Test Lab,5,Set up Google Cloud CLI,completed,success,2027-01-02T01:16:30Z,2027-01-02T01:16:34Z,4.0
+migration,R1,Third-Party,53227658119,164834953576,Firebase Test Lab,6,Authenticate with a short-lived Google token,completed,success,2027-01-02T01:16:34Z,2027-01-02T01:16:35Z,1.0
+migration,R1,Third-Party,53227658119,164834953576,Firebase Test Lab,7,"Verify Firebase access, device availability and any APK pair",completed,success,2027-01-02T01:16:35Z,2027-01-02T01:16:37Z,2.0
+migration,R1,Third-Party,53227658119,164834953576,Firebase Test Lab,8,Reserve this repetition once,completed,success,2027-01-02T01:16:37Z,2027-01-02T01:16:38Z,1.0
+migration,R1,Third-Party,53227658119,164834953576,Firebase Test Lab,9,Run instrumentation tests,completed,success,2027-01-02T01:16:38Z,2027-01-02T01:17:57Z,79.0
+migration,R1,Third-Party,53227658119,164834953576,Firebase Test Lab,10,"Check matrix identity, case IDs and aggregate outcome",completed,success,2027-01-02T01:17:57Z,2027-01-02T01:17:57Z,0.0
+migration,R1,Third-Party,53227658119,164834953576,Firebase Test Lab,11,Save redacted build and matrix evidence,completed,success,2027-01-02T01:17:57Z,2027-01-02T01:17:59Z,2.0
+migration,R1,Third-Party,53227658119,164834953576,Firebase Test Lab,21,Post Authenticate with a short-lived Google token,completed,success,2027-01-02T01:17:59Z,2027-01-02T01:17:59Z,0.0
+migration,R1,Third-Party,53227658119,164834953576,Firebase Test Lab,22,Post Check out study tools,completed,success,2027-01-02T01:17:59Z,2027-01-02T01:17:59Z,0.0
+migration,R1,Third-Party,53227658119,164834953576,Firebase Test Lab,23,Complete job,completed,success,2027-01-02T01:17:59Z,2027-01-02T01:17:59Z,0.0
+migration,R1,GMD,53227780508,164835556920,Check slot,1,Set up job,completed,success,2027-01-02T01:18:08Z,2027-01-02T01:18:08Z,0.0
+migration,R1,GMD,53227780508,164835556920,Check slot,2,Check out study tools,completed,success,2027-01-02T01:18:08Z,2027-01-02T01:18:09Z,1.0
+migration,R1,GMD,53227780508,164835556920,Check slot,3,"Check plan, duplicate slots and prerequisites",completed,success,2027-01-02T01:18:10Z,2027-01-02T01:18:10Z,0.0
+migration,R1,GMD,53227780508,164835556920,Check slot,6,Post Check out study tools,completed,success,2027-01-02T01:18:10Z,2027-01-02T01:18:10Z,0.0
+migration,R1,GMD,53227780508,164835556920,Check slot,7,Complete job,completed,success,2027-01-02T01:18:10Z,2027-01-02T01:18:10Z,0.0
+migration,R1,GMD,53227780508,164835604720,Build and lint MigrationCodelab,1,Set up job,completed,success,2027-01-02T01:18:15Z,2027-01-02T01:18:16Z,1.0
+migration,R1,GMD,53227780508,164835604720,Build and lint MigrationCodelab,2,Check out study tools,completed,success,2027-01-02T01:18:16Z,2027-01-02T01:18:16Z,0.0
+migration,R1,GMD,53227780508,164835604720,Build and lint MigrationCodelab,3,Prepare upstream build,completed,success,2027-01-02T01:18:16Z,2027-01-02T01:18:26Z,10.0
+migration,R1,GMD,53227780508,164835604720,Build and lint MigrationCodelab,4,Build project,completed,success,2027-01-02T01:18:26Z,2027-01-02T01:21:27Z,181.0
+migration,R1,GMD,53227780508,164835604720,Build and lint MigrationCodelab,5,Upload build outputs,completed,success,2027-01-02T01:21:27Z,2027-01-02T01:21:28Z,1.0
+migration,R1,GMD,53227780508,164835604720,Build and lint MigrationCodelab,6,Upload build reports,completed,success,2027-01-02T01:21:28Z,2027-01-02T01:21:29Z,1.0
+migration,R1,GMD,53227780508,164835604720,Build and lint MigrationCodelab,7,Save build environment,completed,success,2027-01-02T01:21:29Z,2027-01-02T01:21:30Z,1.0
+migration,R1,GMD,53227780508,164835604720,Build and lint MigrationCodelab,13,Post Prepare upstream build,completed,success,2027-01-02T01:21:30Z,2027-01-02T01:21:36Z,6.0
+migration,R1,GMD,53227780508,164835604720,Build and lint MigrationCodelab,14,Post Check out study tools,completed,success,2027-01-02T01:21:36Z,2027-01-02T01:21:36Z,0.0
+migration,R1,GMD,53227780508,164835604720,Build and lint MigrationCodelab,15,Complete job,completed,success,2027-01-02T01:21:36Z,2027-01-02T01:21:36Z,0.0
+migration,R1,GMD,53227780508,164836816252,Instrumentation,1,Set up job,completed,success,2027-01-02T01:21:41Z,2027-01-02T01:21:43Z,2.0
+migration,R1,GMD,53227780508,164836816252,Instrumentation,2,Check out study tools,completed,success,2027-01-02T01:21:43Z,2027-01-02T01:21:44Z,1.0
+migration,R1,GMD,53227780508,164836816252,Instrumentation,3,Prepare upstream instrumentation,completed,success,2027-01-02T01:21:44Z,2027-01-02T01:22:04Z,20.0
+migration,R1,GMD,53227780508,164836816252,Instrumentation,4,Reject stale test outputs,completed,success,2027-01-02T01:22:04Z,2027-01-02T01:22:04Z,0.0
+migration,R1,GMD,53227780508,164836816252,Instrumentation,5,Enable KVM for the emulator,completed,success,2027-01-02T01:22:04Z,2027-01-02T01:22:05Z,1.0
+migration,R1,GMD,53227780508,164836816252,Instrumentation,6,Run instrumentation tests,completed,skipped,2027-01-02T01:22:05Z,2027-01-02T01:22:05Z,0.0
+migration,R1,GMD,53227780508,164836816252,Instrumentation,7,Run instrumentation tests,completed,skipped,2027-01-02T01:22:05Z,2027-01-02T01:22:05Z,0.0
+migration,R1,GMD,53227780508,164836816252,Instrumentation,8,Run instrumentation tests,completed,skipped,2027-01-02T01:22:05Z,2027-01-02T01:22:05Z,0.0
+migration,R1,GMD,53227780508,164836816252,Instrumentation,9,Run instrumentation tests,completed,success,2027-01-02T01:22:05Z,2027-01-02T01:24:18Z,133.0
+migration,R1,GMD,53227780508,164836816252,Instrumentation,10,Record managed device settings when available,completed,success,2027-01-02T01:24:18Z,2027-01-02T01:24:18Z,0.0
+migration,R1,GMD,53227780508,164836816252,Instrumentation,11,Check exact method IDs and JUnit verdict,completed,success,2027-01-02T01:24:18Z,2027-01-02T01:24:18Z,0.0
+migration,R1,GMD,53227780508,164836816252,Instrumentation,12,Build instrumentation APKs,completed,skipped,2027-01-02T01:24:18Z,2027-01-02T01:24:18Z,0.0
+migration,R1,GMD,53227780508,164836816252,Instrumentation,13,Record APK provenance,completed,skipped,2027-01-02T01:24:18Z,2027-01-02T01:24:18Z,0.0
+migration,R1,GMD,53227780508,164836816252,Instrumentation,14,Transfer the APK pair,completed,skipped,2027-01-02T01:24:18Z,2027-01-02T01:24:18Z,0.0
+migration,R1,GMD,53227780508,164836816252,Instrumentation,15,Archive instrumentation context and reports,completed,success,2027-01-02T01:24:18Z,2027-01-02T01:24:20Z,2.0
+migration,R1,GMD,53227780508,164836816252,Instrumentation,29,Post Prepare upstream instrumentation,completed,success,2027-01-02T01:24:20Z,2027-01-02T01:24:20Z,0.0
+migration,R1,GMD,53227780508,164836816252,Instrumentation,30,Post Check out study tools,completed,success,2027-01-02T01:24:20Z,2027-01-02T01:24:21Z,1.0
+migration,R1,GMD,53227780508,164836816252,Instrumentation,31,Complete job,completed,success,2027-01-02T01:24:21Z,2027-01-02T01:24:21Z,0.0
+migration,R1,Community,53228502924,164837789318,Check slot,1,Set up job,completed,success,2027-01-02T01:24:27Z,2027-01-02T01:24:28Z,1.0
+migration,R1,Community,53228502924,164837789318,Check slot,2,Check out study tools,completed,success,2027-01-02T01:24:28Z,2027-01-02T01:24:30Z,2.0
+migration,R1,Community,53228502924,164837789318,Check slot,3,"Check plan, duplicate slots and prerequisites",completed,success,2027-01-02T01:24:30Z,2027-01-02T01:24:30Z,0.0
+migration,R1,Community,53228502924,164837789318,Check slot,6,Post Check out study tools,completed,success,2027-01-02T01:24:30Z,2027-01-02T01:24:31Z,1.0
+migration,R1,Community,53228502924,164837789318,Check slot,7,Complete job,completed,success,2027-01-02T01:24:31Z,2027-01-02T01:24:31Z,0.0
+migration,R1,Community,53228502924,164837837620,Build and lint MigrationCodelab,1,Set up job,completed,success,2027-01-02T01:24:47Z,2027-01-02T01:24:48Z,1.0
+migration,R1,Community,53228502924,164837837620,Build and lint MigrationCodelab,2,Check out study tools,completed,success,2027-01-02T01:24:48Z,2027-01-02T01:24:49Z,1.0
+migration,R1,Community,53228502924,164837837620,Build and lint MigrationCodelab,3,Prepare upstream build,completed,success,2027-01-02T01:24:49Z,2027-01-02T01:24:56Z,7.0
+migration,R1,Community,53228502924,164837837620,Build and lint MigrationCodelab,4,Build project,completed,success,2027-01-02T01:24:56Z,2027-01-02T01:27:23Z,147.0
+migration,R1,Community,53228502924,164837837620,Build and lint MigrationCodelab,5,Upload build outputs,completed,success,2027-01-02T01:27:23Z,2027-01-02T01:27:24Z,1.0
+migration,R1,Community,53228502924,164837837620,Build and lint MigrationCodelab,6,Upload build reports,completed,success,2027-01-02T01:27:24Z,2027-01-02T01:27:25Z,1.0
+migration,R1,Community,53228502924,164837837620,Build and lint MigrationCodelab,7,Save build environment,completed,success,2027-01-02T01:27:25Z,2027-01-02T01:27:26Z,1.0
+migration,R1,Community,53228502924,164837837620,Build and lint MigrationCodelab,13,Post Prepare upstream build,completed,success,2027-01-02T01:27:26Z,2027-01-02T01:27:31Z,5.0
+migration,R1,Community,53228502924,164837837620,Build and lint MigrationCodelab,14,Post Check out study tools,completed,success,2027-01-02T01:27:31Z,2027-01-02T01:27:31Z,0.0
+migration,R1,Community,53228502924,164837837620,Build and lint MigrationCodelab,15,Complete job,completed,success,2027-01-02T01:27:31Z,2027-01-02T01:27:31Z,0.0
+migration,R1,Community,53228502924,164838869795,Instrumentation,1,Set up job,completed,success,2027-01-02T01:27:44Z,2027-01-02T01:27:47Z,3.0
+migration,R1,Community,53228502924,164838869795,Instrumentation,2,Check out study tools,completed,success,2027-01-02T01:27:47Z,2027-01-02T01:27:48Z,1.0
+migration,R1,Community,53228502924,164838869795,Instrumentation,3,Prepare upstream instrumentation,completed,success,2027-01-02T01:27:48Z,2027-01-02T01:28:06Z,18.0
+migration,R1,Community,53228502924,164838869795,Instrumentation,4,Reject stale test outputs,completed,success,2027-01-02T01:28:06Z,2027-01-02T01:28:06Z,0.0
+migration,R1,Community,53228502924,164838869795,Instrumentation,5,Enable KVM for the emulator,completed,success,2027-01-02T01:28:06Z,2027-01-02T01:28:06Z,0.0
+migration,R1,Community,53228502924,164838869795,Instrumentation,6,Run instrumentation tests,completed,success,2027-01-02T01:28:06Z,2027-01-02T01:29:51Z,105.0
+migration,R1,Community,53228502924,164838869795,Instrumentation,7,Run instrumentation tests,completed,skipped,2027-01-02T01:29:51Z,2027-01-02T01:29:51Z,0.0
+migration,R1,Community,53228502924,164838869795,Instrumentation,8,Run instrumentation tests,completed,skipped,2027-01-02T01:29:51Z,2027-01-02T01:29:51Z,0.0
+migration,R1,Community,53228502924,164838869795,Instrumentation,9,Run instrumentation tests,completed,skipped,2027-01-02T01:29:51Z,2027-01-02T01:29:51Z,0.0
+migration,R1,Community,53228502924,164838869795,Instrumentation,10,Record managed device settings when available,completed,skipped,2027-01-02T01:29:51Z,2027-01-02T01:29:51Z,0.0
+migration,R1,Community,53228502924,164838869795,Instrumentation,11,Check exact method IDs and JUnit verdict,completed,success,2027-01-02T01:29:51Z,2027-01-02T01:29:52Z,1.0
+migration,R1,Community,53228502924,164838869795,Instrumentation,12,Build instrumentation APKs,completed,skipped,2027-01-02T01:29:52Z,2027-01-02T01:29:52Z,0.0
+migration,R1,Community,53228502924,164838869795,Instrumentation,13,Record APK provenance,completed,skipped,2027-01-02T01:29:52Z,2027-01-02T01:29:52Z,0.0
+migration,R1,Community,53228502924,164838869795,Instrumentation,14,Transfer the APK pair,completed,skipped,2027-01-02T01:29:52Z,2027-01-02T01:29:52Z,0.0
+migration,R1,Community,53228502924,164838869795,Instrumentation,15,Archive instrumentation context and reports,completed,success,2027-01-02T01:29:52Z,2027-01-02T01:29:53Z,1.0
+migration,R1,Community,53228502924,164838869795,Instrumentation,29,Post Prepare upstream instrumentation,completed,success,2027-01-02T01:29:53Z,2027-01-02T01:29:54Z,1.0
+migration,R1,Community,53228502924,164838869795,Instrumentation,30,Post Check out study tools,completed,success,2027-01-02T01:29:54Z,2027-01-02T01:29:54Z,0.0
+migration,R1,Community,53228502924,164838869795,Instrumentation,31,Complete job,completed,success,2027-01-02T01:29:54Z,2027-01-02T01:29:54Z,0.0
+migration,R1,Custom,53228536427,164839681502,Check slot,1,Set up job,completed,success,2027-01-02T01:30:00Z,2027-01-02T01:30:01Z,1.0
+migration,R1,Custom,53228536427,164839681502,Check slot,2,Check out study tools,completed,success,2027-01-02T01:30:01Z,2027-01-02T01:30:02Z,1.0
+migration,R1,Custom,53228536427,164839681502,Check slot,3,"Check plan, duplicate slots and prerequisites",completed,success,2027-01-02T01:30:02Z,2027-01-02T01:30:03Z,1.0
+migration,R1,Custom,53228536427,164839681502,Check slot,6,Post Check out study tools,completed,success,2027-01-02T01:30:03Z,2027-01-02T01:30:03Z,0.0
+migration,R1,Custom,53228536427,164839681502,Check slot,7,Complete job,completed,success,2027-01-02T01:30:03Z,2027-01-02T01:30:03Z,0.0
+migration,R1,Custom,53228536427,164839729714,Build and lint MigrationCodelab,1,Set up job,completed,success,2027-01-02T01:30:08Z,2027-01-02T01:30:09Z,1.0
+migration,R1,Custom,53228536427,164839729714,Build and lint MigrationCodelab,2,Check out study tools,completed,success,2027-01-02T01:30:09Z,2027-01-02T01:30:10Z,1.0
+migration,R1,Custom,53228536427,164839729714,Build and lint MigrationCodelab,3,Prepare upstream build,completed,success,2027-01-02T01:30:10Z,2027-01-02T01:30:19Z,9.0
+migration,R1,Custom,53228536427,164839729714,Build and lint MigrationCodelab,4,Build project,completed,success,2027-01-02T01:30:19Z,2027-01-02T01:32:46Z,147.0
+migration,R1,Custom,53228536427,164839729714,Build and lint MigrationCodelab,5,Upload build outputs,completed,success,2027-01-02T01:32:46Z,2027-01-02T01:32:49Z,3.0
+migration,R1,Custom,53228536427,164839729714,Build and lint MigrationCodelab,6,Upload build reports,completed,success,2027-01-02T01:32:49Z,2027-01-02T01:32:51Z,2.0
+migration,R1,Custom,53228536427,164839729714,Build and lint MigrationCodelab,7,Save build environment,completed,success,2027-01-02T01:32:51Z,2027-01-02T01:32:52Z,1.0
+migration,R1,Custom,53228536427,164839729714,Build and lint MigrationCodelab,13,Post Prepare upstream build,completed,success,2027-01-02T01:32:52Z,2027-01-02T01:32:59Z,7.0
+migration,R1,Custom,53228536427,164839729714,Build and lint MigrationCodelab,14,Post Check out study tools,completed,success,2027-01-02T01:32:59Z,2027-01-02T01:32:59Z,0.0
+migration,R1,Custom,53228536427,164839729714,Build and lint MigrationCodelab,15,Complete job,completed,success,2027-01-02T01:32:59Z,2027-01-02T01:32:59Z,0.0
+migration,R1,Custom,53228536427,164840769398,Instrumentation,1,Set up job,completed,success,2027-01-02T01:33:04Z,2027-01-02T01:33:05Z,1.0
+migration,R1,Custom,53228536427,164840769398,Instrumentation,2,Check out study tools,completed,success,2027-01-02T01:33:05Z,2027-01-02T01:33:06Z,1.0
+migration,R1,Custom,53228536427,164840769398,Instrumentation,3,Prepare upstream instrumentation,completed,success,2027-01-02T01:33:06Z,2027-01-02T01:33:21Z,15.0
+migration,R1,Custom,53228536427,164840769398,Instrumentation,4,Reject stale test outputs,completed,success,2027-01-02T01:33:21Z,2027-01-02T01:33:21Z,0.0
+migration,R1,Custom,53228536427,164840769398,Instrumentation,5,Enable KVM for the emulator,completed,success,2027-01-02T01:33:21Z,2027-01-02T01:33:21Z,0.0
+migration,R1,Custom,53228536427,164840769398,Instrumentation,6,Run instrumentation tests,completed,skipped,2027-01-02T01:33:21Z,2027-01-02T01:33:21Z,0.0
+migration,R1,Custom,53228536427,164840769398,Instrumentation,7,Run instrumentation tests,completed,skipped,2027-01-02T01:33:21Z,2027-01-02T01:33:21Z,0.0
+migration,R1,Custom,53228536427,164840769398,Instrumentation,8,Run instrumentation tests,completed,success,2027-01-02T01:33:21Z,2027-01-02T01:35:28Z,127.0
+migration,R1,Custom,53228536427,164840769398,Instrumentation,9,Run instrumentation tests,completed,skipped,2027-01-02T01:35:28Z,2027-01-02T01:35:28Z,0.0
+migration,R1,Custom,53228536427,164840769398,Instrumentation,10,Record managed device settings when available,completed,skipped,2027-01-02T01:35:28Z,2027-01-02T01:35:28Z,0.0
+migration,R1,Custom,53228536427,164840769398,Instrumentation,11,Check exact method IDs and JUnit verdict,completed,success,2027-01-02T01:35:28Z,2027-01-02T01:35:28Z,0.0
+migration,R1,Custom,53228536427,164840769398,Instrumentation,12,Build instrumentation APKs,completed,skipped,2027-01-02T01:35:28Z,2027-01-02T01:35:28Z,0.0
+migration,R1,Custom,53228536427,164840769398,Instrumentation,13,Record APK provenance,completed,skipped,2027-01-02T01:35:28Z,2027-01-02T01:35:28Z,0.0
+migration,R1,Custom,53228536427,164840769398,Instrumentation,14,Transfer the APK pair,completed,skipped,2027-01-02T01:35:28Z,2027-01-02T01:35:28Z,0.0
+migration,R1,Custom,53228536427,164840769398,Instrumentation,15,Archive instrumentation context and reports,completed,success,2027-01-02T01:35:28Z,2027-01-02T01:35:29Z,1.0
+migration,R1,Custom,53228536427,164840769398,Instrumentation,29,Post Prepare upstream instrumentation,completed,success,2027-01-02T01:35:29Z,2027-01-02T01:35:30Z,1.0
+migration,R1,Custom,53228536427,164840769398,Instrumentation,30,Post Check out study tools,completed,success,2027-01-02T01:35:30Z,2027-01-02T01:35:30Z,0.0
+migration,R1,Custom,53228536427,164840769398,Instrumentation,31,Complete job,completed,success,2027-01-02T01:35:30Z,2027-01-02T01:35:30Z,0.0

@@ -1,0 +1,41 @@
+{
+  "run_id": 53227708101,
+  "project": "aegis",
+  "style": "GMD",
+  "repetition": "R1",
+  "controller_sha": "cacec16a834794bfcf4d6750bbf8405cfa1e7c13",
+  "source_sha": "d5b5246efee1fa2c0cf2466e3df87a4f8b33a2f8",
+  "api": "31",
+  "invocation": "failure",
+  "issues": [
+    "Workflow did not succeed.",
+    "Job failed, incomplete or misidentified.",
+    "Missing, duplicate or unsuccessful step.",
+    "JUnit XML absent or inconsistent with case report.",
+    "Missing or inconsistent emulator settings.",
+    "Workload or test result needs review."
+  ],
+  "artifacts": {
+    "build": {
+      "id": 18436893228,
+      "digest": "sha256:169dab6b2641e1074332f6f11ae0d6fb3336f6d0e04ba0a5444aa0e60b8031cb"
+    },
+    "test": {
+      "id": 18437420008,
+      "digest": "sha256:8b16fee3682823b3a285d0e943f1e8853291de45a3195d1f0304f833b0f34929"
+    }
+  },
+  "workload_match": false,
+  "verdict": "unverified",
+  "counts": {},
+  "cases": [],
+  "xml_match": false,
+  "build_cache_hit": "miss",
+  "test_cache_hit": "miss",
+  "matrix_id": "",
+  "runner_image": "20261220.41.1",
+  "build_runner_image": "20261220.41.1",
+  "abi": "",
+  "run_conclusion": "failure",
+  "ok": false
+}

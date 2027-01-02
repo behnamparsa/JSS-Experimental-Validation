@@ -1,0 +1,123 @@
+{
+  "project": "aegis",
+  "upstream": "beemdevelopment/Aegis",
+  "commit": "d5b5246efee1fa2c0cf2466e3df87a4f8b33a2f8",
+  "original_run": "https://github.com/beemdevelopment/Aegis/actions/runs/45998586114",
+  "original_job": "https://github.com/beemdevelopment/Aegis/actions/runs/45998586114/job/140504146930",
+  "event": "push",
+  "head_branch": "master",
+  "workflow": ".github/workflows/build-app-workflow.yaml",
+  "workflow_blob": "e3a2811d7ecbdd1da239638ea671cda4f7fcb0ec",
+  "workflow_url": "https://github.com/beemdevelopment/Aegis/blob/d5b5246efee1fa2c0cf2466e3df87a4f8b33a2f8/.github/workflows/build-app-workflow.yaml",
+  "source_root": "app/src/androidTest",
+  "test_tree_sha": "8b05965cce8627a52a2dd1111e5e24fe91ebbd7b",
+  "source_url": "https://github.com/beemdevelopment/Aegis/tree/d5b5246efee1fa2c0cf2466e3df87a4f8b33a2f8/app/src/androidTest",
+  "report": {
+    "name": "instrumented-test-report",
+    "id": 15197696667,
+    "digest": "sha256:2c64cea05a84ee4592beded0198316114e49e2922eb840aec250627b42cb1db5",
+    "url": "https://github.com/beemdevelopment/Aegis/actions/runs/45998586114/artifacts/15197696667"
+  },
+  "files": [
+    {
+      "path": "app/src/androidTest/java/com/beemdevelopment/aegis/AegisTest.java",
+      "blob_sha": "a7322c3c73ce1575a15432a357eec01f9ef60bb3",
+      "ids": []
+    },
+    {
+      "path": "app/src/androidTest/java/com/beemdevelopment/aegis/AegisTestApplication.java",
+      "blob_sha": "62f5b7f21eec6f675f8e8426900859c65847a8f1",
+      "ids": []
+    },
+    {
+      "path": "app/src/androidTest/java/com/beemdevelopment/aegis/AegisTestRunner.java",
+      "blob_sha": "970f9ff042809abc3b6c0239fe3c46a55abca125",
+      "ids": []
+    },
+    {
+      "path": "app/src/androidTest/java/com/beemdevelopment/aegis/BackupExportTest.java",
+      "blob_sha": "e0151395006e1d3c93f0069125f55cfa30c0ea7f",
+      "ids": [
+        "com.beemdevelopment.aegis.BackupExportTest#testPlainVaultExportPlainJson",
+        "com.beemdevelopment.aegis.BackupExportTest#testPlainVaultExportPlainTxt",
+        "com.beemdevelopment.aegis.BackupExportTest#testPlainVaultExportEncryptedJson",
+        "com.beemdevelopment.aegis.BackupExportTest#testEncryptedVaultExportPlainJson",
+        "com.beemdevelopment.aegis.BackupExportTest#testEncryptedVaultExportPlainTxt",
+        "com.beemdevelopment.aegis.BackupExportTest#testEncryptedVaultExportEncryptedJson",
+        "com.beemdevelopment.aegis.BackupExportTest#testPlainVaultExportHtml",
+        "com.beemdevelopment.aegis.BackupExportTest#testEncryptedVaultExportHtml",
+        "com.beemdevelopment.aegis.BackupExportTest#testSeparateExportPassword",
+        "com.beemdevelopment.aegis.BackupExportTest#testChangeBackupPassword",
+        "com.beemdevelopment.aegis.BackupExportTest#testChangePasswordHavingBackupPassword"
+      ]
+    },
+    {
+      "path": "app/src/androidTest/java/com/beemdevelopment/aegis/DeepLinkTest.java",
+      "blob_sha": "2afefaa1c76ac33290b578a794c51692e121f35a",
+      "ids": [
+        "com.beemdevelopment.aegis.DeepLinkTest#testDeepLinkIntent",
+        "com.beemdevelopment.aegis.DeepLinkTest#testDeepLinkIntent_Empty",
+        "com.beemdevelopment.aegis.DeepLinkTest#testDeepLinkIntent_Bad"
+      ]
+    },
+    {
+      "path": "app/src/androidTest/java/com/beemdevelopment/aegis/EmptySecretTest.java",
+      "blob_sha": "47c53234b423d91276ca9ed9fa0b9ae31a62f45a",
+      "ids": [
+        "com.beemdevelopment.aegis.EmptySecretTest#testVaultEntryEmptySecret"
+      ]
+    },
+    {
+      "path": "app/src/androidTest/java/com/beemdevelopment/aegis/IntroTest.java",
+      "blob_sha": "ad9d5a6e84d42fb38c774257a524f2107a1366cf",
+      "ids": [
+        "com.beemdevelopment.aegis.IntroTest#testIntro_None",
+        "com.beemdevelopment.aegis.IntroTest#testIntro_Password",
+        "com.beemdevelopment.aegis.IntroTest#testIntro_Import_Plain",
+        "com.beemdevelopment.aegis.IntroTest#testIntro_Import_Encrypted"
+      ]
+    },
+    {
+      "path": "app/src/androidTest/java/com/beemdevelopment/aegis/OverallTest.java",
+      "blob_sha": "1a98d947b349ce0d152ce307e175a6213ac32e65",
+      "ids": [
+        "com.beemdevelopment.aegis.OverallTest#testOverall"
+      ]
+    },
+    {
+      "path": "app/src/androidTest/java/com/beemdevelopment/aegis/PanicTriggerTest.java",
+      "blob_sha": "39feca578e3af6e51ebffe1487744ebbbb1577c7",
+      "ids": [
+        "com.beemdevelopment.aegis.PanicTriggerTest#testPanicTriggerDisabled",
+        "com.beemdevelopment.aegis.PanicTriggerTest#testPanicTriggerEnabled"
+      ]
+    },
+    {
+      "path": "app/src/androidTest/java/com/beemdevelopment/aegis/rules/ScreenshotTestRule.java",
+      "blob_sha": "613394ef03b1a4a60d84f1c8b16d0397e5d49215",
+      "ids": []
+    },
+    {
+      "path": "app/src/androidTest/java/com/beemdevelopment/aegis/vault/VaultRepositoryTest.java",
+      "blob_sha": "ee32febde6fcde820b12c9f868ac74e345fcd8e2",
+      "ids": [
+        "com.beemdevelopment.aegis.vault.VaultRepositoryTest#testToggleEncryption"
+      ]
+    },
+    {
+      "path": "app/src/androidTest/java/com/beemdevelopment/aegis/vectors/VaultEntries.java",
+      "blob_sha": "f8cf5bbd6eecb4963ed81a72de3953a7eef6b2fe",
+      "ids": []
+    },
+    {
+      "path": "app/src/androidTest/resources/com/beemdevelopment/aegis/aegis_encrypted.json",
+      "blob_sha": "02a115f795964b4e5224b7ade5df5881c5a77c21",
+      "ids": []
+    },
+    {
+      "path": "app/src/androidTest/resources/com/beemdevelopment/aegis/aegis_plain.json",
+      "blob_sha": "b710d05fc4b9613d25283d02fd54bd06d69b5a7b",
+      "ids": []
+    }
+  ]
+}

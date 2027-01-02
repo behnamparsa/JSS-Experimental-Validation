@@ -1,0 +1,146 @@
+{
+  "run_id": 53228551919,
+  "project": "aegis",
+  "style": "Third-Party",
+  "repetition": "R1",
+  "controller_sha": "1f1e37d93b1f0ae2217932ec870ed0c919fb2dca",
+  "source_sha": "d5b5246efee1fa2c0cf2466e3df87a4f8b33a2f8",
+  "api": "31",
+  "invocation": "failure",
+  "issues": [
+    "Workflow did not succeed.",
+    "Job failed, incomplete or misidentified.",
+    "Missing, duplicate or unsuccessful step.",
+    "Missing or invalid cloud evidence.",
+    "Workload or test result needs review."
+  ],
+  "artifacts": {
+    "build": {
+      "id": 18438521763,
+      "digest": "sha256:2645dae03850d60d4a9cb85bcbcda17b2cab0576bd881a098ea6f6acbba753a4"
+    },
+    "test": {
+      "id": 18437779648,
+      "digest": "sha256:c37a78304cd07946a66d51fd4abbb0f908b974dfc9fa11aa94f1b8562eb89e0c"
+    },
+    "cloud": {
+      "id": 18437583591,
+      "digest": "sha256:d76dbfa7be890049a9ef3fd4c367f3f80a052c13626da0d091bbb05e1f4f680a"
+    }
+  },
+  "workload_match": true,
+  "verdict": "failed",
+  "counts": {
+    "failed": 2,
+    "unknown": 21
+  },
+  "cases": [
+    {
+      "id": "com.beemdevelopment.aegis.EmptySecretTest#testVaultEntryEmptySecret",
+      "status": "failed"
+    },
+    {
+      "id": "com.beemdevelopment.aegis.OverallTest#testOverall",
+      "status": "failed"
+    },
+    {
+      "id": "com.beemdevelopment.aegis.BackupExportTest#testPlainVaultExportPlainTxt",
+      "status": "unknown"
+    },
+    {
+      "id": "com.beemdevelopment.aegis.BackupExportTest#testChangePasswordHavingBackupPassword",
+      "status": "unknown"
+    },
+    {
+      "id": "com.beemdevelopment.aegis.BackupExportTest#testChangeBackupPassword",
+      "status": "unknown"
+    },
+    {
+      "id": "com.beemdevelopment.aegis.BackupExportTest#testEncryptedVaultExportPlainJson",
+      "status": "unknown"
+    },
+    {
+      "id": "com.beemdevelopment.aegis.BackupExportTest#testPlainVaultExportEncryptedJson",
+      "status": "unknown"
+    },
+    {
+      "id": "com.beemdevelopment.aegis.BackupExportTest#testPlainVaultExportPlainJson",
+      "status": "unknown"
+    },
+    {
+      "id": "com.beemdevelopment.aegis.BackupExportTest#testPlainVaultExportHtml",
+      "status": "unknown"
+    },
+    {
+      "id": "com.beemdevelopment.aegis.BackupExportTest#testSeparateExportPassword",
+      "status": "unknown"
+    },
+    {
+      "id": "com.beemdevelopment.aegis.BackupExportTest#testEncryptedVaultExportHtml",
+      "status": "unknown"
+    },
+    {
+      "id": "com.beemdevelopment.aegis.BackupExportTest#testEncryptedVaultExportEncryptedJson",
+      "status": "unknown"
+    },
+    {
+      "id": "com.beemdevelopment.aegis.BackupExportTest#testEncryptedVaultExportPlainTxt",
+      "status": "unknown"
+    },
+    {
+      "id": "com.beemdevelopment.aegis.DeepLinkTest#testDeepLinkIntent",
+      "status": "unknown"
+    },
+    {
+      "id": "com.beemdevelopment.aegis.DeepLinkTest#testDeepLinkIntent_Bad",
+      "status": "unknown"
+    },
+    {
+      "id": "com.beemdevelopment.aegis.DeepLinkTest#testDeepLinkIntent_Empty",
+      "status": "unknown"
+    },
+    {
+      "id": "com.beemdevelopment.aegis.IntroTest#testIntro_Import_Encrypted",
+      "status": "unknown"
+    },
+    {
+      "id": "com.beemdevelopment.aegis.IntroTest#testIntro_Password",
+      "status": "unknown"
+    },
+    {
+      "id": "com.beemdevelopment.aegis.IntroTest#testIntro_None",
+      "status": "unknown"
+    },
+    {
+      "id": "com.beemdevelopment.aegis.IntroTest#testIntro_Import_Plain",
+      "status": "unknown"
+    },
+    {
+      "id": "com.beemdevelopment.aegis.PanicTriggerTest#testPanicTriggerDisabled",
+      "status": "unknown"
+    },
+    {
+      "id": "com.beemdevelopment.aegis.PanicTriggerTest#testPanicTriggerEnabled",
+      "status": "unknown"
+    },
+    {
+      "id": "com.beemdevelopment.aegis.vault.VaultRepositoryTest#testToggleEncryption",
+      "status": "unknown"
+    }
+  ],
+  "xml_match": null,
+  "build_cache_hit": "miss",
+  "test_cache_hit": "miss",
+  "matrix_id": "matrix-1p0xv92nvjzq1",
+  "runner_image": "20261220.41.1",
+  "build_runner_image": "20261214.36.1",
+  "abi": "arm64-v8a",
+  "run_conclusion": "failure",
+  "matrix_outcome": "FAILURE",
+  "apk_sha256": {
+    "app.apk": "02caaae22afe660e55a5bcd3b6798ff9eff2baa1142b8cca35e9567ecb97e3e9",
+    "test.apk": "287301e331e7897207be3d6c617e3199516585d2cb776c6c9f0cbf8a86e3c80d"
+  },
+  "execution_id": "matrix-1p0xv92nvjzq1_execution-2trqaniyj0j3j",
+  "ok": false
+}

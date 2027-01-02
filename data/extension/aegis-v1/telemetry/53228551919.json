@@ -1,0 +1,600 @@
+{
+  "project": "aegis",
+  "repetition": "R1",
+  "style": "Third-Party",
+  "include_in_measured_repetitions": false,
+  "review": "pending",
+  "run": {
+    "id": 53228551919,
+    "workflow_id": 477215209,
+    "run_number": 15,
+    "run_attempt": 1,
+    "display_title": "JSS / aegis / R1 / Firebase",
+    "path": ".github/workflows/andbible-study-firebase.yml",
+    "head_branch": "main",
+    "head_sha": "1f1e37d93b1f0ae2217932ec870ed0c919fb2dca",
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "failure",
+    "created_at": "2027-01-02T01:19:03Z",
+    "run_started_at": "2027-01-02T01:19:03Z",
+    "updated_at": "2027-01-02T01:51:12Z",
+    "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53228551919"
+  },
+  "jobs": [
+    {
+      "id": 164844815036,
+      "name": "Check slot",
+      "run_id": 53228551919,
+      "run_attempt": 1,
+      "head_sha": "1f1e37d93b1f0ae2217932ec870ed0c919fb2dca",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T01:44:52Z",
+      "started_at": "2027-01-02T01:44:53Z",
+      "completed_at": "2027-01-02T01:44:58Z",
+      "duration_s": 5.0,
+      "created_to_start_s": 1.0,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:44:54Z",
+          "completed_at": "2027-01-02T01:44:54Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 2,
+          "name": "Check out study tools",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:44:54Z",
+          "completed_at": "2027-01-02T01:44:55Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 3,
+          "name": "Check plan, duplicate slots and prerequisites",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:44:55Z",
+          "completed_at": "2027-01-02T01:44:56Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 6,
+          "name": "Post Check out study tools",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:44:56Z",
+          "completed_at": "2027-01-02T01:44:56Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 7,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:44:56Z",
+          "completed_at": "2027-01-02T01:44:56Z",
+          "duration_s": 0.0
+        }
+      ]
+    },
+    {
+      "id": 164844816528,
+      "name": "Build AndBible APKs",
+      "run_id": 53228551919,
+      "run_attempt": 1,
+      "head_sha": "1f1e37d93b1f0ae2217932ec870ed0c919fb2dca",
+      "status": "completed",
+      "conclusion": "skipped",
+      "created_at": "2027-01-02T01:44:52Z",
+      "started_at": "2027-01-02T01:44:52Z",
+      "completed_at": "2027-01-02T01:44:52Z",
+      "duration_s": 0.0,
+      "created_to_start_s": 0.0,
+      "steps": []
+    },
+    {
+      "id": 164844816900,
+      "name": "Firebase Test Lab / AndBible / API 31",
+      "run_id": 53228551919,
+      "run_attempt": 1,
+      "head_sha": "1f1e37d93b1f0ae2217932ec870ed0c919fb2dca",
+      "status": "completed",
+      "conclusion": "skipped",
+      "created_at": "2027-01-02T01:44:52Z",
+      "started_at": "2027-01-02T01:44:52Z",
+      "completed_at": "2027-01-02T01:44:52Z",
+      "duration_s": 0.0,
+      "created_to_start_s": 0.0,
+      "steps": []
+    },
+    {
+      "id": 164844849029,
+      "name": "Build Aegis",
+      "run_id": 53228551919,
+      "run_attempt": 1,
+      "head_sha": "1f1e37d93b1f0ae2217932ec870ed0c919fb2dca",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2027-01-02T01:44:58Z",
+      "started_at": "2027-01-02T01:45:17Z",
+      "completed_at": "2027-01-02T01:47:38Z",
+      "duration_s": 141.0,
+      "created_to_start_s": 19.0,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:45:18Z",
+          "completed_at": "2027-01-02T01:45:20Z",
+          "duration_s": 2.0
+        },
+        {
+          "number": 2,
+          "name": "Check out study tools",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:45:20Z",
+          "completed_at": "2027-01-02T01:45:21Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 3,
+          "name": "Prepare upstream build",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:45:21Z",
+          "completed_at": "2027-01-02T01:45:26Z",
+          "duration_s": 5.0
+        },
+        {
+          "number": 4,
+          "name": "Build the app",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2027-01-02T01:45:26Z",
+          "completed_at": "2027-01-02T01:47:33Z",
+          "duration_s": 127.0
+        },
+        {
+          "number": 5,
+          "name": "Upload debug APK",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2027-01-02T01:47:33Z",
+          "completed_at": "2027-01-02T01:47:33Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 6,
+          "name": "Save build environment",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:47:33Z",
+          "completed_at": "2027-01-02T01:47:35Z",
+          "duration_s": 2.0
+        },
+        {
+          "number": 11,
+          "name": "Post Prepare upstream build",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:47:35Z",
+          "completed_at": "2027-01-02T01:47:35Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 12,
+          "name": "Post Check out study tools",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:47:35Z",
+          "completed_at": "2027-01-02T01:47:35Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 13,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:47:35Z",
+          "completed_at": "2027-01-02T01:47:35Z",
+          "duration_s": 0.0
+        }
+      ]
+    },
+    {
+      "id": 164844849419,
+      "name": "Instrumentation",
+      "run_id": 53228551919,
+      "run_attempt": 1,
+      "head_sha": "1f1e37d93b1f0ae2217932ec870ed0c919fb2dca",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T01:44:58Z",
+      "started_at": "2027-01-02T01:45:00Z",
+      "completed_at": "2027-01-02T01:47:25Z",
+      "duration_s": 145.0,
+      "created_to_start_s": 2.0,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:45:00Z",
+          "completed_at": "2027-01-02T01:45:02Z",
+          "duration_s": 2.0
+        },
+        {
+          "number": 2,
+          "name": "Check out study tools",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:45:02Z",
+          "completed_at": "2027-01-02T01:45:03Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 3,
+          "name": "Prepare upstream instrumentation",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:45:03Z",
+          "completed_at": "2027-01-02T01:45:09Z",
+          "duration_s": 6.0
+        },
+        {
+          "number": 4,
+          "name": "Reject stale test outputs",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:45:09Z",
+          "completed_at": "2027-01-02T01:45:09Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 5,
+          "name": "Enable KVM for the emulator",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2027-01-02T01:45:09Z",
+          "completed_at": "2027-01-02T01:45:09Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 6,
+          "name": "Run instrumentation tests",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2027-01-02T01:45:09Z",
+          "completed_at": "2027-01-02T01:45:09Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 7,
+          "name": "Run instrumentation tests",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2027-01-02T01:45:09Z",
+          "completed_at": "2027-01-02T01:45:09Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 8,
+          "name": "Run instrumentation tests",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2027-01-02T01:45:09Z",
+          "completed_at": "2027-01-02T01:45:09Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 9,
+          "name": "Run instrumentation tests",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2027-01-02T01:45:09Z",
+          "completed_at": "2027-01-02T01:45:09Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 10,
+          "name": "Record managed device settings when available",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2027-01-02T01:45:09Z",
+          "completed_at": "2027-01-02T01:45:09Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 11,
+          "name": "Check exact method IDs and JUnit verdict",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2027-01-02T01:45:09Z",
+          "completed_at": "2027-01-02T01:45:09Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 12,
+          "name": "Build instrumentation APKs",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:45:09Z",
+          "completed_at": "2027-01-02T01:47:17Z",
+          "duration_s": 128.0
+        },
+        {
+          "number": 13,
+          "name": "Record APK provenance",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:47:17Z",
+          "completed_at": "2027-01-02T01:47:17Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 14,
+          "name": "Transfer the APK pair",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:47:17Z",
+          "completed_at": "2027-01-02T01:47:19Z",
+          "duration_s": 2.0
+        },
+        {
+          "number": 15,
+          "name": "Archive instrumentation context and reports",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:47:19Z",
+          "completed_at": "2027-01-02T01:47:20Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 29,
+          "name": "Post Prepare upstream instrumentation",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:47:20Z",
+          "completed_at": "2027-01-02T01:47:24Z",
+          "duration_s": 4.0
+        },
+        {
+          "number": 30,
+          "name": "Post Check out study tools",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:47:24Z",
+          "completed_at": "2027-01-02T01:47:24Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 31,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:47:24Z",
+          "completed_at": "2027-01-02T01:47:24Z",
+          "duration_s": 0.0
+        }
+      ]
+    },
+    {
+      "id": 164844850697,
+      "name": "Build and lint MigrationCodelab",
+      "run_id": 53228551919,
+      "run_attempt": 1,
+      "head_sha": "1f1e37d93b1f0ae2217932ec870ed0c919fb2dca",
+      "status": "completed",
+      "conclusion": "skipped",
+      "created_at": "2027-01-02T01:44:58Z",
+      "started_at": "2027-01-02T01:44:58Z",
+      "completed_at": "2027-01-02T01:44:58Z",
+      "duration_s": 0.0,
+      "created_to_start_s": 0.0,
+      "steps": []
+    },
+    {
+      "id": 164845679344,
+      "name": "Firebase Test Lab",
+      "run_id": 53228551919,
+      "run_attempt": 1,
+      "head_sha": "1f1e37d93b1f0ae2217932ec870ed0c919fb2dca",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2027-01-02T01:47:25Z",
+      "started_at": "2027-01-02T01:47:27Z",
+      "completed_at": "2027-01-02T01:51:11Z",
+      "duration_s": 224.0,
+      "created_to_start_s": 2.0,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:47:28Z",
+          "completed_at": "2027-01-02T01:47:29Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 2,
+          "name": "Check out study tools",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:47:29Z",
+          "completed_at": "2027-01-02T01:47:30Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 3,
+          "name": "Validate the repository variable JSS_FTL_CONFIG",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:47:30Z",
+          "completed_at": "2027-01-02T01:47:30Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 4,
+          "name": "Download this run's APK pair without running project code",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:47:30Z",
+          "completed_at": "2027-01-02T01:47:31Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 5,
+          "name": "Set up Google Cloud CLI",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:47:31Z",
+          "completed_at": "2027-01-02T01:47:36Z",
+          "duration_s": 5.0
+        },
+        {
+          "number": 6,
+          "name": "Authenticate with a short-lived Google token",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:47:36Z",
+          "completed_at": "2027-01-02T01:47:36Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 7,
+          "name": "Verify Firebase access, device availability and any APK pair",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:47:36Z",
+          "completed_at": "2027-01-02T01:47:38Z",
+          "duration_s": 2.0
+        },
+        {
+          "number": 8,
+          "name": "Reserve this repetition once",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:47:38Z",
+          "completed_at": "2027-01-02T01:47:40Z",
+          "duration_s": 2.0
+        },
+        {
+          "number": 9,
+          "name": "Run instrumentation tests",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2027-01-02T01:47:40Z",
+          "completed_at": "2027-01-02T01:51:07Z",
+          "duration_s": 207.0
+        },
+        {
+          "number": 10,
+          "name": "Check matrix identity, case IDs and aggregate outcome",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2027-01-02T01:51:07Z",
+          "completed_at": "2027-01-02T01:51:08Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 11,
+          "name": "Save redacted build and matrix evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:51:08Z",
+          "completed_at": "2027-01-02T01:51:08Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 21,
+          "name": "Post Authenticate with a short-lived Google token",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:51:08Z",
+          "completed_at": "2027-01-02T01:51:08Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 22,
+          "name": "Post Check out study tools",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:51:08Z",
+          "completed_at": "2027-01-02T01:51:09Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 23,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:51:09Z",
+          "completed_at": "2027-01-02T01:51:09Z",
+          "duration_s": 0.0
+        }
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 18438521763,
+      "name": "build-context-53228551919",
+      "digest": "sha256:2645dae03850d60d4a9cb85bcbcda17b2cab0576bd881a098ea6f6acbba753a4",
+      "size_in_bytes": 390,
+      "created_at": "2027-01-02T01:47:35Z",
+      "expires_at": "2027-02-01T01:47:33Z",
+      "expired": false
+    },
+    {
+      "id": 18437904372,
+      "name": "paired-apks-53228551919",
+      "digest": "sha256:821564735196527f62c6f7bf64bbcd5c94bfc89241da97f879b0767d384db514",
+      "size_in_bytes": 22403613,
+      "created_at": "2027-01-02T01:47:19Z",
+      "expires_at": "2027-01-03T01:47:18Z",
+      "expired": false
+    },
+    {
+      "id": 18437779648,
+      "name": "aegis-Firebase-R1-53228551919",
+      "digest": "sha256:c37a78304cd07946a66d51fd4abbb0f908b974dfc9fa11aa94f1b8562eb89e0c",
+      "size_in_bytes": 433,
+      "created_at": "2027-01-02T01:47:20Z",
+      "expires_at": "2027-02-01T01:47:19Z",
+      "expired": false
+    },
+    {
+      "id": 18437583591,
+      "name": "aegis-matrix-R1-53228551919",
+      "digest": "sha256:d76dbfa7be890049a9ef3fd4c367f3f80a052c13626da0d091bbb05e1f4f680a",
+      "size_in_bytes": 1718,
+      "created_at": "2027-01-02T01:51:08Z",
+      "expires_at": "2027-02-01T01:51:08Z",
+      "expired": false
+    }
+  ],
+  "timing": {
+    "created_to_start_s": 0.0,
+    "run_s": 1929.0,
+    "before_job_s": 1550.0,
+    "job_s": 378.0,
+    "after_job_s": 1.0,
+    "pre_s": 1717.0,
+    "window_s": 207.0,
+    "post_s": 5.0,
+    "implementation_s": 358.0,
+    "assembly_s": 128.0,
+    "handoff_s": 2.0
+  }
+}

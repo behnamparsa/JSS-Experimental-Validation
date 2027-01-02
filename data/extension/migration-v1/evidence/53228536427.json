@@ -1,0 +1,102 @@
+{
+  "run_id": 53228536427,
+  "project": "migration",
+  "style": "Custom",
+  "repetition": "R1",
+  "controller_sha": "1f1e37d93b1f0ae2217932ec870ed0c919fb2dca",
+  "source_sha": "11b4c9d97d6bb0b2676b1fed6f0a8f2653a6a18c",
+  "api": "29",
+  "invocation": "success",
+  "issues": [],
+  "artifacts": {
+    "build": {
+      "id": 18437204423,
+      "digest": "sha256:3c14d8484b1588e2f2bce55ff945d97205bb162255d12d22300df8830c85be29"
+    },
+    "test": {
+      "id": 18437033387,
+      "digest": "sha256:eeba7839b249fe3b42f094e33f54b678f60080361ce8014e0eb58c4ba079516d"
+    }
+  },
+  "workload_match": true,
+  "verdict": "passed",
+  "counts": {
+    "passed": 13
+  },
+  "cases": [
+    {
+      "id": "com.google.samples.apps.sunflower.GardenActivityTest#clickAddPlant_OpensPlantList",
+      "status": "passed",
+      "reported_seconds": 2.084
+    },
+    {
+      "id": "com.google.samples.apps.sunflower.PlantDetailFragmentTest#testPlantName",
+      "status": "passed",
+      "reported_seconds": 0.971
+    },
+    {
+      "id": "com.google.samples.apps.sunflower.PlantDetailFragmentTest#testShareTextIntent",
+      "status": "passed",
+      "reported_seconds": 1.107
+    },
+    {
+      "id": "com.google.samples.apps.sunflower.data.GardenPlantingDaoTest#testGetGardenPlantingForPlant",
+      "status": "passed",
+      "reported_seconds": 0.031
+    },
+    {
+      "id": "com.google.samples.apps.sunflower.data.GardenPlantingDaoTest#testGetGardenPlantingForPlant_notFound",
+      "status": "passed",
+      "reported_seconds": 0.017
+    },
+    {
+      "id": "com.google.samples.apps.sunflower.data.GardenPlantingDaoTest#testDeleteGardenPlanting",
+      "status": "passed",
+      "reported_seconds": 0.041
+    },
+    {
+      "id": "com.google.samples.apps.sunflower.data.GardenPlantingDaoTest#testGetGardenPlantings",
+      "status": "passed",
+      "reported_seconds": 0.033
+    },
+    {
+      "id": "com.google.samples.apps.sunflower.data.GardenPlantingDaoTest#testGetPlantAndGardenPlantings",
+      "status": "passed",
+      "reported_seconds": 0.017
+    },
+    {
+      "id": "com.google.samples.apps.sunflower.data.PlantDaoTest#testGetPlant",
+      "status": "passed",
+      "reported_seconds": 0.015
+    },
+    {
+      "id": "com.google.samples.apps.sunflower.data.PlantDaoTest#testGetPlantsWithGrowZoneNumber",
+      "status": "passed",
+      "reported_seconds": 0.025
+    },
+    {
+      "id": "com.google.samples.apps.sunflower.data.PlantDaoTest#testGetPlants",
+      "status": "passed",
+      "reported_seconds": 0.014
+    },
+    {
+      "id": "com.google.samples.apps.sunflower.viewmodels.PlantDetailViewModelTest#testDefaultValues",
+      "status": "passed",
+      "reported_seconds": 0.003
+    },
+    {
+      "id": "com.google.samples.apps.sunflower.worker.RefreshMainDataWorkTest#testRefreshMainDataWork",
+      "status": "passed",
+      "reported_seconds": 0.01
+    }
+  ],
+  "xml_match": true,
+  "build_cache_hit": "miss",
+  "test_cache_hit": "true",
+  "matrix_id": "",
+  "runner_image": "20261220.41.1",
+  "build_runner_image": "20261220.41.1",
+  "abi": "x86",
+  "run_conclusion": "success",
+  "ok": true
+}
