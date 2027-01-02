@@ -40,3 +40,4 @@ block,project,slot,style,run_id,workflow_result,retained,started_at,waiting_s,jo
 2,catima,R1,Firebase,53254313072,success,true,2027-01-02T05:29:10Z,4,691,93,data/blocks/catima/53254313072.json
 2,twire,R1,Firebase,53254338834,success,true,2027-01-02T05:29:28Z,479,383,63,data/blocks/twire/53254338834.json
 2,diaguard,R1,Community,53254316683,success,true,2027-01-02T05:29:13Z,3,1149,704,data/blocks/diaguard/53254316683.json
+2,twire,R1,Community,53254349300,success,true,2027-01-02T05:29:34Z,859,425,295,data/blocks/twire/53254349300.json
