@@ -20,6 +20,10 @@ The [MigrationCodelab API 26 and 29 jobs](https://github.com/android/codelab-and
 - [Android documents API 27 and up for managed devices](https://developer.android.com/studio/test/managed-devices). We retain the original API 26 as a compatibility probe. Only MigrationCodelab GMD turns off fail-fast so an unsupported image cannot cancel API 29. A failed startup is a provisioning result and supplies no test timing. Compare all four MigrationCodelab styles on API 29 and report API 26 separately. Do not replace a device with another API level.
 - [Aegis setup attempt 53230128347](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230128347) stopped at the file check before any tests ran. The initial verifier rejected upstream symbolic links. Keep this attempt in the audit trail and exclude it from measured repetitions. The corrected verifier checks the tracked links and their target contents. The app and tests are unchanged.
 
+### Supplemental API 26 checks
+
+[The first GMD API 26 job](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230450690/job/164843398321) failed at task creation. The Android Gradle plugin identified an experimental opt-in for this API level. The [supplemental workflow](../.github/workflows/MigrationCodelab-GMD-API26.yml) applies that single Gradle property on the command line and runs only the blocked API entry. Its [upstream diff](upstream/MigrationCodelab-GMD-API26.yml.diff) records the changes. These compatibility checks are outside the original 24 dispatches. Keep the original failures in the main table. Never pool timing from a single-entry workflow with the original dual-entry matrix.
+
 ## Measurement and review
 
 Use the order in [plan.json](plan.json), with a fresh dispatch for every style and round. The 24 planned workflows correspond to 36 device executions if all API entries run. A connection check has no device execution and contributes no measurement. Never replace a failed slot with a passing retry. Each Firebase reservation is scoped to project, series, API and round.
