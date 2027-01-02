@@ -1,0 +1,292 @@
+{
+  "schema_version": 3,
+  "project": "diaguard",
+  "source_repository": "Faltenreich/Diaguard",
+  "source_commit": "132438a83bb77aa1d9ee0ebcfb675cb7b5b6cb52",
+  "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+  "phase": "study",
+  "repetition": "R1",
+  "style": "Custom",
+  "include_in_measured_repetitions": true,
+  "run": {
+    "id": 53254336017,
+    "workflow_id": 477411701,
+    "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53254336017",
+    "head_sha": "57cd6c95a38972dba1ad8e3872729b9dd71f90df",
+    "head_branch": "main",
+    "event": "workflow_dispatch",
+    "run_number": 1,
+    "run_attempt": 1,
+    "name": "Blocks / diaguard / R1 / Custom",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2027-01-02T05:29:26Z",
+    "run_started_at": "2027-01-02T05:29:26Z",
+    "updated_at": "2027-01-02T06:21:24Z",
+    "path": ".github/workflows/Diaguard-Custom.yml",
+    "display_title": "Blocks / diaguard / R1 / Custom"
+  },
+  "jobs": [
+    {
+      "id": 164929652862,
+      "name": "android (36)",
+      "run_id": 53254336017,
+      "run_attempt": 1,
+      "head_sha": "57cd6c95a38972dba1ad8e3872729b9dd71f90df",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T06:04:51Z",
+      "started_at": "2027-01-02T06:04:53Z",
+      "completed_at": "2027-01-02T06:21:24Z",
+      "duration_s": 991,
+      "created_to_start_s": 2,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T06:04:53Z",
+          "completed_at": "2027-01-02T06:04:55Z",
+          "duration_s": 2
+        },
+        {
+          "number": 2,
+          "name": "Checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T06:04:55Z",
+          "completed_at": "2027-01-02T06:04:56Z",
+          "duration_s": 1
+        },
+        {
+          "number": 3,
+          "name": "Set up JDK",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T06:04:56Z",
+          "completed_at": "2027-01-02T06:05:02Z",
+          "duration_s": 6
+        },
+        {
+          "number": 4,
+          "name": "Set up Android SDK",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T06:05:02Z",
+          "completed_at": "2027-01-02T06:05:09Z",
+          "duration_s": 7
+        },
+        {
+          "number": 5,
+          "name": "Validate Gradle wrapper",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T06:05:09Z",
+          "completed_at": "2027-01-02T06:05:09Z",
+          "duration_s": 0
+        },
+        {
+          "number": 6,
+          "name": "Grant execute permission for Gradle wrapper",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T06:05:09Z",
+          "completed_at": "2027-01-02T06:05:09Z",
+          "duration_s": 0
+        },
+        {
+          "number": 7,
+          "name": "Cache Gradle dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T06:05:09Z",
+          "completed_at": "2027-01-02T06:05:16Z",
+          "duration_s": 7
+        },
+        {
+          "number": 8,
+          "name": "Build",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T06:05:16Z",
+          "completed_at": "2027-01-02T06:09:47Z",
+          "duration_s": 271
+        },
+        {
+          "number": 9,
+          "name": "Run unit tests",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T06:09:47Z",
+          "completed_at": "2027-01-02T06:10:00Z",
+          "duration_s": 13
+        },
+        {
+          "number": 10,
+          "name": "Enable KVM group permissions",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T06:10:00Z",
+          "completed_at": "2027-01-02T06:10:00Z",
+          "duration_s": 0
+        },
+        {
+          "number": 11,
+          "name": "Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T06:10:00Z",
+          "completed_at": "2027-01-02T06:10:01Z",
+          "duration_s": 1
+        },
+        {
+          "number": 12,
+          "name": "Verify upstream test sources",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T06:10:01Z",
+          "completed_at": "2027-01-02T06:10:01Z",
+          "duration_s": 0
+        },
+        {
+          "number": 13,
+          "name": "Run instrumentation tests",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T06:10:01Z",
+          "completed_at": "2027-01-02T06:21:17Z",
+          "duration_s": 676
+        },
+        {
+          "number": 14,
+          "name": "Upload test reports",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T06:21:17Z",
+          "completed_at": "2027-01-02T06:21:18Z",
+          "duration_s": 1
+        },
+        {
+          "number": 15,
+          "name": "Verify executed methods",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T06:21:18Z",
+          "completed_at": "2027-01-02T06:21:18Z",
+          "duration_s": 0
+        },
+        {
+          "number": 16,
+          "name": "Save study evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T06:21:18Z",
+          "completed_at": "2027-01-02T06:21:19Z",
+          "duration_s": 1
+        },
+        {
+          "number": 29,
+          "name": "Post Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T06:21:19Z",
+          "completed_at": "2027-01-02T06:21:19Z",
+          "duration_s": 0
+        },
+        {
+          "number": 30,
+          "name": "Post Cache Gradle dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T06:21:19Z",
+          "completed_at": "2027-01-02T06:21:21Z",
+          "duration_s": 2
+        },
+        {
+          "number": 31,
+          "name": "Post Set up JDK",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T06:21:21Z",
+          "completed_at": "2027-01-02T06:21:21Z",
+          "duration_s": 0
+        },
+        {
+          "number": 32,
+          "name": "Post Checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T06:21:21Z",
+          "completed_at": "2027-01-02T06:21:22Z",
+          "duration_s": 1
+        },
+        {
+          "number": 33,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T06:21:22Z",
+          "completed_at": "2027-01-02T06:21:22Z",
+          "duration_s": 0
+        }
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 18450631164,
+      "name": "block-diaguard-R1-Custom-53254336017",
+      "digest": "sha256:ed2b3d447335bf48980ee9c5acdc7fb0ffabc3857a02ce061e33a6e3f53510c2",
+      "size_in_bytes": 6912,
+      "created_at": "2027-01-02T06:21:19Z",
+      "expires_at": "2027-02-01T06:21:18Z",
+      "expired": false
+    },
+    {
+      "id": 18450616133,
+      "name": "reports",
+      "digest": "sha256:8e2c2b2d843024e886713c812cc9b0a9c18b98dda6904bdafd849b0ccba1b372",
+      "size_in_bytes": 295699,
+      "created_at": "2027-01-02T06:21:18Z",
+      "expires_at": "2027-04-02T05:29:27Z",
+      "expired": false
+    }
+  ],
+  "timing": {
+    "created_to_start_s": 0,
+    "run_s": 3118,
+    "before_job_s": 2127,
+    "job_s": 991,
+    "after_job_s": 0,
+    "by_api": {
+      "36": {
+        "preparation_job_id": 164929652862,
+        "invocation_job_id": 164929652862,
+        "invocation_job_s": 991,
+        "api_job_span_s": 991,
+        "api_job_pre_s": 308,
+        "api_job_post_s": 7,
+        "pre_s": 2435,
+        "window_s": 676,
+        "post_s": 7,
+        "within_job_pre_s": 308,
+        "within_job_post_s": 7,
+        "assembly_s": null,
+        "handoff_s": null,
+        "implementation_s": null,
+        "invocation_start": {
+          "job_id": 164929652862,
+          "step_number": 13,
+          "at": "2027-01-02T06:10:01Z"
+        },
+        "invocation_end": {
+          "job_id": 164929652862,
+          "step_number": 13,
+          "at": "2027-01-02T06:21:17Z"
+        }
+      }
+    }
+  },
+  "issues": []
+}
