@@ -1,0 +1,308 @@
+{
+  "schema_version": 3,
+  "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+  "source_repository": "connectbot/connectbot",
+  "source_commit": "aa42e3bfce0d6eb22cdbe75ca45c94bed81c2153",
+  "style": "Community",
+  "phase": "study",
+  "repetition": "R2",
+  "include_in_measured_repetitions": true,
+  "attempt_api_url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/runs/53319512118/attempts/1",
+  "jobs_api_url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/runs/53319512118/attempts/1/jobs",
+  "run": {
+    "id": 53319512118,
+    "workflow_id": 477411677,
+    "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53319512118",
+    "head_sha": "c29867334251fab66ef1b8e8a048f472972170c0",
+    "head_branch": "main",
+    "event": "workflow_dispatch",
+    "run_number": 2,
+    "run_attempt": 1,
+    "name": "connectbot / R2 / Community",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2027-01-02T15:44:47Z",
+    "run_started_at": "2027-01-02T15:44:47Z",
+    "updated_at": "2027-01-02T15:50:44Z",
+    "path": ".github/workflows/ConnectBot-Community.yml",
+    "display_title": "connectbot / R2 / Community"
+  },
+  "jobs": [
+    {
+      "id": 165124798393,
+      "name": "Instrumentation google",
+      "run_id": 53319512118,
+      "run_attempt": 1,
+      "head_sha": "c29867334251fab66ef1b8e8a048f472972170c0",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T15:44:49Z",
+      "started_at": "2027-01-02T15:45:02Z",
+      "completed_at": "2027-01-02T15:50:44Z",
+      "duration_s": 342,
+      "created_to_start_s": 13,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T15:45:03Z",
+          "completed_at": "2027-01-02T15:45:06Z",
+          "duration_s": 3
+        },
+        {
+          "number": 2,
+          "name": "Checkout (with history)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T15:45:06Z",
+          "completed_at": "2027-01-02T15:45:10Z",
+          "duration_s": 4
+        },
+        {
+          "number": 3,
+          "name": "Set up JDK",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T15:45:10Z",
+          "completed_at": "2027-01-02T15:45:14Z",
+          "duration_s": 4
+        },
+        {
+          "number": 4,
+          "name": "Setup Gradle",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T15:45:14Z",
+          "completed_at": "2027-01-02T15:45:30Z",
+          "duration_s": 16
+        },
+        {
+          "number": 5,
+          "name": "Delete old Android SDK cmdline-tools",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T15:45:30Z",
+          "completed_at": "2027-01-02T15:45:31Z",
+          "duration_s": 1
+        },
+        {
+          "number": 6,
+          "name": "Setup Android SDK",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T15:45:31Z",
+          "completed_at": "2027-01-02T15:45:39Z",
+          "duration_s": 8
+        },
+        {
+          "number": 7,
+          "name": "Enable KVM for emulator",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T15:45:39Z",
+          "completed_at": "2027-01-02T15:45:39Z",
+          "duration_s": 0
+        },
+        {
+          "number": 8,
+          "name": "Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T15:45:39Z",
+          "completed_at": "2027-01-02T15:45:40Z",
+          "duration_s": 1
+        },
+        {
+          "number": 9,
+          "name": "Verify upstream test sources",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T15:45:40Z",
+          "completed_at": "2027-01-02T15:45:40Z",
+          "duration_s": 0
+        },
+        {
+          "number": 10,
+          "name": "Run instrumentation tests",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T15:45:40Z",
+          "completed_at": "2027-01-02T15:50:29Z",
+          "duration_s": 289
+        },
+        {
+          "number": 11,
+          "name": "Verify executed methods",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T15:50:29Z",
+          "completed_at": "2027-01-02T15:50:29Z",
+          "duration_s": 0
+        },
+        {
+          "number": 12,
+          "name": "Save study evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T15:50:29Z",
+          "completed_at": "2027-01-02T15:50:30Z",
+          "duration_s": 1
+        },
+        {
+          "number": 21,
+          "name": "Post Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T15:50:30Z",
+          "completed_at": "2027-01-02T15:50:30Z",
+          "duration_s": 0
+        },
+        {
+          "number": 22,
+          "name": "Post Setup Gradle",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T15:50:30Z",
+          "completed_at": "2027-01-02T15:50:41Z",
+          "duration_s": 11
+        },
+        {
+          "number": 23,
+          "name": "Post Set up JDK",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T15:50:41Z",
+          "completed_at": "2027-01-02T15:50:41Z",
+          "duration_s": 0
+        },
+        {
+          "number": 24,
+          "name": "Post Checkout (with history)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T15:50:41Z",
+          "completed_at": "2027-01-02T15:50:41Z",
+          "duration_s": 0
+        },
+        {
+          "number": 25,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T15:50:41Z",
+          "completed_at": "2027-01-02T15:50:41Z",
+          "duration_s": 0
+        }
+      ],
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53319512118/job/165124798393"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 18474049643,
+      "name": "block-connectbot-R2-Community-53319512118",
+      "digest": "sha256:fde71825bc354379cfd042b9509e83fcb7427a0f95179534134bc075a4b8e249",
+      "size_in_bytes": 3184,
+      "created_at": "2027-01-02T15:50:30Z",
+      "expires_at": "2027-02-01T15:50:29Z",
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53319512118/artifacts/18474049643"
+    }
+  ],
+  "configuration": {
+    "key": "connectbot",
+    "root": ".",
+    "module": "app",
+    "variant": "GoogleDebug",
+    "workflow_blob": "04ebdab1dda41381fb6fdad37aca5f4cfb21f2d7",
+    "api_levels": [
+      "29"
+    ],
+    "upstream_workflow": "https://github.com/connectbot/connectbot/blob/aa42e3bfce0d6eb22cdbe75ca45c94bed81c2153/.github/workflows/ci.yml",
+    "workflow_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/blob/c29867334251fab66ef1b8e8a048f472972170c0/.github/workflows/ConnectBot-Community.yml"
+  },
+  "timing": {
+    "created_to_start_s": 0,
+    "run_s": 357,
+    "before_job_s": 15,
+    "job_s": 342,
+    "after_job_s": 0
+  },
+  "instrumentation": {
+    "job_ids": [
+      165124798393
+    ],
+    "by_api": {
+      "29": {
+        "preparation_job_id": 165124798393,
+        "invocation_job_id": 165124798393,
+        "invocation_job_s": 342,
+        "api_job_span_s": 342,
+        "api_job_pre_s": 38,
+        "api_job_post_s": 15,
+        "pre_s": 53,
+        "window_s": 289,
+        "post_s": 15,
+        "within_job_pre_s": 38,
+        "within_job_post_s": 15,
+        "assembly_s": null,
+        "handoff_s": null,
+        "implementation_s": null,
+        "invocation_start": {
+          "job_id": 165124798393,
+          "step_number": 10,
+          "at": "2027-01-02T15:45:40Z"
+        },
+        "invocation_end": {
+          "job_id": 165124798393,
+          "step_number": 10,
+          "at": "2027-01-02T15:50:29Z"
+        },
+        "artifact_ids": [
+          18474049643
+        ]
+      }
+    }
+  },
+  "test_report": {
+    "basis": "Successful source and method verification steps and artifact metadata",
+    "artifact_contents_reviewed_by_collector": false
+  },
+  "registry": {
+    "source_repository": "connectbot/connectbot",
+    "style": "Community",
+    "phase": "study",
+    "repetition": "R2",
+    "include_in_measured_repetitions": "true",
+    "run_id": "53319512118",
+    "run_attempt": "1",
+    "run_conclusion": "success",
+    "run_started_at": "2027-01-02T15:44:47Z",
+    "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+    "workflow_id": "477411677",
+    "workflow_path": ".github/workflows/ConnectBot-Community.yml",
+    "workflow_commit": "c29867334251fab66ef1b8e8a048f472972170c0",
+    "source_commit": "aa42e3bfce0d6eb22cdbe75ca45c94bed81c2153",
+    "event": "workflow_dispatch",
+    "job_id": "165124798393",
+    "artifact_id": "18474049643",
+    "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53319512118",
+    "telemetry_path": "data/telemetry/53319512118/attempt-1.json"
+  },
+  "in_historical_dataset": false,
+  "inclusion": {
+    "scope": "within-project",
+    "technical_review": "CI verification passed",
+    "in_historical_dataset": false,
+    "pooled_inference": "pending study review"
+  },
+  "provenance": {
+    "series": "blocks-v1",
+    "block": 4,
+    "source_job": "https://github.com/connectbot/connectbot/actions/runs/53104928744/job/164445889800",
+    "case_basis": "upstream_connected_android_junit_xml",
+    "expected_methods": 29,
+    "audit": "data/blocks/connectbot/53319512118.json"
+  }
+}
