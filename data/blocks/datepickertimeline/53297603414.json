@@ -1,0 +1,362 @@
+{
+  "schema_version": 3,
+  "project": "datepickertimeline",
+  "source_repository": "rafsanjani/datepickertimeline",
+  "source_commit": "6d5880c6a67e8df389c5705ad1c32ce8b1bfe811",
+  "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+  "phase": "study",
+  "repetition": "R2",
+  "style": "Community",
+  "include_in_measured_repetitions": true,
+  "run": {
+    "id": 53297603414,
+    "workflow_id": 477411690,
+    "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53297603414",
+    "head_sha": "0cb0affe45cf06aae8b5bfd62fc52e73ea6f3a8c",
+    "head_branch": "main",
+    "event": "workflow_dispatch",
+    "run_number": 2,
+    "run_attempt": 1,
+    "name": "datepickertimeline / R2 / Community",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2027-01-02T12:30:16Z",
+    "run_started_at": "2027-01-02T12:30:16Z",
+    "updated_at": "2027-01-02T13:19:24Z",
+    "path": ".github/workflows/DatePickerTimeline-Community.yml",
+    "display_title": "datepickertimeline / R2 / Community"
+  },
+  "jobs": [
+    {
+      "id": 165069231837,
+      "name": "Build",
+      "run_id": 53297603414,
+      "run_attempt": 1,
+      "head_sha": "0cb0affe45cf06aae8b5bfd62fc52e73ea6f3a8c",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T13:09:38Z",
+      "started_at": "2027-01-02T13:09:58Z",
+      "completed_at": "2027-01-02T13:13:56Z",
+      "duration_s": 238,
+      "created_to_start_s": 20,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T13:09:59Z",
+          "completed_at": "2027-01-02T13:10:02Z",
+          "duration_s": 3
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T13:10:02Z",
+          "completed_at": "2027-01-02T13:10:03Z",
+          "duration_s": 1
+        },
+        {
+          "number": 3,
+          "name": "set up JDK 17",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T13:10:03Z",
+          "completed_at": "2027-01-02T13:10:08Z",
+          "duration_s": 5
+        },
+        {
+          "number": 4,
+          "name": "Setup Gradle",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T13:10:08Z",
+          "completed_at": "2027-01-02T13:10:08Z",
+          "duration_s": 0
+        },
+        {
+          "number": 5,
+          "name": "Make gradle wrapper executable",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T13:10:08Z",
+          "completed_at": "2027-01-02T13:10:09Z",
+          "duration_s": 1
+        },
+        {
+          "number": 6,
+          "name": "Build with Gradle",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T13:10:09Z",
+          "completed_at": "2027-01-02T13:13:44Z",
+          "duration_s": 215
+        },
+        {
+          "number": 10,
+          "name": "Post Setup Gradle",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T13:13:44Z",
+          "completed_at": "2027-01-02T13:13:52Z",
+          "duration_s": 8
+        },
+        {
+          "number": 11,
+          "name": "Post set up JDK 17",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T13:13:52Z",
+          "completed_at": "2027-01-02T13:13:52Z",
+          "duration_s": 0
+        },
+        {
+          "number": 12,
+          "name": "Post Run actions/checkout@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T13:13:52Z",
+          "completed_at": "2027-01-02T13:13:53Z",
+          "duration_s": 1
+        },
+        {
+          "number": 13,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T13:13:53Z",
+          "completed_at": "2027-01-02T13:13:53Z",
+          "duration_s": 0
+        }
+      ]
+    },
+    {
+      "id": 165070729734,
+      "name": "Automation",
+      "run_id": 53297603414,
+      "run_attempt": 1,
+      "head_sha": "0cb0affe45cf06aae8b5bfd62fc52e73ea6f3a8c",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T13:13:56Z",
+      "started_at": "2027-01-02T13:13:58Z",
+      "completed_at": "2027-01-02T13:19:23Z",
+      "duration_s": 325,
+      "created_to_start_s": 2,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T13:13:58Z",
+          "completed_at": "2027-01-02T13:14:00Z",
+          "duration_s": 2
+        },
+        {
+          "number": 2,
+          "name": "checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T13:14:00Z",
+          "completed_at": "2027-01-02T13:14:01Z",
+          "duration_s": 1
+        },
+        {
+          "number": 3,
+          "name": "set up JDK 17",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T13:14:01Z",
+          "completed_at": "2027-01-02T13:14:03Z",
+          "duration_s": 2
+        },
+        {
+          "number": 4,
+          "name": "Enable KVM",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T13:14:03Z",
+          "completed_at": "2027-01-02T13:14:03Z",
+          "duration_s": 0
+        },
+        {
+          "number": 5,
+          "name": "Gradle cache",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T13:14:03Z",
+          "completed_at": "2027-01-02T13:14:03Z",
+          "duration_s": 0
+        },
+        {
+          "number": 6,
+          "name": "AVD cache",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T13:14:03Z",
+          "completed_at": "2027-01-02T13:14:23Z",
+          "duration_s": 20
+        },
+        {
+          "number": 7,
+          "name": "Create AVD and generate snapshot for caching",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2027-01-02T13:14:23Z",
+          "completed_at": "2027-01-02T13:14:23Z",
+          "duration_s": 0
+        },
+        {
+          "number": 8,
+          "name": "Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T13:14:23Z",
+          "completed_at": "2027-01-02T13:14:27Z",
+          "duration_s": 4
+        },
+        {
+          "number": 9,
+          "name": "Verify upstream test sources",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T13:14:27Z",
+          "completed_at": "2027-01-02T13:14:27Z",
+          "duration_s": 0
+        },
+        {
+          "number": 10,
+          "name": "Run instrumentation tests",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T13:14:27Z",
+          "completed_at": "2027-01-02T13:19:04Z",
+          "duration_s": 277
+        },
+        {
+          "number": 11,
+          "name": "Verify executed methods",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T13:19:04Z",
+          "completed_at": "2027-01-02T13:19:04Z",
+          "duration_s": 0
+        },
+        {
+          "number": 12,
+          "name": "Save study evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T13:19:04Z",
+          "completed_at": "2027-01-02T13:19:05Z",
+          "duration_s": 1
+        },
+        {
+          "number": 20,
+          "name": "Post Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T13:19:05Z",
+          "completed_at": "2027-01-02T13:19:05Z",
+          "duration_s": 0
+        },
+        {
+          "number": 21,
+          "name": "Post AVD cache",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T13:19:05Z",
+          "completed_at": "2027-01-02T13:19:06Z",
+          "duration_s": 1
+        },
+        {
+          "number": 22,
+          "name": "Post Gradle cache",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T13:19:06Z",
+          "completed_at": "2027-01-02T13:19:21Z",
+          "duration_s": 15
+        },
+        {
+          "number": 23,
+          "name": "Post set up JDK 17",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T13:19:21Z",
+          "completed_at": "2027-01-02T13:19:22Z",
+          "duration_s": 1
+        },
+        {
+          "number": 24,
+          "name": "Post checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T13:19:22Z",
+          "completed_at": "2027-01-02T13:19:22Z",
+          "duration_s": 0
+        },
+        {
+          "number": 25,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T13:19:22Z",
+          "completed_at": "2027-01-02T13:19:22Z",
+          "duration_s": 0
+        }
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 18467472536,
+      "name": "block-datepickertimeline-R2-Community-53297603414",
+      "digest": "sha256:ef021072d6febe1ba52cec2aeeaaf717fda91fb93b009d8d0ecf25da43d40688",
+      "size_in_bytes": 1690,
+      "created_at": "2027-01-02T13:19:05Z",
+      "expires_at": "2027-02-01T13:19:05Z",
+      "expired": false
+    }
+  ],
+  "timing": {
+    "created_to_start_s": 0,
+    "run_s": 2948,
+    "before_job_s": 2382,
+    "job_s": 565,
+    "after_job_s": 1,
+    "by_api": {
+      "29": {
+        "preparation_job_id": 165070729734,
+        "invocation_job_id": 165070729734,
+        "invocation_job_s": 325,
+        "api_job_span_s": 325,
+        "api_job_pre_s": 29,
+        "api_job_post_s": 19,
+        "pre_s": 2651,
+        "window_s": 277,
+        "post_s": 20,
+        "within_job_pre_s": 29,
+        "within_job_post_s": 19,
+        "assembly_s": null,
+        "handoff_s": null,
+        "implementation_s": null,
+        "invocation_start": {
+          "job_id": 165070729734,
+          "step_number": 10,
+          "at": "2027-01-02T13:14:27Z"
+        },
+        "invocation_end": {
+          "job_id": 165070729734,
+          "step_number": 10,
+          "at": "2027-01-02T13:19:04Z"
+        }
+      }
+    }
+  },
+  "issues": []
+}
