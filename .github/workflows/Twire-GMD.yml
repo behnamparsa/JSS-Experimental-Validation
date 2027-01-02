@@ -106,6 +106,10 @@ jobs:
       - name: Run instrumentation tests
         shell: bash
         run: |
+          # R2/R3: install the same API 30 image as Twire's upstream emulator action.
+          test "$API_LEVEL/$IMAGE_TARGET/$AVD_ABI/$SDK_CHANNEL" = '30/aosp_atd/x86/3'
+          printf 'y\n' | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --install 'system-images;android-30;aosp_atd;x86' --channel=3
+          test -s "$ANDROID_HOME/system-images/android-30/aosp_atd/x86/system.img"
           ./gradlew :app:jssDeviceDebugAndroidTest --no-configuration-cache --init-script "$GITHUB_WORKSPACE/jss-tools/blocks/device.gradle" -Pandroid.testoptions.manageddevices.emulator.gpu=swiftshader_indirect
       - name: Upload test report
         uses: actions/upload-artifact@v4
