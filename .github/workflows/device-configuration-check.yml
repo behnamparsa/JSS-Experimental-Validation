@@ -1,0 +1,51 @@
+name: Validate paired device configuration
+on:
+  push:
+    branches: [study/device-config-check]
+    paths: [.github/workflows/device-configuration-check.yml, study/paired/device.gradle]
+permissions:
+  contents: read
+jobs:
+  configure:
+    if: github.actor_id == '66279475' && github.repository_id == '1520753923' && github.run_attempt == '1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - project: aegis
+            repository: beemdevelopment/Aegis
+            ref: d5b5246efee1fa2c0cf2466e3df87a4f8b33a2f8
+            root: source
+            jdk: '21'
+            dist: temurin
+          - project: migration
+            repository: android/codelab-android-compose
+            ref: 11b4c9d97d6bb0b2676b1fed6f0a8f2653a6a18c
+            root: source/MigrationCodelab
+            jdk: '17'
+            dist: zulu
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          sparse-checkout: study/paired
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: ${{ matrix.repository }}
+          ref: ${{ matrix.ref }}
+          path: source
+          persist-credentials: false
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880
+        with:
+          java-version: ${{ matrix.jdk }}
+          distribution: ${{ matrix.dist }}
+      - name: Resolve the managed test task without executing tests
+        working-directory: ${{ matrix.root }}
+        env:
+          PROJECT_KEY: ${{ matrix.project }}
+        run: |
+          ./gradlew :app:jssDeviceDebugAndroidTest --dry-run --no-configuration-cache \
+            --init-script "$GITHUB_WORKSPACE/study/paired/device.gradle" \
+            -Pandroid.testoptions.manageddevices.emulator.gpu=swiftshader_indirect
