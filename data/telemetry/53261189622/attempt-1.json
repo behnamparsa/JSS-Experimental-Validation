@@ -1,0 +1,424 @@
+{
+  "schema_version": 3,
+  "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+  "source_repository": "twireapp/Twire",
+  "source_commit": "76a18e27ad73f4f75c41fc77562b86b70fc7d867",
+  "style": "Custom",
+  "phase": "study",
+  "repetition": "R2",
+  "include_in_measured_repetitions": true,
+  "attempt_api_url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/runs/53261189622/attempts/1",
+  "jobs_api_url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/runs/53261189622/attempts/1/jobs",
+  "run": {
+    "id": 53261189622,
+    "workflow_id": 477411764,
+    "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53261189622",
+    "head_sha": "3f00f0377c2f782918b2e6b0c3be74ac1bc2c99c",
+    "head_branch": "main",
+    "event": "workflow_dispatch",
+    "run_number": 2,
+    "run_attempt": 1,
+    "name": "Blocks / twire / R2 / Custom",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2027-01-02T06:37:54Z",
+    "run_started_at": "2027-01-02T06:37:54Z",
+    "updated_at": "2027-01-02T06:43:18Z",
+    "path": ".github/workflows/Twire-Custom.yml",
+    "display_title": "Blocks / twire / R2 / Custom"
+  },
+  "jobs": [
+    {
+      "id": 164940375260,
+      "name": "test",
+      "run_id": 53261189622,
+      "run_attempt": 1,
+      "head_sha": "3f00f0377c2f782918b2e6b0c3be74ac1bc2c99c",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T06:37:55Z",
+      "started_at": "2027-01-02T06:37:57Z",
+      "completed_at": "2027-01-02T06:43:17Z",
+      "duration_s": 320,
+      "created_to_start_s": 2,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T06:37:57Z",
+          "completed_at": "2027-01-02T06:37:59Z",
+          "duration_s": 2
+        },
+        {
+          "number": 2,
+          "name": "checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T06:37:59Z",
+          "completed_at": "2027-01-02T06:38:00Z",
+          "duration_s": 1
+        },
+        {
+          "number": 3,
+          "name": "Enable KVM",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T06:38:00Z",
+          "completed_at": "2027-01-02T06:38:00Z",
+          "duration_s": 0
+        },
+        {
+          "number": 4,
+          "name": "Set up JDK 17",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T06:38:00Z",
+          "completed_at": "2027-01-02T06:38:00Z",
+          "duration_s": 0
+        },
+        {
+          "number": 5,
+          "name": "Gradle cache",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T06:38:00Z",
+          "completed_at": "2027-01-02T06:38:02Z",
+          "duration_s": 2
+        },
+        {
+          "number": 6,
+          "name": "Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T06:38:02Z",
+          "completed_at": "2027-01-02T06:38:03Z",
+          "duration_s": 1
+        },
+        {
+          "number": 7,
+          "name": "Verify upstream test sources",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T06:38:03Z",
+          "completed_at": "2027-01-02T06:38:03Z",
+          "duration_s": 0
+        },
+        {
+          "number": 8,
+          "name": "Run instrumentation tests",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T06:38:03Z",
+          "completed_at": "2027-01-02T06:43:07Z",
+          "duration_s": 304
+        },
+        {
+          "number": 9,
+          "name": "Upload test report",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2027-01-02T06:43:07Z",
+          "completed_at": "2027-01-02T06:43:07Z",
+          "duration_s": 0
+        },
+        {
+          "number": 10,
+          "name": "Verify executed methods",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T06:43:07Z",
+          "completed_at": "2027-01-02T06:43:07Z",
+          "duration_s": 0
+        },
+        {
+          "number": 11,
+          "name": "Save study evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T06:43:07Z",
+          "completed_at": "2027-01-02T06:43:08Z",
+          "duration_s": 1
+        },
+        {
+          "number": 19,
+          "name": "Post Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T06:43:08Z",
+          "completed_at": "2027-01-02T06:43:08Z",
+          "duration_s": 0
+        },
+        {
+          "number": 20,
+          "name": "Post Gradle cache",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T06:43:08Z",
+          "completed_at": "2027-01-02T06:43:14Z",
+          "duration_s": 6
+        },
+        {
+          "number": 21,
+          "name": "Post Set up JDK 17",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T06:43:14Z",
+          "completed_at": "2027-01-02T06:43:14Z",
+          "duration_s": 0
+        },
+        {
+          "number": 22,
+          "name": "Post checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T06:43:14Z",
+          "completed_at": "2027-01-02T06:43:14Z",
+          "duration_s": 0
+        },
+        {
+          "number": 23,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T06:43:14Z",
+          "completed_at": "2027-01-02T06:43:14Z",
+          "duration_s": 0
+        }
+      ],
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53261189622/job/164940375260"
+    },
+    {
+      "id": 164940375583,
+      "name": "build",
+      "run_id": 53261189622,
+      "run_attempt": 1,
+      "head_sha": "3f00f0377c2f782918b2e6b0c3be74ac1bc2c99c",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T06:37:55Z",
+      "started_at": "2027-01-02T06:37:57Z",
+      "completed_at": "2027-01-02T06:40:20Z",
+      "duration_s": 143,
+      "created_to_start_s": 2,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T06:37:57Z",
+          "completed_at": "2027-01-02T06:38:00Z",
+          "duration_s": 3
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T06:38:00Z",
+          "completed_at": "2027-01-02T06:38:01Z",
+          "duration_s": 1
+        },
+        {
+          "number": 3,
+          "name": "Run gradle/actions/wrapper-validation@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T06:38:01Z",
+          "completed_at": "2027-01-02T06:38:01Z",
+          "duration_s": 0
+        },
+        {
+          "number": 4,
+          "name": "Set up JDK 17",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T06:38:01Z",
+          "completed_at": "2027-01-02T06:38:01Z",
+          "duration_s": 0
+        },
+        {
+          "number": 5,
+          "name": "Cache Gradle packages",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T06:38:01Z",
+          "completed_at": "2027-01-02T06:38:10Z",
+          "duration_s": 9
+        },
+        {
+          "number": 6,
+          "name": "Build APK",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T06:38:10Z",
+          "completed_at": "2027-01-02T06:40:16Z",
+          "duration_s": 126
+        },
+        {
+          "number": 7,
+          "name": "Upload APK",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T06:40:16Z",
+          "completed_at": "2027-01-02T06:40:18Z",
+          "duration_s": 2
+        },
+        {
+          "number": 8,
+          "name": "Cleanup Gradle Cache",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T06:40:18Z",
+          "completed_at": "2027-01-02T06:40:18Z",
+          "duration_s": 0
+        },
+        {
+          "number": 14,
+          "name": "Post Cache Gradle packages",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T06:40:18Z",
+          "completed_at": "2027-01-02T06:40:18Z",
+          "duration_s": 0
+        },
+        {
+          "number": 15,
+          "name": "Post Set up JDK 17",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T06:40:18Z",
+          "completed_at": "2027-01-02T06:40:18Z",
+          "duration_s": 0
+        },
+        {
+          "number": 16,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T06:40:18Z",
+          "completed_at": "2027-01-02T06:40:19Z",
+          "duration_s": 1
+        },
+        {
+          "number": 17,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T06:40:19Z",
+          "completed_at": "2027-01-02T06:40:19Z",
+          "duration_s": 0
+        }
+      ],
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53261189622/job/164940375583"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 18450353702,
+      "name": "block-twire-R2-Custom-53261189622",
+      "digest": "sha256:5a162f8697d038216494e5b7957d5b472c33364469210a8d1dfe880026890b91",
+      "size_in_bytes": 2733,
+      "created_at": "2027-01-02T06:43:08Z",
+      "expires_at": "2027-02-01T06:43:07Z",
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53261189622/artifacts/18450353702"
+    }
+  ],
+  "configuration": {
+    "key": "twire",
+    "root": ".",
+    "module": "app",
+    "variant": "Debug",
+    "workflow_blob": "d49b409b82cb3398a0cf188a57ce5b2bae95352d",
+    "api_levels": [
+      "30"
+    ],
+    "upstream_workflow": "https://github.com/twireapp/Twire/blob/76a18e27ad73f4f75c41fc77562b86b70fc7d867/.github/workflows/ci.yml",
+    "workflow_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/blob/3f00f0377c2f782918b2e6b0c3be74ac1bc2c99c/.github/workflows/Twire-Custom.yml"
+  },
+  "timing": {
+    "created_to_start_s": 0,
+    "run_s": 324,
+    "before_job_s": 3,
+    "job_s": 320,
+    "after_job_s": 1
+  },
+  "instrumentation": {
+    "job_ids": [
+      164940375260
+    ],
+    "by_api": {
+      "30": {
+        "preparation_job_id": 164940375260,
+        "invocation_job_id": 164940375260,
+        "invocation_job_s": 320,
+        "api_job_span_s": 320,
+        "api_job_pre_s": 6,
+        "api_job_post_s": 10,
+        "pre_s": 9,
+        "window_s": 304,
+        "post_s": 11,
+        "within_job_pre_s": 6,
+        "within_job_post_s": 10,
+        "assembly_s": null,
+        "handoff_s": null,
+        "implementation_s": null,
+        "invocation_start": {
+          "job_id": 164940375260,
+          "step_number": 8,
+          "at": "2027-01-02T06:38:03Z"
+        },
+        "invocation_end": {
+          "job_id": 164940375260,
+          "step_number": 8,
+          "at": "2027-01-02T06:43:07Z"
+        },
+        "artifact_ids": [
+          18450353702
+        ]
+      }
+    }
+  },
+  "test_report": {
+    "basis": "Successful source and method verification steps and artifact metadata",
+    "artifact_contents_reviewed_by_collector": false
+  },
+  "registry": {
+    "source_repository": "twireapp/Twire",
+    "style": "Custom",
+    "phase": "study",
+    "repetition": "R2",
+    "include_in_measured_repetitions": "true",
+    "run_id": "53261189622",
+    "run_attempt": "1",
+    "run_conclusion": "success",
+    "run_started_at": "2027-01-02T06:37:54Z",
+    "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+    "workflow_id": "477411764",
+    "workflow_path": ".github/workflows/Twire-Custom.yml",
+    "workflow_commit": "3f00f0377c2f782918b2e6b0c3be74ac1bc2c99c",
+    "source_commit": "76a18e27ad73f4f75c41fc77562b86b70fc7d867",
+    "event": "workflow_dispatch",
+    "job_id": "164940375260|164940375583",
+    "artifact_id": "18450353702",
+    "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53261189622",
+    "telemetry_path": "data/telemetry/53261189622/attempt-1.json"
+  },
+  "in_historical_dataset": false,
+  "inclusion": {
+    "scope": "within-project",
+    "technical_review": "CI verification passed",
+    "in_historical_dataset": false,
+    "pooled_inference": "pending study review"
+  },
+  "provenance": {
+    "series": "blocks-v1",
+    "block": 2,
+    "source_job": "https://github.com/twireapp/Twire/actions/runs/46204727503/job/141164656088",
+    "case_basis": "pinned_test_sources_and_upstream_log_count",
+    "expected_methods": 5,
+    "audit": "data/blocks/twire/53261189622.json"
+  }
+}
