@@ -1,0 +1,424 @@
+{
+  "schema_version": 3,
+  "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+  "source_repository": "rafsanjani/datepickertimeline",
+  "source_commit": "6d5880c6a67e8df389c5705ad1c32ce8b1bfe811",
+  "style": "Community",
+  "phase": "study",
+  "repetition": "R3",
+  "include_in_measured_repetitions": true,
+  "attempt_api_url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/runs/53297726339/attempts/1",
+  "jobs_api_url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/runs/53297726339/attempts/1/jobs",
+  "run": {
+    "id": 53297726339,
+    "workflow_id": 477411690,
+    "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53297726339",
+    "head_sha": "0cb0affe45cf06aae8b5bfd62fc52e73ea6f3a8c",
+    "head_branch": "main",
+    "event": "workflow_dispatch",
+    "run_number": 3,
+    "run_attempt": 1,
+    "name": "datepickertimeline / R3 / Community",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2027-01-02T12:31:16Z",
+    "run_started_at": "2027-01-02T12:31:16Z",
+    "updated_at": "2027-01-02T14:25:33Z",
+    "path": ".github/workflows/DatePickerTimeline-Community.yml",
+    "display_title": "datepickertimeline / R3 / Community"
+  },
+  "jobs": [
+    {
+      "id": 165092073174,
+      "name": "Build",
+      "run_id": 53297726339,
+      "run_attempt": 1,
+      "head_sha": "0cb0affe45cf06aae8b5bfd62fc52e73ea6f3a8c",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T14:15:32Z",
+      "started_at": "2027-01-02T14:15:52Z",
+      "completed_at": "2027-01-02T14:19:51Z",
+      "duration_s": 239,
+      "created_to_start_s": 20,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T14:15:53Z",
+          "completed_at": "2027-01-02T14:15:56Z",
+          "duration_s": 3
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T14:15:56Z",
+          "completed_at": "2027-01-02T14:15:57Z",
+          "duration_s": 1
+        },
+        {
+          "number": 3,
+          "name": "set up JDK 17",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T14:15:57Z",
+          "completed_at": "2027-01-02T14:16:02Z",
+          "duration_s": 5
+        },
+        {
+          "number": 4,
+          "name": "Setup Gradle",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T14:16:02Z",
+          "completed_at": "2027-01-02T14:16:02Z",
+          "duration_s": 0
+        },
+        {
+          "number": 5,
+          "name": "Make gradle wrapper executable",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T14:16:02Z",
+          "completed_at": "2027-01-02T14:16:03Z",
+          "duration_s": 1
+        },
+        {
+          "number": 6,
+          "name": "Build with Gradle",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T14:16:03Z",
+          "completed_at": "2027-01-02T14:19:39Z",
+          "duration_s": 216
+        },
+        {
+          "number": 10,
+          "name": "Post Setup Gradle",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T14:19:39Z",
+          "completed_at": "2027-01-02T14:19:48Z",
+          "duration_s": 9
+        },
+        {
+          "number": 11,
+          "name": "Post set up JDK 17",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T14:19:48Z",
+          "completed_at": "2027-01-02T14:19:48Z",
+          "duration_s": 0
+        },
+        {
+          "number": 12,
+          "name": "Post Run actions/checkout@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T14:19:48Z",
+          "completed_at": "2027-01-02T14:19:48Z",
+          "duration_s": 0
+        },
+        {
+          "number": 13,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T14:19:48Z",
+          "completed_at": "2027-01-02T14:19:48Z",
+          "duration_s": 0
+        }
+      ],
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53297726339/job/165092073174"
+    },
+    {
+      "id": 165093621643,
+      "name": "Automation",
+      "run_id": 53297726339,
+      "run_attempt": 1,
+      "head_sha": "0cb0affe45cf06aae8b5bfd62fc52e73ea6f3a8c",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T14:19:51Z",
+      "started_at": "2027-01-02T14:19:53Z",
+      "completed_at": "2027-01-02T14:25:33Z",
+      "duration_s": 340,
+      "created_to_start_s": 2,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T14:19:54Z",
+          "completed_at": "2027-01-02T14:19:57Z",
+          "duration_s": 3
+        },
+        {
+          "number": 2,
+          "name": "checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T14:19:57Z",
+          "completed_at": "2027-01-02T14:19:58Z",
+          "duration_s": 1
+        },
+        {
+          "number": 3,
+          "name": "set up JDK 17",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T14:19:58Z",
+          "completed_at": "2027-01-02T14:20:02Z",
+          "duration_s": 4
+        },
+        {
+          "number": 4,
+          "name": "Enable KVM",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T14:20:02Z",
+          "completed_at": "2027-01-02T14:20:02Z",
+          "duration_s": 0
+        },
+        {
+          "number": 5,
+          "name": "Gradle cache",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T14:20:02Z",
+          "completed_at": "2027-01-02T14:20:03Z",
+          "duration_s": 1
+        },
+        {
+          "number": 6,
+          "name": "AVD cache",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T14:20:03Z",
+          "completed_at": "2027-01-02T14:20:25Z",
+          "duration_s": 22
+        },
+        {
+          "number": 7,
+          "name": "Create AVD and generate snapshot for caching",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2027-01-02T14:20:25Z",
+          "completed_at": "2027-01-02T14:20:25Z",
+          "duration_s": 0
+        },
+        {
+          "number": 8,
+          "name": "Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T14:20:25Z",
+          "completed_at": "2027-01-02T14:20:28Z",
+          "duration_s": 3
+        },
+        {
+          "number": 9,
+          "name": "Verify upstream test sources",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T14:20:28Z",
+          "completed_at": "2027-01-02T14:20:28Z",
+          "duration_s": 0
+        },
+        {
+          "number": 10,
+          "name": "Run instrumentation tests",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T14:20:28Z",
+          "completed_at": "2027-01-02T14:25:11Z",
+          "duration_s": 283
+        },
+        {
+          "number": 11,
+          "name": "Verify executed methods",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T14:25:11Z",
+          "completed_at": "2027-01-02T14:25:11Z",
+          "duration_s": 0
+        },
+        {
+          "number": 12,
+          "name": "Save study evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T14:25:11Z",
+          "completed_at": "2027-01-02T14:25:13Z",
+          "duration_s": 2
+        },
+        {
+          "number": 20,
+          "name": "Post Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T14:25:13Z",
+          "completed_at": "2027-01-02T14:25:13Z",
+          "duration_s": 0
+        },
+        {
+          "number": 21,
+          "name": "Post AVD cache",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T14:25:13Z",
+          "completed_at": "2027-01-02T14:25:13Z",
+          "duration_s": 0
+        },
+        {
+          "number": 22,
+          "name": "Post Gradle cache",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T14:25:13Z",
+          "completed_at": "2027-01-02T14:25:29Z",
+          "duration_s": 16
+        },
+        {
+          "number": 23,
+          "name": "Post set up JDK 17",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T14:25:29Z",
+          "completed_at": "2027-01-02T14:25:29Z",
+          "duration_s": 0
+        },
+        {
+          "number": 24,
+          "name": "Post checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T14:25:29Z",
+          "completed_at": "2027-01-02T14:25:29Z",
+          "duration_s": 0
+        },
+        {
+          "number": 25,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T14:25:29Z",
+          "completed_at": "2027-01-02T14:25:29Z",
+          "duration_s": 0
+        }
+      ],
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53297726339/job/165093621643"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 18471135937,
+      "name": "block-datepickertimeline-R3-Community-53297726339",
+      "digest": "sha256:107776a6b4c27ef605853e1f09ad923e226241b817c104785022b87b79daf350",
+      "size_in_bytes": 1682,
+      "created_at": "2027-01-02T14:25:12Z",
+      "expires_at": "2027-02-01T14:25:11Z",
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53297726339/artifacts/18471135937"
+    }
+  ],
+  "configuration": {
+    "key": "datepickertimeline",
+    "root": ".",
+    "module": "app",
+    "variant": "Debug",
+    "workflow_blob": "05a8c4f7d9101fdb6756f9521edf45213aea93b0",
+    "api_levels": [
+      "29"
+    ],
+    "upstream_workflow": "https://github.com/rafsanjani/datepickertimeline/blob/6d5880c6a67e8df389c5705ad1c32ce8b1bfe811/.github/workflows/android.yml",
+    "workflow_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/blob/0cb0affe45cf06aae8b5bfd62fc52e73ea6f3a8c/.github/workflows/DatePickerTimeline-Community.yml"
+  },
+  "timing": {
+    "created_to_start_s": 0,
+    "run_s": 6857,
+    "before_job_s": 6276,
+    "job_s": 581,
+    "after_job_s": 0
+  },
+  "instrumentation": {
+    "job_ids": [
+      165093621643
+    ],
+    "by_api": {
+      "29": {
+        "preparation_job_id": 165093621643,
+        "invocation_job_id": 165093621643,
+        "invocation_job_s": 340,
+        "api_job_span_s": 340,
+        "api_job_pre_s": 35,
+        "api_job_post_s": 22,
+        "pre_s": 6552,
+        "window_s": 283,
+        "post_s": 22,
+        "within_job_pre_s": 35,
+        "within_job_post_s": 22,
+        "assembly_s": null,
+        "handoff_s": null,
+        "implementation_s": null,
+        "invocation_start": {
+          "job_id": 165093621643,
+          "step_number": 10,
+          "at": "2027-01-02T14:20:28Z"
+        },
+        "invocation_end": {
+          "job_id": 165093621643,
+          "step_number": 10,
+          "at": "2027-01-02T14:25:11Z"
+        },
+        "artifact_ids": [
+          18471135937
+        ]
+      }
+    }
+  },
+  "test_report": {
+    "basis": "Successful source and method verification steps and artifact metadata",
+    "artifact_contents_reviewed_by_collector": false
+  },
+  "registry": {
+    "source_repository": "rafsanjani/datepickertimeline",
+    "style": "Community",
+    "phase": "study",
+    "repetition": "R3",
+    "include_in_measured_repetitions": "true",
+    "run_id": "53297726339",
+    "run_attempt": "1",
+    "run_conclusion": "success",
+    "run_started_at": "2027-01-02T12:31:16Z",
+    "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+    "workflow_id": "477411690",
+    "workflow_path": ".github/workflows/DatePickerTimeline-Community.yml",
+    "workflow_commit": "0cb0affe45cf06aae8b5bfd62fc52e73ea6f3a8c",
+    "source_commit": "6d5880c6a67e8df389c5705ad1c32ce8b1bfe811",
+    "event": "workflow_dispatch",
+    "job_id": "165092073174|165093621643",
+    "artifact_id": "18471135937",
+    "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53297726339",
+    "telemetry_path": "data/telemetry/53297726339/attempt-1.json"
+  },
+  "in_historical_dataset": false,
+  "inclusion": {
+    "scope": "within-project",
+    "technical_review": "CI verification passed",
+    "in_historical_dataset": false,
+    "pooled_inference": "pending study review"
+  },
+  "provenance": {
+    "series": "blocks-v1",
+    "block": 3,
+    "source_job": "https://github.com/rafsanjani/datepickertimeline/actions/runs/48648133720/job/149520557107",
+    "case_basis": "pinned_test_sources_and_upstream_log_count",
+    "expected_methods": 5,
+    "audit": "data/blocks/datepickertimeline/53297726339.json"
+  }
+}
