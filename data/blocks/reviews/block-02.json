@@ -1,0 +1,1387 @@
+{
+  "block": 2,
+  "attempts": 36,
+  "kept": 34,
+  "with_case_evidence": 34,
+  "review": [
+    "Verified GitHub artifact digests, pinned source and workflow identities, test trees, source file counts, project, API, style, repetition and controller revision.",
+    "Compared method IDs and multiplicities plus expected skips to the reference using cases.json or firebase.json. The original XML was not re-parsed. Source-derived references do not independently establish historical execution.",
+    "For retained runs, checked registry membership, linked telemetry, active jobs, evidence digests and invocation timing. Two Twire R1 setup failures produced no test reports. They remain audit-only. The SDK setup changed for subsequent Twire Custom and GMD attempts.",
+    "Firebase results require one execution, a matching method list and a verified aggregate outcome. Unknown case-level statuses remain unknown.",
+    "Observed order uses the first active job start, computed from the audit start plus waiting time. Twire and Catima R3 Firebase ran last after the earlier requests were absent from Actions history. Preserve these order differences in comparisons. The last two attempts use shorter titles and were run one project at a time."
+  ],
+  "by_project": [
+    {
+      "project": "catima",
+      "attempts": 12,
+      "retained": 12,
+      "with_case_evidence": 12,
+      "method_count_per_attempt": 5,
+      "expected_skips_per_attempt": 0,
+      "reference_basis": "upstream_connected_android_html_report",
+      "style_order": {
+        "R1": {
+          "planned": [
+            "Firebase",
+            "Community",
+            "GMD",
+            "Custom"
+          ],
+          "observed": [
+            "Firebase",
+            "Community",
+            "GMD",
+            "Custom"
+          ],
+          "matches": true
+        },
+        "R2": {
+          "planned": [
+            "Firebase",
+            "Community",
+            "GMD",
+            "Custom"
+          ],
+          "observed": [
+            "Firebase",
+            "Community",
+            "GMD",
+            "Custom"
+          ],
+          "matches": true
+        },
+        "R3": {
+          "planned": [
+            "GMD",
+            "Custom",
+            "Firebase",
+            "Community"
+          ],
+          "observed": [
+            "GMD",
+            "Custom",
+            "Community",
+            "Firebase"
+          ],
+          "matches": false
+        }
+      }
+    },
+    {
+      "project": "diaguard",
+      "attempts": 12,
+      "retained": 12,
+      "with_case_evidence": 12,
+      "method_count_per_attempt": 102,
+      "expected_skips_per_attempt": 5,
+      "reference_basis": "upstream_connected_android_html_report",
+      "style_order": {
+        "R1": {
+          "planned": [
+            "Community",
+            "GMD",
+            "Custom",
+            "Firebase"
+          ],
+          "observed": [
+            "Community",
+            "GMD",
+            "Custom",
+            "Firebase"
+          ],
+          "matches": true
+        },
+        "R2": {
+          "planned": [
+            "Community",
+            "GMD",
+            "Custom",
+            "Firebase"
+          ],
+          "observed": [
+            "Community",
+            "GMD",
+            "Custom",
+            "Firebase"
+          ],
+          "matches": true
+        },
+        "R3": {
+          "planned": [
+            "Firebase",
+            "Community",
+            "GMD",
+            "Custom"
+          ],
+          "observed": [
+            "Firebase",
+            "Community",
+            "GMD",
+            "Custom"
+          ],
+          "matches": true
+        }
+      }
+    },
+    {
+      "project": "twire",
+      "attempts": 12,
+      "retained": 10,
+      "with_case_evidence": 10,
+      "method_count_per_attempt": 5,
+      "expected_skips_per_attempt": 0,
+      "reference_basis": "pinned_test_sources_and_upstream_log_count",
+      "style_order": {
+        "R1": {
+          "planned": [
+            "GMD",
+            "Custom",
+            "Firebase",
+            "Community"
+          ],
+          "observed": [
+            "GMD",
+            "Custom",
+            "Firebase",
+            "Community"
+          ],
+          "matches": true
+        },
+        "R2": {
+          "planned": [
+            "Custom",
+            "GMD",
+            "Community",
+            "Firebase"
+          ],
+          "observed": [
+            "Custom",
+            "GMD",
+            "Community",
+            "Firebase"
+          ],
+          "matches": true
+        },
+        "R3": {
+          "planned": [
+            "Firebase",
+            "GMD",
+            "Community",
+            "Custom"
+          ],
+          "observed": [
+            "GMD",
+            "Community",
+            "Custom",
+            "Firebase"
+          ],
+          "matches": false
+        }
+      }
+    }
+  ],
+  "attempts_reviewed": [
+    {
+      "project": "catima",
+      "repetition": "R1",
+      "style": "Firebase",
+      "run_id": "53254313072",
+      "retained": true,
+      "source_commit": "0b48c776ac3e737f1eb277f13078dca6f7425b43",
+      "verified_files": 2,
+      "case_count": 5,
+      "counts": {
+        "unknown": 5
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:ff0320507c2582c5596707725d8d574e62a6e38cd2f612ce55311243f28ee1c6",
+        "sha256:4ce7c01a12e2d78b00ff00dc0427cbfeb076b7e4e9faa32c75793ec2ac3ba140"
+      ],
+      "workload_match": true,
+      "expected_count": 5,
+      "issues": [],
+      "cloud_execution_count": 1,
+      "cloud_outcome": "SUCCESS",
+      "cli_pass_total_matches": true,
+      "workflow_title": "Blocks / catima / R1 / Firebase",
+      "controller_sha": "57cd6c95a38972dba1ad8e3872729b9dd71f90df",
+      "test_evidence": true,
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "telemetry_checked": true,
+      "audit_file": "data/blocks/catima/53254313072.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53254313072",
+      "reference": "blocks/provenance/catima.json",
+      "workflow_result": "success",
+      "instrumentation_pass": true,
+      "telemetry_path": "data/telemetry/53254313072/attempt-1.json"
+    },
+    {
+      "project": "catima",
+      "repetition": "R1",
+      "style": "Community",
+      "run_id": "53254322884",
+      "retained": true,
+      "source_commit": "0b48c776ac3e737f1eb277f13078dca6f7425b43",
+      "verified_files": 2,
+      "case_count": 5,
+      "counts": {
+        "passed": 5
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:bafe00a29019c32b4f29744ae5336213e738fc1a6724b39130a090e2887bf0c7"
+      ],
+      "workload_match": true,
+      "expected_count": 5,
+      "issues": [],
+      "workflow_title": "Blocks / catima / R1 / Community",
+      "controller_sha": "57cd6c95a38972dba1ad8e3872729b9dd71f90df",
+      "test_evidence": true,
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "telemetry_checked": true,
+      "audit_file": "data/blocks/catima/53254322884.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53254322884",
+      "reference": "blocks/provenance/catima.json",
+      "workflow_result": "success",
+      "instrumentation_pass": true,
+      "telemetry_path": "data/telemetry/53254322884/attempt-1.json"
+    },
+    {
+      "project": "catima",
+      "repetition": "R1",
+      "style": "GMD",
+      "run_id": "53254332906",
+      "retained": true,
+      "source_commit": "0b48c776ac3e737f1eb277f13078dca6f7425b43",
+      "verified_files": 2,
+      "case_count": 5,
+      "counts": {
+        "passed": 5
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:6e9c15a98635b396179db56e9f783c584e7989692926dd0c48075f06b6a66340"
+      ],
+      "workload_match": true,
+      "expected_count": 5,
+      "issues": [],
+      "workflow_title": "Blocks / catima / R1 / GMD",
+      "controller_sha": "57cd6c95a38972dba1ad8e3872729b9dd71f90df",
+      "test_evidence": true,
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "telemetry_checked": true,
+      "audit_file": "data/blocks/catima/53254332906.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53254332906",
+      "reference": "blocks/provenance/catima.json",
+      "workflow_result": "success",
+      "instrumentation_pass": true,
+      "telemetry_path": "data/telemetry/53254332906/attempt-1.json"
+    },
+    {
+      "project": "catima",
+      "repetition": "R1",
+      "style": "Custom",
+      "run_id": "53254342293",
+      "retained": true,
+      "source_commit": "0b48c776ac3e737f1eb277f13078dca6f7425b43",
+      "verified_files": 2,
+      "case_count": 5,
+      "counts": {
+        "passed": 5
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:8d704c5adde6b9be93c45a7cd366cfb67e720d4aaa32525dee0af357f807d9f7"
+      ],
+      "workload_match": true,
+      "expected_count": 5,
+      "issues": [],
+      "workflow_title": "Blocks / catima / R1 / Custom",
+      "controller_sha": "57cd6c95a38972dba1ad8e3872729b9dd71f90df",
+      "test_evidence": true,
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "telemetry_checked": true,
+      "audit_file": "data/blocks/catima/53254342293.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53254342293",
+      "reference": "blocks/provenance/catima.json",
+      "workflow_result": "success",
+      "instrumentation_pass": true,
+      "telemetry_path": "data/telemetry/53254342293/attempt-1.json"
+    },
+    {
+      "project": "catima",
+      "repetition": "R2",
+      "style": "Firebase",
+      "run_id": "53261181562",
+      "retained": true,
+      "source_commit": "0b48c776ac3e737f1eb277f13078dca6f7425b43",
+      "verified_files": 2,
+      "case_count": 5,
+      "counts": {
+        "unknown": 5
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:76b2e699444795608fa8648bd41c720344aac13021e83fda2fbb80731828718a",
+        "sha256:7b4e445ca1bfa3233f7a8bae681a53da48665b7cd44e68c918889301428e08ad"
+      ],
+      "workload_match": true,
+      "expected_count": 5,
+      "issues": [],
+      "cloud_execution_count": 1,
+      "cloud_outcome": "SUCCESS",
+      "cli_pass_total_matches": true,
+      "workflow_title": "Blocks / catima / R2 / Firebase",
+      "controller_sha": "3f00f0377c2f782918b2e6b0c3be74ac1bc2c99c",
+      "test_evidence": true,
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "telemetry_checked": true,
+      "audit_file": "data/blocks/catima/53261181562.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53261181562",
+      "reference": "blocks/provenance/catima.json",
+      "workflow_result": "success",
+      "instrumentation_pass": true,
+      "telemetry_path": "data/telemetry/53261181562/attempt-1.json"
+    },
+    {
+      "project": "catima",
+      "repetition": "R2",
+      "style": "Community",
+      "run_id": "53261193020",
+      "retained": true,
+      "source_commit": "0b48c776ac3e737f1eb277f13078dca6f7425b43",
+      "verified_files": 2,
+      "case_count": 5,
+      "counts": {
+        "passed": 5
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:640de9bbddacce2ddb34184c0c15bebc83b91e8e3118cb18e606c542fc762c08"
+      ],
+      "workload_match": true,
+      "expected_count": 5,
+      "issues": [],
+      "workflow_title": "Blocks / catima / R2 / Community",
+      "controller_sha": "3f00f0377c2f782918b2e6b0c3be74ac1bc2c99c",
+      "test_evidence": true,
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "telemetry_checked": true,
+      "audit_file": "data/blocks/catima/53261193020.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53261193020",
+      "reference": "blocks/provenance/catima.json",
+      "workflow_result": "success",
+      "instrumentation_pass": true,
+      "telemetry_path": "data/telemetry/53261193020/attempt-1.json"
+    },
+    {
+      "project": "catima",
+      "repetition": "R2",
+      "style": "GMD",
+      "run_id": "53261204116",
+      "retained": true,
+      "source_commit": "0b48c776ac3e737f1eb277f13078dca6f7425b43",
+      "verified_files": 2,
+      "case_count": 5,
+      "counts": {
+        "passed": 5
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:edf3e018c14db8d238f61472e8edbc760aea48e8f90af4fdd62a29986d5b00b2"
+      ],
+      "workload_match": true,
+      "expected_count": 5,
+      "issues": [],
+      "workflow_title": "Blocks / catima / R2 / GMD",
+      "controller_sha": "3f00f0377c2f782918b2e6b0c3be74ac1bc2c99c",
+      "test_evidence": true,
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "telemetry_checked": true,
+      "audit_file": "data/blocks/catima/53261204116.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53261204116",
+      "reference": "blocks/provenance/catima.json",
+      "workflow_result": "success",
+      "instrumentation_pass": true,
+      "telemetry_path": "data/telemetry/53261204116/attempt-1.json"
+    },
+    {
+      "project": "catima",
+      "repetition": "R2",
+      "style": "Custom",
+      "run_id": "53261216291",
+      "retained": true,
+      "source_commit": "0b48c776ac3e737f1eb277f13078dca6f7425b43",
+      "verified_files": 2,
+      "case_count": 5,
+      "counts": {
+        "passed": 5
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:be5cbea67fda977163c9ac97cde09a3aad32b80ea5c94e120345d38adc28d6ec"
+      ],
+      "workload_match": true,
+      "expected_count": 5,
+      "issues": [],
+      "workflow_title": "Blocks / catima / R2 / Custom",
+      "controller_sha": "3f00f0377c2f782918b2e6b0c3be74ac1bc2c99c",
+      "test_evidence": true,
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "telemetry_checked": true,
+      "audit_file": "data/blocks/catima/53261216291.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53261216291",
+      "reference": "blocks/provenance/catima.json",
+      "workflow_result": "success",
+      "instrumentation_pass": true,
+      "telemetry_path": "data/telemetry/53261216291/attempt-1.json"
+    },
+    {
+      "project": "catima",
+      "repetition": "R3",
+      "style": "GMD",
+      "run_id": "53272299948",
+      "retained": true,
+      "source_commit": "0b48c776ac3e737f1eb277f13078dca6f7425b43",
+      "verified_files": 2,
+      "case_count": 5,
+      "counts": {
+        "passed": 5
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:0eb0f543eb6b463d4303b767383de285fb923e9191e7c11126abf491b5ee0fca"
+      ],
+      "workload_match": true,
+      "expected_count": 5,
+      "issues": [],
+      "workflow_title": "Blocks / catima / R3 / GMD",
+      "controller_sha": "79d00576163f544e35da07f6929613f0608797ca",
+      "test_evidence": true,
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "telemetry_checked": true,
+      "audit_file": "data/blocks/catima/53272299948.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53272299948",
+      "reference": "blocks/provenance/catima.json",
+      "workflow_result": "success",
+      "instrumentation_pass": true,
+      "telemetry_path": "data/telemetry/53272299948/attempt-1.json"
+    },
+    {
+      "project": "catima",
+      "repetition": "R3",
+      "style": "Custom",
+      "run_id": "53272389627",
+      "retained": true,
+      "source_commit": "0b48c776ac3e737f1eb277f13078dca6f7425b43",
+      "verified_files": 2,
+      "case_count": 5,
+      "counts": {
+        "passed": 5
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:5812c114798beb152d47039031515c7c82eb9e29a29232b1d7c4caba8fe967d8"
+      ],
+      "workload_match": true,
+      "expected_count": 5,
+      "issues": [],
+      "workflow_title": "Blocks / catima / R3 / Custom",
+      "controller_sha": "79d00576163f544e35da07f6929613f0608797ca",
+      "test_evidence": true,
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "telemetry_checked": true,
+      "audit_file": "data/blocks/catima/53272389627.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53272389627",
+      "reference": "blocks/provenance/catima.json",
+      "workflow_result": "success",
+      "instrumentation_pass": true,
+      "telemetry_path": "data/telemetry/53272389627/attempt-1.json"
+    },
+    {
+      "project": "catima",
+      "repetition": "R3",
+      "style": "Community",
+      "run_id": "53272480692",
+      "retained": true,
+      "source_commit": "0b48c776ac3e737f1eb277f13078dca6f7425b43",
+      "verified_files": 2,
+      "case_count": 5,
+      "counts": {
+        "passed": 5
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:4d272644788c2a1d07ded0bbe1f181a400737d5f6de77a0b52b7d7e67b993180"
+      ],
+      "workload_match": true,
+      "expected_count": 5,
+      "issues": [],
+      "workflow_title": "Blocks / catima / R3 / Community",
+      "controller_sha": "79d00576163f544e35da07f6929613f0608797ca",
+      "test_evidence": true,
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "telemetry_checked": true,
+      "audit_file": "data/blocks/catima/53272480692.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53272480692",
+      "reference": "blocks/provenance/catima.json",
+      "workflow_result": "success",
+      "instrumentation_pass": true,
+      "telemetry_path": "data/telemetry/53272480692/attempt-1.json"
+    },
+    {
+      "project": "catima",
+      "repetition": "R3",
+      "style": "Firebase",
+      "run_id": "53282500094",
+      "retained": true,
+      "source_commit": "0b48c776ac3e737f1eb277f13078dca6f7425b43",
+      "verified_files": 2,
+      "case_count": 5,
+      "counts": {
+        "unknown": 5
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:0b25964b60264e311434b8b98fc7abea533e71e5af7beb6c9a974962288d6f90",
+        "sha256:9d19b837189ef831142fb107fb9ac04fcf88fe48ce81a214eb7b41c89000d93e"
+      ],
+      "workload_match": true,
+      "expected_count": 5,
+      "issues": [],
+      "cloud_execution_count": 1,
+      "cloud_outcome": "SUCCESS",
+      "cli_pass_total_matches": true,
+      "workflow_title": "catima / R3 / Firebase",
+      "controller_sha": "346aa607fd2ca98655e979821f2d7343a5da10e9",
+      "test_evidence": true,
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "telemetry_checked": true,
+      "audit_file": "data/blocks/catima/53282500094.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53282500094",
+      "reference": "blocks/provenance/catima.json",
+      "workflow_result": "success",
+      "instrumentation_pass": true,
+      "telemetry_path": "data/telemetry/53282500094/attempt-1.json"
+    },
+    {
+      "project": "diaguard",
+      "repetition": "R1",
+      "style": "Community",
+      "run_id": "53254316683",
+      "retained": true,
+      "source_commit": "132438a83bb77aa1d9ee0ebcfb675cb7b5b6cb52",
+      "verified_files": 55,
+      "case_count": 107,
+      "counts": {
+        "passed": 102,
+        "skipped": 5
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:d47e19935daada793fedd74bacca84d3d9e923a8885f020a89546c89852ae3c5"
+      ],
+      "workload_match": true,
+      "expected_count": 102,
+      "issues": [],
+      "workflow_title": "Blocks / diaguard / R1 / Community",
+      "controller_sha": "57cd6c95a38972dba1ad8e3872729b9dd71f90df",
+      "test_evidence": true,
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "telemetry_checked": true,
+      "audit_file": "data/blocks/diaguard/53254316683.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53254316683",
+      "reference": "blocks/provenance/diaguard.json",
+      "workflow_result": "success",
+      "instrumentation_pass": true,
+      "telemetry_path": "data/telemetry/53254316683/attempt-1.json"
+    },
+    {
+      "project": "diaguard",
+      "repetition": "R1",
+      "style": "GMD",
+      "run_id": "53254326330",
+      "retained": true,
+      "source_commit": "132438a83bb77aa1d9ee0ebcfb675cb7b5b6cb52",
+      "verified_files": 55,
+      "case_count": 107,
+      "counts": {
+        "passed": 102,
+        "skipped": 5
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:89a8f703bfaf7bf381ec2d3ff13fd43dd6fd75274a3078692de9d5cfb77250be"
+      ],
+      "workload_match": true,
+      "expected_count": 102,
+      "issues": [],
+      "workflow_title": "Blocks / diaguard / R1 / GMD",
+      "controller_sha": "57cd6c95a38972dba1ad8e3872729b9dd71f90df",
+      "test_evidence": true,
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "telemetry_checked": true,
+      "audit_file": "data/blocks/diaguard/53254326330.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53254326330",
+      "reference": "blocks/provenance/diaguard.json",
+      "workflow_result": "success",
+      "instrumentation_pass": true,
+      "telemetry_path": "data/telemetry/53254326330/attempt-1.json"
+    },
+    {
+      "project": "diaguard",
+      "repetition": "R1",
+      "style": "Custom",
+      "run_id": "53254336017",
+      "retained": true,
+      "source_commit": "132438a83bb77aa1d9ee0ebcfb675cb7b5b6cb52",
+      "verified_files": 55,
+      "case_count": 107,
+      "counts": {
+        "passed": 102,
+        "skipped": 5
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:ed2b3d447335bf48980ee9c5acdc7fb0ffabc3857a02ce061e33a6e3f53510c2"
+      ],
+      "workload_match": true,
+      "expected_count": 102,
+      "issues": [],
+      "workflow_title": "Blocks / diaguard / R1 / Custom",
+      "controller_sha": "57cd6c95a38972dba1ad8e3872729b9dd71f90df",
+      "test_evidence": true,
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "telemetry_checked": true,
+      "audit_file": "data/blocks/diaguard/53254336017.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53254336017",
+      "reference": "blocks/provenance/diaguard.json",
+      "workflow_result": "success",
+      "instrumentation_pass": true,
+      "telemetry_path": "data/telemetry/53254336017/attempt-1.json"
+    },
+    {
+      "project": "diaguard",
+      "repetition": "R1",
+      "style": "Firebase",
+      "run_id": "53254345724",
+      "retained": true,
+      "source_commit": "132438a83bb77aa1d9ee0ebcfb675cb7b5b6cb52",
+      "verified_files": 55,
+      "case_count": 107,
+      "counts": {
+        "skipped": 5,
+        "unknown": 102
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:a842c9cec8398c4412032751dd1a0759f25d1ff20f2dcc3794026447df67c516",
+        "sha256:7970b64c3ae90f6ebe19b54774ca0f2d10bbdacefdacc01fd1c7657106c63e56"
+      ],
+      "workload_match": true,
+      "expected_count": 102,
+      "issues": [],
+      "cloud_execution_count": 1,
+      "cloud_outcome": "SUCCESS",
+      "cli_pass_total_matches": true,
+      "workflow_title": "Blocks / diaguard / R1 / Firebase",
+      "controller_sha": "57cd6c95a38972dba1ad8e3872729b9dd71f90df",
+      "test_evidence": true,
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "telemetry_checked": true,
+      "audit_file": "data/blocks/diaguard/53254345724.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53254345724",
+      "reference": "blocks/provenance/diaguard.json",
+      "workflow_result": "success",
+      "instrumentation_pass": true,
+      "telemetry_path": "data/telemetry/53254345724/attempt-1.json"
+    },
+    {
+      "project": "diaguard",
+      "repetition": "R2",
+      "style": "Community",
+      "run_id": "53261185570",
+      "retained": true,
+      "source_commit": "132438a83bb77aa1d9ee0ebcfb675cb7b5b6cb52",
+      "verified_files": 55,
+      "case_count": 107,
+      "counts": {
+        "passed": 102,
+        "skipped": 5
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:ffe13a16fe0ef8f0da10fb6efe97ac86948174e8c39fb7e05e04e594b348a682"
+      ],
+      "workload_match": true,
+      "expected_count": 102,
+      "issues": [],
+      "workflow_title": "Blocks / diaguard / R2 / Community",
+      "controller_sha": "3f00f0377c2f782918b2e6b0c3be74ac1bc2c99c",
+      "test_evidence": true,
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "telemetry_checked": true,
+      "audit_file": "data/blocks/diaguard/53261185570.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53261185570",
+      "reference": "blocks/provenance/diaguard.json",
+      "workflow_result": "success",
+      "instrumentation_pass": true,
+      "telemetry_path": "data/telemetry/53261185570/attempt-1.json"
+    },
+    {
+      "project": "diaguard",
+      "repetition": "R2",
+      "style": "GMD",
+      "run_id": "53261196763",
+      "retained": true,
+      "source_commit": "132438a83bb77aa1d9ee0ebcfb675cb7b5b6cb52",
+      "verified_files": 55,
+      "case_count": 107,
+      "counts": {
+        "passed": 102,
+        "skipped": 5
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:fa170a1f6d3b003e7f457a0863d8d1dbf2d6373bc4e4520cedf7f8b947c0ff9f"
+      ],
+      "workload_match": true,
+      "expected_count": 102,
+      "issues": [],
+      "workflow_title": "Blocks / diaguard / R2 / GMD",
+      "controller_sha": "3f00f0377c2f782918b2e6b0c3be74ac1bc2c99c",
+      "test_evidence": true,
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "telemetry_checked": true,
+      "audit_file": "data/blocks/diaguard/53261196763.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53261196763",
+      "reference": "blocks/provenance/diaguard.json",
+      "workflow_result": "success",
+      "instrumentation_pass": true,
+      "telemetry_path": "data/telemetry/53261196763/attempt-1.json"
+    },
+    {
+      "project": "diaguard",
+      "repetition": "R2",
+      "style": "Custom",
+      "run_id": "53261208274",
+      "retained": true,
+      "source_commit": "132438a83bb77aa1d9ee0ebcfb675cb7b5b6cb52",
+      "verified_files": 55,
+      "case_count": 107,
+      "counts": {
+        "passed": 102,
+        "skipped": 5
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:9dbd90b9772a2e4c0359228f6f9ac5f424c257ba304c406e9acf121dca7e00c6"
+      ],
+      "workload_match": true,
+      "expected_count": 102,
+      "issues": [],
+      "workflow_title": "Blocks / diaguard / R2 / Custom",
+      "controller_sha": "3f00f0377c2f782918b2e6b0c3be74ac1bc2c99c",
+      "test_evidence": true,
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "telemetry_checked": true,
+      "audit_file": "data/blocks/diaguard/53261208274.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53261208274",
+      "reference": "blocks/provenance/diaguard.json",
+      "workflow_result": "success",
+      "instrumentation_pass": true,
+      "telemetry_path": "data/telemetry/53261208274/attempt-1.json"
+    },
+    {
+      "project": "diaguard",
+      "repetition": "R2",
+      "style": "Firebase",
+      "run_id": "53261220552",
+      "retained": true,
+      "source_commit": "132438a83bb77aa1d9ee0ebcfb675cb7b5b6cb52",
+      "verified_files": 55,
+      "case_count": 107,
+      "counts": {
+        "skipped": 5,
+        "unknown": 102
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:d69fd3ef7d113c2b107c8271419c927b25be942e9b320d922f4bc96ba18d11d8",
+        "sha256:f38c766745d77315cc736c814d6b437c5cf6688a6f3f21850f1420dc900de5f5"
+      ],
+      "workload_match": true,
+      "expected_count": 102,
+      "issues": [],
+      "cloud_execution_count": 1,
+      "cloud_outcome": "SUCCESS",
+      "cli_pass_total_matches": true,
+      "workflow_title": "Blocks / diaguard / R2 / Firebase",
+      "controller_sha": "3f00f0377c2f782918b2e6b0c3be74ac1bc2c99c",
+      "test_evidence": true,
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "telemetry_checked": true,
+      "audit_file": "data/blocks/diaguard/53261220552.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53261220552",
+      "reference": "blocks/provenance/diaguard.json",
+      "workflow_result": "success",
+      "instrumentation_pass": true,
+      "telemetry_path": "data/telemetry/53261220552/attempt-1.json"
+    },
+    {
+      "project": "diaguard",
+      "repetition": "R3",
+      "style": "Firebase",
+      "run_id": "53272324349",
+      "retained": true,
+      "source_commit": "132438a83bb77aa1d9ee0ebcfb675cb7b5b6cb52",
+      "verified_files": 55,
+      "case_count": 107,
+      "counts": {
+        "skipped": 5,
+        "unknown": 102
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:4b9bec2ccae13c632cd651a35ca48f759dff7834123e38fbbc59852e9f52f10e",
+        "sha256:c69ecf62fbdaf0ac64c85a2ebf1a2b15d83c5a3d787245c984baab05db608520"
+      ],
+      "workload_match": true,
+      "expected_count": 102,
+      "issues": [],
+      "cloud_execution_count": 1,
+      "cloud_outcome": "SUCCESS",
+      "cli_pass_total_matches": true,
+      "workflow_title": "Blocks / diaguard / R3 / Firebase",
+      "controller_sha": "79d00576163f544e35da07f6929613f0608797ca",
+      "test_evidence": true,
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "telemetry_checked": true,
+      "audit_file": "data/blocks/diaguard/53272324349.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53272324349",
+      "reference": "blocks/provenance/diaguard.json",
+      "workflow_result": "success",
+      "instrumentation_pass": true,
+      "telemetry_path": "data/telemetry/53272324349/attempt-1.json"
+    },
+    {
+      "project": "diaguard",
+      "repetition": "R3",
+      "style": "Community",
+      "run_id": "53272394348",
+      "retained": true,
+      "source_commit": "132438a83bb77aa1d9ee0ebcfb675cb7b5b6cb52",
+      "verified_files": 55,
+      "case_count": 107,
+      "counts": {
+        "passed": 102,
+        "skipped": 5
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:a900e99011801260476d39da763857744f464548aeff3188ac79a2e8b906dc44"
+      ],
+      "workload_match": true,
+      "expected_count": 102,
+      "issues": [],
+      "workflow_title": "Blocks / diaguard / R3 / Community",
+      "controller_sha": "79d00576163f544e35da07f6929613f0608797ca",
+      "test_evidence": true,
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "telemetry_checked": true,
+      "audit_file": "data/blocks/diaguard/53272394348.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53272394348",
+      "reference": "blocks/provenance/diaguard.json",
+      "workflow_result": "success",
+      "instrumentation_pass": true,
+      "telemetry_path": "data/telemetry/53272394348/attempt-1.json"
+    },
+    {
+      "project": "diaguard",
+      "repetition": "R3",
+      "style": "GMD",
+      "run_id": "53272470143",
+      "retained": true,
+      "source_commit": "132438a83bb77aa1d9ee0ebcfb675cb7b5b6cb52",
+      "verified_files": 55,
+      "case_count": 107,
+      "counts": {
+        "passed": 102,
+        "skipped": 5
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:6cc7d90b77866019de6462cc0673658420150be137e61262c0640a1f4435ceca"
+      ],
+      "workload_match": true,
+      "expected_count": 102,
+      "issues": [],
+      "workflow_title": "Blocks / diaguard / R3 / GMD",
+      "controller_sha": "79d00576163f544e35da07f6929613f0608797ca",
+      "test_evidence": true,
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "telemetry_checked": true,
+      "audit_file": "data/blocks/diaguard/53272470143.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53272470143",
+      "reference": "blocks/provenance/diaguard.json",
+      "workflow_result": "success",
+      "instrumentation_pass": true,
+      "telemetry_path": "data/telemetry/53272470143/attempt-1.json"
+    },
+    {
+      "project": "diaguard",
+      "repetition": "R3",
+      "style": "Custom",
+      "run_id": "53272486342",
+      "retained": true,
+      "source_commit": "132438a83bb77aa1d9ee0ebcfb675cb7b5b6cb52",
+      "verified_files": 55,
+      "case_count": 107,
+      "counts": {
+        "passed": 102,
+        "skipped": 5
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:a237679bd347dcba6598ef628baaa251ff4d389301cb13894db717a2a0e126a4"
+      ],
+      "workload_match": true,
+      "expected_count": 102,
+      "issues": [],
+      "workflow_title": "Blocks / diaguard / R3 / Custom",
+      "controller_sha": "79d00576163f544e35da07f6929613f0608797ca",
+      "test_evidence": true,
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "telemetry_checked": true,
+      "audit_file": "data/blocks/diaguard/53272486342.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53272486342",
+      "reference": "blocks/provenance/diaguard.json",
+      "workflow_result": "success",
+      "instrumentation_pass": true,
+      "telemetry_path": "data/telemetry/53272486342/attempt-1.json"
+    },
+    {
+      "project": "twire",
+      "repetition": "R1",
+      "style": "GMD",
+      "run_id": "53254319645",
+      "retained": false,
+      "source_commit": "76a18e27ad73f4f75c41fc77562b86b70fc7d867",
+      "verified_files": 1,
+      "case_count": 0,
+      "counts": {},
+      "failed": [],
+      "artifact_digests": [
+        "sha256:f0c4da2f876f66721175e183759b7e586f6bcd225bdbff2c0d1c7f96f5e04f7c"
+      ],
+      "workload_match": false,
+      "expected_count": 5,
+      "issues": [
+        "No XML reports found."
+      ],
+      "workflow_title": "Blocks / twire / R1 / GMD",
+      "controller_sha": "57cd6c95a38972dba1ad8e3872729b9dd71f90df",
+      "test_evidence": false,
+      "method_list_match": false,
+      "source_receipt_match": true,
+      "telemetry_checked": false,
+      "audit_file": "data/blocks/twire/53254319645.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53254319645",
+      "reference": "blocks/provenance/twire.json",
+      "workflow_result": "failure",
+      "instrumentation_pass": null,
+      "exclusion_detail": "Setup could not install the API 30 AOSP ATD x86 system image because the SDK licence was not accepted. No instrumentation cases were reported.",
+      "failed_job_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53254319645/job/164918589929"
+    },
+    {
+      "project": "twire",
+      "repetition": "R1",
+      "style": "Custom",
+      "run_id": "53254329693",
+      "retained": false,
+      "source_commit": "76a18e27ad73f4f75c41fc77562b86b70fc7d867",
+      "verified_files": 1,
+      "case_count": 0,
+      "counts": {},
+      "failed": [],
+      "artifact_digests": [
+        "sha256:53e41936828fedaa86673a34b6e70f1158446f9012da1608471be82280b0bc2f"
+      ],
+      "workload_match": false,
+      "expected_count": 5,
+      "issues": [
+        "No XML reports found."
+      ],
+      "workflow_title": "Blocks / twire / R1 / Custom",
+      "controller_sha": "57cd6c95a38972dba1ad8e3872729b9dd71f90df",
+      "test_evidence": false,
+      "method_list_match": false,
+      "source_receipt_match": true,
+      "telemetry_checked": false,
+      "audit_file": "data/blocks/twire/53254329693.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53254329693",
+      "reference": "blocks/provenance/twire.json",
+      "workflow_result": "failure",
+      "instrumentation_pass": null,
+      "exclusion_detail": "Setup could not install the API 30 AOSP ATD x86 system image because the SDK licence was not accepted. No instrumentation cases were reported.",
+      "failed_job_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53254329693/job/164920402464"
+    },
+    {
+      "project": "twire",
+      "repetition": "R1",
+      "style": "Firebase",
+      "run_id": "53254338834",
+      "retained": true,
+      "source_commit": "76a18e27ad73f4f75c41fc77562b86b70fc7d867",
+      "verified_files": 1,
+      "case_count": 5,
+      "counts": {
+        "unknown": 5
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:6295a7c141d357ca37e2a1163fc1ff80cb2b72afe0def443c18f87b309f171d3",
+        "sha256:88bd1cd6f261201903d0d3c06c4b54ec49cbc3ea8babf9377abafa6d97d3eb8a"
+      ],
+      "workload_match": true,
+      "expected_count": 5,
+      "issues": [],
+      "cloud_execution_count": 1,
+      "cloud_outcome": "SUCCESS",
+      "cli_pass_total_matches": true,
+      "workflow_title": "Blocks / twire / R1 / Firebase",
+      "controller_sha": "57cd6c95a38972dba1ad8e3872729b9dd71f90df",
+      "test_evidence": true,
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "telemetry_checked": true,
+      "audit_file": "data/blocks/twire/53254338834.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53254338834",
+      "reference": "blocks/provenance/twire.json",
+      "workflow_result": "success",
+      "instrumentation_pass": true,
+      "telemetry_path": "data/telemetry/53254338834/attempt-1.json"
+    },
+    {
+      "project": "twire",
+      "repetition": "R1",
+      "style": "Community",
+      "run_id": "53254349300",
+      "retained": true,
+      "source_commit": "76a18e27ad73f4f75c41fc77562b86b70fc7d867",
+      "verified_files": 1,
+      "case_count": 5,
+      "counts": {
+        "passed": 5
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:b41811a958c620830c649d2bf9591cbef27ef5fe8b0086d9111340c03b7f35df"
+      ],
+      "workload_match": true,
+      "expected_count": 5,
+      "issues": [],
+      "workflow_title": "Blocks / twire / R1 / Community",
+      "controller_sha": "57cd6c95a38972dba1ad8e3872729b9dd71f90df",
+      "test_evidence": true,
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "telemetry_checked": true,
+      "audit_file": "data/blocks/twire/53254349300.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53254349300",
+      "reference": "blocks/provenance/twire.json",
+      "workflow_result": "success",
+      "instrumentation_pass": true,
+      "telemetry_path": "data/telemetry/53254349300/attempt-1.json"
+    },
+    {
+      "project": "twire",
+      "repetition": "R2",
+      "style": "Custom",
+      "run_id": "53261189622",
+      "retained": true,
+      "source_commit": "76a18e27ad73f4f75c41fc77562b86b70fc7d867",
+      "verified_files": 1,
+      "case_count": 5,
+      "counts": {
+        "passed": 5
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:5a162f8697d038216494e5b7957d5b472c33364469210a8d1dfe880026890b91"
+      ],
+      "workload_match": true,
+      "expected_count": 5,
+      "issues": [],
+      "workflow_title": "Blocks / twire / R2 / Custom",
+      "controller_sha": "3f00f0377c2f782918b2e6b0c3be74ac1bc2c99c",
+      "test_evidence": true,
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "telemetry_checked": true,
+      "audit_file": "data/blocks/twire/53261189622.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53261189622",
+      "reference": "blocks/provenance/twire.json",
+      "workflow_result": "success",
+      "instrumentation_pass": true,
+      "telemetry_path": "data/telemetry/53261189622/attempt-1.json"
+    },
+    {
+      "project": "twire",
+      "repetition": "R2",
+      "style": "GMD",
+      "run_id": "53261200458",
+      "retained": true,
+      "source_commit": "76a18e27ad73f4f75c41fc77562b86b70fc7d867",
+      "verified_files": 1,
+      "case_count": 5,
+      "counts": {
+        "passed": 5
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:282bb68c90dc1073a40c838a9b21323aa2fa0be15a37d0d04a1db94957ef1f1e"
+      ],
+      "workload_match": true,
+      "expected_count": 5,
+      "issues": [],
+      "workflow_title": "Blocks / twire / R2 / GMD",
+      "controller_sha": "3f00f0377c2f782918b2e6b0c3be74ac1bc2c99c",
+      "test_evidence": true,
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "telemetry_checked": true,
+      "audit_file": "data/blocks/twire/53261200458.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53261200458",
+      "reference": "blocks/provenance/twire.json",
+      "workflow_result": "success",
+      "instrumentation_pass": true,
+      "telemetry_path": "data/telemetry/53261200458/attempt-1.json"
+    },
+    {
+      "project": "twire",
+      "repetition": "R2",
+      "style": "Community",
+      "run_id": "53261212291",
+      "retained": true,
+      "source_commit": "76a18e27ad73f4f75c41fc77562b86b70fc7d867",
+      "verified_files": 1,
+      "case_count": 5,
+      "counts": {
+        "passed": 5
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:ac3629fbba425cf876cbfc017b7070646a7c93290c1484725c1af06f5a919489"
+      ],
+      "workload_match": true,
+      "expected_count": 5,
+      "issues": [],
+      "workflow_title": "Blocks / twire / R2 / Community",
+      "controller_sha": "3f00f0377c2f782918b2e6b0c3be74ac1bc2c99c",
+      "test_evidence": true,
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "telemetry_checked": true,
+      "audit_file": "data/blocks/twire/53261212291.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53261212291",
+      "reference": "blocks/provenance/twire.json",
+      "workflow_result": "success",
+      "instrumentation_pass": true,
+      "telemetry_path": "data/telemetry/53261212291/attempt-1.json"
+    },
+    {
+      "project": "twire",
+      "repetition": "R2",
+      "style": "Firebase",
+      "run_id": "53261224802",
+      "retained": true,
+      "source_commit": "76a18e27ad73f4f75c41fc77562b86b70fc7d867",
+      "verified_files": 1,
+      "case_count": 5,
+      "counts": {
+        "unknown": 5
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:ec72be785823c76bd6863fe6307b998e4b18883a404150d51dba04edeb40eb2c",
+        "sha256:3838a3d24f5c722aff1aeb361567689cfa242978dd0dfc7da20e5d9ddce893dd"
+      ],
+      "workload_match": true,
+      "expected_count": 5,
+      "issues": [],
+      "cloud_execution_count": 1,
+      "cloud_outcome": "SUCCESS",
+      "cli_pass_total_matches": true,
+      "workflow_title": "Blocks / twire / R2 / Firebase",
+      "controller_sha": "3f00f0377c2f782918b2e6b0c3be74ac1bc2c99c",
+      "test_evidence": true,
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "telemetry_checked": true,
+      "audit_file": "data/blocks/twire/53261224802.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53261224802",
+      "reference": "blocks/provenance/twire.json",
+      "workflow_result": "success",
+      "instrumentation_pass": true,
+      "telemetry_path": "data/telemetry/53261224802/attempt-1.json"
+    },
+    {
+      "project": "twire",
+      "repetition": "R3",
+      "style": "GMD",
+      "run_id": "53272399147",
+      "retained": true,
+      "source_commit": "76a18e27ad73f4f75c41fc77562b86b70fc7d867",
+      "verified_files": 1,
+      "case_count": 5,
+      "counts": {
+        "passed": 5
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:75ae4a65e977316a9f1a134bce8462ab531c51cb49730289b373c083e79df299"
+      ],
+      "workload_match": true,
+      "expected_count": 5,
+      "issues": [],
+      "workflow_title": "Blocks / twire / R3 / GMD",
+      "controller_sha": "79d00576163f544e35da07f6929613f0608797ca",
+      "test_evidence": true,
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "telemetry_checked": true,
+      "audit_file": "data/blocks/twire/53272399147.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53272399147",
+      "reference": "blocks/provenance/twire.json",
+      "workflow_result": "success",
+      "instrumentation_pass": true,
+      "telemetry_path": "data/telemetry/53272399147/attempt-1.json"
+    },
+    {
+      "project": "twire",
+      "repetition": "R3",
+      "style": "Community",
+      "run_id": "53272474312",
+      "retained": true,
+      "source_commit": "76a18e27ad73f4f75c41fc77562b86b70fc7d867",
+      "verified_files": 1,
+      "case_count": 5,
+      "counts": {
+        "passed": 5
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:69c5c8006577fd65afbf56e32badfddd77d7479dd8b9b63fa2c631d5f31f1220"
+      ],
+      "workload_match": true,
+      "expected_count": 5,
+      "issues": [],
+      "workflow_title": "Blocks / twire / R3 / Community",
+      "controller_sha": "79d00576163f544e35da07f6929613f0608797ca",
+      "test_evidence": true,
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "telemetry_checked": true,
+      "audit_file": "data/blocks/twire/53272474312.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53272474312",
+      "reference": "blocks/provenance/twire.json",
+      "workflow_result": "success",
+      "instrumentation_pass": true,
+      "telemetry_path": "data/telemetry/53272474312/attempt-1.json"
+    },
+    {
+      "project": "twire",
+      "repetition": "R3",
+      "style": "Custom",
+      "run_id": "53272492407",
+      "retained": true,
+      "source_commit": "76a18e27ad73f4f75c41fc77562b86b70fc7d867",
+      "verified_files": 1,
+      "case_count": 5,
+      "counts": {
+        "passed": 5
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:479e48e3ec58c3cade5366da94f141c8f4cfeb824e1e599a90fa62f9e744b35b"
+      ],
+      "workload_match": true,
+      "expected_count": 5,
+      "issues": [],
+      "workflow_title": "Blocks / twire / R3 / Custom",
+      "controller_sha": "79d00576163f544e35da07f6929613f0608797ca",
+      "test_evidence": true,
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "telemetry_checked": true,
+      "audit_file": "data/blocks/twire/53272492407.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53272492407",
+      "reference": "blocks/provenance/twire.json",
+      "workflow_result": "success",
+      "instrumentation_pass": true,
+      "telemetry_path": "data/telemetry/53272492407/attempt-1.json"
+    },
+    {
+      "project": "twire",
+      "repetition": "R3",
+      "style": "Firebase",
+      "run_id": "53281771238",
+      "retained": true,
+      "source_commit": "76a18e27ad73f4f75c41fc77562b86b70fc7d867",
+      "verified_files": 1,
+      "case_count": 5,
+      "counts": {
+        "unknown": 5
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:96ed4a8d66979d5fdc758a529892e7f0fa0ca35fc696722655fc004aadb70378",
+        "sha256:210cf6191093665eb60e4e56c87be5c8d6ac9b93a1df4a99fc865ef394b45c17"
+      ],
+      "workload_match": true,
+      "expected_count": 5,
+      "issues": [],
+      "cloud_execution_count": 1,
+      "cloud_outcome": "SUCCESS",
+      "cli_pass_total_matches": true,
+      "workflow_title": "twire / R3 / Firebase",
+      "controller_sha": "2695db2053b54f38313151bb3f79bb71072e578d",
+      "test_evidence": true,
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "telemetry_checked": true,
+      "audit_file": "data/blocks/twire/53281771238.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53281771238",
+      "reference": "blocks/provenance/twire.json",
+      "workflow_result": "success",
+      "instrumentation_pass": true,
+      "telemetry_path": "data/telemetry/53281771238/attempt-1.json"
+    }
+  ]
+}
