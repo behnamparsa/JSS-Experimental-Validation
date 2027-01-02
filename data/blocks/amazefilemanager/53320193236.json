@@ -1,0 +1,294 @@
+{
+  "schema_version": 3,
+  "project": "amazefilemanager",
+  "source_repository": "TeamAmaze/AmazeFileManager",
+  "source_commit": "26d5d9df14163bb74b57bb927a44d60098d6394f",
+  "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+  "phase": "study",
+  "repetition": "R2",
+  "style": "Community",
+  "include_in_measured_repetitions": false,
+  "run": {
+    "id": 53320193236,
+    "workflow_id": 477411644,
+    "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53320193236",
+    "head_sha": "c29867334251fab66ef1b8e8a048f472972170c0",
+    "head_branch": "main",
+    "event": "workflow_dispatch",
+    "run_number": 2,
+    "run_attempt": 1,
+    "name": "amazefilemanager / R2 / Community",
+    "status": "completed",
+    "conclusion": "cancelled",
+    "created_at": "2027-01-02T15:50:31Z",
+    "run_started_at": "2027-01-02T15:50:31Z",
+    "updated_at": "2027-01-02T16:30:23Z",
+    "path": ".github/workflows/AmazeFileManager-Community.yml",
+    "display_title": "amazefilemanager / R2 / Community"
+  },
+  "jobs": [
+    {
+      "id": 165130540737,
+      "name": "test_emulator (28)",
+      "run_id": 53320193236,
+      "run_attempt": 1,
+      "head_sha": "c29867334251fab66ef1b8e8a048f472972170c0",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "created_at": "2027-01-02T16:00:17Z",
+      "started_at": "2027-01-02T16:00:18Z",
+      "completed_at": "2027-01-02T16:30:22Z",
+      "duration_s": 1804,
+      "created_to_start_s": 1,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:00:19Z",
+          "completed_at": "2027-01-02T16:00:22Z",
+          "duration_s": 3
+        },
+        {
+          "number": 2,
+          "name": "checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:00:22Z",
+          "completed_at": "2027-01-02T16:00:23Z",
+          "duration_s": 1
+        },
+        {
+          "number": 3,
+          "name": "Java 21",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:00:23Z",
+          "completed_at": "2027-01-02T16:00:23Z",
+          "duration_s": 0
+        },
+        {
+          "number": 4,
+          "name": "Set up NDK",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:00:23Z",
+          "completed_at": "2027-01-02T16:01:01Z",
+          "duration_s": 38
+        },
+        {
+          "number": 5,
+          "name": "Install Rust",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:01:01Z",
+          "completed_at": "2027-01-02T16:01:10Z",
+          "duration_s": 9
+        },
+        {
+          "number": 6,
+          "name": "Cache Rust dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:01:10Z",
+          "completed_at": "2027-01-02T16:01:12Z",
+          "duration_s": 2
+        },
+        {
+          "number": 7,
+          "name": "Setup Rust for Android",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:01:12Z",
+          "completed_at": "2027-01-02T16:01:22Z",
+          "duration_s": 10
+        },
+        {
+          "number": 8,
+          "name": "Verify Rust setup",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:01:22Z",
+          "completed_at": "2027-01-02T16:01:22Z",
+          "duration_s": 0
+        },
+        {
+          "number": 9,
+          "name": "Enable KVM",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:01:22Z",
+          "completed_at": "2027-01-02T16:01:22Z",
+          "duration_s": 0
+        },
+        {
+          "number": 10,
+          "name": "AVD cache",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:01:22Z",
+          "completed_at": "2027-01-02T16:02:12Z",
+          "duration_s": 50
+        },
+        {
+          "number": 11,
+          "name": "create AVD and generate snapshot for caching",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2027-01-02T16:02:12Z",
+          "completed_at": "2027-01-02T16:02:12Z",
+          "duration_s": 0
+        },
+        {
+          "number": 12,
+          "name": "Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:02:12Z",
+          "completed_at": "2027-01-02T16:02:15Z",
+          "duration_s": 3
+        },
+        {
+          "number": 13,
+          "name": "Verify upstream test sources",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:02:15Z",
+          "completed_at": "2027-01-02T16:02:23Z",
+          "duration_s": 8
+        },
+        {
+          "number": 14,
+          "name": "Run instrumentation tests",
+          "status": "completed",
+          "conclusion": "cancelled",
+          "started_at": "2027-01-02T16:02:23Z",
+          "completed_at": "2027-01-02T16:30:19Z",
+          "duration_s": 1676
+        },
+        {
+          "number": 15,
+          "name": "Verify executed methods",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:30:19Z",
+          "completed_at": "2027-01-02T16:30:19Z",
+          "duration_s": 0
+        },
+        {
+          "number": 16,
+          "name": "Save study evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:30:19Z",
+          "completed_at": "2027-01-02T16:30:20Z",
+          "duration_s": 1
+        },
+        {
+          "number": 28,
+          "name": "Post Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:30:20Z",
+          "completed_at": "2027-01-02T16:30:20Z",
+          "duration_s": 0
+        },
+        {
+          "number": 29,
+          "name": "Post AVD cache",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2027-01-02T16:30:20Z",
+          "completed_at": "2027-01-02T16:30:20Z",
+          "duration_s": 0
+        },
+        {
+          "number": 30,
+          "name": "Post Cache Rust dependencies",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2027-01-02T16:30:20Z",
+          "completed_at": "2027-01-02T16:30:20Z",
+          "duration_s": 0
+        },
+        {
+          "number": 31,
+          "name": "Post Java 21",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:30:20Z",
+          "completed_at": "2027-01-02T16:30:20Z",
+          "duration_s": 0
+        },
+        {
+          "number": 32,
+          "name": "Post checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:30:20Z",
+          "completed_at": "2027-01-02T16:30:20Z",
+          "duration_s": 0
+        },
+        {
+          "number": 33,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:30:20Z",
+          "completed_at": "2027-01-02T16:30:20Z",
+          "duration_s": 0
+        }
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 18475863089,
+      "name": "block-amazefilemanager-R2-Community-53320193236",
+      "digest": "sha256:3297fd80461e7ac98f51714b96f9e1363e352bce8b343fad4a48ee63c8c3ef13",
+      "size_in_bytes": 5460,
+      "created_at": "2027-01-02T16:30:20Z",
+      "expires_at": "2027-02-01T16:30:19Z",
+      "expired": false
+    }
+  ],
+  "timing": {
+    "created_to_start_s": 0,
+    "run_s": 2392,
+    "before_job_s": 587,
+    "job_s": 1804,
+    "after_job_s": 1,
+    "by_api": {
+      "28": {
+        "preparation_job_id": 165130540737,
+        "invocation_job_id": 165130540737,
+        "invocation_job_s": 1804,
+        "api_job_span_s": 1804,
+        "api_job_pre_s": 125,
+        "api_job_post_s": 3,
+        "pre_s": 712,
+        "window_s": 1676,
+        "post_s": 4,
+        "within_job_pre_s": 125,
+        "within_job_post_s": 3,
+        "assembly_s": null,
+        "handoff_s": null,
+        "implementation_s": null,
+        "invocation_start": {
+          "job_id": 165130540737,
+          "step_number": 14,
+          "at": "2027-01-02T16:02:23Z"
+        },
+        "invocation_end": {
+          "job_id": 165130540737,
+          "step_number": 14,
+          "at": "2027-01-02T16:30:19Z"
+        }
+      }
+    }
+  },
+  "issues": [
+    "Workflow did not succeed"
+  ]
+}
