@@ -119,3 +119,4 @@ block,project,slot,style,run_id,workflow_result,retained,started_at,waiting_s,jo
 4,connectbot,R1,Custom,53314027425,success,true,2027-01-02T14:58:13Z,21,717,658,data/blocks/connectbot/53314027425.json
 5,amazefilemanager,R1,Community,53314365321,success,true,2027-01-02T15:01:05Z,152,513,346,data/blocks/amazefilemanager/53314365321.json
 4,connectbot,R1,Firebase,53314210862,success,true,2027-01-02T14:59:57Z,637,359,228,data/blocks/connectbot/53314210862.json
+4,antennapod,R1,GMD,53314249545,success,true,2027-01-02T15:00:14Z,491,511,234,data/blocks/antennapod/53314249545.json
