@@ -69,6 +69,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     strategy:
+      # Preserve upstream API 26 as a compatibility probe without cancelling supported API 29.
+      fail-fast: false
       matrix:
         api-level: [26, 29]
 
