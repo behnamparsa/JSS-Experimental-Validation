@@ -122,3 +122,4 @@ block,project,slot,style,run_id,workflow_result,retained,started_at,waiting_s,jo
 4,antennapod,R1,GMD,53314249545,success,true,2027-01-02T15:00:14Z,491,511,234,data/blocks/antennapod/53314249545.json
 4,antennapod,R1,Custom,53314341595,failure,false,2027-01-02T15:00:55Z,963,287,7,data/blocks/antennapod/53314341595.json
 4,connectbot,R1,Community,53314318070,success,true,2027-01-02T15:00:44Z,951,434,373,data/blocks/connectbot/53314318070.json
+4,antennapod,R1,Firebase,53314450802,success,true,2027-01-02T15:01:46Z,1202,541,187,data/blocks/antennapod/53314450802.json
