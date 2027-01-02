@@ -1,0 +1,308 @@
+{
+  "schema_version": 3,
+  "project": "privacyfriendlytodolist",
+  "source_repository": "SecUSo/privacy-friendly-todo-list",
+  "source_commit": "09ddc74a74628775b593fac5480efd31cc9f6f40",
+  "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+  "phase": "study",
+  "repetition": "R2",
+  "style": "Custom",
+  "include_in_measured_repetitions": true,
+  "run": {
+    "id": 53246791139,
+    "workflow_id": 477400564,
+    "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53246791139",
+    "head_sha": "cedd0b4e6064f926261c6f48630cd19f61b11c30",
+    "head_branch": "main",
+    "event": "workflow_dispatch",
+    "run_number": 2,
+    "run_attempt": 1,
+    "name": "Blocks / privacyfriendlytodolist / R2 / Custom",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2027-01-02T04:14:22Z",
+    "run_started_at": "2027-01-02T04:14:22Z",
+    "updated_at": "2027-01-02T04:25:11Z",
+    "path": ".github/workflows/PrivacyFriendlyTodoList-Custom.yml",
+    "display_title": "Blocks / privacyfriendlytodolist / R2 / Custom"
+  },
+  "jobs": [
+    {
+      "id": 164896470133,
+      "name": "check-if-tests-exist",
+      "run_id": 53246791139,
+      "run_attempt": 1,
+      "head_sha": "cedd0b4e6064f926261c6f48630cd19f61b11c30",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T04:20:00Z",
+      "started_at": "2027-01-02T04:20:01Z",
+      "completed_at": "2027-01-02T04:20:06Z",
+      "duration_s": 5,
+      "created_to_start_s": 1,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T04:20:02Z",
+          "completed_at": "2027-01-02T04:20:02Z",
+          "duration_s": 0
+        },
+        {
+          "number": 2,
+          "name": "Checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T04:20:02Z",
+          "completed_at": "2027-01-02T04:20:04Z",
+          "duration_s": 2
+        },
+        {
+          "number": 3,
+          "name": "Check if androidTest folder is not empty",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T04:20:04Z",
+          "completed_at": "2027-01-02T04:20:04Z",
+          "duration_s": 0
+        },
+        {
+          "number": 4,
+          "name": "Get min and target sdk",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T04:20:04Z",
+          "completed_at": "2027-01-02T04:20:04Z",
+          "duration_s": 0
+        },
+        {
+          "number": 5,
+          "name": "Get app ID",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T04:20:04Z",
+          "completed_at": "2027-01-02T04:20:04Z",
+          "duration_s": 0
+        },
+        {
+          "number": 10,
+          "name": "Post Checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T04:20:04Z",
+          "completed_at": "2027-01-02T04:20:04Z",
+          "duration_s": 0
+        },
+        {
+          "number": 11,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T04:20:04Z",
+          "completed_at": "2027-01-02T04:20:04Z",
+          "duration_s": 0
+        }
+      ]
+    },
+    {
+      "id": 164896507921,
+      "name": "test (36)",
+      "run_id": 53246791139,
+      "run_attempt": 1,
+      "head_sha": "cedd0b4e6064f926261c6f48630cd19f61b11c30",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T04:20:06Z",
+      "started_at": "2027-01-02T04:20:08Z",
+      "completed_at": "2027-01-02T04:25:11Z",
+      "duration_s": 303,
+      "created_to_start_s": 2,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T04:20:09Z",
+          "completed_at": "2027-01-02T04:20:11Z",
+          "duration_s": 2
+        },
+        {
+          "number": 2,
+          "name": "Checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T04:20:11Z",
+          "completed_at": "2027-01-02T04:20:13Z",
+          "duration_s": 2
+        },
+        {
+          "number": 3,
+          "name": "Enable KVM group perms",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T04:20:13Z",
+          "completed_at": "2027-01-02T04:20:13Z",
+          "duration_s": 0
+        },
+        {
+          "number": 4,
+          "name": "Gradle cache",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T04:20:13Z",
+          "completed_at": "2027-01-02T04:20:16Z",
+          "duration_s": 3
+        },
+        {
+          "number": 5,
+          "name": "Set up JDK environment",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T04:20:16Z",
+          "completed_at": "2027-01-02T04:20:21Z",
+          "duration_s": 5
+        },
+        {
+          "number": 6,
+          "name": "Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T04:20:21Z",
+          "completed_at": "2027-01-02T04:20:22Z",
+          "duration_s": 1
+        },
+        {
+          "number": 7,
+          "name": "Verify upstream test sources",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T04:20:22Z",
+          "completed_at": "2027-01-02T04:20:22Z",
+          "duration_s": 0
+        },
+        {
+          "number": 8,
+          "name": "Run instrumentation tests",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T04:20:22Z",
+          "completed_at": "2027-01-02T04:24:56Z",
+          "duration_s": 274
+        },
+        {
+          "number": 9,
+          "name": "Verify executed methods",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T04:24:56Z",
+          "completed_at": "2027-01-02T04:24:56Z",
+          "duration_s": 0
+        },
+        {
+          "number": 10,
+          "name": "Save study evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T04:24:56Z",
+          "completed_at": "2027-01-02T04:24:58Z",
+          "duration_s": 2
+        },
+        {
+          "number": 17,
+          "name": "Post Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T04:24:58Z",
+          "completed_at": "2027-01-02T04:24:59Z",
+          "duration_s": 1
+        },
+        {
+          "number": 18,
+          "name": "Post Set up JDK environment",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T04:24:59Z",
+          "completed_at": "2027-01-02T04:24:59Z",
+          "duration_s": 0
+        },
+        {
+          "number": 19,
+          "name": "Post Gradle cache",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T04:24:59Z",
+          "completed_at": "2027-01-02T04:25:08Z",
+          "duration_s": 9
+        },
+        {
+          "number": 20,
+          "name": "Post Checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T04:25:08Z",
+          "completed_at": "2027-01-02T04:25:08Z",
+          "duration_s": 0
+        },
+        {
+          "number": 21,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T04:25:08Z",
+          "completed_at": "2027-01-02T04:25:08Z",
+          "duration_s": 0
+        }
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 18444972465,
+      "name": "block-privacyfriendlytodolist-R2-Custom-53246791139",
+      "digest": "sha256:e5c2766f26bce9b9985922d3bf894c1536e51b4cb13a2ef94870b5698f661d4f",
+      "size_in_bytes": 2847,
+      "created_at": "2027-01-02T04:24:58Z",
+      "expires_at": "2027-02-01T04:24:57Z",
+      "expired": false
+    }
+  ],
+  "timing": {
+    "created_to_start_s": 0,
+    "run_s": 649,
+    "before_job_s": 339,
+    "job_s": 310,
+    "after_job_s": 0,
+    "by_api": {
+      "36": {
+        "preparation_job_id": 164896507921,
+        "invocation_job_id": 164896507921,
+        "invocation_job_s": 303,
+        "api_job_span_s": 303,
+        "api_job_pre_s": 14,
+        "api_job_post_s": 15,
+        "pre_s": 360,
+        "window_s": 274,
+        "post_s": 15,
+        "within_job_pre_s": 14,
+        "within_job_post_s": 15,
+        "assembly_s": null,
+        "handoff_s": null,
+        "implementation_s": null,
+        "invocation_start": {
+          "job_id": 164896507921,
+          "step_number": 8,
+          "at": "2027-01-02T04:20:22Z"
+        },
+        "invocation_end": {
+          "job_id": 164896507921,
+          "step_number": 8,
+          "at": "2027-01-02T04:24:56Z"
+        }
+      }
+    }
+  },
+  "issues": []
+}
