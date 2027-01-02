@@ -64,3 +64,4 @@ block,project,slot,style,run_id,workflow_result,retained,started_at,waiting_s,jo
 2,twire,R3,Community,53272474312,success,true,2027-01-02T08:30:10Z,276,375,320,data/blocks/twire/53272474312.json
 2,diaguard,R3,Firebase,53272324349,success,true,2027-01-02T08:28:37Z,4,998,647,data/blocks/diaguard/53272324349.json
 2,catima,R3,Custom,53272389627,success,true,2027-01-02T08:29:18Z,479,558,206,data/blocks/catima/53272389627.json
+2,twire,R3,Custom,53272492407,success,true,2027-01-02T08:30:19Z,644,348,309,data/blocks/twire/53272492407.json
