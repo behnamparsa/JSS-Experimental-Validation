@@ -1,0 +1,968 @@
+{
+  "block": 1,
+  "attempts": 36,
+  "kept": 31,
+  "review": [
+    "Rechecked artifact ZIP digests against GitHub metadata. Matched the identity receipts to the source commit, upstream workflow blob, test trees, source file counts and workflow revision.",
+    "Compared non-skipped method IDs with multiplicity and expected skips from the project reference. This review used the saved cases.json or firebase.json. The original XML was not re-parsed.",
+    "Checked each retained run against its telemetry path, run ID, source, active jobs and invocation timing. Failed attempts have separate audit files.",
+    "Firebase unknown individual statuses remain unknown. An aggregate pass requires the workflow's separate aggregate verification. A repeated failure does not establish its cause."
+  ],
+  "by_project": [
+    {
+      "project": "persiancalendar",
+      "attempts": 12,
+      "retained": 11,
+      "method_count_per_attempt": 76,
+      "reference_basis": "upstream_connected_android_html_report",
+      "failed_method_instances": {}
+    },
+    {
+      "project": "bluelineconsole",
+      "attempts": 12,
+      "retained": 8,
+      "method_count_per_attempt": 17,
+      "reference_basis": "pinned_test_sources_and_upstream_log_count",
+      "failed_method_instances": {
+        "net.nhiroki.bluelineconsole.applicationMain.MainActivityTest#testBasicJapanese": 4,
+        "net.nhiroki.bluelineconsole.applicationMain.MainActivityTest#testBasic": 1,
+        "net.nhiroki.bluelineconsole.applicationMain.MainActivityTest#testStartUpHelp": 1
+      }
+    },
+    {
+      "project": "privacyfriendlytodolist",
+      "attempts": 12,
+      "retained": 12,
+      "method_count_per_attempt": 3,
+      "reference_basis": "pinned_test_sources_and_upstream_log_count",
+      "failed_method_instances": {}
+    }
+  ],
+  "attempts_reviewed": [
+    {
+      "project": "persiancalendar",
+      "repetition": "R1",
+      "style": "Community",
+      "run_id": "53243014754",
+      "retained": true,
+      "source_commit": "d891cdb107218d0a0360fbe106c364b544a4b2ae",
+      "verified_files": 30,
+      "case_count": 76,
+      "counts": {
+        "passed": 76
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:2cbb929a6801f2187842e9c4892b0188eac8bfed4678235f9a3a133c0fd502db"
+      ],
+      "audit_file": "data/blocks/persiancalendar/53243014754.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53243014754",
+      "reference": "blocks/provenance/persiancalendar.json",
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "instrumentation_pass": true,
+      "workflow_result": "success",
+      "telemetry_checked": true
+    },
+    {
+      "project": "persiancalendar",
+      "repetition": "R1",
+      "style": "Custom",
+      "run_id": "53243065378",
+      "retained": true,
+      "source_commit": "d891cdb107218d0a0360fbe106c364b544a4b2ae",
+      "verified_files": 30,
+      "case_count": 76,
+      "counts": {
+        "passed": 76
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:9be7872590ae90a69c561758bb59e913e47756a0364fd77fd42b4dbd75c48368"
+      ],
+      "audit_file": "data/blocks/persiancalendar/53243065378.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53243065378",
+      "reference": "blocks/provenance/persiancalendar.json",
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "instrumentation_pass": true,
+      "workflow_result": "success",
+      "telemetry_checked": true
+    },
+    {
+      "project": "persiancalendar",
+      "repetition": "R1",
+      "style": "Firebase",
+      "run_id": "53243434431",
+      "retained": true,
+      "source_commit": "d891cdb107218d0a0360fbe106c364b544a4b2ae",
+      "verified_files": 30,
+      "case_count": 76,
+      "counts": {
+        "unknown": 76
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:96d5ac655c62302d0078d1ea910db4044d966a08360fb9284fafb0a983e986b3",
+        "sha256:79ef29212d5247150d54deff4429b26671bea4ffe2b2c986bda8e72448c9834a"
+      ],
+      "audit_file": "data/blocks/persiancalendar/53243434431.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53243434431",
+      "reference": "blocks/provenance/persiancalendar.json",
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "instrumentation_pass": true,
+      "workflow_result": "success",
+      "telemetry_checked": true
+    },
+    {
+      "project": "persiancalendar",
+      "repetition": "R1",
+      "style": "GMD",
+      "run_id": "53243490006",
+      "retained": true,
+      "source_commit": "d891cdb107218d0a0360fbe106c364b544a4b2ae",
+      "verified_files": 30,
+      "case_count": 76,
+      "counts": {
+        "passed": 76
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:43a3a2c84f6ede1905219d6050722316d988539823b99b36f4d17aae1deb0679"
+      ],
+      "audit_file": "data/blocks/persiancalendar/53243490006.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53243490006",
+      "reference": "blocks/provenance/persiancalendar.json",
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "instrumentation_pass": true,
+      "workflow_result": "success",
+      "telemetry_checked": true
+    },
+    {
+      "project": "persiancalendar",
+      "repetition": "R2",
+      "style": "Community",
+      "run_id": "53246771893",
+      "retained": true,
+      "source_commit": "d891cdb107218d0a0360fbe106c364b544a4b2ae",
+      "verified_files": 30,
+      "case_count": 76,
+      "counts": {
+        "passed": 76
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:4bc49c3f0d5cca72f7ed3eee0ecda424519436eb67870843de39a34d530d39b7"
+      ],
+      "audit_file": "data/blocks/persiancalendar/53246771893.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53246771893",
+      "reference": "blocks/provenance/persiancalendar.json",
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "instrumentation_pass": true,
+      "workflow_result": "success",
+      "telemetry_checked": true
+    },
+    {
+      "project": "persiancalendar",
+      "repetition": "R2",
+      "style": "Custom",
+      "run_id": "53246794623",
+      "retained": true,
+      "source_commit": "d891cdb107218d0a0360fbe106c364b544a4b2ae",
+      "verified_files": 30,
+      "case_count": 76,
+      "counts": {
+        "passed": 76
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:adeaf82d49f3fac1123b16f9e26c60f5755b3f418e44d87a0a9af880cb5b9669"
+      ],
+      "audit_file": "data/blocks/persiancalendar/53246794623.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53246794623",
+      "reference": "blocks/provenance/persiancalendar.json",
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "instrumentation_pass": true,
+      "workflow_result": "success",
+      "telemetry_checked": true
+    },
+    {
+      "project": "persiancalendar",
+      "repetition": "R2",
+      "style": "Firebase",
+      "run_id": "53246805655",
+      "retained": true,
+      "source_commit": "d891cdb107218d0a0360fbe106c364b544a4b2ae",
+      "verified_files": 30,
+      "case_count": 76,
+      "counts": {
+        "unknown": 76
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:ff25b3959cf69061051e78b5503d0de6018fa66496d99ac76097bfc0743ead41",
+        "sha256:6f0b694d9204c919e2293d57f8397c53820ae28fd364e170cd21c07715b96251"
+      ],
+      "audit_file": "data/blocks/persiancalendar/53246805655.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53246805655",
+      "reference": "blocks/provenance/persiancalendar.json",
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "instrumentation_pass": true,
+      "workflow_result": "success",
+      "telemetry_checked": true
+    },
+    {
+      "project": "persiancalendar",
+      "repetition": "R2",
+      "style": "GMD",
+      "run_id": "53246783268",
+      "retained": true,
+      "source_commit": "d891cdb107218d0a0360fbe106c364b544a4b2ae",
+      "verified_files": 30,
+      "case_count": 76,
+      "counts": {
+        "passed": 76
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:e31b84bd82cf200b35bb5eb981c9f05c258bcf48b234467f460c9c4439eedc88"
+      ],
+      "audit_file": "data/blocks/persiancalendar/53246783268.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53246783268",
+      "reference": "blocks/provenance/persiancalendar.json",
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "instrumentation_pass": true,
+      "workflow_result": "success",
+      "telemetry_checked": true
+    },
+    {
+      "project": "persiancalendar",
+      "repetition": "R3",
+      "style": "Community",
+      "run_id": "53250751911",
+      "retained": true,
+      "source_commit": "d891cdb107218d0a0360fbe106c364b544a4b2ae",
+      "verified_files": 30,
+      "case_count": 76,
+      "counts": {
+        "passed": 76
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:f4c0938073d8c146b0f9102e9d55d1fa4543633aa1acc974056dc58e01d1e354"
+      ],
+      "audit_file": "data/blocks/persiancalendar/53250751911.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53250751911",
+      "reference": "blocks/provenance/persiancalendar.json",
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "instrumentation_pass": true,
+      "workflow_result": "success",
+      "telemetry_checked": true
+    },
+    {
+      "project": "persiancalendar",
+      "repetition": "R3",
+      "style": "Custom",
+      "run_id": "53250773852",
+      "retained": false,
+      "source_commit": "d891cdb107218d0a0360fbe106c364b544a4b2ae",
+      "verified_files": 30,
+      "case_count": 76,
+      "counts": {
+        "passed": 76
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:3ba50502ef32a508908da42a039e8ce66677553b4a6ba584ff0637534891e83d"
+      ],
+      "exclusion_detail": "The instrumentation job passed all 76 Android tests. The parallel JVM job failed in :tv:testDebugUnitTest (TvNavigationTest, TvPreferencesTest).",
+      "failed_job_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53250773852/job/164915452583",
+      "audit_file": "data/blocks/persiancalendar/53250773852.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53250773852",
+      "reference": "blocks/provenance/persiancalendar.json",
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "instrumentation_pass": true,
+      "workflow_result": "failure",
+      "telemetry_checked": false
+    },
+    {
+      "project": "persiancalendar",
+      "repetition": "R3",
+      "style": "Firebase",
+      "run_id": "53250741732",
+      "retained": true,
+      "source_commit": "d891cdb107218d0a0360fbe106c364b544a4b2ae",
+      "verified_files": 30,
+      "case_count": 76,
+      "counts": {
+        "unknown": 76
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:2b7c57b42be97109a274b00d4827ba15d5b4a1e303166fafbd4420f77cc5c8f0",
+        "sha256:784e189746e3d77c23ef776c30da9836f578588b7504b9402a0c615cef294f6f"
+      ],
+      "audit_file": "data/blocks/persiancalendar/53250741732.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53250741732",
+      "reference": "blocks/provenance/persiancalendar.json",
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "instrumentation_pass": true,
+      "workflow_result": "success",
+      "telemetry_checked": true
+    },
+    {
+      "project": "persiancalendar",
+      "repetition": "R3",
+      "style": "GMD",
+      "run_id": "53250763215",
+      "retained": true,
+      "source_commit": "d891cdb107218d0a0360fbe106c364b544a4b2ae",
+      "verified_files": 30,
+      "case_count": 76,
+      "counts": {
+        "passed": 76
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:c469a49dc01bb791687742dcc075346e3f0a9ff97194a2f515f74943dbb21660"
+      ],
+      "audit_file": "data/blocks/persiancalendar/53250763215.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53250763215",
+      "reference": "blocks/provenance/persiancalendar.json",
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "instrumentation_pass": true,
+      "workflow_result": "success",
+      "telemetry_checked": true
+    },
+    {
+      "project": "bluelineconsole",
+      "repetition": "R1",
+      "style": "Community",
+      "run_id": "53243493633",
+      "retained": true,
+      "source_commit": "cce537636648c054cf8bc7627c8f553399260aa2",
+      "verified_files": 15,
+      "case_count": 17,
+      "counts": {
+        "passed": 17
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:83c7a45e644e9cde4978d7e22b94e46647a8398e0792582574dc825b7c8faa06"
+      ],
+      "audit_file": "data/blocks/bluelineconsole/53243493633.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53243493633",
+      "reference": "blocks/provenance/bluelineconsole.json",
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "instrumentation_pass": true,
+      "workflow_result": "success",
+      "telemetry_checked": true
+    },
+    {
+      "project": "bluelineconsole",
+      "repetition": "R1",
+      "style": "Custom",
+      "run_id": "53243065416",
+      "retained": true,
+      "source_commit": "cce537636648c054cf8bc7627c8f553399260aa2",
+      "verified_files": 15,
+      "case_count": 17,
+      "counts": {
+        "passed": 17
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:95c1c223d7d34dd2d999a672ad714a55c1887a164a59379f6c68d6a3f0471d73"
+      ],
+      "audit_file": "data/blocks/bluelineconsole/53243065416.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53243065416",
+      "reference": "blocks/provenance/bluelineconsole.json",
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "instrumentation_pass": true,
+      "workflow_result": "success",
+      "telemetry_checked": true
+    },
+    {
+      "project": "bluelineconsole",
+      "repetition": "R1",
+      "style": "Firebase",
+      "run_id": "53243481523",
+      "retained": false,
+      "source_commit": "cce537636648c054cf8bc7627c8f553399260aa2",
+      "verified_files": 15,
+      "case_count": 17,
+      "counts": {
+        "failed": 1,
+        "unknown": 16
+      },
+      "failed": [
+        "net.nhiroki.bluelineconsole.applicationMain.MainActivityTest#testBasicJapanese"
+      ],
+      "artifact_digests": [
+        "sha256:4fc420025568a40d25e1e66024755bb84bbfe0e0514046f0fd854467ecdf4649",
+        "sha256:733fbdfdb19a4b2c12feef0bf7dc3356fa50bbbe50bd50af31f46b932533a140"
+      ],
+      "audit_file": "data/blocks/bluelineconsole/53243481523.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53243481523",
+      "reference": "blocks/provenance/bluelineconsole.json",
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "instrumentation_pass": false,
+      "workflow_result": "failure",
+      "telemetry_checked": false
+    },
+    {
+      "project": "bluelineconsole",
+      "repetition": "R1",
+      "style": "GMD",
+      "run_id": "53243060595",
+      "retained": false,
+      "source_commit": "cce537636648c054cf8bc7627c8f553399260aa2",
+      "verified_files": 15,
+      "case_count": 17,
+      "counts": {
+        "passed": 14,
+        "failed": 3
+      },
+      "failed": [
+        "net.nhiroki.bluelineconsole.applicationMain.MainActivityTest#testBasic",
+        "net.nhiroki.bluelineconsole.applicationMain.MainActivityTest#testBasicJapanese",
+        "net.nhiroki.bluelineconsole.applicationMain.MainActivityTest#testStartUpHelp"
+      ],
+      "artifact_digests": [
+        "sha256:ababdd7141979d012bc74d5ce921e9f3291c967022fa646be1474f84abb6f23b"
+      ],
+      "audit_file": "data/blocks/bluelineconsole/53243060595.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53243060595",
+      "reference": "blocks/provenance/bluelineconsole.json",
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "instrumentation_pass": false,
+      "workflow_result": "failure",
+      "telemetry_checked": false
+    },
+    {
+      "project": "bluelineconsole",
+      "repetition": "R2",
+      "style": "Community",
+      "run_id": "53246798037",
+      "retained": true,
+      "source_commit": "cce537636648c054cf8bc7627c8f553399260aa2",
+      "verified_files": 15,
+      "case_count": 17,
+      "counts": {
+        "passed": 17
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:66df8ffba98f29b20ec73e51c8aeab479a730f21b4853275e7ed6fd99e18640e"
+      ],
+      "audit_file": "data/blocks/bluelineconsole/53246798037.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53246798037",
+      "reference": "blocks/provenance/bluelineconsole.json",
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "instrumentation_pass": true,
+      "workflow_result": "success",
+      "telemetry_checked": true
+    },
+    {
+      "project": "bluelineconsole",
+      "repetition": "R2",
+      "style": "Custom",
+      "run_id": "53246775992",
+      "retained": true,
+      "source_commit": "cce537636648c054cf8bc7627c8f553399260aa2",
+      "verified_files": 15,
+      "case_count": 17,
+      "counts": {
+        "passed": 17
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:4d5b70fd4549e052b69d4338c1401830a8dd23fcb90edbfe14e2eafbd0196b76"
+      ],
+      "audit_file": "data/blocks/bluelineconsole/53246775992.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53246775992",
+      "reference": "blocks/provenance/bluelineconsole.json",
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "instrumentation_pass": true,
+      "workflow_result": "success",
+      "telemetry_checked": true
+    },
+    {
+      "project": "bluelineconsole",
+      "repetition": "R2",
+      "style": "Firebase",
+      "run_id": "53246787235",
+      "retained": false,
+      "source_commit": "cce537636648c054cf8bc7627c8f553399260aa2",
+      "verified_files": 15,
+      "case_count": 17,
+      "counts": {
+        "failed": 1,
+        "unknown": 16
+      },
+      "failed": [
+        "net.nhiroki.bluelineconsole.applicationMain.MainActivityTest#testBasicJapanese"
+      ],
+      "artifact_digests": [
+        "sha256:bfc9d5d2df8490cb14d7b45178dc8367734a4f8aa1eb68d2d06cec42f950a44d",
+        "sha256:da2cbc9877a584713a30ab25ef216e184a1a2697f44cb137241807a87a8d3389"
+      ],
+      "audit_file": "data/blocks/bluelineconsole/53246787235.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53246787235",
+      "reference": "blocks/provenance/bluelineconsole.json",
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "instrumentation_pass": false,
+      "workflow_result": "failure",
+      "telemetry_checked": false
+    },
+    {
+      "project": "bluelineconsole",
+      "repetition": "R2",
+      "style": "GMD",
+      "run_id": "53246810002",
+      "retained": true,
+      "source_commit": "cce537636648c054cf8bc7627c8f553399260aa2",
+      "verified_files": 15,
+      "case_count": 17,
+      "counts": {
+        "passed": 17
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:4456ba5f7ba60e14658260d68136830285bc3afc7e767ab4082d35b6434d6428"
+      ],
+      "audit_file": "data/blocks/bluelineconsole/53246810002.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53246810002",
+      "reference": "blocks/provenance/bluelineconsole.json",
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "instrumentation_pass": true,
+      "workflow_result": "success",
+      "telemetry_checked": true
+    },
+    {
+      "project": "bluelineconsole",
+      "repetition": "R3",
+      "style": "Community",
+      "run_id": "53250766558",
+      "retained": true,
+      "source_commit": "cce537636648c054cf8bc7627c8f553399260aa2",
+      "verified_files": 15,
+      "case_count": 17,
+      "counts": {
+        "passed": 17
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:c863619bfb364a67f2c58e40d3f8a45bb11ddb9654f9a2de102b799b267c2724"
+      ],
+      "audit_file": "data/blocks/bluelineconsole/53250766558.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53250766558",
+      "reference": "blocks/provenance/bluelineconsole.json",
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "instrumentation_pass": true,
+      "workflow_result": "success",
+      "telemetry_checked": true
+    },
+    {
+      "project": "bluelineconsole",
+      "repetition": "R3",
+      "style": "Custom",
+      "run_id": "53250744739",
+      "retained": true,
+      "source_commit": "cce537636648c054cf8bc7627c8f553399260aa2",
+      "verified_files": 15,
+      "case_count": 17,
+      "counts": {
+        "passed": 17
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:0625c5352d539b74349114116e6944817f776c18fbf9b7b2ed07eebc42b8e5f6"
+      ],
+      "audit_file": "data/blocks/bluelineconsole/53250744739.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53250744739",
+      "reference": "blocks/provenance/bluelineconsole.json",
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "instrumentation_pass": true,
+      "workflow_result": "success",
+      "telemetry_checked": true
+    },
+    {
+      "project": "bluelineconsole",
+      "repetition": "R3",
+      "style": "Firebase",
+      "run_id": "53250755856",
+      "retained": false,
+      "source_commit": "cce537636648c054cf8bc7627c8f553399260aa2",
+      "verified_files": 15,
+      "case_count": 17,
+      "counts": {
+        "failed": 1,
+        "unknown": 16
+      },
+      "failed": [
+        "net.nhiroki.bluelineconsole.applicationMain.MainActivityTest#testBasicJapanese"
+      ],
+      "artifact_digests": [
+        "sha256:dddc6dcd83675743e3f2395d65737c0fde66077baa3ee4eac220831fd54d210e",
+        "sha256:000cd7ac805823de648af768c450be03d8cd0f45a8d928b9f32274cfc89e82b4"
+      ],
+      "audit_file": "data/blocks/bluelineconsole/53250755856.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53250755856",
+      "reference": "blocks/provenance/bluelineconsole.json",
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "instrumentation_pass": false,
+      "workflow_result": "failure",
+      "telemetry_checked": false
+    },
+    {
+      "project": "bluelineconsole",
+      "repetition": "R3",
+      "style": "GMD",
+      "run_id": "53250777484",
+      "retained": true,
+      "source_commit": "cce537636648c054cf8bc7627c8f553399260aa2",
+      "verified_files": 15,
+      "case_count": 17,
+      "counts": {
+        "passed": 17
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:9dd0502c15cd91ca503439bf9ec8eae80f66d6e36d54b732fac34cff013ae8c8"
+      ],
+      "audit_file": "data/blocks/bluelineconsole/53250777484.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53250777484",
+      "reference": "blocks/provenance/bluelineconsole.json",
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "instrumentation_pass": true,
+      "workflow_result": "success",
+      "telemetry_checked": true
+    },
+    {
+      "project": "privacyfriendlytodolist",
+      "repetition": "R1",
+      "style": "Community",
+      "run_id": "53243486477",
+      "retained": true,
+      "source_commit": "09ddc74a74628775b593fac5480efd31cc9f6f40",
+      "verified_files": 2,
+      "case_count": 3,
+      "counts": {
+        "passed": 3
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:148f48e86f97bab9e018ce307bd345b2e42671a06de6a1b99e9ce32dd868fb0f"
+      ],
+      "audit_file": "data/blocks/privacyfriendlytodolist/53243486477.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53243486477",
+      "reference": "blocks/provenance/privacyfriendlytodolist.json",
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "instrumentation_pass": true,
+      "workflow_result": "success",
+      "telemetry_checked": true
+    },
+    {
+      "project": "privacyfriendlytodolist",
+      "repetition": "R1",
+      "style": "Custom",
+      "run_id": "53243060553",
+      "retained": true,
+      "source_commit": "09ddc74a74628775b593fac5480efd31cc9f6f40",
+      "verified_files": 2,
+      "case_count": 3,
+      "counts": {
+        "passed": 3
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:43df6a243bda9df692357546c9f9ad38f2e0cc44058adfcb45d6d78dd1d5122f"
+      ],
+      "audit_file": "data/blocks/privacyfriendlytodolist/53243060553.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53243060553",
+      "reference": "blocks/provenance/privacyfriendlytodolist.json",
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "instrumentation_pass": true,
+      "workflow_result": "success",
+      "telemetry_checked": true
+    },
+    {
+      "project": "privacyfriendlytodolist",
+      "repetition": "R1",
+      "style": "Firebase",
+      "run_id": "53243183599",
+      "retained": true,
+      "source_commit": "09ddc74a74628775b593fac5480efd31cc9f6f40",
+      "verified_files": 2,
+      "case_count": 3,
+      "counts": {
+        "unknown": 3
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:1ad12488b33d4883e2a2743565075961e95fc8190dd562efc6353c27f6583234",
+        "sha256:3a596a8f22ad28a86d7932745690168594a968f1884b26497eadb9a450182461"
+      ],
+      "audit_file": "data/blocks/privacyfriendlytodolist/53243183599.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53243183599",
+      "reference": "blocks/provenance/privacyfriendlytodolist.json",
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "instrumentation_pass": true,
+      "workflow_result": "success",
+      "telemetry_checked": true
+    },
+    {
+      "project": "privacyfriendlytodolist",
+      "repetition": "R1",
+      "style": "GMD",
+      "run_id": "53243497393",
+      "retained": true,
+      "source_commit": "09ddc74a74628775b593fac5480efd31cc9f6f40",
+      "verified_files": 2,
+      "case_count": 3,
+      "counts": {
+        "passed": 3
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:a5f76e62c812b236bb06393795631b86923d770e0a531ea5237d57c7d08bde40"
+      ],
+      "audit_file": "data/blocks/privacyfriendlytodolist/53243497393.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53243497393",
+      "reference": "blocks/provenance/privacyfriendlytodolist.json",
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "instrumentation_pass": true,
+      "workflow_result": "success",
+      "telemetry_checked": true
+    },
+    {
+      "project": "privacyfriendlytodolist",
+      "repetition": "R2",
+      "style": "Community",
+      "run_id": "53246813545",
+      "retained": true,
+      "source_commit": "09ddc74a74628775b593fac5480efd31cc9f6f40",
+      "verified_files": 2,
+      "case_count": 3,
+      "counts": {
+        "passed": 3
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:143151114d1a3ae41ad3c3f633bdf57a8c6e2cbcca0662fd6727d723e232c0ec"
+      ],
+      "audit_file": "data/blocks/privacyfriendlytodolist/53246813545.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53246813545",
+      "reference": "blocks/provenance/privacyfriendlytodolist.json",
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "instrumentation_pass": true,
+      "workflow_result": "success",
+      "telemetry_checked": true
+    },
+    {
+      "project": "privacyfriendlytodolist",
+      "repetition": "R2",
+      "style": "Custom",
+      "run_id": "53246791139",
+      "retained": true,
+      "source_commit": "09ddc74a74628775b593fac5480efd31cc9f6f40",
+      "verified_files": 2,
+      "case_count": 3,
+      "counts": {
+        "passed": 3
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:e5c2766f26bce9b9985922d3bf894c1536e51b4cb13a2ef94870b5698f661d4f"
+      ],
+      "audit_file": "data/blocks/privacyfriendlytodolist/53246791139.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53246791139",
+      "reference": "blocks/provenance/privacyfriendlytodolist.json",
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "instrumentation_pass": true,
+      "workflow_result": "success",
+      "telemetry_checked": true
+    },
+    {
+      "project": "privacyfriendlytodolist",
+      "repetition": "R2",
+      "style": "Firebase",
+      "run_id": "53246801766",
+      "retained": true,
+      "source_commit": "09ddc74a74628775b593fac5480efd31cc9f6f40",
+      "verified_files": 2,
+      "case_count": 3,
+      "counts": {
+        "unknown": 3
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:c7278c4ea1d7a3fdf804bafed376924e102e1f13789836da158d212ae2765a60",
+        "sha256:bd335bafeefab44e4befb69b8a7e3085f87af6f3fb5b82afd8139dbb66e89b4b"
+      ],
+      "audit_file": "data/blocks/privacyfriendlytodolist/53246801766.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53246801766",
+      "reference": "blocks/provenance/privacyfriendlytodolist.json",
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "instrumentation_pass": true,
+      "workflow_result": "success",
+      "telemetry_checked": true
+    },
+    {
+      "project": "privacyfriendlytodolist",
+      "repetition": "R2",
+      "style": "GMD",
+      "run_id": "53246779641",
+      "retained": true,
+      "source_commit": "09ddc74a74628775b593fac5480efd31cc9f6f40",
+      "verified_files": 2,
+      "case_count": 3,
+      "counts": {
+        "passed": 3
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:ffcb52e5f4bbde2bdd9c69579b23b1bcf4dc8815e25ccd2ac9461756e0328611"
+      ],
+      "audit_file": "data/blocks/privacyfriendlytodolist/53246779641.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53246779641",
+      "reference": "blocks/provenance/privacyfriendlytodolist.json",
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "instrumentation_pass": true,
+      "workflow_result": "success",
+      "telemetry_checked": true
+    },
+    {
+      "project": "privacyfriendlytodolist",
+      "repetition": "R3",
+      "style": "Community",
+      "run_id": "53250748201",
+      "retained": true,
+      "source_commit": "09ddc74a74628775b593fac5480efd31cc9f6f40",
+      "verified_files": 2,
+      "case_count": 3,
+      "counts": {
+        "passed": 3
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:be406537b9e0a432addd5456c2a76cfb941d6149dbdd75a5dbd023ea89c07202"
+      ],
+      "audit_file": "data/blocks/privacyfriendlytodolist/53250748201.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53250748201",
+      "reference": "blocks/provenance/privacyfriendlytodolist.json",
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "instrumentation_pass": true,
+      "workflow_result": "success",
+      "telemetry_checked": true
+    },
+    {
+      "project": "privacyfriendlytodolist",
+      "repetition": "R3",
+      "style": "Custom",
+      "run_id": "53250770133",
+      "retained": true,
+      "source_commit": "09ddc74a74628775b593fac5480efd31cc9f6f40",
+      "verified_files": 2,
+      "case_count": 3,
+      "counts": {
+        "passed": 3
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:ead194071940fc2fa1b83a3df415b935efa723461e3fa650feaf3b363b04adae"
+      ],
+      "audit_file": "data/blocks/privacyfriendlytodolist/53250770133.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53250770133",
+      "reference": "blocks/provenance/privacyfriendlytodolist.json",
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "instrumentation_pass": true,
+      "workflow_result": "success",
+      "telemetry_checked": true
+    },
+    {
+      "project": "privacyfriendlytodolist",
+      "repetition": "R3",
+      "style": "Firebase",
+      "run_id": "53250781437",
+      "retained": true,
+      "source_commit": "09ddc74a74628775b593fac5480efd31cc9f6f40",
+      "verified_files": 2,
+      "case_count": 3,
+      "counts": {
+        "unknown": 3
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:5d6630526fa99b49893e3d7d2fc3041afd831647e1efe03ea8421ec405f049f1",
+        "sha256:00ecdb9720bdb3065a16e8bcd49cb1de9f88ace4223db0bd99c4a32df97eac25"
+      ],
+      "audit_file": "data/blocks/privacyfriendlytodolist/53250781437.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53250781437",
+      "reference": "blocks/provenance/privacyfriendlytodolist.json",
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "instrumentation_pass": true,
+      "workflow_result": "success",
+      "telemetry_checked": true
+    },
+    {
+      "project": "privacyfriendlytodolist",
+      "repetition": "R3",
+      "style": "GMD",
+      "run_id": "53250759826",
+      "retained": true,
+      "source_commit": "09ddc74a74628775b593fac5480efd31cc9f6f40",
+      "verified_files": 2,
+      "case_count": 3,
+      "counts": {
+        "passed": 3
+      },
+      "failed": [],
+      "artifact_digests": [
+        "sha256:471a2935a13fabb23c73c967dbce3f0c2693ca9826a18e6f73b94ff8710321d4"
+      ],
+      "audit_file": "data/blocks/privacyfriendlytodolist/53250759826.json",
+      "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53250759826",
+      "reference": "blocks/provenance/privacyfriendlytodolist.json",
+      "method_list_match": true,
+      "source_receipt_match": true,
+      "instrumentation_pass": true,
+      "workflow_result": "success",
+      "telemetry_checked": true
+    }
+  ]
+}
