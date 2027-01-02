@@ -1,8 +1,8 @@
 # Instrumentation runs by project
 
-**8 of 20 projects complete** · 99 of 204 attempts archived
+**8 of 20 projects complete** · 100 of 204 attempts archived
 
-91 retained · 8 excluded
+92 retained · 8 excluded
 
 Each link opens a first attempt on GitHub. A dash means no audit has arrived yet. Check [Actions](https://github.com/behnamparsa/JSS-Experimental-Validation/actions) before interpreting a dash. An excluded attempt still counts toward the three planned repetitions.
 
@@ -43,7 +43,7 @@ Each link opens a first attempt on GitHub. A dash means no audit has arrived yet
 | 3 | [ExifEraser](https://github.com/Tommy-Geenexus/exif-eraser/blob/d4db3783adcc879039d8747afba706fd5932d811/.github/workflows/tests_instrumented.yml) | 29 | GMD | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53291208587) | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53291276122) | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53291345786) |
 | 3 | [ExifEraser](https://github.com/Tommy-Geenexus/exif-eraser/blob/d4db3783adcc879039d8747afba706fd5932d811/.github/workflows/tests_instrumented.yml) | 29 | Firebase | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53291234168) | [failure](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53291297769) | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53291380714) |
 | 3 | [DatePickerTimeline](https://github.com/rafsanjani/datepickertimeline/blob/6d5880c6a67e8df389c5705ad1c32ce8b1bfe811/.github/workflows/android.yml) | 29 | Community | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53297540953) | — | — |
-| 3 | [DatePickerTimeline](https://github.com/rafsanjani/datepickertimeline/blob/6d5880c6a67e8df389c5705ad1c32ce8b1bfe811/.github/workflows/android.yml) | 29 | Custom | — | — | — |
+| 3 | [DatePickerTimeline](https://github.com/rafsanjani/datepickertimeline/blob/6d5880c6a67e8df389c5705ad1c32ce8b1bfe811/.github/workflows/android.yml) | 29 | Custom | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53297561104) | — | — |
 | 3 | [DatePickerTimeline](https://github.com/rafsanjani/datepickertimeline/blob/6d5880c6a67e8df389c5705ad1c32ce8b1bfe811/.github/workflows/android.yml) | 29 | GMD | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53297549867) | — | — |
 | 3 | [DatePickerTimeline](https://github.com/rafsanjani/datepickertimeline/blob/6d5880c6a67e8df389c5705ad1c32ce8b1bfe811/.github/workflows/android.yml) | 29 | Firebase | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53297530950) | — | — |
 | 4 | [AndroidGifSearch](https://github.com/jaredsburrows/android-gif-search/blob/d2dbe07c6fca013aad2f781896c846b916f096bb/.github/workflows/build.yml) | 37 | Community | — | — | — |
