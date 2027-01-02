@@ -1,8 +1,8 @@
 # Instrumentation runs by project
 
-**7 of 20 projects complete** · 88 of 204 attempts archived
+**7 of 20 projects complete** · 89 of 204 attempts archived
 
-81 retained · 7 excluded
+82 retained · 7 excluded
 
 Each link opens a first attempt on GitHub. A dash means no audit has arrived yet. Check [Actions](https://github.com/behnamparsa/JSS-Experimental-Validation/actions) before interpreting a dash. An excluded attempt still counts toward the three planned repetitions.
 
@@ -40,7 +40,7 @@ Each link opens a first attempt on GitHub. A dash means no audit has arrived yet
 | 3 | [Transportr](https://github.com/grote/Transportr/blob/35bbbd6fd7f948f879595d90a4f249118727bbd1/.github/workflows/build.yml) | 29 | Firebase | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53283779809) | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53283826383) | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53283880626) |
 | 3 | [ExifEraser](https://github.com/Tommy-Geenexus/exif-eraser/blob/d4db3783adcc879039d8747afba706fd5932d811/.github/workflows/tests_instrumented.yml) | 29 | Community | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53291155344) | — | — |
 | 3 | [ExifEraser](https://github.com/Tommy-Geenexus/exif-eraser/blob/d4db3783adcc879039d8747afba706fd5932d811/.github/workflows/tests_instrumented.yml) | 29 | Custom | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53291221703) | — | — |
-| 3 | [ExifEraser](https://github.com/Tommy-Geenexus/exif-eraser/blob/d4db3783adcc879039d8747afba706fd5932d811/.github/workflows/tests_instrumented.yml) | 29 | GMD | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53291208587) | — | — |
+| 3 | [ExifEraser](https://github.com/Tommy-Geenexus/exif-eraser/blob/d4db3783adcc879039d8747afba706fd5932d811/.github/workflows/tests_instrumented.yml) | 29 | GMD | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53291208587) | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53291276122) | — |
 | 3 | [ExifEraser](https://github.com/Tommy-Geenexus/exif-eraser/blob/d4db3783adcc879039d8747afba706fd5932d811/.github/workflows/tests_instrumented.yml) | 29 | Firebase | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53291234168) | — | — |
 | 3 | [DatePickerTimeline](https://github.com/rafsanjani/datepickertimeline/blob/6d5880c6a67e8df389c5705ad1c32ce8b1bfe811/.github/workflows/android.yml) | 29 | Community | — | — | — |
 | 3 | [DatePickerTimeline](https://github.com/rafsanjani/datepickertimeline/blob/6d5880c6a67e8df389c5705ad1c32ce8b1bfe811/.github/workflows/android.yml) | 29 | Custom | — | — | — |
