@@ -1,0 +1,247 @@
+{
+  "schema_version": 3,
+  "project": "connectbot",
+  "source_repository": "connectbot/connectbot",
+  "source_commit": "aa42e3bfce0d6eb22cdbe75ca45c94bed81c2153",
+  "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+  "phase": "study",
+  "repetition": "R2",
+  "style": "GMD",
+  "include_in_measured_repetitions": true,
+  "run": {
+    "id": 53319541977,
+    "workflow_id": 477411688,
+    "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53319541977",
+    "head_sha": "c29867334251fab66ef1b8e8a048f472972170c0",
+    "head_branch": "main",
+    "event": "workflow_dispatch",
+    "run_number": 2,
+    "run_attempt": 1,
+    "name": "connectbot / R2 / GMD",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2027-01-02T15:45:03Z",
+    "run_started_at": "2027-01-02T15:45:03Z",
+    "updated_at": "2027-01-02T15:57:43Z",
+    "path": ".github/workflows/ConnectBot-GMD.yml",
+    "display_title": "connectbot / R2 / GMD"
+  },
+  "jobs": [
+    {
+      "id": 165127022658,
+      "name": "Instrumentation google",
+      "run_id": 53319541977,
+      "run_attempt": 1,
+      "head_sha": "c29867334251fab66ef1b8e8a048f472972170c0",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T15:50:44Z",
+      "started_at": "2027-01-02T15:50:46Z",
+      "completed_at": "2027-01-02T15:57:42Z",
+      "duration_s": 416,
+      "created_to_start_s": 2,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T15:50:46Z",
+          "completed_at": "2027-01-02T15:50:49Z",
+          "duration_s": 3
+        },
+        {
+          "number": 2,
+          "name": "Checkout (with history)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T15:50:49Z",
+          "completed_at": "2027-01-02T15:50:53Z",
+          "duration_s": 4
+        },
+        {
+          "number": 3,
+          "name": "Set up JDK",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T15:50:53Z",
+          "completed_at": "2027-01-02T15:50:57Z",
+          "duration_s": 4
+        },
+        {
+          "number": 4,
+          "name": "Setup Gradle",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T15:50:57Z",
+          "completed_at": "2027-01-02T15:51:12Z",
+          "duration_s": 15
+        },
+        {
+          "number": 5,
+          "name": "Delete old Android SDK cmdline-tools",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T15:51:12Z",
+          "completed_at": "2027-01-02T15:51:12Z",
+          "duration_s": 0
+        },
+        {
+          "number": 6,
+          "name": "Setup Android SDK",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T15:51:12Z",
+          "completed_at": "2027-01-02T15:51:22Z",
+          "duration_s": 10
+        },
+        {
+          "number": 7,
+          "name": "Enable KVM for emulator",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T15:51:22Z",
+          "completed_at": "2027-01-02T15:51:22Z",
+          "duration_s": 0
+        },
+        {
+          "number": 8,
+          "name": "Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T15:51:22Z",
+          "completed_at": "2027-01-02T15:51:23Z",
+          "duration_s": 1
+        },
+        {
+          "number": 9,
+          "name": "Verify upstream test sources",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T15:51:23Z",
+          "completed_at": "2027-01-02T15:51:23Z",
+          "duration_s": 0
+        },
+        {
+          "number": 10,
+          "name": "Run instrumentation tests",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T15:51:23Z",
+          "completed_at": "2027-01-02T15:57:27Z",
+          "duration_s": 364
+        },
+        {
+          "number": 11,
+          "name": "Verify executed methods",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T15:57:27Z",
+          "completed_at": "2027-01-02T15:57:27Z",
+          "duration_s": 0
+        },
+        {
+          "number": 12,
+          "name": "Save study evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T15:57:27Z",
+          "completed_at": "2027-01-02T15:57:28Z",
+          "duration_s": 1
+        },
+        {
+          "number": 21,
+          "name": "Post Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T15:57:28Z",
+          "completed_at": "2027-01-02T15:57:28Z",
+          "duration_s": 0
+        },
+        {
+          "number": 22,
+          "name": "Post Setup Gradle",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T15:57:28Z",
+          "completed_at": "2027-01-02T15:57:39Z",
+          "duration_s": 11
+        },
+        {
+          "number": 23,
+          "name": "Post Set up JDK",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T15:57:39Z",
+          "completed_at": "2027-01-02T15:57:39Z",
+          "duration_s": 0
+        },
+        {
+          "number": 24,
+          "name": "Post Checkout (with history)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T15:57:39Z",
+          "completed_at": "2027-01-02T15:57:40Z",
+          "duration_s": 1
+        },
+        {
+          "number": 25,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T15:57:40Z",
+          "completed_at": "2027-01-02T15:57:40Z",
+          "duration_s": 0
+        }
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 18475675063,
+      "name": "block-connectbot-R2-GMD-53319541977",
+      "digest": "sha256:f57a55271f7df6aa3a4b814b42b70cc38f35cbe8125ee00c0b601de86de39d14",
+      "size_in_bytes": 3432,
+      "created_at": "2027-01-02T15:57:28Z",
+      "expires_at": "2027-02-01T15:57:27Z",
+      "expired": false
+    }
+  ],
+  "timing": {
+    "created_to_start_s": 0,
+    "run_s": 760,
+    "before_job_s": 343,
+    "job_s": 416,
+    "after_job_s": 1,
+    "by_api": {
+      "29": {
+        "preparation_job_id": 165127022658,
+        "invocation_job_id": 165127022658,
+        "invocation_job_s": 416,
+        "api_job_span_s": 416,
+        "api_job_pre_s": 37,
+        "api_job_post_s": 15,
+        "pre_s": 380,
+        "window_s": 364,
+        "post_s": 16,
+        "within_job_pre_s": 37,
+        "within_job_post_s": 15,
+        "assembly_s": null,
+        "handoff_s": null,
+        "implementation_s": null,
+        "invocation_start": {
+          "job_id": 165127022658,
+          "step_number": 10,
+          "at": "2027-01-02T15:51:23Z"
+        },
+        "invocation_end": {
+          "job_id": 165127022658,
+          "step_number": 10,
+          "at": "2027-01-02T15:57:27Z"
+        }
+      }
+    }
+  },
+  "issues": []
+}
