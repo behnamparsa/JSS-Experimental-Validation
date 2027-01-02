@@ -1,0 +1,229 @@
+{
+  "schema_version": 3,
+  "project": "jodatimeandroid",
+  "source_repository": "dlew/joda-time-android",
+  "source_commit": "4b646f8cc5557004d4a5f8100424e692f9b5e1ae",
+  "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+  "phase": "study",
+  "repetition": "R2",
+  "style": "Community",
+  "include_in_measured_repetitions": true,
+  "run": {
+    "id": 53335976649,
+    "workflow_id": 477411727,
+    "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53335976649",
+    "head_sha": "69af373ac61fb6f4fa1c5219812337fbd8fd70d5",
+    "head_branch": "main",
+    "event": "workflow_dispatch",
+    "run_number": 2,
+    "run_attempt": 1,
+    "name": "jodatimeandroid / R2 / Community",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2027-01-02T18:01:24Z",
+    "run_started_at": "2027-01-02T18:01:24Z",
+    "updated_at": "2027-01-02T18:08:01Z",
+    "path": ".github/workflows/JodaTimeAndroid-Community.yml",
+    "display_title": "jodatimeandroid / R2 / Community"
+  },
+  "jobs": [
+    {
+      "id": 165178508013,
+      "name": "build",
+      "run_id": 53335976649,
+      "run_attempt": 1,
+      "head_sha": "69af373ac61fb6f4fa1c5219812337fbd8fd70d5",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T18:04:48Z",
+      "started_at": "2027-01-02T18:04:50Z",
+      "completed_at": "2027-01-02T18:08:00Z",
+      "duration_s": 190,
+      "created_to_start_s": 2,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:04:51Z",
+          "completed_at": "2027-01-02T18:04:54Z",
+          "duration_s": 3
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:04:54Z",
+          "completed_at": "2027-01-02T18:04:56Z",
+          "duration_s": 2
+        },
+        {
+          "number": 3,
+          "name": "Set up JDK",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:04:56Z",
+          "completed_at": "2027-01-02T18:05:02Z",
+          "duration_s": 6
+        },
+        {
+          "number": 4,
+          "name": "Grant execute permission for gradlew",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:05:02Z",
+          "completed_at": "2027-01-02T18:05:02Z",
+          "duration_s": 0
+        },
+        {
+          "number": 5,
+          "name": "Build with Gradle",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:05:02Z",
+          "completed_at": "2027-01-02T18:05:44Z",
+          "duration_s": 42
+        },
+        {
+          "number": 6,
+          "name": "Enable KVM group perms",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:05:44Z",
+          "completed_at": "2027-01-02T18:05:44Z",
+          "duration_s": 0
+        },
+        {
+          "number": 7,
+          "name": "Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:05:44Z",
+          "completed_at": "2027-01-02T18:05:45Z",
+          "duration_s": 1
+        },
+        {
+          "number": 8,
+          "name": "Verify upstream test sources",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:05:45Z",
+          "completed_at": "2027-01-02T18:05:45Z",
+          "duration_s": 0
+        },
+        {
+          "number": 9,
+          "name": "Run instrumentation tests",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:05:45Z",
+          "completed_at": "2027-01-02T18:07:56Z",
+          "duration_s": 131
+        },
+        {
+          "number": 10,
+          "name": "Verify executed methods",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:07:56Z",
+          "completed_at": "2027-01-02T18:07:56Z",
+          "duration_s": 0
+        },
+        {
+          "number": 11,
+          "name": "Save study evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:07:56Z",
+          "completed_at": "2027-01-02T18:07:57Z",
+          "duration_s": 1
+        },
+        {
+          "number": 20,
+          "name": "Post Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:07:57Z",
+          "completed_at": "2027-01-02T18:07:57Z",
+          "duration_s": 0
+        },
+        {
+          "number": 21,
+          "name": "Post Set up JDK",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:07:57Z",
+          "completed_at": "2027-01-02T18:07:57Z",
+          "duration_s": 0
+        },
+        {
+          "number": 22,
+          "name": "Post Run actions/checkout@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:07:57Z",
+          "completed_at": "2027-01-02T18:07:58Z",
+          "duration_s": 1
+        },
+        {
+          "number": 23,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:07:58Z",
+          "completed_at": "2027-01-02T18:07:58Z",
+          "duration_s": 0
+        }
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 18481766219,
+      "name": "block-jodatimeandroid-R2-Community-53335976649",
+      "digest": "sha256:9bd163ff977c69170a2f259e8b962a29a9ff31e1a9f6344fdb9dbd401a7fcbd3",
+      "size_in_bytes": 3315,
+      "created_at": "2027-01-02T18:07:57Z",
+      "expires_at": "2027-02-01T18:07:56Z",
+      "expired": false
+    }
+  ],
+  "timing": {
+    "created_to_start_s": 0,
+    "run_s": 397,
+    "before_job_s": 206,
+    "job_s": 190,
+    "after_job_s": 1,
+    "by_api": {
+      "30": {
+        "preparation_job_id": 165178508013,
+        "invocation_job_id": 165178508013,
+        "invocation_job_s": 190,
+        "api_job_span_s": 190,
+        "api_job_pre_s": 55,
+        "api_job_post_s": 4,
+        "pre_s": 261,
+        "window_s": 131,
+        "post_s": 5,
+        "within_job_pre_s": 55,
+        "within_job_post_s": 4,
+        "assembly_s": null,
+        "handoff_s": null,
+        "implementation_s": null,
+        "invocation_start": {
+          "job_id": 165178508013,
+          "step_number": 9,
+          "at": "2027-01-02T18:05:45Z"
+        },
+        "invocation_end": {
+          "job_id": 165178508013,
+          "step_number": 9,
+          "at": "2027-01-02T18:07:56Z"
+        }
+      }
+    }
+  },
+  "issues": []
+}
