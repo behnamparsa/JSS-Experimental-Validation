@@ -1,0 +1,308 @@
+{
+  "schema_version": 3,
+  "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+  "source_repository": "irgaly/kfswatch",
+  "source_commit": "5ca5cfee96626076fe2b8444b7b5666ece14b2ae",
+  "style": "GMD",
+  "phase": "study",
+  "repetition": "R1",
+  "include_in_measured_repetitions": true,
+  "attempt_api_url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/runs/53341493583/attempts/1",
+  "jobs_api_url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/runs/53341493583/attempts/1/jobs",
+  "run": {
+    "id": 53341493583,
+    "workflow_id": 477411737,
+    "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53341493583",
+    "head_sha": "5c350029a28a0cb682072904d6a7240a6d715e80",
+    "head_branch": "main",
+    "event": "workflow_dispatch",
+    "run_number": 1,
+    "run_attempt": 1,
+    "name": "kfswatch / R1 / GMD",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2027-01-02T18:46:14Z",
+    "run_started_at": "2027-01-02T18:46:14Z",
+    "updated_at": "2027-01-02T18:57:28Z",
+    "path": ".github/workflows/Kfswatch-GMD.yml",
+    "display_title": "kfswatch / R1 / GMD"
+  },
+  "jobs": [
+    {
+      "id": 165197583743,
+      "name": "test (ubuntu-latest)",
+      "run_id": 53341493583,
+      "run_attempt": 1,
+      "head_sha": "5c350029a28a0cb682072904d6a7240a6d715e80",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T18:53:25Z",
+      "started_at": "2027-01-02T18:53:26Z",
+      "completed_at": "2027-01-02T18:57:27Z",
+      "duration_s": 241,
+      "created_to_start_s": 1,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:53:27Z",
+          "completed_at": "2027-01-02T18:53:28Z",
+          "duration_s": 1
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v7",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:53:28Z",
+          "completed_at": "2027-01-02T18:53:29Z",
+          "duration_s": 1
+        },
+        {
+          "number": 3,
+          "name": "Run actions/setup-java@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:53:29Z",
+          "completed_at": "2027-01-02T18:53:29Z",
+          "duration_s": 0
+        },
+        {
+          "number": 4,
+          "name": "Run ./.github/actions/gradle-cache",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:53:29Z",
+          "completed_at": "2027-01-02T18:53:35Z",
+          "duration_s": 6
+        },
+        {
+          "number": 5,
+          "name": "Android Build",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:53:35Z",
+          "completed_at": "2027-01-02T18:55:44Z",
+          "duration_s": 129
+        },
+        {
+          "number": 6,
+          "name": "Enable KVM group for Android Emulator",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:55:44Z",
+          "completed_at": "2027-01-02T18:55:44Z",
+          "duration_s": 0
+        },
+        {
+          "number": 7,
+          "name": "Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:55:44Z",
+          "completed_at": "2027-01-02T18:55:45Z",
+          "duration_s": 1
+        },
+        {
+          "number": 8,
+          "name": "Verify upstream test sources",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:55:45Z",
+          "completed_at": "2027-01-02T18:55:45Z",
+          "duration_s": 0
+        },
+        {
+          "number": 9,
+          "name": "Run instrumentation tests",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:55:45Z",
+          "completed_at": "2027-01-02T18:57:19Z",
+          "duration_s": 94
+        },
+        {
+          "number": 10,
+          "name": "Run actions/upload-artifact@v7",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:57:19Z",
+          "completed_at": "2027-01-02T18:57:20Z",
+          "duration_s": 1
+        },
+        {
+          "number": 11,
+          "name": "Verify executed methods",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:57:20Z",
+          "completed_at": "2027-01-02T18:57:20Z",
+          "duration_s": 0
+        },
+        {
+          "number": 12,
+          "name": "Save study evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:57:20Z",
+          "completed_at": "2027-01-02T18:57:21Z",
+          "duration_s": 1
+        },
+        {
+          "number": 21,
+          "name": "Post Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:57:21Z",
+          "completed_at": "2027-01-02T18:57:22Z",
+          "duration_s": 1
+        },
+        {
+          "number": 22,
+          "name": "Post Run ./.github/actions/gradle-cache",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:57:22Z",
+          "completed_at": "2027-01-02T18:57:26Z",
+          "duration_s": 4
+        },
+        {
+          "number": 23,
+          "name": "Post Run actions/setup-java@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:57:26Z",
+          "completed_at": "2027-01-02T18:57:26Z",
+          "duration_s": 0
+        },
+        {
+          "number": 24,
+          "name": "Post Run actions/checkout@v7",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:57:26Z",
+          "completed_at": "2027-01-02T18:57:26Z",
+          "duration_s": 0
+        },
+        {
+          "number": 25,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:57:26Z",
+          "completed_at": "2027-01-02T18:57:26Z",
+          "duration_s": 0
+        }
+      ],
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53341493583/job/165197583743"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 18483369016,
+      "name": "block-kfswatch-R1-GMD-53341493583",
+      "digest": "sha256:80ee5eb5eb20d6b620865aef1b0e8bc83510965384d6dee4916081b594b54722",
+      "size_in_bytes": 1884,
+      "created_at": "2027-01-02T18:57:21Z",
+      "expires_at": "2027-02-01T18:57:21Z",
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53341493583/artifacts/18483369016"
+    }
+  ],
+  "configuration": {
+    "key": "kfswatch",
+    "root": ".",
+    "module": "kfswatch",
+    "variant": "AndroidDeviceTest",
+    "workflow_blob": "661be7efd6ffaef3ab7d89204ccca251d67b2862",
+    "api_levels": [
+      "29"
+    ],
+    "upstream_workflow": "https://github.com/irgaly/kfswatch/blob/5ca5cfee96626076fe2b8444b7b5666ece14b2ae/.github/workflows/build-test.yml",
+    "workflow_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/blob/5c350029a28a0cb682072904d6a7240a6d715e80/.github/workflows/Kfswatch-GMD.yml"
+  },
+  "timing": {
+    "created_to_start_s": 0,
+    "run_s": 674,
+    "before_job_s": 432,
+    "job_s": 241,
+    "after_job_s": 1
+  },
+  "instrumentation": {
+    "job_ids": [
+      165197583743
+    ],
+    "by_api": {
+      "29": {
+        "preparation_job_id": 165197583743,
+        "invocation_job_id": 165197583743,
+        "invocation_job_s": 241,
+        "api_job_span_s": 241,
+        "api_job_pre_s": 139,
+        "api_job_post_s": 8,
+        "pre_s": 571,
+        "window_s": 94,
+        "post_s": 9,
+        "within_job_pre_s": 139,
+        "within_job_post_s": 8,
+        "assembly_s": null,
+        "handoff_s": null,
+        "implementation_s": null,
+        "invocation_start": {
+          "job_id": 165197583743,
+          "step_number": 9,
+          "at": "2027-01-02T18:55:45Z"
+        },
+        "invocation_end": {
+          "job_id": 165197583743,
+          "step_number": 9,
+          "at": "2027-01-02T18:57:19Z"
+        },
+        "artifact_ids": [
+          18483369016
+        ]
+      }
+    }
+  },
+  "test_report": {
+    "basis": "Successful source and method verification steps and artifact metadata",
+    "artifact_contents_reviewed_by_collector": false
+  },
+  "registry": {
+    "source_repository": "irgaly/kfswatch",
+    "style": "GMD",
+    "phase": "study",
+    "repetition": "R1",
+    "include_in_measured_repetitions": "true",
+    "run_id": "53341493583",
+    "run_attempt": "1",
+    "run_conclusion": "success",
+    "run_started_at": "2027-01-02T18:46:14Z",
+    "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+    "workflow_id": "477411737",
+    "workflow_path": ".github/workflows/Kfswatch-GMD.yml",
+    "workflow_commit": "5c350029a28a0cb682072904d6a7240a6d715e80",
+    "source_commit": "5ca5cfee96626076fe2b8444b7b5666ece14b2ae",
+    "event": "workflow_dispatch",
+    "job_id": "165197583743",
+    "artifact_id": "18483369016",
+    "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53341493583",
+    "telemetry_path": "data/telemetry/53341493583/attempt-1.json"
+  },
+  "in_historical_dataset": false,
+  "inclusion": {
+    "scope": "within-project",
+    "technical_review": "CI verification passed",
+    "in_historical_dataset": false,
+    "pooled_inference": "pending study review"
+  },
+  "provenance": {
+    "series": "blocks-v1",
+    "block": 6,
+    "source_job": "https://github.com/irgaly/kfswatch/actions/runs/53132976634/job/164533439094",
+    "case_basis": "upstream_connected_android_html_report",
+    "expected_methods": 1,
+    "audit": "data/blocks/kfswatch/53341493583.json"
+  }
+}
