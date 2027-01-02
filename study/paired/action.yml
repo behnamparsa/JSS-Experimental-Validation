@@ -1,0 +1,73 @@
+name: Prepare a pinned Android project
+description: Preserve each upstream toolchain while separating Gradle caches by project and execution style.
+inputs:
+  config:
+    description: Validated slot JSON from the owner-only gate
+    required: true
+  role:
+    description: build or instrumentation
+    required: true
+outputs:
+  hit:
+    description: Exact dependency cache hit
+    value: ${{ steps.cache.outputs.cache-hit }}
+runs:
+  using: composite
+  steps:
+    - name: Check out frozen upstream revision
+      uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      with:
+        repository: ${{ fromJSON(inputs.config).source }}
+        ref: ${{ fromJSON(inputs.config).revision }}
+        persist-credentials: false
+        path: source
+    - name: Verify source and set CI properties
+      shell: bash
+      env:
+        REQUESTED_SHA: ${{ fromJSON(inputs.config).revision }}
+        KEY: ${{ fromJSON(inputs.config).project }}
+      run: |
+        test "$(git -C source rev-parse HEAD)" = "$REQUESTED_SHA"
+        if [[ "$KEY" == migration ]]; then
+          mkdir -p ~/.gradle
+          cp source/.github/ci-gradle.properties ~/.gradle/gradle.properties
+        fi
+    - name: Validate the Aegis Gradle wrapper
+      if: fromJSON(inputs.config).project == 'aegis' && inputs.role == 'build'
+      uses: gradle/wrapper-validation-action@699bb18358f12c5b78b37bb0111d3a0e2276e0e2
+    - name: Set up the upstream JDK
+      uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880
+      with:
+        java-version: ${{ fromJSON(inputs.config).jdk }}
+        distribution: ${{ fromJSON(inputs.config).distribution }}
+    - name: Preserve MigrationCodelab Gradle setup with explicit caching below
+      if: fromJSON(inputs.config).project == 'migration'
+      uses: gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c
+      with:
+        cache-disabled: true
+    - name: Restore Gradle dependencies for the selected project, style and job role
+      id: cache
+      uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9
+      with:
+        path: |
+          ~/.gradle/caches
+          ~/.gradle/wrapper
+        key: jss-paired-v1-${{ runner.os }}-${{ fromJSON(inputs.config).revision }}-${{ fromJSON(inputs.config).style }}-${{ fromJSON(inputs.config).project == 'migration' && 'shared' || inputs.role }}
+    - name: Record source and cache state
+      shell: bash
+      env:
+        CONFIG_JSON: ${{ inputs.config }}
+        CACHE_HIT: ${{ steps.cache.outputs.cache-hit }}
+        ROLE: ${{ inputs.role }}
+      run: |
+        mkdir -p evidence
+        python3 - <<'PY'
+        import os, json
+        e = os.environ
+        doc = dict(json.loads(e["CONFIG_JSON"]), workflow_sha=e["GITHUB_SHA"],
+                   role=e["ROLE"], run_id=e["GITHUB_RUN_ID"], attempt=e["GITHUB_RUN_ATTEMPT"],
+                   runner_image=e.get("ImageVersion"), cache_hit=e.get("CACHE_HIT") or "miss")
+        print(doc)
+        with open("evidence/" + e["ROLE"] + ".json", "w") as f:
+            json.dump(doc, f, indent=2)
+        PY

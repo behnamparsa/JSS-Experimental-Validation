@@ -1,0 +1,40 @@
+name: Record paired telemetry
+
+on:
+  workflow_run:
+    workflows: ['JSS paired study']
+    types: [completed]
+    branches: [main]
+
+permissions: {}
+
+jobs:
+  archive:
+    if: >-
+      github.repository == 'behnamparsa/JSS-Experimental-Validation' &&
+      github.repository_id == '1520753923' && github.ref == 'refs/heads/main' &&
+      github.event.workflow_run.event == 'workflow_dispatch' &&
+      github.event.workflow_run.actor.id == 66279475 &&
+      github.event.workflow_run.run_attempt == 1 &&
+      github.event.workflow_run.path == '.github/workflows/andbible-study-firebase.yml' &&
+      startsWith(github.event.workflow_run.display_title, 'JSS / ') &&
+      contains(github.event.workflow_run.display_title, ' / R')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: read
+      contents: write
+    steps:
+      - name: Check out the trusted recorder from the default branch event commit
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          sparse-checkout: study/paired/archive.py
+          sparse-checkout-cone-mode: false
+
+      - name: Create a run snapshot on the results branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MEASURED_RUN: ${{ github.event.workflow_run.id }}
+        run: python3 -I study/paired/archive.py

@@ -1,11 +1,44 @@
-name: AndBible study - Firebase
-run-name: AndBible / Firebase / ${{ inputs.slot }}
+name: JSS paired study
+run-name: ${{ inputs.measurement == 'AndBible' && format('AndBible / Firebase / {0}', inputs.slot) || format('JSS / {0}', inputs.measurement) }}
 
 on:
   workflow_dispatch:
     inputs:
+      measurement:
+        description: 'One study run. Firebase R1–R3 each submit a potentially billable test. Checks submit none.'
+        required: true
+        type: choice
+        default: AndBible
+        options:
+          - 'AndBible'
+          - 'migration / check / Firebase'
+          - 'aegis / check / Firebase'
+          - 'migration / R1 / Firebase'
+          - 'migration / R1 / GMD'
+          - 'migration / R1 / Community'
+          - 'migration / R1 / Custom'
+          - 'migration / R2 / Custom'
+          - 'migration / R2 / Firebase'
+          - 'migration / R2 / Community'
+          - 'migration / R2 / GMD'
+          - 'migration / R3 / GMD'
+          - 'migration / R3 / Custom'
+          - 'migration / R3 / Firebase'
+          - 'migration / R3 / Community'
+          - 'aegis / R1 / GMD'
+          - 'aegis / R1 / Community'
+          - 'aegis / R1 / Custom'
+          - 'aegis / R1 / Firebase'
+          - 'aegis / R2 / GMD'
+          - 'aegis / R2 / Custom'
+          - 'aegis / R2 / Firebase'
+          - 'aegis / R2 / Community'
+          - 'aegis / R3 / Custom'
+          - 'aegis / R3 / Firebase'
+          - 'aegis / R3 / Community'
+          - 'aegis / R3 / GMD'
       slot:
-        description: 'check = no test. R1–R3 submit one potentially billable test each.'
+        description: 'AndBible only. Leave at check for migration and aegis.'
         required: true
         type: choice
         default: check
@@ -15,8 +48,8 @@ permissions:
   contents: read
 
 concurrency:
-  group: jss-andbible-study-v1
-  cancel-in-progress: false
+  group: ${{ inputs.measurement == 'AndBible' && 'jss-andbible-study-v1' || (startsWith(inputs.measurement, 'migration / ') && 'jss-migration-v1' || 'jss-aegis-v1') }}
+  queue: max
 
 env:
   SOURCE_SHA: f2d85453c5801d9464fcd9bad959bd3b418a1fe0
@@ -25,7 +58,7 @@ env:
 
 jobs:
   build:
-    if: github.repository == 'behnamparsa/JSS-Experimental-Validation' && github.ref == 'refs/heads/main' && github.run_attempt == '1' && github.actor_id == '66279475' && inputs.slot != 'check'
+    if: github.repository == 'behnamparsa/JSS-Experimental-Validation' && github.ref == 'refs/heads/main' && github.run_attempt == '1' && github.actor_id == '66279475' && inputs.measurement == 'AndBible' && inputs.slot != 'check'
     name: Build AndBible APKs
     runs-on: ubuntu-latest
     timeout-minutes: 60
@@ -166,7 +199,7 @@ jobs:
     name: Firebase Test Lab / AndBible / API 31
     needs: build
     if: >-
-      !cancelled() && github.repository == 'behnamparsa/JSS-Experimental-Validation' && github.ref == 'refs/heads/main' && github.run_attempt == '1' && github.actor_id == '66279475' &&
+      !cancelled() && github.repository == 'behnamparsa/JSS-Experimental-Validation' && github.ref == 'refs/heads/main' && github.run_attempt == '1' && github.actor_id == '66279475' && inputs.measurement == 'AndBible' &&
       ((inputs.slot == 'check' && needs.build.result == 'skipped') ||
       (inputs.slot != 'check' && needs.build.result == 'success'))
     runs-on: ubuntu-latest
@@ -276,6 +309,336 @@ jobs:
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: andbible-firebase-${{ inputs.slot }}-${{ github.run_id }}
+          path: evidence/
+          if-no-files-found: warn
+          retention-days: 30
+
+
+  gate:
+    name: Check slot
+    if: >-
+      github.repository == 'behnamparsa/JSS-Experimental-Validation' &&
+      github.ref == 'refs/heads/main' && github.run_attempt == '1' &&
+      github.actor_id == '66279475' && inputs.measurement != 'AndBible' && inputs.slot == 'check'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      actions: read
+    timeout-minutes: 5
+    outputs:
+      cfg: ${{ steps.slot.outputs.config }}
+    steps:
+      - &tools
+        name: Check out study tools
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          sparse-checkout: study/paired
+          persist-credentials: false
+      - name: Check plan, duplicate slots and prerequisites
+        id: slot
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SELECTION: ${{ inputs.measurement }}
+        run: python3 study/paired/slots.py
+
+  migration-build:
+    name: Build and lint MigrationCodelab
+    needs: gate
+    if: fromJSON(needs.gate.outputs.cfg).project == 'migration' && fromJSON(needs.gate.outputs.cfg).slot != 'check'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - *tools
+      - &setup_build
+        name: Prepare upstream build
+        uses: ./study/paired
+        with:
+          config: ${{ needs.gate.outputs.cfg }}
+          role: build
+      - name: Build project
+        working-directory: source/MigrationCodelab
+        run: ./gradlew assembleDebug lintDebug --stacktrace
+      - name: Upload build outputs
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: build-outputs
+          path: source/MigrationCodelab/app/build/outputs
+          retention-days: 1
+      - name: Upload build reports
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: build-reports
+          path: source/MigrationCodelab/app/build/reports
+          retention-days: 7
+      - &save_build
+        name: Save build environment
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: build-context-${{ github.run_id }}
+          path: evidence/
+          retention-days: 30
+
+  aegis-build:
+    name: Build Aegis
+    needs: gate
+    if: fromJSON(needs.gate.outputs.cfg).project == 'aegis' && fromJSON(needs.gate.outputs.cfg).slot != 'check'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - *tools
+      - *setup_build
+      - name: Build the app
+        working-directory: source
+        run: ./gradlew build
+      - name: Upload debug APK
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: apk
+          path: source/app/build/outputs/apk/debug/app-debug.apk
+          retention-days: 1
+      - *save_build
+
+  instrumentation:
+    name: Instrumentation
+    needs: [gate, migration-build]
+    if: >-
+      !cancelled() && needs.gate.result == 'success' &&
+      fromJSON(needs.gate.outputs.cfg).slot != 'check' &&
+      (needs.migration-build.result == 'success' ||
+      (fromJSON(needs.gate.outputs.cfg).project == 'aegis' && needs.migration-build.result == 'skipped'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      ROOT: ${{ fromJSON(needs.gate.outputs.cfg).root }}
+      PROJECT_KEY: ${{ fromJSON(needs.gate.outputs.cfg).project }}
+      UPSTREAM: ${{ fromJSON(needs.gate.outputs.cfg).source }}
+      REVISION: ${{ fromJSON(needs.gate.outputs.cfg).revision }}
+      STYLE: ${{ fromJSON(needs.gate.outputs.cfg).style }}
+      SLOT: ${{ fromJSON(needs.gate.outputs.cfg).slot }}
+    steps:
+      - *tools
+      - name: Prepare upstream instrumentation
+        id: prepare
+        uses: ./study/paired
+        with:
+          config: ${{ needs.gate.outputs.cfg }}
+          role: instrumentation
+      - name: Reject stale test outputs
+        run: test ! -d "$ROOT/app/build/outputs/androidTest-results"
+      - name: Enable KVM for the emulator
+        if: env.STYLE != 'Firebase'
+        shell: bash
+        run: |
+          test -c /dev/kvm
+          sudo -n chown "$(id -u)" /dev/kvm
+          sudo -n chmod u+rw /dev/kvm
+          test -r /dev/kvm && test -w /dev/kvm
+      - name: Run instrumentation tests
+        if: env.STYLE == 'Community' && env.PROJECT_KEY == 'migration'
+        uses: reactivecircus/android-emulator-runner@a421e43855164a8197daf9d8d40fe71c6996bb0d
+        with:
+          api-level: 29
+          arch: x86
+          disable-animations: true
+          working-directory: source/MigrationCodelab
+          script: |
+            adb shell getprop ro.product.cpu.abi > "$GITHUB_WORKSPACE/evidence/abi.txt"
+            adb shell getprop ro.build.version.sdk > "$GITHUB_WORKSPACE/evidence/api.txt"
+            ./gradlew connectedCheck --stacktrace
+      - name: Run instrumentation tests
+        if: env.STYLE == 'Community' && env.PROJECT_KEY == 'aegis'
+        uses: reactivecircus/android-emulator-runner@62dbb605bba737720e10b196cb4220d374026a6d
+        with:
+          api-level: 31
+          arch: x86_64
+          profile: pixel_3a
+          heap-size: 512M
+          ram-size: 4096M
+          emulator-options: -memory 4096 -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
+          disable-animations: true
+          disk-size: 8G
+          working-directory: source
+          script: |
+            adb shell getprop ro.product.cpu.abi > "$GITHUB_WORKSPACE/evidence/abi.txt"
+            adb shell getprop ro.build.version.sdk > "$GITHUB_WORKSPACE/evidence/api.txt"
+            adb logcat -c
+            adb logcat -G 16M && adb logcat -g
+            ./gradlew connectedCheck || touch tests_failing
+            test ! -f tests_failing
+      - name: Run instrumentation tests
+        if: env.STYLE == 'Custom'
+        working-directory: ${{ env.ROOT }}
+        run: bash "$GITHUB_WORKSPACE/study/paired/custom.sh"
+      - name: Run instrumentation tests
+        if: env.STYLE == 'GMD'
+        working-directory: ${{ env.ROOT }}
+        shell: bash
+        run: |
+          ./gradlew :app:jssDeviceDebugAndroidTest --stacktrace --no-configuration-cache \
+            --init-script "$GITHUB_WORKSPACE/study/paired/device.gradle" \
+            -Pandroid.testoptions.manageddevices.emulator.gpu=swiftshader_indirect
+      - name: Record managed device settings when available
+        if: always() && env.STYLE == 'GMD'
+        shell: bash
+        run: |
+          mkdir -p evidence
+          find "$HOME/.android" "$HOME/.gradle" -path '*.avd/config.ini' -type f \
+            -exec grep -hE '^(abi\.type|hw\.cpu\.arch|hw\.device\.name|image\.sysdir\.1)[ =]' {} \; \
+            > evidence/managed-images.txt || true
+      - name: Check exact method IDs and JUnit verdict
+        if: always() && env.STYLE != 'Firebase'
+        run: python3 study/paired/verify.py "$PROJECT_KEY" "$ROOT/app/build/outputs/androidTest-results" evidence/cases.json
+      - name: Build instrumentation APKs
+        if: env.STYLE == 'Firebase'
+        working-directory: ${{ env.ROOT }}
+        run: ./gradlew :app:assembleDebug :app:assembleDebugAndroidTest --stacktrace
+      - name: Record APK provenance
+        if: env.STYLE == 'Firebase'
+        env:
+          CACHE_HIT: ${{ steps.prepare.outputs.hit }}
+        run: python3 study/paired/package_apks.py
+      - name: Transfer the APK pair
+        if: env.STYLE == 'Firebase'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: paired-apks-${{ github.run_id }}
+          path: ${{ runner.temp }}/ftl-apks/
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 1
+      - name: Archive instrumentation context and reports
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: ${{ env.PROJECT_KEY }}-${{ env.STYLE }}-${{ env.SLOT }}-${{ github.run_id }}
+          if-no-files-found: error
+          retention-days: 30
+          path: |
+            evidence/
+            ${{ env.ROOT }}/app/build/reports/androidTests/
+            ${{ env.ROOT }}/app/build/outputs/androidTest-results/**/*.xml
+
+  paired-firebase:
+    name: Firebase Test Lab
+    needs: [gate, instrumentation]
+    if: >-
+      !cancelled() && needs.gate.result == 'success' &&
+      fromJSON(needs.gate.outputs.cfg).style == 'Firebase' &&
+      ((fromJSON(needs.gate.outputs.cfg).slot == 'check' && needs.instrumentation.result == 'skipped') ||
+      (fromJSON(needs.gate.outputs.cfg).slot != 'check' && needs.instrumentation.result == 'success'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      id-token: write
+    env:
+      PROJECT_KEY: ${{ fromJSON(needs.gate.outputs.cfg).project }}
+      SLOT: ${{ fromJSON(needs.gate.outputs.cfg).slot }}
+      API_LEVEL: ${{ fromJSON(needs.gate.outputs.cfg).api }}
+      RESULTS_DIR: results/${{ fromJSON(needs.gate.outputs.cfg).project }}/v1/${{ fromJSON(needs.gate.outputs.cfg).slot }}/${{ github.run_id }}-1
+      CLOUDSDK_CORE_DISABLE_PROMPTS: '1'
+    steps:
+      - *tools
+
+      - name: Validate the repository variable JSS_FTL_CONFIG
+        env:
+          CONFIG: ${{ vars.JSS_FTL_CONFIG }}
+        run: |
+          python3 - <<'PYCODE'
+          import json, os, re
+          raw = os.environ["CONFIG"]
+          if not raw:
+              raise SystemExit("Set the JSS_FTL_CONFIG repository variable from the Cloud Shell setup.")
+          cfg = json.loads(raw)
+          project, number, bucket = (cfg[k] for k in ("project_id", "project_number", "bucket"))
+          if not (re.fullmatch(r"[a-z][a-z0-9-]{4,28}[a-z0-9]", project)
+                  and re.fullmatch(r"[0-9]+", number) and bucket == f"jss-ftl-{number}-andbible-v1"):
+              raise SystemExit("Check JSS_FTL_CONFIG")
+          with open(os.environ["GITHUB_ENV"], "a") as f:
+              print(f"PROJECT={project}\nNUMBER={number}\nBUCKET={bucket}", file=f)
+          PYCODE
+
+      - name: Download this run's APK pair without running project code
+        if: env.SLOT != 'check'
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: paired-apks-${{ github.run_id }}
+          path: ${{ runner.temp }}/pair
+          digest-mismatch: error
+
+      - name: Set up Google Cloud CLI
+        uses: google-github-actions/setup-gcloud@aa5489c8933f4cc7a4f7d45035b3b1440c9c10db # v3.0.1
+
+      - name: Authenticate with a short-lived Google token
+        id: auth
+        uses: google-github-actions/auth@9f7340860df7cdfaba9f643d21e26ff0024a5e77 # v3.1.0
+        with:
+          project_id: ${{ env.PROJECT }}
+          workload_identity_provider: projects/${{ env.NUMBER }}/locations/global/workloadIdentityPools/jss-github-ftl-v1/providers/github-oidc
+          service_account: jss-andbible-ftl@${{ env.PROJECT }}.iam.gserviceaccount.com
+          token_format: access_token
+          access_token_lifetime: 1800s
+          create_credentials_file: false
+          export_environment_variables: false
+
+      - name: Verify Firebase access, device availability and any APK pair
+        env:
+          CLOUDSDK_AUTH_ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
+        run: |
+          gcloud version
+          python3 study/paired/firebase.py check
+
+      - name: Reserve this repetition once
+        if: env.SLOT != 'check'
+        env:
+          CLOUDSDK_AUTH_ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
+        run: |
+          set -euo pipefail
+          gcloud storage cp --if-generation-match=0 --project="$PROJECT" evidence/build.json \
+            "gs://$BUCKET/locks/$PROJECT_KEY/v1/$SLOT.json" || {
+            echo "::error::Reservation failed. Check for a previous run or a storage permission issue."
+            exit 1
+          }
+
+      - name: Run instrumentation tests
+        id: remote
+        if: env.SLOT != 'check'
+        shell: bash
+        env:
+          CLOUDSDK_AUTH_ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
+        run: |
+          set -uo pipefail
+          case "$PROJECT_KEY" in
+            migration) options=(--timeout=5m --no-use-orchestrator) ;;
+            aegis) options=(--timeout=10m --use-orchestrator --environment-variables=clearPackageData=true) ;;
+            *) exit 2 ;;
+          esac
+          set +e
+          gcloud firebase test android run --project="$PROJECT" --type=instrumentation \
+            --app="$RUNNER_TEMP/pair/app.apk" --test="$RUNNER_TEMP/pair/test.apk" \
+            --device=model=MediumPhone.arm,version=$API_LEVEL,locale=en,orientation=portrait \
+            "${options[@]}" --num-flaky-test-attempts=0 --no-auto-google-login \
+            --no-record-video --no-performance-metrics \
+            --client-details="matrixLabel=$PROJECT_KEY-v1-$SLOT-$GITHUB_RUN_ID" \
+            --results-bucket="gs://$BUCKET" --results-dir="$RESULTS_DIR" 2>&1 | tee "$RUNNER_TEMP/ftl.log"
+          rc=${PIPESTATUS[0]}
+          echo "rc=$rc" >> "$GITHUB_OUTPUT"
+          exit "$rc"
+
+      - name: Check matrix identity, case IDs and aggregate outcome
+        if: always() && steps.remote.outputs.rc != ''
+        env:
+          CLOUDSDK_AUTH_ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
+          TEST_RC: ${{ steps.remote.outputs.rc }}
+        run: python3 study/paired/firebase.py review
+
+      - name: Save redacted build and matrix evidence
+        if: always() && env.SLOT != 'check'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: ${{ env.PROJECT_KEY }}-matrix-${{ env.SLOT }}-${{ github.run_id }}
           path: evidence/
           if-no-files-found: warn
           retention-days: 30

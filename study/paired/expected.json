@@ -1,0 +1,52 @@
+{
+  "migration": {
+    "source_sha": "11b4c9d97d6bb0b2676b1fed6f0a8f2653a6a18c",
+    "report_url": "https://github.com/android/codelab-android-compose/actions/runs/47298734664/artifacts/15823885713",
+    "sha256": "f1d252048045b4602684caedb4835b3bdf928c0b1cdff35ce9b952731d82ee5a",
+    "cases": [
+      "com.google.samples.apps.sunflower.GardenActivityTest#clickAddPlant_OpensPlantList",
+      "com.google.samples.apps.sunflower.PlantDetailFragmentTest#testPlantName",
+      "com.google.samples.apps.sunflower.PlantDetailFragmentTest#testShareTextIntent",
+      "com.google.samples.apps.sunflower.data.GardenPlantingDaoTest#testDeleteGardenPlanting",
+      "com.google.samples.apps.sunflower.data.GardenPlantingDaoTest#testGetGardenPlantingForPlant",
+      "com.google.samples.apps.sunflower.data.GardenPlantingDaoTest#testGetGardenPlantingForPlant_notFound",
+      "com.google.samples.apps.sunflower.data.GardenPlantingDaoTest#testGetGardenPlantings",
+      "com.google.samples.apps.sunflower.data.GardenPlantingDaoTest#testGetPlantAndGardenPlantings",
+      "com.google.samples.apps.sunflower.data.PlantDaoTest#testGetPlant",
+      "com.google.samples.apps.sunflower.data.PlantDaoTest#testGetPlants",
+      "com.google.samples.apps.sunflower.data.PlantDaoTest#testGetPlantsWithGrowZoneNumber",
+      "com.google.samples.apps.sunflower.viewmodels.PlantDetailViewModelTest#testDefaultValues",
+      "com.google.samples.apps.sunflower.worker.RefreshMainDataWorkTest#testRefreshMainDataWork"
+    ]
+  },
+  "aegis": {
+    "source_sha": "d5b5246efee1fa2c0cf2466e3df87a4f8b33a2f8",
+    "report_url": "https://github.com/beemdevelopment/Aegis/actions/runs/45998586114/artifacts/15197696667",
+    "sha256": "2c64cea05a84ee4592beded0198316114e49e2922eb840aec250627b42cb1db5",
+    "cases": [
+      "com.beemdevelopment.aegis.BackupExportTest#testChangeBackupPassword",
+      "com.beemdevelopment.aegis.BackupExportTest#testChangePasswordHavingBackupPassword",
+      "com.beemdevelopment.aegis.BackupExportTest#testEncryptedVaultExportEncryptedJson",
+      "com.beemdevelopment.aegis.BackupExportTest#testEncryptedVaultExportHtml",
+      "com.beemdevelopment.aegis.BackupExportTest#testEncryptedVaultExportPlainJson",
+      "com.beemdevelopment.aegis.BackupExportTest#testEncryptedVaultExportPlainTxt",
+      "com.beemdevelopment.aegis.BackupExportTest#testPlainVaultExportEncryptedJson",
+      "com.beemdevelopment.aegis.BackupExportTest#testPlainVaultExportHtml",
+      "com.beemdevelopment.aegis.BackupExportTest#testPlainVaultExportPlainJson",
+      "com.beemdevelopment.aegis.BackupExportTest#testPlainVaultExportPlainTxt",
+      "com.beemdevelopment.aegis.BackupExportTest#testSeparateExportPassword",
+      "com.beemdevelopment.aegis.DeepLinkTest#testDeepLinkIntent",
+      "com.beemdevelopment.aegis.DeepLinkTest#testDeepLinkIntent_Bad",
+      "com.beemdevelopment.aegis.DeepLinkTest#testDeepLinkIntent_Empty",
+      "com.beemdevelopment.aegis.EmptySecretTest#testVaultEntryEmptySecret",
+      "com.beemdevelopment.aegis.IntroTest#testIntro_Import_Encrypted",
+      "com.beemdevelopment.aegis.IntroTest#testIntro_Import_Plain",
+      "com.beemdevelopment.aegis.IntroTest#testIntro_None",
+      "com.beemdevelopment.aegis.IntroTest#testIntro_Password",
+      "com.beemdevelopment.aegis.OverallTest#testOverall",
+      "com.beemdevelopment.aegis.PanicTriggerTest#testPanicTriggerDisabled",
+      "com.beemdevelopment.aegis.PanicTriggerTest#testPanicTriggerEnabled",
+      "com.beemdevelopment.aegis.vault.VaultRepositoryTest#testToggleEncryption"
+    ]
+  }
+}
