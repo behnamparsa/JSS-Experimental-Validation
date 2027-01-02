@@ -1,0 +1,425 @@
+{
+  "schema_version": 3,
+  "project": "persiancalendar",
+  "source_repository": "persian-calendar/persian-calendar",
+  "source_commit": "d891cdb107218d0a0360fbe106c364b544a4b2ae",
+  "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+  "phase": "study",
+  "repetition": "R3",
+  "style": "Community",
+  "include_in_measured_repetitions": true,
+  "run": {
+    "id": 53250751911,
+    "workflow_id": 477400557,
+    "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53250751911",
+    "head_sha": "cf0f6508c09f368f94b03b2760a5bbaa6fd0c2f0",
+    "head_branch": "main",
+    "event": "workflow_dispatch",
+    "run_number": 3,
+    "run_attempt": 1,
+    "name": "Blocks / persiancalendar / R3 / Community",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2027-01-02T04:53:47Z",
+    "run_started_at": "2027-01-02T04:53:47Z",
+    "updated_at": "2027-01-02T05:11:16Z",
+    "path": ".github/workflows/PersianCalendar-Community.yml",
+    "display_title": "Blocks / persiancalendar / R3 / Community"
+  },
+  "jobs": [
+    {
+      "id": 164910518355,
+      "name": "test-android (29)",
+      "run_id": 53250751911,
+      "run_attempt": 1,
+      "head_sha": "cf0f6508c09f368f94b03b2760a5bbaa6fd0c2f0",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T05:04:15Z",
+      "started_at": "2027-01-02T05:04:17Z",
+      "completed_at": "2027-01-02T05:09:32Z",
+      "duration_s": 315,
+      "created_to_start_s": 2,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T05:04:18Z",
+          "completed_at": "2027-01-02T05:04:21Z",
+          "duration_s": 3
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v7.0.1",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T05:04:21Z",
+          "completed_at": "2027-01-02T05:04:25Z",
+          "duration_s": 4
+        },
+        {
+          "number": 3,
+          "name": "Set up JDK",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T05:04:25Z",
+          "completed_at": "2027-01-02T05:04:25Z",
+          "duration_s": 0
+        },
+        {
+          "number": 4,
+          "name": "Run gradle/actions/setup-gradle@v6.5.0",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T05:04:25Z",
+          "completed_at": "2027-01-02T05:04:35Z",
+          "duration_s": 10
+        },
+        {
+          "number": 5,
+          "name": "Enable KVM group perms",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T05:04:35Z",
+          "completed_at": "2027-01-02T05:04:35Z",
+          "duration_s": 0
+        },
+        {
+          "number": 6,
+          "name": "Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T05:04:35Z",
+          "completed_at": "2027-01-02T05:04:36Z",
+          "duration_s": 1
+        },
+        {
+          "number": 7,
+          "name": "Verify upstream test sources",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T05:04:36Z",
+          "completed_at": "2027-01-02T05:04:36Z",
+          "duration_s": 0
+        },
+        {
+          "number": 8,
+          "name": "Run instrumentation tests",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T05:04:36Z",
+          "completed_at": "2027-01-02T05:09:17Z",
+          "duration_s": 281
+        },
+        {
+          "number": 9,
+          "name": "Upload results",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T05:09:17Z",
+          "completed_at": "2027-01-02T05:09:19Z",
+          "duration_s": 2
+        },
+        {
+          "number": 10,
+          "name": "Verify executed methods",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T05:09:19Z",
+          "completed_at": "2027-01-02T05:09:19Z",
+          "duration_s": 0
+        },
+        {
+          "number": 11,
+          "name": "Save study evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T05:09:19Z",
+          "completed_at": "2027-01-02T05:09:21Z",
+          "duration_s": 2
+        },
+        {
+          "number": 19,
+          "name": "Post Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T05:09:21Z",
+          "completed_at": "2027-01-02T05:09:21Z",
+          "duration_s": 0
+        },
+        {
+          "number": 20,
+          "name": "Post Run gradle/actions/setup-gradle@v6.5.0",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T05:09:21Z",
+          "completed_at": "2027-01-02T05:09:29Z",
+          "duration_s": 8
+        },
+        {
+          "number": 21,
+          "name": "Post Set up JDK",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T05:09:29Z",
+          "completed_at": "2027-01-02T05:09:29Z",
+          "duration_s": 0
+        },
+        {
+          "number": 22,
+          "name": "Post Run actions/checkout@v7.0.1",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T05:09:29Z",
+          "completed_at": "2027-01-02T05:09:29Z",
+          "duration_s": 0
+        },
+        {
+          "number": 23,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T05:09:29Z",
+          "completed_at": "2027-01-02T05:09:29Z",
+          "duration_s": 0
+        }
+      ]
+    },
+    {
+      "id": 164910518603,
+      "name": "build-and-test-jvm",
+      "run_id": 53250751911,
+      "run_attempt": 1,
+      "head_sha": "cf0f6508c09f368f94b03b2760a5bbaa6fd0c2f0",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T05:04:15Z",
+      "started_at": "2027-01-02T05:04:30Z",
+      "completed_at": "2027-01-02T05:11:15Z",
+      "duration_s": 405,
+      "created_to_start_s": 15,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T05:04:30Z",
+          "completed_at": "2027-01-02T05:04:33Z",
+          "duration_s": 3
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v7.0.1",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T05:04:33Z",
+          "completed_at": "2027-01-02T05:04:38Z",
+          "duration_s": 5
+        },
+        {
+          "number": 3,
+          "name": "Run gradle/actions/wrapper-validation@v6.5.0",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T05:04:38Z",
+          "completed_at": "2027-01-02T05:04:38Z",
+          "duration_s": 0
+        },
+        {
+          "number": 4,
+          "name": "Set up JDK",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T05:04:38Z",
+          "completed_at": "2027-01-02T05:04:38Z",
+          "duration_s": 0
+        },
+        {
+          "number": 5,
+          "name": "Setup Gradle",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T05:04:38Z",
+          "completed_at": "2027-01-02T05:04:53Z",
+          "duration_s": 15
+        },
+        {
+          "number": 6,
+          "name": "Build debug APK and run JVM tests",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T05:04:53Z",
+          "completed_at": "2027-01-02T05:10:42Z",
+          "duration_s": 349
+        },
+        {
+          "number": 7,
+          "name": "Run lint checks",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T05:10:42Z",
+          "completed_at": "2027-01-02T05:11:00Z",
+          "duration_s": 18
+        },
+        {
+          "number": 8,
+          "name": "Upload APK",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T05:11:00Z",
+          "completed_at": "2027-01-02T05:11:03Z",
+          "duration_s": 3
+        },
+        {
+          "number": 9,
+          "name": "Upload JVM test results",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T05:11:03Z",
+          "completed_at": "2027-01-02T05:11:04Z",
+          "duration_s": 1
+        },
+        {
+          "number": 10,
+          "name": "Upload lint reports",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T05:11:04Z",
+          "completed_at": "2027-01-02T05:11:06Z",
+          "duration_s": 2
+        },
+        {
+          "number": 11,
+          "name": "Archive reports for failed build",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2027-01-02T05:11:06Z",
+          "completed_at": "2027-01-02T05:11:06Z",
+          "duration_s": 0
+        },
+        {
+          "number": 20,
+          "name": "Post Setup Gradle",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T05:11:06Z",
+          "completed_at": "2027-01-02T05:11:12Z",
+          "duration_s": 6
+        },
+        {
+          "number": 21,
+          "name": "Post Set up JDK",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T05:11:12Z",
+          "completed_at": "2027-01-02T05:11:12Z",
+          "duration_s": 0
+        },
+        {
+          "number": 22,
+          "name": "Post Run actions/checkout@v7.0.1",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T05:11:12Z",
+          "completed_at": "2027-01-02T05:11:12Z",
+          "duration_s": 0
+        },
+        {
+          "number": 23,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T05:11:12Z",
+          "completed_at": "2027-01-02T05:11:12Z",
+          "duration_s": 0
+        }
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 18447680307,
+      "name": "block-persiancalendar-R3-Community-53250751911",
+      "digest": "sha256:f4c0938073d8c146b0f9102e9d55d1fa4543633aa1acc974056dc58e01d1e354",
+      "size_in_bytes": 5430,
+      "created_at": "2027-01-02T05:09:20Z",
+      "expires_at": "2027-02-01T05:09:19Z",
+      "expired": false
+    },
+    {
+      "id": 18447138673,
+      "name": "lint-reports",
+      "digest": "sha256:a5f79e7859b478bd4c6b06d080c68e76c4b14c285be083ab6836b70dac03fab6",
+      "size_in_bytes": 6667,
+      "created_at": "2027-01-02T05:11:06Z",
+      "expires_at": "2027-04-02T04:53:48Z",
+      "expired": false
+    },
+    {
+      "id": 18447059132,
+      "name": "jvm-test-results",
+      "digest": "sha256:e5bf949f4b81a051a41059db8d5a07de82fc5db249dbc99f0bfc1f87dd451628",
+      "size_in_bytes": 32224,
+      "created_at": "2027-01-02T05:11:04Z",
+      "expires_at": "2027-04-02T04:53:48Z",
+      "expired": false
+    },
+    {
+      "id": 18446852625,
+      "name": "instrumentation-test-results 29",
+      "digest": "sha256:3232d085101d64bd11fca849bb51403379d5f76e5ae5180cb6f7a8424a156ef8",
+      "size_in_bytes": 39111,
+      "created_at": "2027-01-02T05:09:19Z",
+      "expires_at": "2027-04-02T04:53:48Z",
+      "expired": false
+    },
+    {
+      "id": 18446849449,
+      "name": "PersianCalendar",
+      "digest": "sha256:44221c127d539c092b2e89fa93b4225624338cbfbdbb772be459c1870889c123",
+      "size_in_bytes": 18454055,
+      "created_at": "2027-01-02T05:11:03Z",
+      "expires_at": "2027-04-02T04:53:48Z",
+      "expired": false
+    }
+  ],
+  "timing": {
+    "created_to_start_s": 0,
+    "run_s": 1049,
+    "before_job_s": 630,
+    "job_s": 418,
+    "after_job_s": 1,
+    "by_api": {
+      "29": {
+        "preparation_job_id": 164910518355,
+        "invocation_job_id": 164910518355,
+        "invocation_job_s": 315,
+        "api_job_span_s": 315,
+        "api_job_pre_s": 19,
+        "api_job_post_s": 15,
+        "pre_s": 649,
+        "window_s": 281,
+        "post_s": 119,
+        "within_job_pre_s": 19,
+        "within_job_post_s": 15,
+        "assembly_s": null,
+        "handoff_s": null,
+        "implementation_s": null,
+        "invocation_start": {
+          "job_id": 164910518355,
+          "step_number": 8,
+          "at": "2027-01-02T05:04:36Z"
+        },
+        "invocation_end": {
+          "job_id": 164910518355,
+          "step_number": 8,
+          "at": "2027-01-02T05:09:17Z"
+        }
+      }
+    }
+  },
+  "issues": []
+}
