@@ -1,6 +1,6 @@
 # Instrumentation runs by project
 
-**33 archived attempts · 29 retained · 4 excluded**
+**34 archived attempts · 30 retained · 4 excluded**
 
 Each link opens a first attempt on GitHub. A dash means no audit has arrived yet. Check [Actions](https://github.com/behnamparsa/JSS-Experimental-Validation/actions) before interpreting a dash. An excluded attempt still counts toward the three planned repetitions.
 
@@ -19,7 +19,7 @@ Each link opens a first attempt on GitHub. A dash means no audit has arrived yet
 | 1 | [PrivacyFriendlyTodoList](https://github.com/SecUSo/privacy-friendly-todo-list/blob/09ddc74a74628775b593fac5480efd31cc9f6f40/.github/workflows/android-test.yml) | 36 | Community | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53243486477) | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53246813545) | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53250748201) |
 | 1 | [PrivacyFriendlyTodoList](https://github.com/SecUSo/privacy-friendly-todo-list/blob/09ddc74a74628775b593fac5480efd31cc9f6f40/.github/workflows/android-test.yml) | 36 | Custom | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53243060553) | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53246791139) | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53250770133) |
 | 1 | [PrivacyFriendlyTodoList](https://github.com/SecUSo/privacy-friendly-todo-list/blob/09ddc74a74628775b593fac5480efd31cc9f6f40/.github/workflows/android-test.yml) | 36 | GMD | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53243497393) | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53246779641) | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53250759826) |
-| 1 | [PrivacyFriendlyTodoList](https://github.com/SecUSo/privacy-friendly-todo-list/blob/09ddc74a74628775b593fac5480efd31cc9f6f40/.github/workflows/android-test.yml) | 36 | Firebase | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53243183599) | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53246801766) | — |
+| 1 | [PrivacyFriendlyTodoList](https://github.com/SecUSo/privacy-friendly-todo-list/blob/09ddc74a74628775b593fac5480efd31cc9f6f40/.github/workflows/android-test.yml) | 36 | Firebase | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53243183599) | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53246801766) | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53250781437) |
 | 2 | [Catima](https://github.com/CatimaLoyalty/Android/blob/0b48c776ac3e737f1eb277f13078dca6f7425b43/.github/workflows/android.yml) | 35 | Community | — | — | — |
 | 2 | [Catima](https://github.com/CatimaLoyalty/Android/blob/0b48c776ac3e737f1eb277f13078dca6f7425b43/.github/workflows/android.yml) | 35 | Custom | — | — | — |
 | 2 | [Catima](https://github.com/CatimaLoyalty/Android/blob/0b48c776ac3e737f1eb277f13078dca6f7425b43/.github/workflows/android.yml) | 35 | GMD | — | — | — |
