@@ -1,0 +1,480 @@
+{
+  "schema_version": 3,
+  "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+  "source_repository": "CatimaLoyalty/Android",
+  "source_commit": "0b48c776ac3e737f1eb277f13078dca6f7425b43",
+  "style": "Third-Party",
+  "phase": "study",
+  "repetition": "R3",
+  "include_in_measured_repetitions": true,
+  "attempt_api_url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/runs/53282500094/attempts/1",
+  "jobs_api_url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/runs/53282500094/attempts/1/jobs",
+  "run": {
+    "id": 53282500094,
+    "workflow_id": 477215209,
+    "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53282500094",
+    "head_sha": "346aa607fd2ca98655e979821f2d7343a5da10e9",
+    "head_branch": "main",
+    "event": "workflow_dispatch",
+    "run_number": 41,
+    "run_attempt": 1,
+    "name": "catima / R3 / Firebase",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2027-01-02T10:07:33Z",
+    "run_started_at": "2027-01-02T10:07:33Z",
+    "updated_at": "2027-01-02T10:17:21Z",
+    "path": ".github/workflows/andbible-study-firebase.yml",
+    "display_title": "catima / R3 / Firebase"
+  },
+  "jobs": [
+    {
+      "id": 165008207388,
+      "name": "Catima / build (gplay)",
+      "run_id": 53282500094,
+      "run_attempt": 1,
+      "head_sha": "346aa607fd2ca98655e979821f2d7343a5da10e9",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T10:07:35Z",
+      "started_at": "2027-01-02T10:07:37Z",
+      "completed_at": "2027-01-02T10:15:21Z",
+      "duration_s": 464,
+      "created_to_start_s": 2,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:07:37Z",
+          "completed_at": "2027-01-02T10:07:40Z",
+          "duration_s": 3
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v7.0.1",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:07:40Z",
+          "completed_at": "2027-01-02T10:07:42Z",
+          "duration_s": 2
+        },
+        {
+          "number": 3,
+          "name": "Ensure sentence-cased flavor variables",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:07:42Z",
+          "completed_at": "2027-01-02T10:07:42Z",
+          "duration_s": 0
+        },
+        {
+          "number": 4,
+          "name": "Run gradle/actions/wrapper-validation@v6.5.0",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:07:42Z",
+          "completed_at": "2027-01-02T10:07:42Z",
+          "duration_s": 0
+        },
+        {
+          "number": 5,
+          "name": "set up OpenJDK 25",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:07:42Z",
+          "completed_at": "2027-01-02T10:07:59Z",
+          "duration_s": 17
+        },
+        {
+          "number": 6,
+          "name": "Build",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:07:59Z",
+          "completed_at": "2027-01-02T10:11:23Z",
+          "duration_s": 204
+        },
+        {
+          "number": 7,
+          "name": "Check for non-free libraries",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:11:23Z",
+          "completed_at": "2027-01-02T10:11:37Z",
+          "duration_s": 14
+        },
+        {
+          "number": 8,
+          "name": "Check lint",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:11:37Z",
+          "completed_at": "2027-01-02T10:12:11Z",
+          "duration_s": 34
+        },
+        {
+          "number": 9,
+          "name": "Run unit tests",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:12:11Z",
+          "completed_at": "2027-01-02T10:13:19Z",
+          "duration_s": 68
+        },
+        {
+          "number": 10,
+          "name": "Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:13:19Z",
+          "completed_at": "2027-01-02T10:13:21Z",
+          "duration_s": 2
+        },
+        {
+          "number": 11,
+          "name": "Verify upstream test sources",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:13:21Z",
+          "completed_at": "2027-01-02T10:13:21Z",
+          "duration_s": 0
+        },
+        {
+          "number": 12,
+          "name": "Build instrumentation APKs",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:13:21Z",
+          "completed_at": "2027-01-02T10:15:14Z",
+          "duration_s": 113
+        },
+        {
+          "number": 13,
+          "name": "Verify APK source identity",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:15:14Z",
+          "completed_at": "2027-01-02T10:15:14Z",
+          "duration_s": 0
+        },
+        {
+          "number": 14,
+          "name": "Stage one debug pair for isolated submission",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:15:14Z",
+          "completed_at": "2027-01-02T10:15:16Z",
+          "duration_s": 2
+        },
+        {
+          "number": 15,
+          "name": "Archive test results",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:15:16Z",
+          "completed_at": "2027-01-02T10:15:17Z",
+          "duration_s": 1
+        },
+        {
+          "number": 16,
+          "name": "Save study evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:15:17Z",
+          "completed_at": "2027-01-02T10:15:18Z",
+          "duration_s": 1
+        },
+        {
+          "number": 31,
+          "name": "Post Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:15:18Z",
+          "completed_at": "2027-01-02T10:15:19Z",
+          "duration_s": 1
+        },
+        {
+          "number": 32,
+          "name": "Post Run actions/checkout@v7.0.1",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:15:19Z",
+          "completed_at": "2027-01-02T10:15:19Z",
+          "duration_s": 0
+        },
+        {
+          "number": 33,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:15:19Z",
+          "completed_at": "2027-01-02T10:15:19Z",
+          "duration_s": 0
+        }
+      ],
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53282500094/job/165008207388"
+    },
+    {
+      "id": 165010848614,
+      "name": "Test Lab - catima",
+      "run_id": 53282500094,
+      "run_attempt": 1,
+      "head_sha": "346aa607fd2ca98655e979821f2d7343a5da10e9",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T10:15:22Z",
+      "started_at": "2027-01-02T10:15:24Z",
+      "completed_at": "2027-01-02T10:17:21Z",
+      "duration_s": 117,
+      "created_to_start_s": 2,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:15:25Z",
+          "completed_at": "2027-01-02T10:15:27Z",
+          "duration_s": 2
+        },
+        {
+          "number": 2,
+          "name": "Check out only the trusted study scripts",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:15:27Z",
+          "completed_at": "2027-01-02T10:15:28Z",
+          "duration_s": 1
+        },
+        {
+          "number": 3,
+          "name": "Validate the repository variable JSS_FTL_CONFIG",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:15:28Z",
+          "completed_at": "2027-01-02T10:15:28Z",
+          "duration_s": 0
+        },
+        {
+          "number": 4,
+          "name": "Download this run's APK pair without running project code",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:15:28Z",
+          "completed_at": "2027-01-02T10:15:31Z",
+          "duration_s": 3
+        },
+        {
+          "number": 5,
+          "name": "Set up Google Cloud CLI",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:15:31Z",
+          "completed_at": "2027-01-02T10:15:35Z",
+          "duration_s": 4
+        },
+        {
+          "number": 6,
+          "name": "Authenticate with a short-lived Google token",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:15:35Z",
+          "completed_at": "2027-01-02T10:15:36Z",
+          "duration_s": 1
+        },
+        {
+          "number": 7,
+          "name": "Verify Firebase access, device availability and any APK pair",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:15:36Z",
+          "completed_at": "2027-01-02T10:15:38Z",
+          "duration_s": 2
+        },
+        {
+          "number": 8,
+          "name": "Reserve this repetition once",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:15:38Z",
+          "completed_at": "2027-01-02T10:15:40Z",
+          "duration_s": 2
+        },
+        {
+          "number": 9,
+          "name": "Run instrumentation tests",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:15:40Z",
+          "completed_at": "2027-01-02T10:17:14Z",
+          "duration_s": 94
+        },
+        {
+          "number": 10,
+          "name": "Verify executed methods",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:17:14Z",
+          "completed_at": "2027-01-02T10:17:15Z",
+          "duration_s": 1
+        },
+        {
+          "number": 11,
+          "name": "Save cloud evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:17:15Z",
+          "completed_at": "2027-01-02T10:17:16Z",
+          "duration_s": 1
+        },
+        {
+          "number": 21,
+          "name": "Post Authenticate with a short-lived Google token",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:17:16Z",
+          "completed_at": "2027-01-02T10:17:16Z",
+          "duration_s": 0
+        },
+        {
+          "number": 22,
+          "name": "Post Check out only the trusted study scripts",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:17:16Z",
+          "completed_at": "2027-01-02T10:17:17Z",
+          "duration_s": 1
+        },
+        {
+          "number": 23,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:17:17Z",
+          "completed_at": "2027-01-02T10:17:17Z",
+          "duration_s": 0
+        }
+      ],
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53282500094/job/165010848614"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 18459811299,
+      "name": "block-catima-R3-Firebase-53282500094",
+      "digest": "sha256:9d19b837189ef831142fb107fb9ac04fcf88fe48ce81a214eb7b41c89000d93e",
+      "size_in_bytes": 494,
+      "created_at": "2027-01-02T10:15:18Z",
+      "expires_at": "2027-02-01T10:15:17Z",
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53282500094/artifacts/18459811299"
+    },
+    {
+      "id": 18460560309,
+      "name": "block-cloud-catima-R3-53282500094",
+      "digest": "sha256:0b25964b60264e311434b8b98fc7abea533e71e5af7beb6c9a974962288d6f90",
+      "size_in_bytes": 1613,
+      "created_at": "2027-01-02T10:17:16Z",
+      "expires_at": "2027-02-01T10:17:15Z",
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53282500094/artifacts/18460560309"
+    }
+  ],
+  "configuration": {
+    "key": "catima",
+    "root": ".",
+    "module": "app",
+    "variant": "GplayDebug",
+    "workflow_blob": "f81ef196232af118327ad1f7ad03b29f41bb3410",
+    "api_levels": [
+      "35"
+    ],
+    "upstream_workflow": "https://github.com/CatimaLoyalty/Android/blob/0b48c776ac3e737f1eb277f13078dca6f7425b43/.github/workflows/android.yml",
+    "workflow_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/blob/346aa607fd2ca98655e979821f2d7343a5da10e9/.github/workflows/andbible-study-firebase.yml"
+  },
+  "timing": {
+    "created_to_start_s": 0,
+    "run_s": 588,
+    "before_job_s": 4,
+    "job_s": 584,
+    "after_job_s": 0
+  },
+  "instrumentation": {
+    "job_ids": [
+      165008207388,
+      165010848614
+    ],
+    "by_api": {
+      "35": {
+        "preparation_job_id": 165008207388,
+        "invocation_job_id": 165010848614,
+        "invocation_job_s": 117,
+        "api_job_span_s": 584,
+        "api_job_pre_s": 483,
+        "api_job_post_s": 7,
+        "pre_s": 487,
+        "window_s": 94,
+        "post_s": 7,
+        "within_job_pre_s": 16,
+        "within_job_post_s": 7,
+        "assembly_s": 113,
+        "handoff_s": 3,
+        "implementation_s": 233,
+        "invocation_start": {
+          "job_id": 165010848614,
+          "step_number": 9,
+          "at": "2027-01-02T10:15:40Z"
+        },
+        "invocation_end": {
+          "job_id": 165010848614,
+          "step_number": 9,
+          "at": "2027-01-02T10:17:14Z"
+        },
+        "artifact_ids": [
+          18459811299,
+          18460560309
+        ]
+      }
+    }
+  },
+  "test_report": {
+    "basis": "Successful source and method verification steps and artifact metadata",
+    "artifact_contents_reviewed_by_collector": false
+  },
+  "registry": {
+    "source_repository": "CatimaLoyalty/Android",
+    "style": "Third-Party",
+    "phase": "study",
+    "repetition": "R3",
+    "include_in_measured_repetitions": "true",
+    "run_id": "53282500094",
+    "run_attempt": "1",
+    "run_conclusion": "success",
+    "run_started_at": "2027-01-02T10:07:33Z",
+    "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+    "workflow_id": "477215209",
+    "workflow_path": ".github/workflows/andbible-study-firebase.yml",
+    "workflow_commit": "346aa607fd2ca98655e979821f2d7343a5da10e9",
+    "source_commit": "0b48c776ac3e737f1eb277f13078dca6f7425b43",
+    "event": "workflow_dispatch",
+    "job_id": "165008207388|165010848614",
+    "artifact_id": "18459811299|18460560309",
+    "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53282500094",
+    "telemetry_path": "data/telemetry/53282500094/attempt-1.json"
+  },
+  "in_historical_dataset": false,
+  "inclusion": {
+    "scope": "within-project",
+    "technical_review": "CI verification passed",
+    "in_historical_dataset": false,
+    "pooled_inference": "pending study review"
+  },
+  "provenance": {
+    "series": "blocks-v1",
+    "block": 2,
+    "source_job": "https://github.com/CatimaLoyalty/Android/actions/runs/53144318463/job/164568918058",
+    "case_basis": "upstream_connected_android_html_report",
+    "expected_methods": 5,
+    "audit": "data/blocks/catima/53282500094.json"
+  }
+}
