@@ -72,6 +72,10 @@ jobs:
       - name: Run instrumentation tests
         shell: bash
         run: |
+          # R2/R3: provision the same API 30 image and stable SDK channel as Community.
+          test "$API_LEVEL/$IMAGE_TARGET/$AVD_ABI/$SDK_CHANNEL" = '30/aosp_atd/x86/0'
+          printf 'y\n' | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --install 'system-images;android-30;aosp_atd;x86' --channel=0
+          test -s "$ANDROID_HOME/system-images/android-30/aosp_atd/x86/system.img"
           cat > "$RUNNER_TEMP/study-invoke.sh" <<'STUDY_INVOKE'
           ./gradlew connectedCheck
           STUDY_INVOKE
