@@ -35,3 +35,4 @@ block,project,slot,style,run_id,workflow_result,retained,started_at,waiting_s,jo
 1,privacyfriendlytodolist,R3,Firebase,53250781437,success,true,2027-01-02T04:54:05Z,884,275,54,data/blocks/privacyfriendlytodolist/53250781437.json
 1,persiancalendar,R3,GMD,53250763215,success,true,2027-01-02T04:53:53Z,1044,488,273,data/blocks/persiancalendar/53250763215.json
 1,persiancalendar,R3,Custom,53250773852,failure,false,2027-01-02T04:54:00Z,1528,335,229,data/blocks/persiancalendar/53250773852.json
+2,twire,R1,GMD,53254319645,failure,false,2027-01-02T05:29:15Z,3,341,186,data/blocks/twire/53254319645.json
