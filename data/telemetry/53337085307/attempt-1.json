@@ -1,0 +1,290 @@
+{
+  "schema_version": 3,
+  "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+  "source_repository": "square/wire",
+  "source_commit": "a898bbe7e14eeba2292917d39d7e857b06721d77",
+  "style": "Custom",
+  "phase": "study",
+  "repetition": "R3",
+  "include_in_measured_repetitions": true,
+  "attempt_api_url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/runs/53337085307/attempts/1",
+  "jobs_api_url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/runs/53337085307/attempts/1/jobs",
+  "run": {
+    "id": 53337085307,
+    "workflow_id": 477411769,
+    "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53337085307",
+    "head_sha": "d440a6b6fdfad35945aff367c554501817e4e2f1",
+    "head_branch": "main",
+    "event": "workflow_dispatch",
+    "run_number": 3,
+    "run_attempt": 1,
+    "name": "wire / R3 / Custom",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2027-01-02T18:10:25Z",
+    "run_started_at": "2027-01-02T18:10:25Z",
+    "updated_at": "2027-01-02T18:21:52Z",
+    "path": ".github/workflows/Wire-Custom.yml",
+    "display_title": "wire / R3 / Custom"
+  },
+  "jobs": [
+    {
+      "id": 165183180067,
+      "name": "android (24)",
+      "run_id": 53337085307,
+      "run_attempt": 1,
+      "head_sha": "d440a6b6fdfad35945aff367c554501817e4e2f1",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T18:16:31Z",
+      "started_at": "2027-01-02T18:16:40Z",
+      "completed_at": "2027-01-02T18:21:52Z",
+      "duration_s": 312,
+      "created_to_start_s": 9,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:16:41Z",
+          "completed_at": "2027-01-02T18:16:43Z",
+          "duration_s": 2
+        },
+        {
+          "number": 2,
+          "name": "Enable KVM group perms",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:16:43Z",
+          "completed_at": "2027-01-02T18:16:43Z",
+          "duration_s": 0
+        },
+        {
+          "number": 3,
+          "name": "Run actions/checkout@v7.0.1",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:16:43Z",
+          "completed_at": "2027-01-02T18:16:44Z",
+          "duration_s": 1
+        },
+        {
+          "number": 4,
+          "name": "Run actions/setup-java@v6.3.0",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:16:44Z",
+          "completed_at": "2027-01-02T18:16:49Z",
+          "duration_s": 5
+        },
+        {
+          "number": 5,
+          "name": "Run gradle/actions/setup-gradle@v6.4.1",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:16:49Z",
+          "completed_at": "2027-01-02T18:17:00Z",
+          "duration_s": 11
+        },
+        {
+          "number": 6,
+          "name": "Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:17:00Z",
+          "completed_at": "2027-01-02T18:17:02Z",
+          "duration_s": 2
+        },
+        {
+          "number": 7,
+          "name": "Verify upstream test sources",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:17:02Z",
+          "completed_at": "2027-01-02T18:17:02Z",
+          "duration_s": 0
+        },
+        {
+          "number": 8,
+          "name": "Run instrumentation tests",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:17:02Z",
+          "completed_at": "2027-01-02T18:21:49Z",
+          "duration_s": 287
+        },
+        {
+          "number": 9,
+          "name": "Verify executed methods",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:21:49Z",
+          "completed_at": "2027-01-02T18:21:49Z",
+          "duration_s": 0
+        },
+        {
+          "number": 10,
+          "name": "Save study evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:21:49Z",
+          "completed_at": "2027-01-02T18:21:50Z",
+          "duration_s": 1
+        },
+        {
+          "number": 17,
+          "name": "Post Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:21:50Z",
+          "completed_at": "2027-01-02T18:21:50Z",
+          "duration_s": 0
+        },
+        {
+          "number": 18,
+          "name": "Post Run gradle/actions/setup-gradle@v6.4.1",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:21:50Z",
+          "completed_at": "2027-01-02T18:21:50Z",
+          "duration_s": 0
+        },
+        {
+          "number": 19,
+          "name": "Post Run actions/setup-java@v6.3.0",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:21:50Z",
+          "completed_at": "2027-01-02T18:21:50Z",
+          "duration_s": 0
+        },
+        {
+          "number": 20,
+          "name": "Post Run actions/checkout@v7.0.1",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:21:50Z",
+          "completed_at": "2027-01-02T18:21:50Z",
+          "duration_s": 0
+        },
+        {
+          "number": 21,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:21:50Z",
+          "completed_at": "2027-01-02T18:21:50Z",
+          "duration_s": 0
+        }
+      ],
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53337085307/job/165183180067"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 18481488252,
+      "name": "block-wire-R3-Custom-53337085307",
+      "digest": "sha256:64455d7981eaf0cf6a14279a9f55f457c5656713c8975fc7c30ebc20a3d6d1cb",
+      "size_in_bytes": 2849,
+      "created_at": "2027-01-02T18:21:49Z",
+      "expires_at": "2027-02-01T18:21:49Z",
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53337085307/artifacts/18481488252"
+    }
+  ],
+  "configuration": {
+    "key": "wire",
+    "root": ".",
+    "module": "samples/android-app-kotlin-minsdk-sample",
+    "variant": "Debug",
+    "workflow_blob": "500a56c4c7315608d4403a64361d4818146a650b",
+    "api_levels": [
+      "24"
+    ],
+    "upstream_workflow": "https://github.com/square/wire/blob/a898bbe7e14eeba2292917d39d7e857b06721d77/.github/workflows/build.yml",
+    "workflow_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/blob/d440a6b6fdfad35945aff367c554501817e4e2f1/.github/workflows/Wire-Custom.yml"
+  },
+  "timing": {
+    "created_to_start_s": 0,
+    "run_s": 687,
+    "before_job_s": 375,
+    "job_s": 312,
+    "after_job_s": 0
+  },
+  "instrumentation": {
+    "job_ids": [
+      165183180067
+    ],
+    "by_api": {
+      "24": {
+        "preparation_job_id": 165183180067,
+        "invocation_job_id": 165183180067,
+        "invocation_job_s": 312,
+        "api_job_span_s": 312,
+        "api_job_pre_s": 22,
+        "api_job_post_s": 3,
+        "pre_s": 397,
+        "window_s": 287,
+        "post_s": 3,
+        "within_job_pre_s": 22,
+        "within_job_post_s": 3,
+        "assembly_s": null,
+        "handoff_s": null,
+        "implementation_s": null,
+        "invocation_start": {
+          "job_id": 165183180067,
+          "step_number": 8,
+          "at": "2027-01-02T18:17:02Z"
+        },
+        "invocation_end": {
+          "job_id": 165183180067,
+          "step_number": 8,
+          "at": "2027-01-02T18:21:49Z"
+        },
+        "artifact_ids": [
+          18481488252
+        ]
+      }
+    }
+  },
+  "test_report": {
+    "basis": "Successful source and method verification steps and artifact metadata",
+    "artifact_contents_reviewed_by_collector": false
+  },
+  "registry": {
+    "source_repository": "square/wire",
+    "style": "Custom",
+    "phase": "study",
+    "repetition": "R3",
+    "include_in_measured_repetitions": "true",
+    "run_id": "53337085307",
+    "run_attempt": "1",
+    "run_conclusion": "success",
+    "run_started_at": "2027-01-02T18:10:25Z",
+    "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+    "workflow_id": "477411769",
+    "workflow_path": ".github/workflows/Wire-Custom.yml",
+    "workflow_commit": "d440a6b6fdfad35945aff367c554501817e4e2f1",
+    "source_commit": "a898bbe7e14eeba2292917d39d7e857b06721d77",
+    "event": "workflow_dispatch",
+    "job_id": "165183180067",
+    "artifact_id": "18481488252",
+    "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53337085307",
+    "telemetry_path": "data/telemetry/53337085307/attempt-1.json"
+  },
+  "in_historical_dataset": false,
+  "inclusion": {
+    "scope": "within-project",
+    "technical_review": "CI verification passed",
+    "in_historical_dataset": false,
+    "pooled_inference": "pending study review"
+  },
+  "provenance": {
+    "series": "blocks-v1",
+    "block": 6,
+    "source_job": "https://github.com/square/wire/actions/runs/52752412431/job/163272401331",
+    "case_basis": "pinned_test_sources_and_upstream_log_count",
+    "expected_methods": 1,
+    "audit": "data/blocks/wire/53337085307.json"
+  }
+}
