@@ -1,0 +1,274 @@
+{
+  "schema_version": 3,
+  "project": "catima",
+  "source_repository": "CatimaLoyalty/Android",
+  "source_commit": "0b48c776ac3e737f1eb277f13078dca6f7425b43",
+  "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+  "phase": "study",
+  "repetition": "R2",
+  "style": "GMD",
+  "include_in_measured_repetitions": true,
+  "run": {
+    "id": 53261204116,
+    "workflow_id": 477411674,
+    "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53261204116",
+    "head_sha": "3f00f0377c2f782918b2e6b0c3be74ac1bc2c99c",
+    "head_branch": "main",
+    "event": "workflow_dispatch",
+    "run_number": 2,
+    "run_attempt": 1,
+    "name": "Blocks / catima / R2 / GMD",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2027-01-02T06:38:02Z",
+    "run_started_at": "2027-01-02T06:38:02Z",
+    "updated_at": "2027-01-02T07:06:48Z",
+    "path": ".github/workflows/Catima-GMD.yml",
+    "display_title": "Blocks / catima / R2 / GMD"
+  },
+  "jobs": [
+    {
+      "id": 164946505088,
+      "name": "build (gplay)",
+      "run_id": 53261204116,
+      "run_attempt": 1,
+      "head_sha": "3f00f0377c2f782918b2e6b0c3be74ac1bc2c99c",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T06:57:30Z",
+      "started_at": "2027-01-02T06:57:32Z",
+      "completed_at": "2027-01-02T07:06:48Z",
+      "duration_s": 556,
+      "created_to_start_s": 2,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T06:57:32Z",
+          "completed_at": "2027-01-02T06:57:34Z",
+          "duration_s": 2
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v7.0.1",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T06:57:34Z",
+          "completed_at": "2027-01-02T06:57:36Z",
+          "duration_s": 2
+        },
+        {
+          "number": 3,
+          "name": "Ensure sentence-cased flavor variables",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T06:57:36Z",
+          "completed_at": "2027-01-02T06:57:36Z",
+          "duration_s": 0
+        },
+        {
+          "number": 4,
+          "name": "Run gradle/actions/wrapper-validation@v6.5.0",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T06:57:36Z",
+          "completed_at": "2027-01-02T06:57:36Z",
+          "duration_s": 0
+        },
+        {
+          "number": 5,
+          "name": "set up OpenJDK 25",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T06:57:36Z",
+          "completed_at": "2027-01-02T06:57:57Z",
+          "duration_s": 21
+        },
+        {
+          "number": 6,
+          "name": "Build",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T06:57:57Z",
+          "completed_at": "2027-01-02T07:01:18Z",
+          "duration_s": 201
+        },
+        {
+          "number": 7,
+          "name": "Check for non-free libraries",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T07:01:18Z",
+          "completed_at": "2027-01-02T07:01:31Z",
+          "duration_s": 13
+        },
+        {
+          "number": 8,
+          "name": "Check lint",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T07:01:31Z",
+          "completed_at": "2027-01-02T07:02:08Z",
+          "duration_s": 37
+        },
+        {
+          "number": 9,
+          "name": "Run unit tests",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T07:02:08Z",
+          "completed_at": "2027-01-02T07:03:19Z",
+          "duration_s": 71
+        },
+        {
+          "number": 10,
+          "name": "Enable KVM",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T07:03:19Z",
+          "completed_at": "2027-01-02T07:03:19Z",
+          "duration_s": 0
+        },
+        {
+          "number": 11,
+          "name": "Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T07:03:19Z",
+          "completed_at": "2027-01-02T07:03:20Z",
+          "duration_s": 1
+        },
+        {
+          "number": 12,
+          "name": "Verify upstream test sources",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T07:03:20Z",
+          "completed_at": "2027-01-02T07:03:20Z",
+          "duration_s": 0
+        },
+        {
+          "number": 13,
+          "name": "Run instrumentation tests",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T07:03:20Z",
+          "completed_at": "2027-01-02T07:06:43Z",
+          "duration_s": 203
+        },
+        {
+          "number": 14,
+          "name": "Archive test results",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T07:06:43Z",
+          "completed_at": "2027-01-02T07:06:45Z",
+          "duration_s": 2
+        },
+        {
+          "number": 15,
+          "name": "Verify executed methods",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T07:06:45Z",
+          "completed_at": "2027-01-02T07:06:45Z",
+          "duration_s": 0
+        },
+        {
+          "number": 16,
+          "name": "Save study evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T07:06:45Z",
+          "completed_at": "2027-01-02T07:06:46Z",
+          "duration_s": 1
+        },
+        {
+          "number": 31,
+          "name": "Post Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T07:06:46Z",
+          "completed_at": "2027-01-02T07:06:46Z",
+          "duration_s": 0
+        },
+        {
+          "number": 32,
+          "name": "Post Run actions/checkout@v7.0.1",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T07:06:46Z",
+          "completed_at": "2027-01-02T07:06:46Z",
+          "duration_s": 0
+        },
+        {
+          "number": 33,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T07:06:46Z",
+          "completed_at": "2027-01-02T07:06:46Z",
+          "duration_s": 0
+        }
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 18452072004,
+      "name": "block-catima-R2-GMD-53261204116",
+      "digest": "sha256:edf3e018c14db8d238f61472e8edbc760aea48e8f90af4fdd62a29986d5b00b2",
+      "size_in_bytes": 1972,
+      "created_at": "2027-01-02T07:06:46Z",
+      "expires_at": "2027-02-01T07:06:45Z",
+      "expired": false
+    },
+    {
+      "id": 18451174036,
+      "name": "test-results-flavor-gplay",
+      "digest": "sha256:8b0ed247a1ca49d26c836c7e481d8d6e889e6a01c5f6118539a690ad8283602d",
+      "size_in_bytes": 461713,
+      "created_at": "2027-01-02T07:06:45Z",
+      "expires_at": "2027-04-02T06:38:06Z",
+      "expired": false
+    }
+  ],
+  "timing": {
+    "created_to_start_s": 0,
+    "run_s": 1726,
+    "before_job_s": 1170,
+    "job_s": 556,
+    "after_job_s": 0,
+    "by_api": {
+      "35": {
+        "preparation_job_id": 164946505088,
+        "invocation_job_id": 164946505088,
+        "invocation_job_s": 556,
+        "api_job_span_s": 556,
+        "api_job_pre_s": 348,
+        "api_job_post_s": 5,
+        "pre_s": 1518,
+        "window_s": 203,
+        "post_s": 5,
+        "within_job_pre_s": 348,
+        "within_job_post_s": 5,
+        "assembly_s": null,
+        "handoff_s": null,
+        "implementation_s": null,
+        "invocation_start": {
+          "job_id": 164946505088,
+          "step_number": 13,
+          "at": "2027-01-02T07:03:20Z"
+        },
+        "invocation_end": {
+          "job_id": 164946505088,
+          "step_number": 13,
+          "at": "2027-01-02T07:06:43Z"
+        }
+      }
+    }
+  },
+  "issues": []
+}
