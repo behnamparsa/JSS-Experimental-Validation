@@ -1,8 +1,8 @@
 # Instrumentation runs by project
 
-**15 of 20 projects complete** · 180 of 204 attempts archived
+**15 of 20 projects complete** · 181 of 204 attempts archived
 
-165 retained · 15 excluded
+166 retained · 15 excluded
 
 Each link opens a first attempt on GitHub. A dash means no audit has arrived yet. Check [Actions](https://github.com/behnamparsa/JSS-Experimental-Validation/actions) before interpreting a dash. An excluded attempt still counts toward the three planned repetitions.
 
@@ -67,7 +67,7 @@ Each link opens a first attempt on GitHub. A dash means no audit has arrived yet
 | 5 | [ShioriAndroidClient](https://github.com/DesarrolloAntonio/Shiori-Android-Client/blob/8038dac00c40e8d356eb11c0d873213670b69fd3/.github/workflows/ci.yml) | 29 | GMD | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53334641198) | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53336105378) | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53339571596) |
 | 6 | [Wire](https://github.com/square/wire/blob/a898bbe7e14eeba2292917d39d7e857b06721d77/.github/workflows/build.yml) | 24 | Community | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53334811056) | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53336385376) | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53337962114) |
 | 6 | [Wire](https://github.com/square/wire/blob/a898bbe7e14eeba2292917d39d7e857b06721d77/.github/workflows/build.yml) | 24 | Custom | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53334785549) | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53336010228) | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53337085307) |
-| 6 | [Kfswatch](https://github.com/irgaly/kfswatch/blob/5ca5cfee96626076fe2b8444b7b5666ece14b2ae/.github/workflows/build-test.yml) | 29 | Community | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53341483026) | — | — |
+| 6 | [Kfswatch](https://github.com/irgaly/kfswatch/blob/5ca5cfee96626076fe2b8444b7b5666ece14b2ae/.github/workflows/build-test.yml) | 29 | Community | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53341483026) | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53343416223) | — |
 | 6 | [Kfswatch](https://github.com/irgaly/kfswatch/blob/5ca5cfee96626076fe2b8444b7b5666ece14b2ae/.github/workflows/build-test.yml) | 29 | Custom | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53341471955) | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53343394423) | — |
 | 6 | [Kfswatch](https://github.com/irgaly/kfswatch/blob/5ca5cfee96626076fe2b8444b7b5666ece14b2ae/.github/workflows/build-test.yml) | 29 | GMD | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53341493583) | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53343405882) | — |
 | 6 | [Geto](https://github.com/T31n/Geto/blob/5242167692c14f79d9e097ee180a748c9583a1ba/.github/workflows/Build.yml) | 35 | Community | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53341615201) | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53343451218) | — |
