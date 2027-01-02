@@ -257,3 +257,75 @@ migration,R2,Custom,53230634055,164846690334,test (29),22,Post Run gradle/action
 migration,R2,Custom,53230634055,164846690334,test (29),23,Post Set up JDK 17,success,0,False,completed,2027-01-02T01:52:27Z,2027-01-02T01:52:27Z
 migration,R2,Custom,53230634055,164846690334,test (29),24,Post Checkout,success,0,False,completed,2027-01-02T01:52:27Z,2027-01-02T01:52:27Z
 migration,R2,Custom,53230634055,164846690334,test (29),25,Complete job,success,0,False,completed,2027-01-02T01:52:27Z,2027-01-02T01:52:27Z
+migration,R2,Firebase,53230667679,164847530803,MigrationCodelab / build,1,Set up job,success,1,False,completed,2027-01-02T01:53:04Z,2027-01-02T01:53:05Z
+migration,R2,Firebase,53230667679,164847530803,MigrationCodelab / build,2,Checkout,success,2,False,completed,2027-01-02T01:53:05Z,2027-01-02T01:53:07Z
+migration,R2,Firebase,53230667679,164847530803,MigrationCodelab / build,3,Copy CI gradle.properties,success,0,False,completed,2027-01-02T01:53:07Z,2027-01-02T01:53:07Z
+migration,R2,Firebase,53230667679,164847530803,MigrationCodelab / build,4,Set up JDK 17,success,4,False,completed,2027-01-02T01:53:07Z,2027-01-02T01:53:11Z
+migration,R2,Firebase,53230667679,164847530803,MigrationCodelab / build,5,Run gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c,success,6,False,completed,2027-01-02T01:53:11Z,2027-01-02T01:53:17Z
+migration,R2,Firebase,53230667679,164847530803,MigrationCodelab / build,6,Build project,success,23,False,completed,2027-01-02T01:53:17Z,2027-01-02T01:53:40Z
+migration,R2,Firebase,53230667679,164847530803,MigrationCodelab / build,7,Upload build outputs (APKs),success,2,False,completed,2027-01-02T01:53:40Z,2027-01-02T01:53:42Z
+migration,R2,Firebase,53230667679,164847530803,MigrationCodelab / build,8,Upload build reports,success,0,False,completed,2027-01-02T01:53:42Z,2027-01-02T01:53:42Z
+migration,R2,Firebase,53230667679,164847530803,MigrationCodelab / build,14,Post Run gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c,success,9,False,completed,2027-01-02T01:53:42Z,2027-01-02T01:53:51Z
+migration,R2,Firebase,53230667679,164847530803,MigrationCodelab / build,15,Post Set up JDK 17,success,0,False,completed,2027-01-02T01:53:51Z,2027-01-02T01:53:51Z
+migration,R2,Firebase,53230667679,164847530803,MigrationCodelab / build,16,Post Checkout,success,0,False,completed,2027-01-02T01:53:51Z,2027-01-02T01:53:51Z
+migration,R2,Firebase,53230667679,164847530803,MigrationCodelab / build,17,Complete job,success,0,False,completed,2027-01-02T01:53:51Z,2027-01-02T01:53:51Z
+migration,R2,Firebase,53230667679,164847807430,MigrationCodelab / test (29),1,Set up job,success,3,False,completed,2027-01-02T01:53:56Z,2027-01-02T01:53:59Z
+migration,R2,Firebase,53230667679,164847807430,MigrationCodelab / test (29),2,Checkout,success,3,False,completed,2027-01-02T01:53:59Z,2027-01-02T01:54:02Z
+migration,R2,Firebase,53230667679,164847807430,MigrationCodelab / test (29),3,Copy CI gradle.properties,success,0,False,completed,2027-01-02T01:54:02Z,2027-01-02T01:54:02Z
+migration,R2,Firebase,53230667679,164847807430,MigrationCodelab / test (29),4,Set up JDK 17,success,5,False,completed,2027-01-02T01:54:02Z,2027-01-02T01:54:07Z
+migration,R2,Firebase,53230667679,164847807430,MigrationCodelab / test (29),5,Run gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c,success,7,False,completed,2027-01-02T01:54:07Z,2027-01-02T01:54:14Z
+migration,R2,Firebase,53230667679,164847807430,MigrationCodelab / test (29),6,Load study evidence tools at this workflow revision,success,3,False,completed,2027-01-02T01:54:14Z,2027-01-02T01:54:17Z
+migration,R2,Firebase,53230667679,164847807430,MigrationCodelab / test (29),7,"Verify upstream workflow, revision and all androidTest files",success,0,False,completed,2027-01-02T01:54:17Z,2027-01-02T01:54:17Z
+migration,R2,Firebase,53230667679,164847807430,MigrationCodelab / test (29),8,Build instrumentation APKs,success,17,False,completed,2027-01-02T01:54:17Z,2027-01-02T01:54:34Z
+migration,R2,Firebase,53230667679,164847807430,MigrationCodelab / test (29),9,Verify the source files and identify the two APKs,success,0,False,completed,2027-01-02T01:54:34Z,2027-01-02T01:54:34Z
+migration,R2,Firebase,53230667679,164847807430,MigrationCodelab / test (29),10,Send only this API entry's debug pair to the isolated Test Lab job,success,2,False,completed,2027-01-02T01:54:34Z,2027-01-02T01:54:36Z
+migration,R2,Firebase,53230667679,164847807430,MigrationCodelab / test (29),11,Save the APK build receipt,success,2,False,completed,2027-01-02T01:54:36Z,2027-01-02T01:54:38Z
+migration,R2,Firebase,53230667679,164847807430,MigrationCodelab / test (29),19,Post Load study evidence tools at this workflow revision,success,0,False,completed,2027-01-02T01:54:38Z,2027-01-02T01:54:38Z
+migration,R2,Firebase,53230667679,164847807430,MigrationCodelab / test (29),20,Post Run gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c,success,7,False,completed,2027-01-02T01:54:38Z,2027-01-02T01:54:45Z
+migration,R2,Firebase,53230667679,164847807430,MigrationCodelab / test (29),21,Post Set up JDK 17,success,0,False,completed,2027-01-02T01:54:45Z,2027-01-02T01:54:45Z
+migration,R2,Firebase,53230667679,164847807430,MigrationCodelab / test (29),22,Post Checkout,success,0,False,completed,2027-01-02T01:54:45Z,2027-01-02T01:54:45Z
+migration,R2,Firebase,53230667679,164847807430,MigrationCodelab / test (29),23,Complete job,success,0,False,completed,2027-01-02T01:54:45Z,2027-01-02T01:54:45Z
+migration,R2,Firebase,53230667679,164847807460,MigrationCodelab / test (26),1,Set up job,success,3,False,completed,2027-01-02T01:53:56Z,2027-01-02T01:53:59Z
+migration,R2,Firebase,53230667679,164847807460,MigrationCodelab / test (26),2,Checkout,success,3,False,completed,2027-01-02T01:53:59Z,2027-01-02T01:54:02Z
+migration,R2,Firebase,53230667679,164847807460,MigrationCodelab / test (26),3,Copy CI gradle.properties,success,0,False,completed,2027-01-02T01:54:02Z,2027-01-02T01:54:02Z
+migration,R2,Firebase,53230667679,164847807460,MigrationCodelab / test (26),4,Set up JDK 17,success,4,False,completed,2027-01-02T01:54:02Z,2027-01-02T01:54:06Z
+migration,R2,Firebase,53230667679,164847807460,MigrationCodelab / test (26),5,Run gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c,success,7,False,completed,2027-01-02T01:54:06Z,2027-01-02T01:54:13Z
+migration,R2,Firebase,53230667679,164847807460,MigrationCodelab / test (26),6,Load study evidence tools at this workflow revision,success,2,False,completed,2027-01-02T01:54:13Z,2027-01-02T01:54:15Z
+migration,R2,Firebase,53230667679,164847807460,MigrationCodelab / test (26),7,"Verify upstream workflow, revision and all androidTest files",success,0,False,completed,2027-01-02T01:54:15Z,2027-01-02T01:54:15Z
+migration,R2,Firebase,53230667679,164847807460,MigrationCodelab / test (26),8,Build instrumentation APKs,success,17,False,completed,2027-01-02T01:54:15Z,2027-01-02T01:54:32Z
+migration,R2,Firebase,53230667679,164847807460,MigrationCodelab / test (26),9,Verify the source files and identify the two APKs,success,0,False,completed,2027-01-02T01:54:32Z,2027-01-02T01:54:32Z
+migration,R2,Firebase,53230667679,164847807460,MigrationCodelab / test (26),10,Send only this API entry's debug pair to the isolated Test Lab job,success,2,False,completed,2027-01-02T01:54:32Z,2027-01-02T01:54:34Z
+migration,R2,Firebase,53230667679,164847807460,MigrationCodelab / test (26),11,Save the APK build receipt,success,2,False,completed,2027-01-02T01:54:34Z,2027-01-02T01:54:36Z
+migration,R2,Firebase,53230667679,164847807460,MigrationCodelab / test (26),19,Post Load study evidence tools at this workflow revision,success,0,False,completed,2027-01-02T01:54:36Z,2027-01-02T01:54:36Z
+migration,R2,Firebase,53230667679,164847807460,MigrationCodelab / test (26),20,Post Run gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c,success,7,False,completed,2027-01-02T01:54:36Z,2027-01-02T01:54:43Z
+migration,R2,Firebase,53230667679,164847807460,MigrationCodelab / test (26),21,Post Set up JDK 17,success,0,False,completed,2027-01-02T01:54:43Z,2027-01-02T01:54:43Z
+migration,R2,Firebase,53230667679,164847807460,MigrationCodelab / test (26),22,Post Checkout,success,0,False,completed,2027-01-02T01:54:43Z,2027-01-02T01:54:43Z
+migration,R2,Firebase,53230667679,164847807460,MigrationCodelab / test (26),23,Complete job,success,0,False,completed,2027-01-02T01:54:43Z,2027-01-02T01:54:43Z
+migration,R2,Firebase,53230667679,164848096509,Firebase (29),1,Set up job,success,2,False,completed,2027-01-02T01:54:50Z,2027-01-02T01:54:52Z
+migration,R2,Firebase,53230667679,164848096509,Firebase (29),2,Check out only the trusted study scripts,success,1,False,completed,2027-01-02T01:54:52Z,2027-01-02T01:54:53Z
+migration,R2,Firebase,53230667679,164848096509,Firebase (29),3,Validate the repository variable JSS_FTL_CONFIG,success,0,False,completed,2027-01-02T01:54:53Z,2027-01-02T01:54:53Z
+migration,R2,Firebase,53230667679,164848096509,Firebase (29),4,Download this run's APK pair without running project code,success,3,False,completed,2027-01-02T01:54:53Z,2027-01-02T01:54:56Z
+migration,R2,Firebase,53230667679,164848096509,Firebase (29),5,Set up Google Cloud CLI,success,5,False,completed,2027-01-02T01:54:56Z,2027-01-02T01:55:01Z
+migration,R2,Firebase,53230667679,164848096509,Firebase (29),6,Authenticate with a short-lived Google token,success,0,False,completed,2027-01-02T01:55:01Z,2027-01-02T01:55:01Z
+migration,R2,Firebase,53230667679,164848096509,Firebase (29),7,"Verify Firebase access, device availability and any APK pair",success,2,False,completed,2027-01-02T01:55:01Z,2027-01-02T01:55:03Z
+migration,R2,Firebase,53230667679,164848096509,Firebase (29),8,Reserve this repetition once,success,2,False,completed,2027-01-02T01:55:03Z,2027-01-02T01:55:05Z
+migration,R2,Firebase,53230667679,164848096509,Firebase (29),9,Run instrumentation tests,success,75,False,completed,2027-01-02T01:55:05Z,2027-01-02T01:56:20Z
+migration,R2,Firebase,53230667679,164848096509,Firebase (29),10,"Check matrix identity, case IDs and aggregate outcome",success,0,False,completed,2027-01-02T01:56:20Z,2027-01-02T01:56:20Z
+migration,R2,Firebase,53230667679,164848096509,Firebase (29),11,Save redacted build and matrix evidence,success,2,False,completed,2027-01-02T01:56:20Z,2027-01-02T01:56:22Z
+migration,R2,Firebase,53230667679,164848096509,Firebase (29),21,Post Authenticate with a short-lived Google token,success,0,False,completed,2027-01-02T01:56:22Z,2027-01-02T01:56:22Z
+migration,R2,Firebase,53230667679,164848096509,Firebase (29),22,Post Check out only the trusted study scripts,success,0,False,completed,2027-01-02T01:56:22Z,2027-01-02T01:56:22Z
+migration,R2,Firebase,53230667679,164848096509,Firebase (29),23,Complete job,success,0,False,completed,2027-01-02T01:56:22Z,2027-01-02T01:56:22Z
+migration,R2,Firebase,53230667679,164848096557,Firebase (26),1,Set up job,success,1,False,completed,2027-01-02T01:54:50Z,2027-01-02T01:54:51Z
+migration,R2,Firebase,53230667679,164848096557,Firebase (26),2,Check out only the trusted study scripts,success,1,False,completed,2027-01-02T01:54:51Z,2027-01-02T01:54:52Z
+migration,R2,Firebase,53230667679,164848096557,Firebase (26),3,Validate the repository variable JSS_FTL_CONFIG,success,0,False,completed,2027-01-02T01:54:52Z,2027-01-02T01:54:52Z
+migration,R2,Firebase,53230667679,164848096557,Firebase (26),4,Download this run's APK pair without running project code,success,2,False,completed,2027-01-02T01:54:52Z,2027-01-02T01:54:54Z
+migration,R2,Firebase,53230667679,164848096557,Firebase (26),5,Set up Google Cloud CLI,success,4,False,completed,2027-01-02T01:54:54Z,2027-01-02T01:54:58Z
+migration,R2,Firebase,53230667679,164848096557,Firebase (26),6,Authenticate with a short-lived Google token,success,0,False,completed,2027-01-02T01:54:58Z,2027-01-02T01:54:58Z
+migration,R2,Firebase,53230667679,164848096557,Firebase (26),7,"Verify Firebase access, device availability and any APK pair",success,2,False,completed,2027-01-02T01:54:58Z,2027-01-02T01:55:00Z
+migration,R2,Firebase,53230667679,164848096557,Firebase (26),8,Reserve this repetition once,success,2,False,completed,2027-01-02T01:55:00Z,2027-01-02T01:55:02Z
+migration,R2,Firebase,53230667679,164848096557,Firebase (26),9,Run instrumentation tests,success,83,False,completed,2027-01-02T01:55:02Z,2027-01-02T01:56:25Z
+migration,R2,Firebase,53230667679,164848096557,Firebase (26),10,"Check matrix identity, case IDs and aggregate outcome",success,0,False,completed,2027-01-02T01:56:25Z,2027-01-02T01:56:25Z
+migration,R2,Firebase,53230667679,164848096557,Firebase (26),11,Save redacted build and matrix evidence,success,1,False,completed,2027-01-02T01:56:25Z,2027-01-02T01:56:26Z
+migration,R2,Firebase,53230667679,164848096557,Firebase (26),21,Post Authenticate with a short-lived Google token,success,0,False,completed,2027-01-02T01:56:26Z,2027-01-02T01:56:26Z
+migration,R2,Firebase,53230667679,164848096557,Firebase (26),22,Post Check out only the trusted study scripts,success,0,False,completed,2027-01-02T01:56:26Z,2027-01-02T01:56:26Z
+migration,R2,Firebase,53230667679,164848096557,Firebase (26),23,Complete job,success,0,False,completed,2027-01-02T01:56:26Z,2027-01-02T01:56:26Z

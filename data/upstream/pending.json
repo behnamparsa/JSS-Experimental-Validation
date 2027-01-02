@@ -54,13 +54,13 @@
   {
     "id": 53230467767,
     "display_title": "Upstream / aegis / R1 / Community",
-    "status": "in_progress",
+    "status": "completed",
     "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf",
     "path": ".github/workflows/Aegis-Community.yml",
     "run_attempt": 1,
     "event": "workflow_dispatch",
     "head_branch": "main",
-    "conclusion": null,
+    "conclusion": "success",
     "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230467767",
     "created_at": "2027-01-02T01:36:58Z"
   },
@@ -80,7 +80,7 @@
   {
     "id": 53230508661,
     "display_title": "Upstream / aegis / R1 / Custom",
-    "status": "pending",
+    "status": "in_progress",
     "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf",
     "path": ".github/workflows/Aegis-Custom.yml",
     "run_attempt": 1,
@@ -145,13 +145,13 @@
   {
     "id": 53230667679,
     "display_title": "Upstream / migration / R2 / Firebase",
-    "status": "in_progress",
+    "status": "completed",
     "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf",
     "path": ".github/workflows/andbible-study-firebase.yml",
     "run_attempt": 1,
     "event": "workflow_dispatch",
     "head_branch": "main",
-    "conclusion": null,
+    "conclusion": "success",
     "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230667679",
     "created_at": "2027-01-02T01:38:52Z"
   },
@@ -171,7 +171,7 @@
   {
     "id": 53230700744,
     "display_title": "Upstream / migration / R2 / Community",
-    "status": "pending",
+    "status": "in_progress",
     "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf",
     "path": ".github/workflows/MigrationCodelab-Community.yml",
     "run_attempt": 1,
