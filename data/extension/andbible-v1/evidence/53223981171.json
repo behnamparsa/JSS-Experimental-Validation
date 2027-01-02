@@ -1,0 +1,123 @@
+{
+  "ok": true,
+  "issues": [],
+  "cache_hit": "true",
+  "runner_image": "ubuntu26 20261214.36.1",
+  "matrix_id": "",
+  "verdict": "passed",
+  "counts": {
+    "passed": 20,
+    "skipped": 1
+  },
+  "cases": [
+    {
+      "id": "net.bible.android.DatabasePatchingTests#testParentDeleteConflictsWindow",
+      "status": "passed",
+      "reported_seconds": 1.598
+    },
+    {
+      "id": "net.bible.android.DatabasePatchingTests#testMergingChanges",
+      "status": "passed",
+      "reported_seconds": 0.203
+    },
+    {
+      "id": "net.bible.android.DatabasePatchingTests#testParentDeleteConflictsBibleBookmark",
+      "status": "passed",
+      "reported_seconds": 1.532
+    },
+    {
+      "id": "net.bible.android.DatabasePatchingTests#testParentDeleteConflictsWorkspace",
+      "status": "passed",
+      "reported_seconds": 1.182
+    },
+    {
+      "id": "net.bible.android.DatabasePatchingTests#testBasicUpdate",
+      "status": "passed",
+      "reported_seconds": 0.177
+    },
+    {
+      "id": "net.bible.android.DatabasePatchingTests#testSimultaneousUpdate",
+      "status": "passed",
+      "reported_seconds": 0.228
+    },
+    {
+      "id": "net.bible.android.DatabasePatchingTests#testParentDeleteConflictsLlmProvider",
+      "status": "passed",
+      "reported_seconds": 1.306
+    },
+    {
+      "id": "net.bible.android.DatabasePatchingTests#testBookmarkToLabelUpdates",
+      "status": "passed",
+      "reported_seconds": 0.228
+    },
+    {
+      "id": "net.bible.android.DatabasePatchingTests#testParentDeleteConflictsGenericBookmark",
+      "status": "passed",
+      "reported_seconds": 1.507
+    },
+    {
+      "id": "net.bible.android.DatabasePatchingTests#testBookmarkToLabelIsAddedAgain",
+      "status": "passed",
+      "reported_seconds": 0.303
+    },
+    {
+      "id": "net.bible.android.DatabasePatchingTests#testSimplePatchFileWritingAndReading",
+      "status": "passed",
+      "reported_seconds": 0.152
+    },
+    {
+      "id": "net.bible.android.DatabasePatchingTests#testThreeDevices1",
+      "status": "passed",
+      "reported_seconds": 0.528
+    },
+    {
+      "id": "net.bible.android.DatabasePatchingTests#testParentDeleteConflictsMyDocument",
+      "status": "passed",
+      "reported_seconds": 0.98
+    },
+    {
+      "id": "net.bible.android.DatabasePatchingTests#testThreeDevices",
+      "status": "passed",
+      "reported_seconds": 0.528
+    },
+    {
+      "id": "net.bible.android.DatabasePatchingTests#testWindowMoveDoesNotOverwriteUnsyncedVerseChange",
+      "status": "passed",
+      "reported_seconds": 0.227
+    },
+    {
+      "id": "net.bible.android.DatabasePatchingTests#testBasicDeletion",
+      "status": "passed",
+      "reported_seconds": 0.202
+    },
+    {
+      "id": "net.bible.android.DatabasePatchingTests#testEveryCascadeIsDeclaredAsParent",
+      "status": "passed",
+      "reported_seconds": 0.177
+    },
+    {
+      "id": "net.bible.android.DatabasePatchingTests#testClearedNoteStaysClearedWhenBookmarkComesBack",
+      "status": "passed",
+      "reported_seconds": 0.528
+    },
+    {
+      "id": "net.bible.android.DatabasePatchingTests#testBookmarkToLabelIsAddedAgain1",
+      "status": "passed",
+      "reported_seconds": 0.277
+    },
+    {
+      "id": "net.bible.android.DatabasePatchingTests#testParentDeleteConflictsLabel",
+      "status": "passed",
+      "reported_seconds": 1.456
+    },
+    {
+      "id": "net.bible.android.MainBibleActivityTests#null",
+      "status": "skipped"
+    }
+  ],
+  "workload_match": true,
+  "xml_match": true,
+  "run_id": 53223981171,
+  "artifact_digest": "sha256:33c65a1ba53fbdfb623de532100732f72872664db743304ec3cbc1fdb3b7e80f",
+  "artifact_id": 18434733804
+}

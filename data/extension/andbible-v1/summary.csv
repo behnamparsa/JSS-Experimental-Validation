@@ -1,0 +1,5 @@
+style,n,median_run_s,min_run_s,max_run_s,median_before_job_s,median_job_s,median_after_job_s,median_pre_s,median_window_s,min_window_s,max_window_s,median_post_s,median_implementation_s,min_implementation_s,max_implementation_s,median_cache_restore_s,median_cache_save_s,median_handoff_s,median_window_pct,median_assembly_s
+Community,3,247,238,602,5,242,1,67,172,145,535,9,172,145,535,26,3,0,69.64,
+GMD,3,238,204,690,3,235,0,54,169,144,612,7,169,144,612,21,3,0,71.01,
+Third-Party,3,278,235,660,4,274,1,133,110,103,137,6,226,176,613,14,4,2,46.81,62
+Custom,3,258,230,787,3,254,1,57,177,167,704,11,177,167,704,21,4,0,72.61,

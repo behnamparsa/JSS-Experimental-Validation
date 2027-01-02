@@ -7,3 +7,7 @@ order,repetition,style,run_id,conclusion,workload_match,test_result,cache_hit,ru
 6,R2,Third-Party,53221881902,success,True,aggregate_passed,true,20261220.41.1,matrix-1vhqbqp67uium,2027-01-02T00:18:18Z,2027-01-02T00:22:56Z,matched,278,4,274,0,133,137,8,226,14,4,2,62,49.28,162,110
 7,R2,Custom,53222429555,success,True,passed,true,ubuntu26 20261220.41.1,,2027-01-02T00:23:19Z,2027-01-02T00:27:37Z,matched,258,3,254,1,70,177,11,177,21,4,0,,68.6,,
 8,R2,Community,53222973998,success,True,passed,true,ubuntu26 20261220.41.1,,2027-01-02T00:28:20Z,2027-01-02T00:32:27Z,matched,247,5,242,0,67,172,8,172,26,3,0,,69.64,,
+9,R3,Third-Party,53223483756,success,True,aggregate_passed,true,20261220.41.1,matrix-zbu19ng5ffdua,2027-01-02T00:32:48Z,2027-01-02T00:36:43Z,matched,235,4,230,1,119,110,6,176,21,2,2,39,46.81,133,95
+10,R3,Community,53223981171,success,True,passed,true,ubuntu26 20261214.36.1,,2027-01-02T00:37:19Z,2027-01-02T00:41:17Z,matched,238,23,214,1,84,145,9,145,26,2,0,,60.92,,
+11,R3,Custom,53224474274,success,True,passed,true,ubuntu26 20261220.41.1,,2027-01-02T00:41:47Z,2027-01-02T00:45:37Z,matched,230,3,227,0,57,167,6,167,23,3,0,,72.61,,
+12,R3,GMD,53224987723,success,True,passed,true,ubuntu26 20261220.41.1,,2027-01-02T00:46:18Z,2027-01-02T00:50:16Z,matched,238,3,235,0,62,169,7,169,22,3,0,,71.01,,
