@@ -48,17 +48,50 @@ class Admission(unittest.TestCase):
 
     def test_full_series(self):
         data, runs = HEADER, []
-        for b, s, cells in schedule(PLAN):
+        for b, key, cells in schedule(PLAN):
             answer = next_runs(PLAN, data, REG, runs)
-            self.assertEqual((b,s,cells), (answer["block"], answer["slot"], answer["candidates"]))
+            self.assertEqual((b,key,cells), (answer["block"], answer["project"], answer["candidates"]))
             self.assertLessEqual(len(cells), 12)
-            self.assertLessEqual(len(set(c[0] for c in cells)), 3)
+            self.assertEqual({c[0] for c in cells}, {key})
+            self.assertEqual(len(cells), len(PLAN[key]["styles"]) * 3)
+            for i, rep in enumerate(("R1", "R2", "R3")):
+                expected = ["Firebase" if s == "Third-Party" else s for s in PLAN[key]["orders"][i]]
+                self.assertEqual([s for _, r, s in cells if r == rep],
+                                 [s for s in expected if s in PLAN[key]["styles"]])
             for cell in cells:
                 rid = len(runs)+1
                 runs.append(run(cell, rid))
                 data += str(b)+","+",".join(cell)+f",{rid},failure,false\n"
+        self.assertEqual(len(runs), 204)
+        self.assertEqual(len({r["id"] for r in runs}), len(runs))
         self.assertTrue(next_runs(PLAN, data, REG, runs)["all_planned_attempts_archived"])
         self.assertEqual(progress(PLAN,data).count("[failure]"),len(runs))
+
+    def test_project_barrier(self):
+        (block, first, cells), (_, second, more) = list(schedule(PLAN))[:2]
+        runs = [run(cell, 200 + i) for i, cell in enumerate(cells)]
+        rows = [f"{block}," + ",".join(cell) + f",{200+i},failure,false\n" for i, cell in enumerate(cells)]
+        partial = HEADER + "".join(rows[:-1])
+        self.assertEqual(next_runs(PLAN, partial, REG, runs[:-1])["candidates"], [cells[-1]])
+        for state in ("queued", "in_progress", "completed"):
+            runs[-1]["status"] = state
+            result = next_runs(PLAN, partial, REG, runs)
+            self.assertEqual(result["project"], first)
+            self.assertFalse(result["candidates"])
+        complete = partial + rows[-1]
+        recorder = dict(id=500, display_title="Record project block telemetry", status="in_progress")
+        self.assertFalse(next_runs(PLAN, complete, REG, runs+[recorder])["candidates"])
+        self.assertEqual(next_runs(PLAN, complete, REG, runs)["candidates"], more)
+        with self.assertRaisesRegex(ValueError, "multiple projects"):
+            next_runs(PLAN, partial, REG, runs+[run(more[0], 300, False)])
+
+    def test_handoff_from_interleaved_history(self):
+        # One later-ranked project had already started when the policy changed.
+        (_, first, cells), (_, second, more) = list(schedule(PLAN))[:2]
+        result = next_runs(PLAN, HEADER, REG, [run(more[0], 77, False)])
+        self.assertEqual(result["project"], second)
+        self.assertEqual(result["wait_for"], ["77"])
+        self.assertFalse(result["candidates"])
 
     def test_live_or_late_recorder(self):
         _,_,cells = next(schedule(PLAN))

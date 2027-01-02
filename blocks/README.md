@@ -30,7 +30,9 @@ Method references have different strengths. Some come from upstream reports. Oth
 
 New Actions titles use `project / repetition / style`, for example `twire / R3 / Firebase`. The recorder and queue also recognize earlier titles with the `Blocks / ` prefix. Both forms identify the same slot. The block number remains in the plan and audit index.
 
-Use one active block, one round at a time, up to three projects and 12 measurement runs waiting or running. GitHub serializes runs per project. The recorder runs independently. Review the audit index and any errors before advancing. The admission check proposes only unrequested slots. It cannot launch workflows. Check the live run list again before submission.
+Finish **one project at a time**. For each project, follow the style order for R1, then R2, then R3. Each of the four styles runs once per round where supported. A full project has 12 attempts. A project with three or two eligible styles has nine or six. The block number groups projects for reporting. The earlier runs through Diaguard R3 used the previous order, which interleaved projects within each round.
+
+The admission check returns only unused slots for a single project. The shared GitHub concurrency group runs one measurement at a time, with at most 12 waiting or running in total. The recorder runs independently. Wait for all attempts and recorder jobs to finish, reconcile the audit index and registry, and review any failures before starting the next project. A completed project can include excluded attempts. The admission check itself cannot launch workflows. Check the live run list again before submission.
 
 Run `python3 blocks/admission.py < snapshot.json` for read-only reconciliation. The JSON object contains `index` and `registry` as CSV strings and `runs` as the complete paginated GitHub Actions run list since 2027-01-02T03:36:45Z. Use one consistent main revision for both CSVs and the plan. A completed run awaiting its audit still blocks advancement. Every accepted run has a distinct ID. Do not resubmit an unconfirmed request without reconciling it against GitHub.
 

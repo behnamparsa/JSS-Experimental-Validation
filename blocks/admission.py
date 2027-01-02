@@ -18,19 +18,20 @@ def require(check, message):
 
 
 def schedule(plan):
-    for b in sorted({p["block"] for p in plan.values()}):
-        group = sorted((p for p in plan.values() if p["block"] == b), key=lambda p: p["rank"])
-        require(1 <= len(group) <= 3, "Invalid project count")
-        for i, slot in enumerate(ROUNDS):
-            orders = []
-            for p in group:
-                styles = p["styles"]
-                order = ["Firebase" if x == "Third-Party" else x for x in p["orders"][i]]
-                require(0 < len(styles) <= 4 and set(styles) <= set(STYLES), "Unexpected styles")
-                require(sorted(order) in (sorted(STYLES), sorted(styles)) and len(styles) == len(set(styles)),
-                        "Missing or repeated style in order")
-                orders.append([(p["key"], slot, s) for s in order if s in styles])
-            yield b, slot, [o[j] for j in range(4) for o in orders if j < len(o)]
+    """Each batch contains all three rounds for a single project, in plan order."""
+    for p in sorted(plan.values(), key=lambda item: item["rank"]):
+        key, styles = p["key"], p["styles"]
+        require(key in plan and p == plan[key], "Project key mismatch")
+        require(0 < len(styles) <= 4 and set(styles) <= set(STYLES)
+                and len(styles) == len(set(styles)), "Unexpected styles")
+        require(len(p["orders"]) == len(ROUNDS), "Expected three rounds")
+        cells = []
+        for slot, source in zip(ROUNDS, p["orders"]):
+            order = ["Firebase" if x == "Third-Party" else x for x in source]
+            require(sorted(order) in (sorted(STYLES), sorted(styles)),
+                    "Missing or repeated style in order")
+            cells.extend((key, slot, s) for s in order if s in styles)
+        yield p["block"], key, cells
 
 
 def rows(text):
@@ -107,13 +108,15 @@ def next_runs(plan, data, registry, runs):
         else:
             pending.append(rid)
     require(set(seen) <= set(found), "Incomplete Actions inventory")
-    for block, slot, cells in schedule(plan):
-        if all(c in seen for c in cells):
+    # An already-dispatched project takes precedence while its last audits arrive.
+    # This also handles projects that were partly completed under the earlier queue.
+    active = {cell[0] for cell in found.keys() - seen.keys()}
+    require(len(active) <= 1, "Unarchived runs span multiple projects")
+    for block, key, cells in schedule(plan):
+        if (active and key not in active) or all(c in seen for c in cells):
             continue
-        expected = set(seen) | set(cells)
-        require(set(found) <= expected, "Later block or round already active")
         todo = [c for c in cells if c not in found]
-        return dict(block=block, slot=slot, recorded=sum(c in seen for c in cells),
+        return dict(block=block, project=key, recorded=sum(c in seen for c in cells),
                     reserved=sum(c in found for c in cells), planned=len(cells),
                     wait_for=pending, candidates=[] if pending else todo)
     return dict(all_planned_attempts_archived=not pending, wait_for=pending, candidates=[])
@@ -122,8 +125,11 @@ def next_runs(plan, data, registry, runs):
 def progress(plan, data):
     seen = index(plan, data)
     retained = sum(r["retained"] == "true" for r in seen.values())
+    finished = sum(all(cell in seen for cell in cells) for _, _, cells in schedule(plan))
     lines = ["# Instrumentation runs by project", "",
-             f"**{len(seen)} archived attempts · {retained} retained · {len(seen)-retained} excluded**", "",
+             f"**{finished} of {len(plan)} projects complete** · "
+             f"{len(seen)} of {sum(len(c) for _, _, c in schedule(plan))} attempts archived", "",
+             f"{retained} retained · {len(seen)-retained} excluded", "",
              "Each link opens a first attempt on GitHub. A dash means no audit has arrived yet. "
              "Check [Actions](https://github.com/"+REPO+"/actions) before interpreting a dash. "
              "An excluded attempt still counts toward the three planned repetitions.", "",
