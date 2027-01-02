@@ -22,7 +22,21 @@ The [MigrationCodelab API 26 and 29 jobs](https://github.com/android/codelab-and
 
 ### Supplemental API 26 checks
 
-[The first GMD API 26 job](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230450690/job/164843398321) failed at task creation. The Android Gradle plugin identified an experimental opt-in for this API level. The [supplemental workflow](../.github/workflows/MigrationCodelab-GMD-API26.yml) applies that single Gradle property on the command line and runs only the blocked API entry. Its [upstream diff](upstream/MigrationCodelab-GMD-API26.yml.diff) records the changes. These compatibility checks are outside the original 24 dispatches. Keep the original failures in the main table. Never pool timing from a single-entry workflow with the original dual-entry matrix.
+[The first GMD API 26 job](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230450690/job/164843398321) failed at task creation. The Android Gradle plugin identified an experimental opt-in for this API level. No supplemental run was submitted. The [optional supplemental workflow](../.github/workflows/MigrationCodelab-GMD-API26.yml) applies that single Gradle property on the command line and runs only the blocked API entry. Its [upstream diff](upstream/MigrationCodelab-GMD-API26.yml.diff) records the changes. These compatibility checks are outside the original 24 dispatches. Keep the original failures in the main table. Never pool timing from a single-entry workflow with the original dual-entry matrix.
+
+## Queue and maintenance
+
+[Run inventory and outcomes](https://github.com/behnamparsa/JSS-Experimental-Validation/tree/study/upstream-measurements-v1/data/upstream) · [Live GitHub queue](https://github.com/behnamparsa/JSS-Experimental-Validation/actions)
+
+Before further submissions, pause until the existing backlog drains. For new projects, use at most three projects at a time and at most 12 outstanding manual workflow runs in total, counting both running and waiting runs. One project round uses four slots. An API matrix counts as one workflow. Only start a full round if four slots are free.
+
+- Release one round per project, preserving the planned order. Inspect the completed jobs, device availability, source identity and exact test names before releasing the next round. Hold the affected project on failure or missing evidence.
+- Count outstanding pilot dispatches against capacity. Automatic telemetry recorders do not submit tests and are excluded from the manual count. Do not remove queued runs to hide failures.
+- Use a single operator. Run the read-only preflight immediately before each batch and recheck the remaining capacity if other submissions appear. The check leaves GitHub's manual controls unchanged. It cannot suspend work already accepted or prevent independent submissions.
+
+With the GitHub CLI signed in, run `python3 experiment/queue_check.py` for live counts. Add `--project KEY --round R1` to check admission of a planned first round. For R2 or R3 also provide `--registry PATH` pointing to the reviewed project run_registry.csv on the results branch. The check returns exit code 2 to hold a batch. A positive capacity check neither authorizes nor initiates any run.
+
+This operating limit was introduced after both projects' R1–R3 dispatches had been submitted. It applies to future batches.
 
 ## Measurement and review
 

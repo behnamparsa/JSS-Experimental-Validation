@@ -20,8 +20,10 @@ instrumentation testing execution styles in GitHub Actions.
 
 ## Current Phase
 
-Technical feasibility assessment.
+[Project-specific workflows and upstream diffs](experiment/README.md) · [Results by project and API](https://github.com/behnamparsa/JSS-Experimental-Validation/tree/study/upstream-measurements-v1/data/upstream) · [Dispatch limits and review procedure](experiment/README.md#queue-and-maintenance)
+
+MigrationCodelab and Aegis use workflows adapted from pinned upstream runs. The [shared-controller pilots](https://github.com/behnamparsa/JSS-Experimental-Validation/tree/study/paired-measurements-v1/data/extension) are separate.
 
 ## First Pilot Project
 
-AndBible/and-bible
+[AndBible/and-bible results](https://github.com/behnamparsa/JSS-Experimental-Validation/tree/study/andbible-measurements-v1/data/extension/andbible-v1)
