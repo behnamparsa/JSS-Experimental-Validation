@@ -1,0 +1,317 @@
+{
+  "schema_version": 3,
+  "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+  "source_repository": "T31n/Geto",
+  "source_commit": "5242167692c14f79d9e097ee180a748c9583a1ba",
+  "style": "GMD",
+  "phase": "study",
+  "repetition": "R2",
+  "include_in_measured_repetitions": true,
+  "attempt_api_url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/runs/53343440343/attempts/1",
+  "jobs_api_url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/runs/53343440343/attempts/1/jobs",
+  "run": {
+    "id": 53343440343,
+    "workflow_id": 477411725,
+    "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53343440343",
+    "head_sha": "7b2425400fcf9e5f1b4977229341f3ac1b07e85a",
+    "head_branch": "main",
+    "event": "workflow_dispatch",
+    "run_number": 2,
+    "run_attempt": 1,
+    "name": "geto / R2 / GMD",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2027-01-02T19:02:36Z",
+    "run_started_at": "2027-01-02T19:02:36Z",
+    "updated_at": "2027-01-02T19:05:29Z",
+    "path": ".github/workflows/Geto-GMD.yml",
+    "display_title": "geto / R2 / GMD"
+  },
+  "jobs": [
+    {
+      "id": 165201085459,
+      "name": "Android Test",
+      "run_id": 53343440343,
+      "run_attempt": 1,
+      "head_sha": "7b2425400fcf9e5f1b4977229341f3ac1b07e85a",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T19:02:37Z",
+      "started_at": "2027-01-02T19:02:55Z",
+      "completed_at": "2027-01-02T19:05:29Z",
+      "duration_s": 154,
+      "created_to_start_s": 18,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T19:02:55Z",
+          "completed_at": "2027-01-02T19:02:59Z",
+          "duration_s": 4
+        },
+        {
+          "number": 2,
+          "name": "Enable KVM",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T19:02:59Z",
+          "completed_at": "2027-01-02T19:02:59Z",
+          "duration_s": 0
+        },
+        {
+          "number": 3,
+          "name": "Checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T19:02:59Z",
+          "completed_at": "2027-01-02T19:03:01Z",
+          "duration_s": 2
+        },
+        {
+          "number": 4,
+          "name": "Make Gradle wrapper executable",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T19:03:01Z",
+          "completed_at": "2027-01-02T19:03:01Z",
+          "duration_s": 0
+        },
+        {
+          "number": 5,
+          "name": "Apply CI Gradle properties",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T19:03:01Z",
+          "completed_at": "2027-01-02T19:03:01Z",
+          "duration_s": 0
+        },
+        {
+          "number": 6,
+          "name": "Set up JDK 17",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T19:03:01Z",
+          "completed_at": "2027-01-02T19:03:05Z",
+          "duration_s": 4
+        },
+        {
+          "number": 7,
+          "name": "Set up Gradle",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T19:03:05Z",
+          "completed_at": "2027-01-02T19:03:14Z",
+          "duration_s": 9
+        },
+        {
+          "number": 8,
+          "name": "Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T19:03:14Z",
+          "completed_at": "2027-01-02T19:03:16Z",
+          "duration_s": 2
+        },
+        {
+          "number": 9,
+          "name": "Verify upstream test sources",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T19:03:16Z",
+          "completed_at": "2027-01-02T19:03:16Z",
+          "duration_s": 0
+        },
+        {
+          "number": 10,
+          "name": "Run instrumentation tests",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T19:03:16Z",
+          "completed_at": "2027-01-02T19:05:01Z",
+          "duration_s": 105
+        },
+        {
+          "number": 11,
+          "name": "Upload test reports",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T19:05:01Z",
+          "completed_at": "2027-01-02T19:05:03Z",
+          "duration_s": 2
+        },
+        {
+          "number": 12,
+          "name": "Verify executed methods",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T19:05:03Z",
+          "completed_at": "2027-01-02T19:05:03Z",
+          "duration_s": 0
+        },
+        {
+          "number": 13,
+          "name": "Save study evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T19:05:03Z",
+          "completed_at": "2027-01-02T19:05:04Z",
+          "duration_s": 1
+        },
+        {
+          "number": 23,
+          "name": "Post Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T19:05:04Z",
+          "completed_at": "2027-01-02T19:05:05Z",
+          "duration_s": 1
+        },
+        {
+          "number": 24,
+          "name": "Post Set up Gradle",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T19:05:05Z",
+          "completed_at": "2027-01-02T19:05:25Z",
+          "duration_s": 20
+        },
+        {
+          "number": 25,
+          "name": "Post Set up JDK 17",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T19:05:25Z",
+          "completed_at": "2027-01-02T19:05:25Z",
+          "duration_s": 0
+        },
+        {
+          "number": 26,
+          "name": "Post Checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T19:05:25Z",
+          "completed_at": "2027-01-02T19:05:26Z",
+          "duration_s": 1
+        },
+        {
+          "number": 27,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T19:05:26Z",
+          "completed_at": "2027-01-02T19:05:26Z",
+          "duration_s": 0
+        }
+      ],
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53343440343/job/165201085459"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 18483958233,
+      "name": "block-geto-R2-GMD-53343440343",
+      "digest": "sha256:fb8ef14cf56a8eae045c0074d88a845d608e6d46df1215cd4c4fc7e0dbecb046",
+      "size_in_bytes": 1650,
+      "created_at": "2027-01-02T19:05:04Z",
+      "expires_at": "2027-02-01T19:05:03Z",
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53343440343/artifacts/18483958233"
+    }
+  ],
+  "configuration": {
+    "key": "geto",
+    "root": ".",
+    "module": "data/room",
+    "variant": "Debug",
+    "workflow_blob": "97c2791142bd4c3e947cc804a07461f037e074f4",
+    "api_levels": [
+      "35"
+    ],
+    "upstream_workflow": "https://github.com/T31n/Geto/blob/5242167692c14f79d9e097ee180a748c9583a1ba/.github/workflows/Build.yml",
+    "workflow_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/blob/7b2425400fcf9e5f1b4977229341f3ac1b07e85a/.github/workflows/Geto-GMD.yml"
+  },
+  "timing": {
+    "created_to_start_s": 0,
+    "run_s": 173,
+    "before_job_s": 19,
+    "job_s": 154,
+    "after_job_s": 0
+  },
+  "instrumentation": {
+    "job_ids": [
+      165201085459
+    ],
+    "by_api": {
+      "35": {
+        "preparation_job_id": 165201085459,
+        "invocation_job_id": 165201085459,
+        "invocation_job_s": 154,
+        "api_job_span_s": 154,
+        "api_job_pre_s": 21,
+        "api_job_post_s": 28,
+        "pre_s": 40,
+        "window_s": 105,
+        "post_s": 28,
+        "within_job_pre_s": 21,
+        "within_job_post_s": 28,
+        "assembly_s": null,
+        "handoff_s": null,
+        "implementation_s": null,
+        "invocation_start": {
+          "job_id": 165201085459,
+          "step_number": 10,
+          "at": "2027-01-02T19:03:16Z"
+        },
+        "invocation_end": {
+          "job_id": 165201085459,
+          "step_number": 10,
+          "at": "2027-01-02T19:05:01Z"
+        },
+        "artifact_ids": [
+          18483958233
+        ]
+      }
+    }
+  },
+  "test_report": {
+    "basis": "Successful source and method verification steps and artifact metadata",
+    "artifact_contents_reviewed_by_collector": false
+  },
+  "registry": {
+    "source_repository": "T31n/Geto",
+    "style": "GMD",
+    "phase": "study",
+    "repetition": "R2",
+    "include_in_measured_repetitions": "true",
+    "run_id": "53343440343",
+    "run_attempt": "1",
+    "run_conclusion": "success",
+    "run_started_at": "2027-01-02T19:02:36Z",
+    "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+    "workflow_id": "477411725",
+    "workflow_path": ".github/workflows/Geto-GMD.yml",
+    "workflow_commit": "7b2425400fcf9e5f1b4977229341f3ac1b07e85a",
+    "source_commit": "5242167692c14f79d9e097ee180a748c9583a1ba",
+    "event": "workflow_dispatch",
+    "job_id": "165201085459",
+    "artifact_id": "18483958233",
+    "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53343440343",
+    "telemetry_path": "data/telemetry/53343440343/attempt-1.json"
+  },
+  "in_historical_dataset": false,
+  "inclusion": {
+    "scope": "within-project",
+    "technical_review": "CI verification passed",
+    "in_historical_dataset": false,
+    "pooled_inference": "pending study review"
+  },
+  "provenance": {
+    "series": "blocks-v1",
+    "block": 6,
+    "source_job": "https://github.com/T31n/Geto/actions/runs/45343906334/job/138273757377",
+    "case_basis": "upstream_connected_android_html_report",
+    "expected_methods": 1,
+    "audit": "data/blocks/geto/53343440343.json"
+  }
+}
