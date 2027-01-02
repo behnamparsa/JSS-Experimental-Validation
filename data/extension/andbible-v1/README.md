@@ -1,6 +1,6 @@
 # AndBible controlled measurements
 
-**1 of 12** planned first attempts recorded. Four configurations of one Android project, three technical repetitions each.
+**4 of 12** planned first attempts recorded. Four configurations of one Android project, three technical repetitions each.
 
 [AndBible source](https://github.com/AndBible/and-bible/tree/f2d85453c5801d9464fcd9bad959bd3b418a1fe0) · [Frozen workflows](https://github.com/behnamparsa/JSS-Experimental-Validation/tree/9c293ca987cde8bb551298ac1d90ba596aa4814b/.github/workflows) · [Study protocol](https://github.com/behnamparsa/JSS-Experimental-Validation/blob/9c293ca987cde8bb551298ac1d90ba596aa4814b/study/andbible/README.md)
 
@@ -13,6 +13,9 @@ All durations are seconds. The run link opens the exact GitHub Actions attempt. 
 | Order | Block | Style | Run | Cache | Workflow | Job interval | Pre | Window | Post | Implementation |
 | ---: | --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | 1 | R1 | Community | [53216050445](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53216050445/attempts/1) | miss | 602 | 598 | 38 | 535 | 29 | 535 |
+| 2 | R1 | GMD | [53217327628](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53217327628/attempts/1) | miss | 690 | 686 | 44 | 612 | 34 | 612 |
+| 3 | R1 | Third-Party | [53218651473](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53218651473/attempts/1) | miss | 660 | 655 | 551 | 103 | 6 | 613 |
+| 4 | R1 | Custom | [53219931009](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53219931009/attempts/1) | miss | 787 | 783 | 41 | 704 | 42 | 704 |
 
 ## How to read the timings
 

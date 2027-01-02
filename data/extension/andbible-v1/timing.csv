@@ -1,2 +1,5 @@
-order,repetition,style,run_id,conclusion,workload_match,test_result,cache_hit,runner_image,matrix_id,started_at,updated_at,review,run_s,before_job_s,job_s,after_job_s,pre_s,window_s,post_s,implementation_s,cache_restore_s,cache_save_s,handoff_s,assembly_s,window_pct
-1,R1,Community,53216050445,success,True,passed,miss,ubuntu26 20261220.41.1,,2027-01-01T23:25:46Z,2027-01-01T23:35:48Z,matched,602,3,598,1,38,535,29,535,1,23,0,,88.87
+order,repetition,style,run_id,conclusion,workload_match,test_result,cache_hit,runner_image,matrix_id,started_at,updated_at,review,run_s,before_job_s,job_s,after_job_s,pre_s,window_s,post_s,implementation_s,cache_restore_s,cache_save_s,handoff_s,assembly_s,window_pct,remote_job_s,build_job_s
+1,R1,Community,53216050445,success,True,passed,miss,ubuntu26 20261220.41.1,,2027-01-01T23:25:46Z,2027-01-01T23:35:48Z,matched,602,3,598,1,38,535,29,535,1,23,0,,88.87,,
+2,R1,GMD,53217327628,success,True,passed,miss,ubuntu26 20261220.41.1,,2027-01-01T23:37:03Z,2027-01-01T23:48:33Z,matched,690,4,686,0,44,612,34,612,1,27,0,,88.7,,
+3,R1,Third-Party,53218651473,success,True,aggregate_passed,miss,20261220.41.1,matrix-8o669cw5xteta,2027-01-01T23:49:03Z,2027-01-02T00:00:03Z,matched,660,4,655,1,551,103,6,613,1,15,2,472,15.61,121,532
+4,R1,Custom,53219931009,success,True,passed,miss,ubuntu26 20261220.41.1,,2027-01-02T00:00:43Z,2027-01-02T00:13:50Z,matched,787,3,783,1,41,704,42,704,1,38,0,,89.45,,

@@ -1,2 +1,5 @@
 run_id,style,repetition,technical_review,in_andbible_comparison,in_historical_dataset,pooled_inference
 53216050445,Community,R1,matched,True,False,pending study review
+53217327628,GMD,R1,matched,True,False,pending study review
+53218651473,Third-Party,R1,matched,True,False,pending study review
+53219931009,Custom,R1,matched,True,False,pending study review
