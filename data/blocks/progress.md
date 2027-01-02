@@ -1,8 +1,8 @@
 # Instrumentation runs by project
 
-**8 of 20 projects complete** · 96 of 204 attempts archived
+**8 of 20 projects complete** · 97 of 204 attempts archived
 
-88 retained · 8 excluded
+89 retained · 8 excluded
 
 Each link opens a first attempt on GitHub. A dash means no audit has arrived yet. Check [Actions](https://github.com/behnamparsa/JSS-Experimental-Validation/actions) before interpreting a dash. An excluded attempt still counts toward the three planned repetitions.
 
@@ -45,7 +45,7 @@ Each link opens a first attempt on GitHub. A dash means no audit has arrived yet
 | 3 | [DatePickerTimeline](https://github.com/rafsanjani/datepickertimeline/blob/6d5880c6a67e8df389c5705ad1c32ce8b1bfe811/.github/workflows/android.yml) | 29 | Community | — | — | — |
 | 3 | [DatePickerTimeline](https://github.com/rafsanjani/datepickertimeline/blob/6d5880c6a67e8df389c5705ad1c32ce8b1bfe811/.github/workflows/android.yml) | 29 | Custom | — | — | — |
 | 3 | [DatePickerTimeline](https://github.com/rafsanjani/datepickertimeline/blob/6d5880c6a67e8df389c5705ad1c32ce8b1bfe811/.github/workflows/android.yml) | 29 | GMD | — | — | — |
-| 3 | [DatePickerTimeline](https://github.com/rafsanjani/datepickertimeline/blob/6d5880c6a67e8df389c5705ad1c32ce8b1bfe811/.github/workflows/android.yml) | 29 | Firebase | — | — | — |
+| 3 | [DatePickerTimeline](https://github.com/rafsanjani/datepickertimeline/blob/6d5880c6a67e8df389c5705ad1c32ce8b1bfe811/.github/workflows/android.yml) | 29 | Firebase | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53297530950) | — | — |
 | 4 | [AndroidGifSearch](https://github.com/jaredsburrows/android-gif-search/blob/d2dbe07c6fca013aad2f781896c846b916f096bb/.github/workflows/build.yml) | 37 | Community | — | — | — |
 | 4 | [AndroidGifSearch](https://github.com/jaredsburrows/android-gif-search/blob/d2dbe07c6fca013aad2f781896c846b916f096bb/.github/workflows/build.yml) | 37 | Custom | — | — | — |
 | 4 | [ConnectBot](https://github.com/connectbot/connectbot/blob/aa42e3bfce0d6eb22cdbe75ca45c94bed81c2153/.github/workflows/ci.yml) | 29 | Community | — | — | — |
