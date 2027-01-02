@@ -1,0 +1,195 @@
+{
+  "schema_version": 3,
+  "project": "bluelineconsole",
+  "source_repository": "nhirokinet/bluelineconsole",
+  "source_commit": "cce537636648c054cf8bc7627c8f553399260aa2",
+  "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+  "phase": "study",
+  "repetition": "R1",
+  "style": "GMD",
+  "include_in_measured_repetitions": false,
+  "run": {
+    "id": 53243060595,
+    "workflow_id": 477400555,
+    "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53243060595",
+    "head_sha": "36194627c8c694c4ea64ce9a6ca1527e19c0014a",
+    "head_branch": "main",
+    "event": "workflow_dispatch",
+    "run_number": 1,
+    "run_attempt": 1,
+    "name": "Blocks / bluelineconsole / R1 / GMD",
+    "status": "completed",
+    "conclusion": "failure",
+    "created_at": "2027-01-02T03:37:22Z",
+    "run_started_at": "2027-01-02T03:37:22Z",
+    "updated_at": "2027-01-02T03:41:46Z",
+    "path": ".github/workflows/BlueLineConsole-GMD.yml",
+    "display_title": "Blocks / bluelineconsole / R1 / GMD"
+  },
+  "jobs": [
+    {
+      "id": 164882608550,
+      "name": "Android connectedCheck (36)",
+      "run_id": 53243060595,
+      "run_attempt": 1,
+      "head_sha": "36194627c8c694c4ea64ce9a6ca1527e19c0014a",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2027-01-02T03:37:23Z",
+      "started_at": "2027-01-02T03:37:25Z",
+      "completed_at": "2027-01-02T03:41:46Z",
+      "duration_s": 261,
+      "created_to_start_s": 2,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:37:26Z",
+          "completed_at": "2027-01-02T03:37:26Z",
+          "duration_s": 0
+        },
+        {
+          "number": 2,
+          "name": "checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:37:26Z",
+          "completed_at": "2027-01-02T03:37:27Z",
+          "duration_s": 1
+        },
+        {
+          "number": 3,
+          "name": "Enable KVM group perms",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:37:27Z",
+          "completed_at": "2027-01-02T03:37:27Z",
+          "duration_s": 0
+        },
+        {
+          "number": 4,
+          "name": "Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:37:27Z",
+          "completed_at": "2027-01-02T03:37:28Z",
+          "duration_s": 1
+        },
+        {
+          "number": 5,
+          "name": "Verify upstream test sources",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:37:28Z",
+          "completed_at": "2027-01-02T03:37:28Z",
+          "duration_s": 0
+        },
+        {
+          "number": 6,
+          "name": "Run instrumentation tests",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2027-01-02T03:37:28Z",
+          "completed_at": "2027-01-02T03:41:43Z",
+          "duration_s": 255
+        },
+        {
+          "number": 7,
+          "name": "Verify executed methods",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2027-01-02T03:41:43Z",
+          "completed_at": "2027-01-02T03:41:43Z",
+          "duration_s": 0
+        },
+        {
+          "number": 8,
+          "name": "Save study evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:41:43Z",
+          "completed_at": "2027-01-02T03:41:44Z",
+          "duration_s": 1
+        },
+        {
+          "number": 15,
+          "name": "Post Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:41:44Z",
+          "completed_at": "2027-01-02T03:41:44Z",
+          "duration_s": 0
+        },
+        {
+          "number": 16,
+          "name": "Post checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:41:44Z",
+          "completed_at": "2027-01-02T03:41:44Z",
+          "duration_s": 0
+        },
+        {
+          "number": 17,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:41:44Z",
+          "completed_at": "2027-01-02T03:41:44Z",
+          "duration_s": 0
+        }
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 18443253858,
+      "name": "block-bluelineconsole-R1-GMD-53243060595",
+      "digest": "sha256:ababdd7141979d012bc74d5ce921e9f3291c967022fa646be1474f84abb6f23b",
+      "size_in_bytes": 3568,
+      "created_at": "2027-01-02T03:41:43Z",
+      "expires_at": "2027-02-01T03:41:43Z",
+      "expired": false
+    }
+  ],
+  "timing": {
+    "created_to_start_s": 0,
+    "run_s": 264,
+    "before_job_s": 3,
+    "job_s": 261,
+    "after_job_s": 0,
+    "by_api": {
+      "36": {
+        "preparation_job_id": 164882608550,
+        "invocation_job_id": 164882608550,
+        "invocation_job_s": 261,
+        "api_job_span_s": 261,
+        "api_job_pre_s": 3,
+        "api_job_post_s": 3,
+        "pre_s": 6,
+        "window_s": 255,
+        "post_s": 3,
+        "within_job_pre_s": 3,
+        "within_job_post_s": 3,
+        "assembly_s": null,
+        "handoff_s": null,
+        "implementation_s": null,
+        "invocation_start": {
+          "job_id": 164882608550,
+          "step_number": 6,
+          "at": "2027-01-02T03:37:28Z"
+        },
+        "invocation_end": {
+          "job_id": 164882608550,
+          "step_number": 6,
+          "at": "2027-01-02T03:41:43Z"
+        }
+      }
+    }
+  },
+  "issues": [
+    "Workflow did not succeed"
+  ]
+}
