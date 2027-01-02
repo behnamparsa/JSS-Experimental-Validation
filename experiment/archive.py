@@ -12,6 +12,9 @@ FIREBASE = ".github/workflows/andbible-study-firebase.yml"
 TITLE = re.compile(r"Upstream / (migration|aegis) / (R[123]) / (Firebase|Community|Custom|GMD)")
 
 
+COMPAT = re.compile(r"Compatibility / (migration) / (R[123]) / (GMD) / API 26")
+
+
 def api(path, body=None):
     """No redirects, write retries or user-selected hosts."""
     headers = {"Authorization": "Bearer " + os.environ["GH_TOKEN"],
@@ -87,7 +90,8 @@ def collect(rid):
         raise ValueError("Invalid run ID")
     path = f"actions/runs/{rid}"
     run = api(path)
-    match = TITLE.fullmatch(run["display_title"])
+    special = COMPAT.fullmatch(run["display_title"])
+    match = special or TITLE.fullmatch(run["display_title"])
     if not (match and run["id"] == int(rid) and run["status"] == "completed"
             and run["event"] == "workflow_dispatch"
             and run["actor"]["id"] == 66279475 and run["run_attempt"] == 1
@@ -98,6 +102,8 @@ def collect(rid):
     project, rep, style = match.groups()
     name = "MigrationCodelab" if project == "migration" else "Aegis"
     expected = FIREBASE if style == "Firebase" else f".github/workflows/{name}-{style}.yml"
+    if special:
+        expected = ".github/workflows/MigrationCodelab-GMD-API26.yml"
     if run["path"] != expected:
         raise ValueError("Workflow path does not match dispatch title")
 
@@ -135,6 +141,8 @@ def collect(rid):
 def archive(rid):
     snapshot = collect(rid)
     dest = f"data/upstream/{snapshot['project']}-v1/telemetry/{rid}.json"
+    if COMPAT.fullmatch(snapshot["run"]["display_title"]):
+        dest = f"data/upstream/compatibility/telemetry/{rid}.json"
     raw = json.dumps(snapshot, indent=2, allow_nan=False) + "\n"
     # Deliberately omit the file SHA. GitHub will refuse any replacement.
     api("contents/" + dest, {"branch": BRANCH, "message": f"Record upstream study run {rid}",

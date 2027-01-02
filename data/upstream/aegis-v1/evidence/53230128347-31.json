@@ -1,0 +1,35 @@
+{
+  "project": "aegis",
+  "repetition": "R1",
+  "style": "GMD",
+  "run_id": 53230128347,
+  "api": "31",
+  "controller_sha": "c1e12e4f9b3c4aae7f85adef3d3a2e9da6a403ee",
+  "source_sha": "d5b5246efee1fa2c0cf2466e3df87a4f8b33a2f8",
+  "artifacts": [
+    {
+      "id": 18436753835,
+      "name": "upstream-aegis-GMD-R1-api-31-53230128347",
+      "digest": "sha256:cb5d4c4f3309d0713041bc67f1246948e4765d6d86a2d97dbcba0c93cbdd8a68",
+      "size_in_bytes": 170,
+      "created_at": "2027-01-02T01:33:53Z",
+      "expires_at": "2027-02-01T01:33:52Z",
+      "expired": false
+    }
+  ],
+  "issues": [
+    "Source identity mismatch or unavailable",
+    "Invalid or incomplete emulator evidence"
+  ],
+  "source_verified": false,
+  "workload_match": false,
+  "cases": [],
+  "counts": {},
+  "verdict": "unverified",
+  "xml_match": null,
+  "matrix_id": "",
+  "matrix_outcome": "",
+  "abi": "",
+  "abi_basis": "",
+  "runner_image": ""
+}

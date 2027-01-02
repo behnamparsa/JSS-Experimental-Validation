@@ -48,7 +48,7 @@
            persist-credentials: false
  
        - name: Copy CI gradle.properties
-@@ -59,6 +64,7 @@
+@@ -59,13 +64,21 @@
            path: ${{ env.SAMPLE_PATH }}/app/build/reports
  
    test:
@@ -56,7 +56,9 @@
      needs: build
      runs-on: ubuntu-latest
      timeout-minutes: 30
-@@ -66,6 +72,11 @@
+     strategy:
++      # Preserve upstream API 26 as a compatibility probe without cancelling supported API 29.
++      fail-fast: false
        matrix:
          api-level: [26, 29]
  
@@ -68,7 +70,7 @@
      steps:
        # https://github.blog/changelog/2023-02-23-hardware-accelerated-android-virtualization-on-actions-windows-and-linux-larger-hosted-runners
        - name: Enable KVM group perms
-@@ -78,6 +89,8 @@
+@@ -78,6 +91,8 @@
        - name: Checkout
          uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
          with:
@@ -77,7 +79,7 @@
            persist-credentials: false
  
        - name: Copy CI gradle.properties
-@@ -91,18 +104,48 @@
+@@ -91,18 +106,48 @@
  
        - uses: gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c # v6.4.1
  

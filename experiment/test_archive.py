@@ -48,6 +48,19 @@ class ArchiveTest(unittest.TestCase):
                 "actions/runs/17/attempts/1/jobs?per_page=100": dict(total_count=len(self.jobs), jobs=self.jobs),
                 "actions/runs/17/artifacts?per_page=100": dict(total_count=1, artifacts=[self.item])}[path]
 
+    def test_isolate_compatibility(self):
+        self.run.update(display_title="Compatibility / migration / R1 / GMD / API 26",
+                        path=".github/workflows/MigrationCodelab-GMD-API26.yml")
+        self.jobs = [job(10, 39, "test (26)", "Run instrumentation tests")]
+        archive.archive("17")
+        path, body = self.writes[0]
+        self.assertEqual(path, "contents/data/upstream/compatibility/telemetry/17.json")
+        snap = json.loads(base64.b64decode(body["content"]))
+        self.assertEqual(snap["timing"]["by_api"]["26"]["window_s"], 27)
+        self.run.update(path=".github/workflows/MigrationCodelab-GMD.yml")
+        with self.assertRaises(ValueError):
+            archive.collect("17")
+
     def test_create_and_redact(self):
         archive.archive("17")
         (path, body), = self.writes

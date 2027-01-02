@@ -30,7 +30,10 @@ def verify(project, sourcefile):
         assert variant.get("env") == baseline.get("env")
         assert list(jobs) == list(original_jobs) == ["build","test"]
         for job in jobs:
-            current = jobs[job]
+            current = dict(jobs[job])
+            if project == "MigrationCodelab" and style == "GMD" and job == "test":
+                current["strategy"] = dict(current["strategy"])
+                assert current["strategy"].pop("fail-fast") == "false"
             assert {k:v for k,v in current.items() if k not in ("steps","env","if")} == {
                 k:v for k,v in original_jobs[job].items() if k!="steps"}
             original_steps = original_jobs[job]["steps"]
