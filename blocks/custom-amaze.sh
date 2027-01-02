@@ -18,12 +18,7 @@ image_dir="system-images/android-$api/$IMAGE_TARGET/$abi"
 serial=emulator-5554
 log="${RUNNER_TEMP:?}/$avd.log"
 test "$(uname -m)" = x86_64
-sdkmanager --install 'build-tools;37.0.0' platform-tools "platforms;android-$api" </dev/null
-sdkmanager --install emulator --channel="$SDK_CHANNEL" </dev/null
-# The upstream emulator action handles the licence for this exact API 28 image.
-[[ "$image/$SDK_CHANNEL" == 'system-images;android-28;default;x86_64/3' ]]
-printf 'y\n' | sdkmanager --install "$image" --channel="$SDK_CHANNEL"
-test -s "$sdk/$image_dir/system.img" || { echo "::error::Missing $image"; exit 1; }
+bash "$(dirname "${BASH_SOURCE[0]}")/amaze-sdk.sh"
 avdmanager create avd --sdcard 100M --force -n "$avd" --package "$image" "${avd_args[@]}" <<< 'no'
 ini="$ANDROID_AVD_HOME/$avd.avd/config.ini"
 test -s "$ini"

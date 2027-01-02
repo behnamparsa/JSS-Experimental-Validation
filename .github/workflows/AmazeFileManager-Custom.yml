@@ -9,7 +9,7 @@ on:
         required: true
         type: choice
         default: R1
-        options: [R1, R2, R3, R1-fix1-53314273724]
+        options: [R1, R2, R3, R1-fix2-53314273724]
 
 permissions:
   contents: read
@@ -31,7 +31,7 @@ jobs:
       PROJECT_KEY: amazefilemanager
       API_LEVEL: '28'
       STYLE: Custom
-      SLOT: ${{ inputs.slot == 'R1-fix1-53314273724' && 'R1' || inputs.slot }}
+      SLOT: ${{ inputs.slot == 'R1-fix2-53314273724' && 'R1' || inputs.slot }}
       ROOT: .
       UPSTREAM: TeamAmaze/AmazeFileManager
       REVISION: 26d5d9df14163bb74b57bb927a44d60098d6394f
