@@ -42,3 +42,4 @@ block,project,slot,style,run_id,workflow_result,retained,started_at,waiting_s,jo
 2,diaguard,R1,Community,53254316683,success,true,2027-01-02T05:29:13Z,3,1149,704,data/blocks/diaguard/53254316683.json
 2,twire,R1,Community,53254349300,success,true,2027-01-02T05:29:34Z,859,425,295,data/blocks/twire/53254349300.json
 2,catima,R1,Community,53254322884,success,true,2027-01-02T05:29:17Z,690,667,253,data/blocks/catima/53254322884.json
+2,catima,R1,GMD,53254332906,success,true,2027-01-02T05:29:23Z,1354,484,152,data/blocks/catima/53254332906.json
