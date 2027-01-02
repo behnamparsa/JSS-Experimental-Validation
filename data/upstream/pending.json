@@ -80,13 +80,13 @@
   {
     "id": 53230508661,
     "display_title": "Upstream / aegis / R1 / Custom",
-    "status": "in_progress",
+    "status": "completed",
     "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf",
     "path": ".github/workflows/Aegis-Custom.yml",
     "run_attempt": 1,
     "event": "workflow_dispatch",
     "head_branch": "main",
-    "conclusion": null,
+    "conclusion": "success",
     "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230508661",
     "created_at": "2027-01-02T01:37:20Z"
   },
@@ -106,7 +106,7 @@
   {
     "id": 53230547640,
     "display_title": "Upstream / aegis / R1 / Firebase",
-    "status": "pending",
+    "status": "in_progress",
     "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf",
     "path": ".github/workflows/andbible-study-firebase.yml",
     "run_attempt": 1,
@@ -171,13 +171,13 @@
   {
     "id": 53230700744,
     "display_title": "Upstream / migration / R2 / Community",
-    "status": "in_progress",
+    "status": "completed",
     "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf",
     "path": ".github/workflows/MigrationCodelab-Community.yml",
     "run_attempt": 1,
     "event": "workflow_dispatch",
     "head_branch": "main",
-    "conclusion": null,
+    "conclusion": "success",
     "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230700744",
     "created_at": "2027-01-02T01:39:10Z"
   },
@@ -197,13 +197,13 @@
   {
     "id": 53230736224,
     "display_title": "Upstream / migration / R2 / GMD",
-    "status": "pending",
+    "status": "completed",
     "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf",
     "path": ".github/workflows/MigrationCodelab-GMD.yml",
     "run_attempt": 1,
     "event": "workflow_dispatch",
     "head_branch": "main",
-    "conclusion": null,
+    "conclusion": "failure",
     "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230736224",
     "created_at": "2027-01-02T01:39:31Z"
   },
@@ -223,13 +223,13 @@
   {
     "id": 53230851870,
     "display_title": "Upstream / migration / R3 / GMD",
-    "status": "pending",
+    "status": "completed",
     "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf",
     "path": ".github/workflows/MigrationCodelab-GMD.yml",
     "run_attempt": 1,
     "event": "workflow_dispatch",
     "head_branch": "main",
-    "conclusion": null,
+    "conclusion": "failure",
     "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230851870",
     "created_at": "2027-01-02T01:40:31Z"
   },
@@ -249,7 +249,7 @@
   {
     "id": 53230890498,
     "display_title": "Upstream / migration / R3 / Custom",
-    "status": "pending",
+    "status": "in_progress",
     "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf",
     "path": ".github/workflows/MigrationCodelab-Custom.yml",
     "run_attempt": 1,

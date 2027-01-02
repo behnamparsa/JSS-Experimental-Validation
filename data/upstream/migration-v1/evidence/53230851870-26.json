@@ -1,0 +1,34 @@
+{
+  "project": "migration",
+  "repetition": "R3",
+  "style": "GMD",
+  "run_id": 53230851870,
+  "api": "26",
+  "controller_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf",
+  "source_sha": "11b4c9d97d6bb0b2676b1fed6f0a8f2653a6a18c",
+  "artifacts": [
+    {
+      "id": 18438767974,
+      "name": "upstream-migration-GMD-R3-api-26-53230851870",
+      "digest": "sha256:9d6436a08ad9d0aa62841b22f564b5cccb7fb8310d1d9b24b31553a8d73dea56",
+      "size_in_bytes": 1430,
+      "created_at": "2027-01-02T02:03:20Z",
+      "expires_at": "2027-02-01T02:03:19Z",
+      "expired": false
+    }
+  ],
+  "issues": [
+    "Invalid or incomplete emulator evidence"
+  ],
+  "source_verified": true,
+  "workload_match": false,
+  "cases": [],
+  "counts": {},
+  "verdict": "unverified",
+  "xml_match": null,
+  "matrix_id": "",
+  "matrix_outcome": "",
+  "abi": "",
+  "abi_basis": "",
+  "runner_image": "20261220.41.1"
+}
