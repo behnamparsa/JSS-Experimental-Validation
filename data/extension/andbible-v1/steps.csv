@@ -87,3 +87,91 @@ order,run_id,style,repetition,job_id,job_name,number,name,conclusion,started_at,
 4,53219931009,Custom,R1,164807870940,AndBible / Custom / API 31,25,Post Set up Zulu JDK 17,success,2027-01-02T00:13:47Z,2027-01-02T00:13:48Z,1
 4,53219931009,Custom,R1,164807870940,AndBible / Custom / API 31,26,Post Check out the verified AndBible revision,success,2027-01-02T00:13:48Z,2027-01-02T00:13:48Z,0
 4,53219931009,Custom,R1,164807870940,AndBible / Custom / API 31,27,Complete job,success,2027-01-02T00:13:48Z,2027-01-02T00:13:48Z,0
+5,53221441885,GMD,R2,164812820574,AndBible / GMD / API 31,1,Set up job,success,2027-01-02T00:14:25Z,2027-01-02T00:14:26Z,1
+5,53221441885,GMD,R2,164812820574,AndBible / GMD / API 31,2,Check out the verified AndBible revision,success,2027-01-02T00:14:26Z,2027-01-02T00:14:47Z,21
+5,53221441885,GMD,R2,164812820574,AndBible / GMD / API 31,3,Verify source and record the study identity,success,2027-01-02T00:14:47Z,2027-01-02T00:14:47Z,0
+5,53221441885,GMD,R2,164812820574,AndBible / GMD / API 31,4,Set up Zulu JDK 17,success,2027-01-02T00:14:47Z,2027-01-02T00:14:51Z,4
+5,53221441885,GMD,R2,164812820574,AndBible / GMD / API 31,5,Set up Node.js 24,success,2027-01-02T00:14:51Z,2027-01-02T00:14:52Z,1
+5,53221441885,GMD,R2,164812820574,AndBible / GMD / API 31,6,Cache Gradle dependencies within this style,success,2027-01-02T00:14:52Z,2027-01-02T00:15:13Z,21
+5,53221441885,GMD,R2,164812820574,AndBible / GMD / API 31,7,Record cache status,success,2027-01-02T00:15:13Z,2027-01-02T00:15:13Z,0
+5,53221441885,GMD,R2,164812820574,AndBible / GMD / API 31,8,Check out the study verifier at the controller revision,success,2027-01-02T00:15:13Z,2027-01-02T00:15:15Z,2
+5,53221441885,GMD,R2,164812820574,AndBible / GMD / API 31,9,Enable KVM for the emulator,success,2027-01-02T00:15:15Z,2027-01-02T00:15:15Z,0
+5,53221441885,GMD,R2,164812820574,AndBible / GMD / API 31,10,Run instrumentation tests,success,2027-01-02T00:15:15Z,2027-01-02T00:17:39Z,144
+5,53221441885,GMD,R2,164812820574,AndBible / GMD / API 31,11,"Check executed test identities, skips and outcome",success,2027-01-02T00:17:39Z,2027-01-02T00:17:39Z,0
+5,53221441885,GMD,R2,164812820574,AndBible / GMD / API 31,12,Archive run evidence and Android reports,success,2027-01-02T00:17:39Z,2027-01-02T00:17:40Z,1
+5,53221441885,GMD,R2,164812820574,AndBible / GMD / API 31,13,Prepare Gradle cache for saving,success,2027-01-02T00:17:40Z,2027-01-02T00:17:40Z,0
+5,53221441885,GMD,R2,164812820574,AndBible / GMD / API 31,22,Post Check out the study verifier at the controller revision,success,2027-01-02T00:17:40Z,2027-01-02T00:17:40Z,0
+5,53221441885,GMD,R2,164812820574,AndBible / GMD / API 31,23,Post Cache Gradle dependencies within this style,success,2027-01-02T00:17:40Z,2027-01-02T00:17:42Z,2
+5,53221441885,GMD,R2,164812820574,AndBible / GMD / API 31,24,Post Set up Node.js 24,success,2027-01-02T00:17:42Z,2027-01-02T00:17:42Z,0
+5,53221441885,GMD,R2,164812820574,AndBible / GMD / API 31,25,Post Set up Zulu JDK 17,success,2027-01-02T00:17:42Z,2027-01-02T00:17:42Z,0
+5,53221441885,GMD,R2,164812820574,AndBible / GMD / API 31,26,Post Check out the verified AndBible revision,success,2027-01-02T00:17:42Z,2027-01-02T00:17:43Z,1
+5,53221441885,GMD,R2,164812820574,AndBible / GMD / API 31,27,Complete job,success,2027-01-02T00:17:43Z,2027-01-02T00:17:43Z,0
+6,53221881902,Third-Party,R2,164814236404,Build AndBible APKs,1,Set up job,success,2027-01-02T00:18:22Z,2027-01-02T00:18:23Z,1
+6,53221881902,Third-Party,R2,164814236404,Build AndBible APKs,2,Check out the verified AndBible revision,success,2027-01-02T00:18:23Z,2027-01-02T00:18:42Z,19
+6,53221881902,Third-Party,R2,164814236404,Build AndBible APKs,3,Verify source and record the study identity,success,2027-01-02T00:18:42Z,2027-01-02T00:18:42Z,0
+6,53221881902,Third-Party,R2,164814236404,Build AndBible APKs,4,Set up Zulu JDK 17,success,2027-01-02T00:18:42Z,2027-01-02T00:18:47Z,5
+6,53221881902,Third-Party,R2,164814236404,Build AndBible APKs,5,Set up Node.js 24,success,2027-01-02T00:18:47Z,2027-01-02T00:18:48Z,1
+6,53221881902,Third-Party,R2,164814236404,Build AndBible APKs,6,Cache Gradle dependencies within this style,success,2027-01-02T00:18:48Z,2027-01-02T00:19:02Z,14
+6,53221881902,Third-Party,R2,164814236404,Build AndBible APKs,7,Record cache status,success,2027-01-02T00:19:02Z,2027-01-02T00:19:02Z,0
+6,53221881902,Third-Party,R2,164814236404,Build AndBible APKs,8,Build the same debug variant and its full instrumentation suite,success,2027-01-02T00:19:02Z,2027-01-02T00:20:04Z,62
+6,53221881902,Third-Party,R2,164814236404,Build AndBible APKs,9,Identify the APK pair and record build provenance,success,2027-01-02T00:20:04Z,2027-01-02T00:20:04Z,0
+6,53221881902,Third-Party,R2,164814236404,Build AndBible APKs,10,Save only the two debug APKs and manifest for one day,success,2027-01-02T00:20:04Z,2027-01-02T00:20:05Z,1
+6,53221881902,Third-Party,R2,164814236404,Build AndBible APKs,11,Save build context,success,2027-01-02T00:20:05Z,2027-01-02T00:20:06Z,1
+6,53221881902,Third-Party,R2,164814236404,Build AndBible APKs,12,Prepare Gradle cache for saving,success,2027-01-02T00:20:06Z,2027-01-02T00:20:06Z,0
+6,53221881902,Third-Party,R2,164814236404,Build AndBible APKs,21,Post Cache Gradle dependencies within this style,success,2027-01-02T00:20:06Z,2027-01-02T00:20:10Z,4
+6,53221881902,Third-Party,R2,164814236404,Build AndBible APKs,22,Post Set up Node.js 24,success,2027-01-02T00:20:10Z,2027-01-02T00:20:10Z,0
+6,53221881902,Third-Party,R2,164814236404,Build AndBible APKs,23,Post Set up Zulu JDK 17,success,2027-01-02T00:20:10Z,2027-01-02T00:20:10Z,0
+6,53221881902,Third-Party,R2,164814236404,Build AndBible APKs,24,Post Check out the verified AndBible revision,success,2027-01-02T00:20:10Z,2027-01-02T00:20:11Z,1
+6,53221881902,Third-Party,R2,164814236404,Build AndBible APKs,25,Complete job,success,2027-01-02T00:20:11Z,2027-01-02T00:20:11Z,0
+6,53221881902,Third-Party,R2,164814909861,Firebase Test Lab / AndBible / API 31,1,Set up job,success,2027-01-02T00:20:15Z,2027-01-02T00:20:17Z,2
+6,53221881902,Third-Party,R2,164814909861,Firebase Test Lab / AndBible / API 31,2,Check out only the trusted study scripts,success,2027-01-02T00:20:17Z,2027-01-02T00:20:18Z,1
+6,53221881902,Third-Party,R2,164814909861,Firebase Test Lab / AndBible / API 31,3,Validate the repository variable JSS_FTL_CONFIG,success,2027-01-02T00:20:18Z,2027-01-02T00:20:18Z,0
+6,53221881902,Third-Party,R2,164814909861,Firebase Test Lab / AndBible / API 31,4,Download this run's APK pair without running project code,success,2027-01-02T00:20:18Z,2027-01-02T00:20:22Z,4
+6,53221881902,Third-Party,R2,164814909861,Firebase Test Lab / AndBible / API 31,5,Set up Google Cloud CLI,success,2027-01-02T00:20:22Z,2027-01-02T00:20:27Z,5
+6,53221881902,Third-Party,R2,164814909861,Firebase Test Lab / AndBible / API 31,6,Authenticate with a short-lived Google token,success,2027-01-02T00:20:27Z,2027-01-02T00:20:27Z,0
+6,53221881902,Third-Party,R2,164814909861,Firebase Test Lab / AndBible / API 31,7,"Verify Firebase access, device availability and any APK pair",success,2027-01-02T00:20:27Z,2027-01-02T00:20:29Z,2
+6,53221881902,Third-Party,R2,164814909861,Firebase Test Lab / AndBible / API 31,8,Reserve this repetition once,success,2027-01-02T00:20:29Z,2027-01-02T00:20:31Z,2
+6,53221881902,Third-Party,R2,164814909861,Firebase Test Lab / AndBible / API 31,9,Run instrumentation tests,success,2027-01-02T00:20:31Z,2027-01-02T00:22:48Z,137
+6,53221881902,Third-Party,R2,164814909861,Firebase Test Lab / AndBible / API 31,10,"Check matrix identity, case IDs and aggregate outcome",success,2027-01-02T00:22:48Z,2027-01-02T00:22:49Z,1
+6,53221881902,Third-Party,R2,164814909861,Firebase Test Lab / AndBible / API 31,11,Save redacted build and matrix evidence,success,2027-01-02T00:22:49Z,2027-01-02T00:22:50Z,1
+6,53221881902,Third-Party,R2,164814909861,Firebase Test Lab / AndBible / API 31,21,Post Authenticate with a short-lived Google token,success,2027-01-02T00:22:50Z,2027-01-02T00:22:50Z,0
+6,53221881902,Third-Party,R2,164814909861,Firebase Test Lab / AndBible / API 31,22,Post Check out only the trusted study scripts,success,2027-01-02T00:22:50Z,2027-01-02T00:22:50Z,0
+6,53221881902,Third-Party,R2,164814909861,Firebase Test Lab / AndBible / API 31,23,Complete job,success,2027-01-02T00:22:50Z,2027-01-02T00:22:50Z,0
+7,53222429555,Custom,R2,164816048610,AndBible / Custom / API 31,1,Set up job,success,2027-01-02T00:23:23Z,2027-01-02T00:23:25Z,2
+7,53222429555,Custom,R2,164816048610,AndBible / Custom / API 31,2,Check out the verified AndBible revision,success,2027-01-02T00:23:25Z,2027-01-02T00:23:59Z,34
+7,53222429555,Custom,R2,164816048610,AndBible / Custom / API 31,3,Verify source and record the study identity,success,2027-01-02T00:23:59Z,2027-01-02T00:23:59Z,0
+7,53222429555,Custom,R2,164816048610,AndBible / Custom / API 31,4,Set up Zulu JDK 17,success,2027-01-02T00:23:59Z,2027-01-02T00:24:04Z,5
+7,53222429555,Custom,R2,164816048610,AndBible / Custom / API 31,5,Set up Node.js 24,success,2027-01-02T00:24:04Z,2027-01-02T00:24:07Z,3
+7,53222429555,Custom,R2,164816048610,AndBible / Custom / API 31,6,Cache Gradle dependencies within this style,success,2027-01-02T00:24:07Z,2027-01-02T00:24:28Z,21
+7,53222429555,Custom,R2,164816048610,AndBible / Custom / API 31,7,Record cache status,success,2027-01-02T00:24:28Z,2027-01-02T00:24:28Z,0
+7,53222429555,Custom,R2,164816048610,AndBible / Custom / API 31,8,Check out the study verifier at the controller revision,success,2027-01-02T00:24:28Z,2027-01-02T00:24:29Z,1
+7,53222429555,Custom,R2,164816048610,AndBible / Custom / API 31,9,Enable KVM for the emulator,success,2027-01-02T00:24:29Z,2027-01-02T00:24:29Z,0
+7,53222429555,Custom,R2,164816048610,AndBible / Custom / API 31,10,Run instrumentation tests,success,2027-01-02T00:24:29Z,2027-01-02T00:27:26Z,177
+7,53222429555,Custom,R2,164816048610,AndBible / Custom / API 31,11,"Check executed test identities, skips and outcome",success,2027-01-02T00:27:26Z,2027-01-02T00:27:26Z,0
+7,53222429555,Custom,R2,164816048610,AndBible / Custom / API 31,12,Archive run evidence and Android reports,success,2027-01-02T00:27:26Z,2027-01-02T00:27:28Z,2
+7,53222429555,Custom,R2,164816048610,AndBible / Custom / API 31,13,Prepare Gradle cache for saving,success,2027-01-02T00:27:28Z,2027-01-02T00:27:28Z,0
+7,53222429555,Custom,R2,164816048610,AndBible / Custom / API 31,22,Post Check out the study verifier at the controller revision,success,2027-01-02T00:27:28Z,2027-01-02T00:27:28Z,0
+7,53222429555,Custom,R2,164816048610,AndBible / Custom / API 31,23,Post Cache Gradle dependencies within this style,success,2027-01-02T00:27:28Z,2027-01-02T00:27:32Z,4
+7,53222429555,Custom,R2,164816048610,AndBible / Custom / API 31,24,Post Set up Node.js 24,success,2027-01-02T00:27:32Z,2027-01-02T00:27:32Z,0
+7,53222429555,Custom,R2,164816048610,AndBible / Custom / API 31,25,Post Set up Zulu JDK 17,success,2027-01-02T00:27:32Z,2027-01-02T00:27:33Z,1
+7,53222429555,Custom,R2,164816048610,AndBible / Custom / API 31,26,Post Check out the verified AndBible revision,success,2027-01-02T00:27:33Z,2027-01-02T00:27:33Z,0
+7,53222429555,Custom,R2,164816048610,AndBible / Custom / API 31,27,Complete job,success,2027-01-02T00:27:33Z,2027-01-02T00:27:33Z,0
+8,53222973998,Community,R2,164817835104,AndBible / Community / API 31,1,Set up job,success,2027-01-02T00:28:26Z,2027-01-02T00:28:28Z,2
+8,53222973998,Community,R2,164817835104,AndBible / Community / API 31,2,Check out the verified AndBible revision,success,2027-01-02T00:28:28Z,2027-01-02T00:28:52Z,24
+8,53222973998,Community,R2,164817835104,AndBible / Community / API 31,3,Verify source and record the study identity,success,2027-01-02T00:28:52Z,2027-01-02T00:28:52Z,0
+8,53222973998,Community,R2,164817835104,AndBible / Community / API 31,4,Set up Zulu JDK 17,success,2027-01-02T00:28:52Z,2027-01-02T00:28:58Z,6
+8,53222973998,Community,R2,164817835104,AndBible / Community / API 31,5,Set up Node.js 24,success,2027-01-02T00:28:58Z,2027-01-02T00:28:59Z,1
+8,53222973998,Community,R2,164817835104,AndBible / Community / API 31,6,Cache Gradle dependencies within this style,success,2027-01-02T00:28:59Z,2027-01-02T00:29:25Z,26
+8,53222973998,Community,R2,164817835104,AndBible / Community / API 31,7,Record cache status,success,2027-01-02T00:29:25Z,2027-01-02T00:29:25Z,0
+8,53222973998,Community,R2,164817835104,AndBible / Community / API 31,8,Check out the study verifier at the controller revision,success,2027-01-02T00:29:25Z,2027-01-02T00:29:27Z,2
+8,53222973998,Community,R2,164817835104,AndBible / Community / API 31,9,Enable KVM for the emulator,success,2027-01-02T00:29:27Z,2027-01-02T00:29:27Z,0
+8,53222973998,Community,R2,164817835104,AndBible / Community / API 31,10,Run instrumentation tests,success,2027-01-02T00:29:27Z,2027-01-02T00:32:19Z,172
+8,53222973998,Community,R2,164817835104,AndBible / Community / API 31,11,"Check executed test identities, skips and outcome",success,2027-01-02T00:32:19Z,2027-01-02T00:32:19Z,0
+8,53222973998,Community,R2,164817835104,AndBible / Community / API 31,12,Archive run evidence and Android reports,success,2027-01-02T00:32:19Z,2027-01-02T00:32:20Z,1
+8,53222973998,Community,R2,164817835104,AndBible / Community / API 31,13,Prepare Gradle cache for saving,success,2027-01-02T00:32:20Z,2027-01-02T00:32:20Z,0
+8,53222973998,Community,R2,164817835104,AndBible / Community / API 31,22,Post Check out the study verifier at the controller revision,success,2027-01-02T00:32:20Z,2027-01-02T00:32:21Z,1
+8,53222973998,Community,R2,164817835104,AndBible / Community / API 31,23,Post Cache Gradle dependencies within this style,success,2027-01-02T00:32:21Z,2027-01-02T00:32:24Z,3
+8,53222973998,Community,R2,164817835104,AndBible / Community / API 31,24,Post Set up Node.js 24,success,2027-01-02T00:32:24Z,2027-01-02T00:32:24Z,0
+8,53222973998,Community,R2,164817835104,AndBible / Community / API 31,25,Post Set up Zulu JDK 17,success,2027-01-02T00:32:24Z,2027-01-02T00:32:24Z,0
+8,53222973998,Community,R2,164817835104,AndBible / Community / API 31,26,Post Check out the verified AndBible revision,success,2027-01-02T00:32:24Z,2027-01-02T00:32:24Z,0
+8,53222973998,Community,R2,164817835104,AndBible / Community / API 31,27,Complete job,success,2027-01-02T00:32:24Z,2027-01-02T00:32:24Z,0

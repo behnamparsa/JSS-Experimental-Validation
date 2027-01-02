@@ -1,0 +1,410 @@
+{
+  "registry": {
+    "source_repository": "AndBible/and-bible",
+    "style": "Third-Party",
+    "phase": "study",
+    "repetition": "R2",
+    "include_in_measured_repetitions": "false",
+    "run_id": "53221881902",
+    "run_attempt": 1,
+    "run_conclusion": "success",
+    "run_started_at": "2027-01-02T00:18:18Z",
+    "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+    "workflow_id": 477215209,
+    "workflow_path": ".github/workflows/andbible-study-firebase.yml",
+    "workflow_commit": "9c293ca987cde8bb551298ac1d90ba596aa4814b",
+    "source_commit": "f2d85453c5801d9464fcd9bad959bd3b418a1fe0",
+    "event": "workflow_dispatch",
+    "job_id": "164814236404|164814909861",
+    "artifact_id": 18433959871,
+    "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53221881902",
+    "telemetry_path": "data/extension/andbible-v1/telemetry/53221881902.json"
+  },
+  "workflow_blob_sha": "ed1785c7544180f005b7252f0a5b02854b543622",
+  "run": {
+    "id": 53221881902,
+    "workflow_id": 477215209,
+    "run_number": 3,
+    "run_attempt": 1,
+    "name": "AndBible / Firebase / R2",
+    "display_title": "AndBible / Firebase / R2",
+    "path": ".github/workflows/andbible-study-firebase.yml",
+    "head_sha": "9c293ca987cde8bb551298ac1d90ba596aa4814b",
+    "head_branch": "main",
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2027-01-02T00:18:18Z",
+    "run_started_at": "2027-01-02T00:18:18Z",
+    "updated_at": "2027-01-02T00:22:56Z",
+    "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53221881902"
+  },
+  "jobs": [
+    {
+      "id": 164814236404,
+      "run_id": 53221881902,
+      "workflow_name": "AndBible / Firebase / R2",
+      "head_branch": "main",
+      "run_url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/runs/53221881902",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOWqTdA88AAAAmX7Gq9A",
+      "head_sha": "9c293ca987cde8bb551298ac1d90ba596aa4814b",
+      "url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/jobs/164814236404",
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53221881902/job/164814236404",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T00:18:20Z",
+      "started_at": "2027-01-02T00:18:22Z",
+      "completed_at": "2027-01-02T00:20:12Z",
+      "name": "Build AndBible APKs",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2027-01-02T00:18:22Z",
+          "completed_at": "2027-01-02T00:18:23Z"
+        },
+        {
+          "name": "Check out the verified AndBible revision",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2027-01-02T00:18:23Z",
+          "completed_at": "2027-01-02T00:18:42Z"
+        },
+        {
+          "name": "Verify source and record the study identity",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2027-01-02T00:18:42Z",
+          "completed_at": "2027-01-02T00:18:42Z"
+        },
+        {
+          "name": "Set up Zulu JDK 17",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2027-01-02T00:18:42Z",
+          "completed_at": "2027-01-02T00:18:47Z"
+        },
+        {
+          "name": "Set up Node.js 24",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2027-01-02T00:18:47Z",
+          "completed_at": "2027-01-02T00:18:48Z"
+        },
+        {
+          "name": "Cache Gradle dependencies within this style",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2027-01-02T00:18:48Z",
+          "completed_at": "2027-01-02T00:19:02Z"
+        },
+        {
+          "name": "Record cache status",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2027-01-02T00:19:02Z",
+          "completed_at": "2027-01-02T00:19:02Z"
+        },
+        {
+          "name": "Build the same debug variant and its full instrumentation suite",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2027-01-02T00:19:02Z",
+          "completed_at": "2027-01-02T00:20:04Z"
+        },
+        {
+          "name": "Identify the APK pair and record build provenance",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2027-01-02T00:20:04Z",
+          "completed_at": "2027-01-02T00:20:04Z"
+        },
+        {
+          "name": "Save only the two debug APKs and manifest for one day",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2027-01-02T00:20:04Z",
+          "completed_at": "2027-01-02T00:20:05Z"
+        },
+        {
+          "name": "Save build context",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2027-01-02T00:20:05Z",
+          "completed_at": "2027-01-02T00:20:06Z"
+        },
+        {
+          "name": "Prepare Gradle cache for saving",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2027-01-02T00:20:06Z",
+          "completed_at": "2027-01-02T00:20:06Z"
+        },
+        {
+          "name": "Post Cache Gradle dependencies within this style",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 21,
+          "started_at": "2027-01-02T00:20:06Z",
+          "completed_at": "2027-01-02T00:20:10Z"
+        },
+        {
+          "name": "Post Set up Node.js 24",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 22,
+          "started_at": "2027-01-02T00:20:10Z",
+          "completed_at": "2027-01-02T00:20:10Z"
+        },
+        {
+          "name": "Post Set up Zulu JDK 17",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 23,
+          "started_at": "2027-01-02T00:20:10Z",
+          "completed_at": "2027-01-02T00:20:10Z"
+        },
+        {
+          "name": "Post Check out the verified AndBible revision",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 24,
+          "started_at": "2027-01-02T00:20:10Z",
+          "completed_at": "2027-01-02T00:20:11Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 25,
+          "started_at": "2027-01-02T00:20:11Z",
+          "completed_at": "2027-01-02T00:20:11Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/check-runs/164814236404",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000010855,
+      "runner_name": "GitHub Actions 1000010855",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 164814909861,
+      "run_id": 53221881902,
+      "workflow_name": "AndBible / Firebase / R2",
+      "head_branch": "main",
+      "run_url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/runs/53221881902",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOWqTdA88AAAAmX7vxpQ",
+      "head_sha": "9c293ca987cde8bb551298ac1d90ba596aa4814b",
+      "url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/jobs/164814909861",
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53221881902/job/164814909861",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T00:20:12Z",
+      "started_at": "2027-01-02T00:20:14Z",
+      "completed_at": "2027-01-02T00:22:56Z",
+      "name": "Firebase Test Lab / AndBible / API 31",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2027-01-02T00:20:15Z",
+          "completed_at": "2027-01-02T00:20:17Z"
+        },
+        {
+          "name": "Check out only the trusted study scripts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2027-01-02T00:20:17Z",
+          "completed_at": "2027-01-02T00:20:18Z"
+        },
+        {
+          "name": "Validate the repository variable JSS_FTL_CONFIG",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2027-01-02T00:20:18Z",
+          "completed_at": "2027-01-02T00:20:18Z"
+        },
+        {
+          "name": "Download this run's APK pair without running project code",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2027-01-02T00:20:18Z",
+          "completed_at": "2027-01-02T00:20:22Z"
+        },
+        {
+          "name": "Set up Google Cloud CLI",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2027-01-02T00:20:22Z",
+          "completed_at": "2027-01-02T00:20:27Z"
+        },
+        {
+          "name": "Authenticate with a short-lived Google token",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2027-01-02T00:20:27Z",
+          "completed_at": "2027-01-02T00:20:27Z"
+        },
+        {
+          "name": "Verify Firebase access, device availability and any APK pair",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2027-01-02T00:20:27Z",
+          "completed_at": "2027-01-02T00:20:29Z"
+        },
+        {
+          "name": "Reserve this repetition once",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2027-01-02T00:20:29Z",
+          "completed_at": "2027-01-02T00:20:31Z"
+        },
+        {
+          "name": "Run instrumentation tests",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2027-01-02T00:20:31Z",
+          "completed_at": "2027-01-02T00:22:48Z"
+        },
+        {
+          "name": "Check matrix identity, case IDs and aggregate outcome",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2027-01-02T00:22:48Z",
+          "completed_at": "2027-01-02T00:22:49Z"
+        },
+        {
+          "name": "Save redacted build and matrix evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2027-01-02T00:22:49Z",
+          "completed_at": "2027-01-02T00:22:50Z"
+        },
+        {
+          "name": "Post Authenticate with a short-lived Google token",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 21,
+          "started_at": "2027-01-02T00:22:50Z",
+          "completed_at": "2027-01-02T00:22:50Z"
+        },
+        {
+          "name": "Post Check out only the trusted study scripts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 22,
+          "started_at": "2027-01-02T00:22:50Z",
+          "completed_at": "2027-01-02T00:22:50Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 23,
+          "started_at": "2027-01-02T00:22:50Z",
+          "completed_at": "2027-01-02T00:22:50Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/check-runs/164814909861",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000010856,
+      "runner_name": "GitHub Actions 1000010856",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 18435030606,
+      "node_id": "MDg6QXJ0aWZhY3QxODQzNTAzMDYwNg==",
+      "name": "andbible-build-context-53221881902",
+      "size_in_bytes": 908,
+      "url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/artifacts/18435030606",
+      "archive_download_url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/artifacts/18435030606/zip",
+      "expired": false,
+      "digest": "sha256:0fcfe7cd0d413c22c911888768dd392a5e4c4462534b58c60cd61725c377ff7d",
+      "created_at": "2027-01-02T00:20:06Z",
+      "updated_at": "2027-01-02T00:20:06Z",
+      "expires_at": "2027-02-01T00:20:06Z",
+      "workflow_run": {
+        "id": 53221881902,
+        "repository_id": 1520753923,
+        "head_repository_id": 1520753923,
+        "head_branch": "main",
+        "head_sha": "9c293ca987cde8bb551298ac1d90ba596aa4814b"
+      }
+    },
+    {
+      "id": 18433959871,
+      "node_id": "MDg6QXJ0aWZhY3QxODQzMzk1OTg3MQ==",
+      "name": "andbible-firebase-R2-53221881902",
+      "size_in_bytes": 1699,
+      "url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/artifacts/18433959871",
+      "archive_download_url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/artifacts/18433959871/zip",
+      "expired": false,
+      "digest": "sha256:a35cab600df52069017fa9c7b47ac471e15549c602c16763e1944f4683f3d195",
+      "created_at": "2027-01-02T00:22:50Z",
+      "updated_at": "2027-01-02T00:22:50Z",
+      "expires_at": "2027-02-01T00:22:49Z",
+      "workflow_run": {
+        "id": 53221881902,
+        "repository_id": 1520753923,
+        "head_repository_id": 1520753923,
+        "head_branch": "main",
+        "head_sha": "9c293ca987cde8bb551298ac1d90ba596aa4814b"
+      }
+    },
+    {
+      "id": 18433858452,
+      "node_id": "MDg6QXJ0aWZhY3QxODQzMzg1ODQ1Mg==",
+      "name": "andbible-apks-53221881902",
+      "size_in_bytes": 72156061,
+      "url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/artifacts/18433858452",
+      "archive_download_url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/artifacts/18433858452/zip",
+      "expired": false,
+      "digest": "sha256:3a2068ebf21646b81905ca9629402c6d51badfa8ba9bc6002cac7f9cb3798f0f",
+      "created_at": "2027-01-02T00:20:05Z",
+      "updated_at": "2027-01-02T00:20:05Z",
+      "expires_at": "2027-01-03T00:20:04Z",
+      "workflow_run": {
+        "id": 53221881902,
+        "repository_id": 1520753923,
+        "head_repository_id": 1520753923,
+        "head_branch": "main",
+        "head_sha": "9c293ca987cde8bb551298ac1d90ba596aa4814b"
+      }
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "ok": true,
+  "issues": [],
+  "cache_hit": "true",
+  "runner_image": "20261220.41.1",
+  "matrix_id": "matrix-1vhqbqp67uium",
+  "verdict": "aggregate_passed",
+  "counts": {
+    "skipped": 1,
+    "unknown": 20
+  },
+  "cases": [
+    {
+      "id": "net.bible.android.MainBibleActivityTests#null",
+      "status": "skipped"
+    },
+    {
+      "id": "net.bible.android.DatabasePatchingTests#testParentDeleteConflictsWindow",
+      "status": "unknown"
+    },
+    {
+      "id": "net.bible.android.DatabasePatchingTests#testMergingChanges",
+      "status": "unknown"
+    },
+    {
+      "id": "net.bible.android.DatabasePatchingTests#testParentDeleteConflictsBibleBookmark",
+      "status": "unknown"
+    },
+    {
+      "id": "net.bible.android.DatabasePatchingTests#testParentDeleteConflictsWorkspace",
+      "status": "unknown"
+    },
+    {
+      "id": "net.bible.android.DatabasePatchingTests#testBasicUpdate",
+      "status": "unknown"
+    },
+    {
+      "id": "net.bible.android.DatabasePatchingTests#testSimultaneousUpdate",
+      "status": "unknown"
+    },
+    {
+      "id": "net.bible.android.DatabasePatchingTests#testParentDeleteConflictsLlmProvider",
+      "status": "unknown"
+    },
+    {
+      "id": "net.bible.android.DatabasePatchingTests#testBookmarkToLabelUpdates",
+      "status": "unknown"
+    },
+    {
+      "id": "net.bible.android.DatabasePatchingTests#testParentDeleteConflictsGenericBookmark",
+      "status": "unknown"
+    },
+    {
+      "id": "net.bible.android.DatabasePatchingTests#testBookmarkToLabelIsAddedAgain",
+      "status": "unknown"
+    },
+    {
+      "id": "net.bible.android.DatabasePatchingTests#testSimplePatchFileWritingAndReading",
+      "status": "unknown"
+    },
+    {
+      "id": "net.bible.android.DatabasePatchingTests#testThreeDevices1",
+      "status": "unknown"
+    },
+    {
+      "id": "net.bible.android.DatabasePatchingTests#testParentDeleteConflictsMyDocument",
+      "status": "unknown"
+    },
+    {
+      "id": "net.bible.android.DatabasePatchingTests#testThreeDevices",
+      "status": "unknown"
+    },
+    {
+      "id": "net.bible.android.DatabasePatchingTests#testWindowMoveDoesNotOverwriteUnsyncedVerseChange",
+      "status": "unknown"
+    },
+    {
+      "id": "net.bible.android.DatabasePatchingTests#testBasicDeletion",
+      "status": "unknown"
+    },
+    {
+      "id": "net.bible.android.DatabasePatchingTests#testEveryCascadeIsDeclaredAsParent",
+      "status": "unknown"
+    },
+    {
+      "id": "net.bible.android.DatabasePatchingTests#testClearedNoteStaysClearedWhenBookmarkComesBack",
+      "status": "unknown"
+    },
+    {
+      "id": "net.bible.android.DatabasePatchingTests#testBookmarkToLabelIsAddedAgain1",
+      "status": "unknown"
+    },
+    {
+      "id": "net.bible.android.DatabasePatchingTests#testParentDeleteConflictsLabel",
+      "status": "unknown"
+    }
+  ],
+  "workload_match": true,
+  "execution_id": "matrix-1vhqbqp67uium_execution-33y8l9o9k0g1y",
+  "matrix_outcome": "SUCCESS",
+  "cli_20_passed_1_skipped": true,
+  "aggregate_success": true,
+  "apk_sha256": {
+    "app.apk": "af76ea6206c7052e6ec3ed2955a21045cfd7a7d120e27ee8dd4a93a577bf8f03",
+    "test.apk": "b8bbb1775b87db3884e7de6a8ef04e3cccc3a6bf4ed8754165c0f8cbdc01cb14"
+  },
+  "run_id": 53221881902,
+  "artifact_digest": "sha256:a35cab600df52069017fa9c7b47ac471e15549c602c16763e1944f4683f3d195",
+  "artifact_id": 18433959871
+}

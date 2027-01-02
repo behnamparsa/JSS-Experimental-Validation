@@ -3,3 +3,7 @@ run_id,style,repetition,technical_review,in_andbible_comparison,in_historical_da
 53217327628,GMD,R1,matched,True,False,pending study review
 53218651473,Third-Party,R1,matched,True,False,pending study review
 53219931009,Custom,R1,matched,True,False,pending study review
+53221441885,GMD,R2,matched,True,False,pending study review
+53221881902,Third-Party,R2,matched,True,False,pending study review
+53222429555,Custom,R2,matched,True,False,pending study review
+53222973998,Community,R2,matched,True,False,pending study review

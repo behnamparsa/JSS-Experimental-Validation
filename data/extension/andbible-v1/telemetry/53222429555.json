@@ -1,0 +1,246 @@
+{
+  "registry": {
+    "source_repository": "AndBible/and-bible",
+    "style": "Custom",
+    "phase": "study",
+    "repetition": "R2",
+    "include_in_measured_repetitions": "false",
+    "run_id": "53222429555",
+    "run_attempt": 1,
+    "run_conclusion": "success",
+    "run_started_at": "2027-01-02T00:23:19Z",
+    "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+    "workflow_id": 477215208,
+    "workflow_path": ".github/workflows/andbible-study-custom.yml",
+    "workflow_commit": "9c293ca987cde8bb551298ac1d90ba596aa4814b",
+    "source_commit": "f2d85453c5801d9464fcd9bad959bd3b418a1fe0",
+    "event": "workflow_dispatch",
+    "job_id": "164816048610",
+    "artifact_id": 18433633736,
+    "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53222429555",
+    "telemetry_path": "data/extension/andbible-v1/telemetry/53222429555.json"
+  },
+  "workflow_blob_sha": "1d9d963ecf051401ee737419f3aed78583ba6bc7",
+  "run": {
+    "id": 53222429555,
+    "workflow_id": 477215208,
+    "run_number": 2,
+    "run_attempt": 1,
+    "name": "AndBible / Custom / R2",
+    "display_title": "AndBible / Custom / R2",
+    "path": ".github/workflows/andbible-study-custom.yml",
+    "head_sha": "9c293ca987cde8bb551298ac1d90ba596aa4814b",
+    "head_branch": "main",
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2027-01-02T00:23:19Z",
+    "run_started_at": "2027-01-02T00:23:19Z",
+    "updated_at": "2027-01-02T00:27:37Z",
+    "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53222429555"
+  },
+  "jobs": [
+    {
+      "id": 164816048610,
+      "run_id": 53222429555,
+      "workflow_name": "AndBible / Custom / R2",
+      "head_branch": "main",
+      "run_url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/runs/53222429555",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOWqTdA88AAAAmX81R4g",
+      "head_sha": "9c293ca987cde8bb551298ac1d90ba596aa4814b",
+      "url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/jobs/164816048610",
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53222429555/job/164816048610",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T00:23:20Z",
+      "started_at": "2027-01-02T00:23:22Z",
+      "completed_at": "2027-01-02T00:27:36Z",
+      "name": "AndBible / Custom / API 31",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2027-01-02T00:23:23Z",
+          "completed_at": "2027-01-02T00:23:25Z"
+        },
+        {
+          "name": "Check out the verified AndBible revision",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2027-01-02T00:23:25Z",
+          "completed_at": "2027-01-02T00:23:59Z"
+        },
+        {
+          "name": "Verify source and record the study identity",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2027-01-02T00:23:59Z",
+          "completed_at": "2027-01-02T00:23:59Z"
+        },
+        {
+          "name": "Set up Zulu JDK 17",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2027-01-02T00:23:59Z",
+          "completed_at": "2027-01-02T00:24:04Z"
+        },
+        {
+          "name": "Set up Node.js 24",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2027-01-02T00:24:04Z",
+          "completed_at": "2027-01-02T00:24:07Z"
+        },
+        {
+          "name": "Cache Gradle dependencies within this style",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2027-01-02T00:24:07Z",
+          "completed_at": "2027-01-02T00:24:28Z"
+        },
+        {
+          "name": "Record cache status",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2027-01-02T00:24:28Z",
+          "completed_at": "2027-01-02T00:24:28Z"
+        },
+        {
+          "name": "Check out the study verifier at the controller revision",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2027-01-02T00:24:28Z",
+          "completed_at": "2027-01-02T00:24:29Z"
+        },
+        {
+          "name": "Enable KVM for the emulator",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2027-01-02T00:24:29Z",
+          "completed_at": "2027-01-02T00:24:29Z"
+        },
+        {
+          "name": "Run instrumentation tests",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2027-01-02T00:24:29Z",
+          "completed_at": "2027-01-02T00:27:26Z"
+        },
+        {
+          "name": "Check executed test identities, skips and outcome",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2027-01-02T00:27:26Z",
+          "completed_at": "2027-01-02T00:27:26Z"
+        },
+        {
+          "name": "Archive run evidence and Android reports",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2027-01-02T00:27:26Z",
+          "completed_at": "2027-01-02T00:27:28Z"
+        },
+        {
+          "name": "Prepare Gradle cache for saving",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2027-01-02T00:27:28Z",
+          "completed_at": "2027-01-02T00:27:28Z"
+        },
+        {
+          "name": "Post Check out the study verifier at the controller revision",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 22,
+          "started_at": "2027-01-02T00:27:28Z",
+          "completed_at": "2027-01-02T00:27:28Z"
+        },
+        {
+          "name": "Post Cache Gradle dependencies within this style",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 23,
+          "started_at": "2027-01-02T00:27:28Z",
+          "completed_at": "2027-01-02T00:27:32Z"
+        },
+        {
+          "name": "Post Set up Node.js 24",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 24,
+          "started_at": "2027-01-02T00:27:32Z",
+          "completed_at": "2027-01-02T00:27:32Z"
+        },
+        {
+          "name": "Post Set up Zulu JDK 17",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 25,
+          "started_at": "2027-01-02T00:27:32Z",
+          "completed_at": "2027-01-02T00:27:33Z"
+        },
+        {
+          "name": "Post Check out the verified AndBible revision",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 26,
+          "started_at": "2027-01-02T00:27:33Z",
+          "completed_at": "2027-01-02T00:27:33Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 27,
+          "started_at": "2027-01-02T00:27:33Z",
+          "completed_at": "2027-01-02T00:27:33Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/check-runs/164816048610",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000010857,
+      "runner_name": "GitHub Actions 1000010857",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 18433633736,
+      "node_id": "MDg6QXJ0aWZhY3QxODQzMzYzMzczNg==",
+      "name": "andbible-custom-R2-53222429555",
+      "size_in_bytes": 11263,
+      "url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/artifacts/18433633736",
+      "archive_download_url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/artifacts/18433633736/zip",
+      "expired": false,
+      "digest": "sha256:7114f44458d18cb452d1c7ee9d88fe5dbbdf3921e4899faccdb1db279003b7c8",
+      "created_at": "2027-01-02T00:27:28Z",
+      "updated_at": "2027-01-02T00:27:28Z",
+      "expires_at": "2027-02-01T00:27:27Z",
+      "workflow_run": {
+        "id": 53222429555,
+        "repository_id": 1520753923,
+        "head_repository_id": 1520753923,
+        "head_branch": "main",
+        "head_sha": "9c293ca987cde8bb551298ac1d90ba596aa4814b"
+      }
+    }
+  ]
+}
