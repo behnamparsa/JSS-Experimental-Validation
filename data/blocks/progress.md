@@ -1,8 +1,8 @@
 # Instrumentation runs by project
 
-**15 of 20 projects complete** · 171 of 204 attempts archived
+**15 of 20 projects complete** · 172 of 204 attempts archived
 
-156 retained · 15 excluded
+157 retained · 15 excluded
 
 Each link opens a first attempt on GitHub. A dash means no audit has arrived yet. Check [Actions](https://github.com/behnamparsa/JSS-Experimental-Validation/actions) before interpreting a dash. An excluded attempt still counts toward the three planned repetitions.
 
@@ -64,7 +64,7 @@ Each link opens a first attempt on GitHub. A dash means no audit has arrived yet
 | 5 | [JodaTimeAndroid](https://github.com/dlew/joda-time-android/blob/4b646f8cc5557004d4a5f8100424e692f9b5e1ae/.github/workflows/ci.yml) | 30 | GMD | [failure](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53334489341) | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53335941067) | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53336467631) |
 | 5 | [ShioriAndroidClient](https://github.com/DesarrolloAntonio/Shiori-Android-Client/blob/8038dac00c40e8d356eb11c0d873213670b69fd3/.github/workflows/ci.yml) | 29 | Community | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53334712670) | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53338375790) | — |
 | 5 | [ShioriAndroidClient](https://github.com/DesarrolloAntonio/Shiori-Android-Client/blob/8038dac00c40e8d356eb11c0d873213670b69fd3/.github/workflows/ci.yml) | 29 | Custom | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53334670003) | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53337261374) | — |
-| 5 | [ShioriAndroidClient](https://github.com/DesarrolloAntonio/Shiori-Android-Client/blob/8038dac00c40e8d356eb11c0d873213670b69fd3/.github/workflows/ci.yml) | 29 | GMD | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53334641198) | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53336105378) | — |
+| 5 | [ShioriAndroidClient](https://github.com/DesarrolloAntonio/Shiori-Android-Client/blob/8038dac00c40e8d356eb11c0d873213670b69fd3/.github/workflows/ci.yml) | 29 | GMD | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53334641198) | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53336105378) | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53339571596) |
 | 6 | [Wire](https://github.com/square/wire/blob/a898bbe7e14eeba2292917d39d7e857b06721d77/.github/workflows/build.yml) | 24 | Community | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53334811056) | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53336385376) | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53337962114) |
 | 6 | [Wire](https://github.com/square/wire/blob/a898bbe7e14eeba2292917d39d7e857b06721d77/.github/workflows/build.yml) | 24 | Custom | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53334785549) | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53336010228) | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53337085307) |
 | 6 | [Kfswatch](https://github.com/irgaly/kfswatch/blob/5ca5cfee96626076fe2b8444b7b5666ece14b2ae/.github/workflows/build-test.yml) | 29 | Community | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53341483026) | — | — |
