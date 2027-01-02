@@ -33,3 +33,4 @@ block,project,slot,style,run_id,workflow_result,retained,started_at,waiting_s,jo
 1,persiancalendar,R3,Community,53250751911,success,true,2027-01-02T04:53:47Z,630,418,281,data/blocks/persiancalendar/53250751911.json
 1,bluelineconsole,R3,GMD,53250777484,success,true,2027-01-02T04:54:02Z,803,300,292,data/blocks/bluelineconsole/53250777484.json
 1,privacyfriendlytodolist,R3,Firebase,53250781437,success,true,2027-01-02T04:54:05Z,884,275,54,data/blocks/privacyfriendlytodolist/53250781437.json
+1,persiancalendar,R3,GMD,53250763215,success,true,2027-01-02T04:53:53Z,1044,488,273,data/blocks/persiancalendar/53250763215.json
