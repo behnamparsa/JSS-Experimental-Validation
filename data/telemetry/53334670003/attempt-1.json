@@ -1,0 +1,290 @@
+{
+  "schema_version": 3,
+  "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+  "source_repository": "DesarrolloAntonio/Shiori-Android-Client",
+  "source_commit": "8038dac00c40e8d356eb11c0d873213670b69fd3",
+  "style": "Custom",
+  "phase": "study",
+  "repetition": "R1",
+  "include_in_measured_repetitions": true,
+  "attempt_api_url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/runs/53334670003/attempts/1",
+  "jobs_api_url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/runs/53334670003/attempts/1/jobs",
+  "run": {
+    "id": 53334670003,
+    "workflow_id": 477411741,
+    "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53334670003",
+    "head_sha": "6f7c621f335d47d60f78045525941917db0ced91",
+    "head_branch": "main",
+    "event": "workflow_dispatch",
+    "run_number": 1,
+    "run_attempt": 1,
+    "name": "shioriandroidclient / R1 / Custom",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2027-01-02T17:50:23Z",
+    "run_started_at": "2027-01-02T17:50:23Z",
+    "updated_at": "2027-01-02T18:11:10Z",
+    "path": ".github/workflows/ShioriAndroidClient-Custom.yml",
+    "display_title": "shioriandroidclient / R1 / Custom"
+  },
+  "jobs": [
+    {
+      "id": 165177345945,
+      "name": "android_tests",
+      "run_id": 53334670003,
+      "run_attempt": 1,
+      "head_sha": "6f7c621f335d47d60f78045525941917db0ced91",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T18:01:48Z",
+      "started_at": "2027-01-02T18:01:50Z",
+      "completed_at": "2027-01-02T18:11:10Z",
+      "duration_s": 560,
+      "created_to_start_s": 2,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:01:51Z",
+          "completed_at": "2027-01-02T18:01:52Z",
+          "duration_s": 1
+        },
+        {
+          "number": 2,
+          "name": "Checkout code",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:01:52Z",
+          "completed_at": "2027-01-02T18:01:53Z",
+          "duration_s": 1
+        },
+        {
+          "number": 3,
+          "name": "Set up JDK 21",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:01:53Z",
+          "completed_at": "2027-01-02T18:01:53Z",
+          "duration_s": 0
+        },
+        {
+          "number": 4,
+          "name": "Setup Gradle",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:01:53Z",
+          "completed_at": "2027-01-02T18:02:03Z",
+          "duration_s": 10
+        },
+        {
+          "number": 5,
+          "name": "Enable KVM",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:02:03Z",
+          "completed_at": "2027-01-02T18:02:03Z",
+          "duration_s": 0
+        },
+        {
+          "number": 6,
+          "name": "Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:02:03Z",
+          "completed_at": "2027-01-02T18:02:04Z",
+          "duration_s": 1
+        },
+        {
+          "number": 7,
+          "name": "Verify upstream test sources",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:02:04Z",
+          "completed_at": "2027-01-02T18:02:04Z",
+          "duration_s": 0
+        },
+        {
+          "number": 8,
+          "name": "Run instrumentation tests",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:02:04Z",
+          "completed_at": "2027-01-02T18:10:41Z",
+          "duration_s": 517
+        },
+        {
+          "number": 9,
+          "name": "Verify executed methods",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:10:41Z",
+          "completed_at": "2027-01-02T18:10:41Z",
+          "duration_s": 0
+        },
+        {
+          "number": 10,
+          "name": "Save study evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:10:41Z",
+          "completed_at": "2027-01-02T18:10:42Z",
+          "duration_s": 1
+        },
+        {
+          "number": 17,
+          "name": "Post Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:10:42Z",
+          "completed_at": "2027-01-02T18:10:42Z",
+          "duration_s": 0
+        },
+        {
+          "number": 18,
+          "name": "Post Setup Gradle",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:10:42Z",
+          "completed_at": "2027-01-02T18:11:08Z",
+          "duration_s": 26
+        },
+        {
+          "number": 19,
+          "name": "Post Set up JDK 21",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:11:08Z",
+          "completed_at": "2027-01-02T18:11:08Z",
+          "duration_s": 0
+        },
+        {
+          "number": 20,
+          "name": "Post Checkout code",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:11:08Z",
+          "completed_at": "2027-01-02T18:11:09Z",
+          "duration_s": 1
+        },
+        {
+          "number": 21,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:11:09Z",
+          "completed_at": "2027-01-02T18:11:09Z",
+          "duration_s": 0
+        }
+      ],
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53334670003/job/165177345945"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 18481612185,
+      "name": "block-shioriandroidclient-R1-Custom-53334670003",
+      "digest": "sha256:1b9a7a2c3d84a7cf808ce17c0ae7c036f763107a141438e10be493db19a9bcc2",
+      "size_in_bytes": 14003,
+      "created_at": "2027-01-02T18:10:41Z",
+      "expires_at": "2027-02-01T18:10:41Z",
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53334670003/artifacts/18481612185"
+    }
+  ],
+  "configuration": {
+    "key": "shioriandroidclient",
+    "root": ".",
+    "module": "data|presentation",
+    "variant": "Debug|ProductionDebug|StagingDebug",
+    "workflow_blob": "7c4a2ddcf825c0e583eb0d554d755d10f7496f6f",
+    "api_levels": [
+      "29"
+    ],
+    "upstream_workflow": "https://github.com/DesarrolloAntonio/Shiori-Android-Client/blob/8038dac00c40e8d356eb11c0d873213670b69fd3/.github/workflows/ci.yml",
+    "workflow_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/blob/6f7c621f335d47d60f78045525941917db0ced91/.github/workflows/ShioriAndroidClient-Custom.yml"
+  },
+  "timing": {
+    "created_to_start_s": 0,
+    "run_s": 1247,
+    "before_job_s": 687,
+    "job_s": 560,
+    "after_job_s": 0
+  },
+  "instrumentation": {
+    "job_ids": [
+      165177345945
+    ],
+    "by_api": {
+      "29": {
+        "preparation_job_id": 165177345945,
+        "invocation_job_id": 165177345945,
+        "invocation_job_s": 560,
+        "api_job_span_s": 560,
+        "api_job_pre_s": 14,
+        "api_job_post_s": 29,
+        "pre_s": 701,
+        "window_s": 517,
+        "post_s": 29,
+        "within_job_pre_s": 14,
+        "within_job_post_s": 29,
+        "assembly_s": null,
+        "handoff_s": null,
+        "implementation_s": null,
+        "invocation_start": {
+          "job_id": 165177345945,
+          "step_number": 8,
+          "at": "2027-01-02T18:02:04Z"
+        },
+        "invocation_end": {
+          "job_id": 165177345945,
+          "step_number": 8,
+          "at": "2027-01-02T18:10:41Z"
+        },
+        "artifact_ids": [
+          18481612185
+        ]
+      }
+    }
+  },
+  "test_report": {
+    "basis": "Successful source and method verification steps and artifact metadata",
+    "artifact_contents_reviewed_by_collector": false
+  },
+  "registry": {
+    "source_repository": "DesarrolloAntonio/Shiori-Android-Client",
+    "style": "Custom",
+    "phase": "study",
+    "repetition": "R1",
+    "include_in_measured_repetitions": "true",
+    "run_id": "53334670003",
+    "run_attempt": "1",
+    "run_conclusion": "success",
+    "run_started_at": "2027-01-02T17:50:23Z",
+    "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+    "workflow_id": "477411741",
+    "workflow_path": ".github/workflows/ShioriAndroidClient-Custom.yml",
+    "workflow_commit": "6f7c621f335d47d60f78045525941917db0ced91",
+    "source_commit": "8038dac00c40e8d356eb11c0d873213670b69fd3",
+    "event": "workflow_dispatch",
+    "job_id": "165177345945",
+    "artifact_id": "18481612185",
+    "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53334670003",
+    "telemetry_path": "data/telemetry/53334670003/attempt-1.json"
+  },
+  "in_historical_dataset": false,
+  "inclusion": {
+    "scope": "within-project",
+    "technical_review": "CI verification passed",
+    "in_historical_dataset": false,
+    "pooled_inference": "pending study review"
+  },
+  "provenance": {
+    "series": "blocks-v1",
+    "block": 5,
+    "source_job": "https://github.com/DesarrolloAntonio/Shiori-Android-Client/actions/runs/51951203030/job/160623310597",
+    "case_basis": "pinned_test_sources_and_upstream_log_count",
+    "expected_methods": 116,
+    "audit": "data/blocks/shioriandroidclient/53334670003.json"
+  }
+}
