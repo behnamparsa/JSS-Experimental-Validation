@@ -1,0 +1,299 @@
+{
+  "schema_version": 3,
+  "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+  "source_repository": "grote/Transportr",
+  "source_commit": "35bbbd6fd7f948f879595d90a4f249118727bbd1",
+  "style": "GMD",
+  "phase": "study",
+  "repetition": "R3",
+  "include_in_measured_repetitions": true,
+  "attempt_api_url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/runs/53283887660/attempts/1",
+  "jobs_api_url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/runs/53283887660/attempts/1/jobs",
+  "run": {
+    "id": 53283887660,
+    "workflow_id": 477411762,
+    "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53283887660",
+    "head_sha": "dc2b90681407c4247057aa74fe16dfd9efc840fd",
+    "head_branch": "main",
+    "event": "workflow_dispatch",
+    "run_number": 3,
+    "run_attempt": 1,
+    "name": "transportr / R3 / GMD",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2027-01-02T10:20:40Z",
+    "run_started_at": "2027-01-02T10:20:40Z",
+    "updated_at": "2027-01-02T11:18:18Z",
+    "path": ".github/workflows/Transportr-GMD.yml",
+    "display_title": "transportr / R3 / GMD"
+  },
+  "jobs": [
+    {
+      "id": 165030498064,
+      "name": "build (29)",
+      "run_id": 53283887660,
+      "run_attempt": 1,
+      "head_sha": "dc2b90681407c4247057aa74fe16dfd9efc840fd",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T11:14:34Z",
+      "started_at": "2027-01-02T11:14:49Z",
+      "completed_at": "2027-01-02T11:18:17Z",
+      "duration_s": 208,
+      "created_to_start_s": 15,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:14:49Z",
+          "completed_at": "2027-01-02T11:14:52Z",
+          "duration_s": 3
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:14:52Z",
+          "completed_at": "2027-01-02T11:14:53Z",
+          "duration_s": 1
+        },
+        {
+          "number": 3,
+          "name": "Run actions/setup-java@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:14:53Z",
+          "completed_at": "2027-01-02T11:14:54Z",
+          "duration_s": 1
+        },
+        {
+          "number": 4,
+          "name": "Enable KVM",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:14:54Z",
+          "completed_at": "2027-01-02T11:14:54Z",
+          "duration_s": 0
+        },
+        {
+          "number": 5,
+          "name": "Gradle cache",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:14:54Z",
+          "completed_at": "2027-01-02T11:14:58Z",
+          "duration_s": 4
+        },
+        {
+          "number": 6,
+          "name": "Get AVD arch",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:14:58Z",
+          "completed_at": "2027-01-02T11:14:58Z",
+          "duration_s": 0
+        },
+        {
+          "number": 7,
+          "name": "Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:14:58Z",
+          "completed_at": "2027-01-02T11:14:59Z",
+          "duration_s": 1
+        },
+        {
+          "number": 8,
+          "name": "Verify upstream test sources",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:14:59Z",
+          "completed_at": "2027-01-02T11:14:59Z",
+          "duration_s": 0
+        },
+        {
+          "number": 9,
+          "name": "Run instrumentation tests",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:14:59Z",
+          "completed_at": "2027-01-02T11:18:05Z",
+          "duration_s": 186
+        },
+        {
+          "number": 10,
+          "name": "Verify executed methods",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:18:05Z",
+          "completed_at": "2027-01-02T11:18:06Z",
+          "duration_s": 1
+        },
+        {
+          "number": 11,
+          "name": "Save study evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:18:06Z",
+          "completed_at": "2027-01-02T11:18:06Z",
+          "duration_s": 0
+        },
+        {
+          "number": 19,
+          "name": "Post Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:18:06Z",
+          "completed_at": "2027-01-02T11:18:06Z",
+          "duration_s": 0
+        },
+        {
+          "number": 20,
+          "name": "Post Gradle cache",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:18:06Z",
+          "completed_at": "2027-01-02T11:18:16Z",
+          "duration_s": 10
+        },
+        {
+          "number": 21,
+          "name": "Post Run actions/setup-java@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:18:16Z",
+          "completed_at": "2027-01-02T11:18:16Z",
+          "duration_s": 0
+        },
+        {
+          "number": 22,
+          "name": "Post Run actions/checkout@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:18:16Z",
+          "completed_at": "2027-01-02T11:18:16Z",
+          "duration_s": 0
+        },
+        {
+          "number": 23,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:18:16Z",
+          "completed_at": "2027-01-02T11:18:16Z",
+          "duration_s": 0
+        }
+      ],
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53283887660/job/165030498064"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 18462232453,
+      "name": "block-transportr-R3-GMD-53283887660",
+      "digest": "sha256:b364da7d77857c868255bb7c79652fe4ebd8be62c59b026e5e981c21c7f80d12",
+      "size_in_bytes": 2021,
+      "created_at": "2027-01-02T11:18:06Z",
+      "expires_at": "2027-02-01T11:18:06Z",
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53283887660/artifacts/18462232453"
+    }
+  ],
+  "configuration": {
+    "key": "transportr",
+    "root": ".",
+    "module": "app",
+    "variant": "Debug",
+    "workflow_blob": "cdca7ae9da47c1a60be6e3232d3429392d14061b",
+    "api_levels": [
+      "29"
+    ],
+    "upstream_workflow": "https://github.com/grote/Transportr/blob/35bbbd6fd7f948f879595d90a4f249118727bbd1/.github/workflows/build.yml",
+    "workflow_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/blob/dc2b90681407c4247057aa74fe16dfd9efc840fd/.github/workflows/Transportr-GMD.yml"
+  },
+  "timing": {
+    "created_to_start_s": 0,
+    "run_s": 3458,
+    "before_job_s": 3249,
+    "job_s": 208,
+    "after_job_s": 1
+  },
+  "instrumentation": {
+    "job_ids": [
+      165030498064
+    ],
+    "by_api": {
+      "29": {
+        "preparation_job_id": 165030498064,
+        "invocation_job_id": 165030498064,
+        "invocation_job_s": 208,
+        "api_job_span_s": 208,
+        "api_job_pre_s": 10,
+        "api_job_post_s": 12,
+        "pre_s": 3259,
+        "window_s": 186,
+        "post_s": 13,
+        "within_job_pre_s": 10,
+        "within_job_post_s": 12,
+        "assembly_s": null,
+        "handoff_s": null,
+        "implementation_s": null,
+        "invocation_start": {
+          "job_id": 165030498064,
+          "step_number": 9,
+          "at": "2027-01-02T11:14:59Z"
+        },
+        "invocation_end": {
+          "job_id": 165030498064,
+          "step_number": 9,
+          "at": "2027-01-02T11:18:05Z"
+        },
+        "artifact_ids": [
+          18462232453
+        ]
+      }
+    }
+  },
+  "test_report": {
+    "basis": "Successful source and method verification steps and artifact metadata",
+    "artifact_contents_reviewed_by_collector": false
+  },
+  "registry": {
+    "source_repository": "grote/Transportr",
+    "style": "GMD",
+    "phase": "study",
+    "repetition": "R3",
+    "include_in_measured_repetitions": "true",
+    "run_id": "53283887660",
+    "run_attempt": "1",
+    "run_conclusion": "success",
+    "run_started_at": "2027-01-02T10:20:40Z",
+    "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+    "workflow_id": "477411762",
+    "workflow_path": ".github/workflows/Transportr-GMD.yml",
+    "workflow_commit": "dc2b90681407c4247057aa74fe16dfd9efc840fd",
+    "source_commit": "35bbbd6fd7f948f879595d90a4f249118727bbd1",
+    "event": "workflow_dispatch",
+    "job_id": "165030498064",
+    "artifact_id": "18462232453",
+    "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53283887660",
+    "telemetry_path": "data/telemetry/53283887660/attempt-1.json"
+  },
+  "in_historical_dataset": false,
+  "inclusion": {
+    "scope": "within-project",
+    "technical_review": "CI verification passed",
+    "in_historical_dataset": false,
+    "pooled_inference": "pending study review"
+  },
+  "provenance": {
+    "series": "blocks-v1",
+    "block": 3,
+    "source_job": "https://github.com/grote/Transportr/actions/runs/41106785928/job/124238585440",
+    "case_basis": "pinned_test_sources_and_upstream_log_count",
+    "expected_methods": 15,
+    "audit": "data/blocks/transportr/53283887660.json"
+  }
+}
