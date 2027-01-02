@@ -1,0 +1,910 @@
+{
+  "project": "migration",
+  "repetition": "R1",
+  "style": "Third-Party",
+  "include_in_measured_repetitions": false,
+  "review": "pending",
+  "run": {
+    "id": 53230086872,
+    "workflow_id": 477215209,
+    "run_number": 18,
+    "run_attempt": 1,
+    "display_title": "Upstream / migration / R1 / Firebase",
+    "path": ".github/workflows/andbible-study-firebase.yml",
+    "head_branch": "main",
+    "head_sha": "c1e12e4f9b3c4aae7f85adef3d3a2e9da6a403ee",
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2027-01-02T01:33:21Z",
+    "run_started_at": "2027-01-02T01:33:21Z",
+    "updated_at": "2027-01-02T01:39:55Z",
+    "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230086872"
+  },
+  "jobs": [
+    {
+      "id": 164840889620,
+      "name": "MigrationCodelab / build",
+      "run_id": 53230086872,
+      "run_attempt": 1,
+      "head_sha": "c1e12e4f9b3c4aae7f85adef3d3a2e9da6a403ee",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T01:33:23Z",
+      "started_at": "2027-01-02T01:33:24Z",
+      "completed_at": "2027-01-02T01:36:49Z",
+      "duration_s": 205.0,
+      "created_to_start_s": 1.0,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:33:25Z",
+          "completed_at": "2027-01-02T01:33:27Z",
+          "duration_s": 2.0
+        },
+        {
+          "number": 2,
+          "name": "Checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:33:27Z",
+          "completed_at": "2027-01-02T01:33:28Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 3,
+          "name": "Copy CI gradle.properties",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:33:28Z",
+          "completed_at": "2027-01-02T01:33:28Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 4,
+          "name": "Set up JDK 17",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:33:28Z",
+          "completed_at": "2027-01-02T01:33:33Z",
+          "duration_s": 5.0
+        },
+        {
+          "number": 5,
+          "name": "Run gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:33:33Z",
+          "completed_at": "2027-01-02T01:33:33Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 6,
+          "name": "Build project",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:33:33Z",
+          "completed_at": "2027-01-02T01:36:33Z",
+          "duration_s": 180.0
+        },
+        {
+          "number": 7,
+          "name": "Upload build outputs (APKs)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:36:33Z",
+          "completed_at": "2027-01-02T01:36:34Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 8,
+          "name": "Upload build reports",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:36:34Z",
+          "completed_at": "2027-01-02T01:36:35Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 14,
+          "name": "Post Run gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:36:35Z",
+          "completed_at": "2027-01-02T01:36:47Z",
+          "duration_s": 12.0
+        },
+        {
+          "number": 15,
+          "name": "Post Set up JDK 17",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:36:47Z",
+          "completed_at": "2027-01-02T01:36:47Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 16,
+          "name": "Post Checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:36:47Z",
+          "completed_at": "2027-01-02T01:36:47Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 17,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:36:47Z",
+          "completed_at": "2027-01-02T01:36:48Z",
+          "duration_s": 1.0
+        }
+      ]
+    },
+    {
+      "id": 164840891173,
+      "name": "Build AndBible APKs",
+      "run_id": 53230086872,
+      "run_attempt": 1,
+      "head_sha": "c1e12e4f9b3c4aae7f85adef3d3a2e9da6a403ee",
+      "status": "completed",
+      "conclusion": "skipped",
+      "created_at": "2027-01-02T01:33:23Z",
+      "started_at": "2027-01-02T01:33:23Z",
+      "completed_at": "2027-01-02T01:33:22Z",
+      "duration_s": null,
+      "created_to_start_s": 0.0,
+      "steps": []
+    },
+    {
+      "id": 164840891570,
+      "name": "Aegis",
+      "run_id": 53230086872,
+      "run_attempt": 1,
+      "head_sha": "c1e12e4f9b3c4aae7f85adef3d3a2e9da6a403ee",
+      "status": "completed",
+      "conclusion": "skipped",
+      "created_at": "2027-01-02T01:33:23Z",
+      "started_at": "2027-01-02T01:33:23Z",
+      "completed_at": "2027-01-02T01:33:22Z",
+      "duration_s": null,
+      "created_to_start_s": 0.0,
+      "steps": []
+    },
+    {
+      "id": 164840892101,
+      "name": "Firebase Test Lab / AndBible / API 31",
+      "run_id": 53230086872,
+      "run_attempt": 1,
+      "head_sha": "c1e12e4f9b3c4aae7f85adef3d3a2e9da6a403ee",
+      "status": "completed",
+      "conclusion": "skipped",
+      "created_at": "2027-01-02T01:33:23Z",
+      "started_at": "2027-01-02T01:33:23Z",
+      "completed_at": "2027-01-02T01:33:23Z",
+      "duration_s": 0.0,
+      "created_to_start_s": 0.0,
+      "steps": []
+    },
+    {
+      "id": 164842061190,
+      "name": "MigrationCodelab / test (26)",
+      "run_id": 53230086872,
+      "run_attempt": 1,
+      "head_sha": "c1e12e4f9b3c4aae7f85adef3d3a2e9da6a403ee",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T01:36:49Z",
+      "started_at": "2027-01-02T01:36:51Z",
+      "completed_at": "2027-01-02T01:37:55Z",
+      "duration_s": 64.0,
+      "created_to_start_s": 2.0,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:36:51Z",
+          "completed_at": "2027-01-02T01:36:53Z",
+          "duration_s": 2.0
+        },
+        {
+          "number": 2,
+          "name": "Checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:36:53Z",
+          "completed_at": "2027-01-02T01:36:55Z",
+          "duration_s": 2.0
+        },
+        {
+          "number": 3,
+          "name": "Copy CI gradle.properties",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:36:55Z",
+          "completed_at": "2027-01-02T01:36:55Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 4,
+          "name": "Set up JDK 17",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:36:55Z",
+          "completed_at": "2027-01-02T01:36:59Z",
+          "duration_s": 4.0
+        },
+        {
+          "number": 5,
+          "name": "Run gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:36:59Z",
+          "completed_at": "2027-01-02T01:37:04Z",
+          "duration_s": 5.0
+        },
+        {
+          "number": 6,
+          "name": "Load study evidence tools at this workflow revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:37:04Z",
+          "completed_at": "2027-01-02T01:37:05Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 7,
+          "name": "Verify upstream workflow, revision and all androidTest files",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:37:05Z",
+          "completed_at": "2027-01-02T01:37:05Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 8,
+          "name": "Build instrumentation APKs",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:37:05Z",
+          "completed_at": "2027-01-02T01:37:39Z",
+          "duration_s": 34.0
+        },
+        {
+          "number": 9,
+          "name": "Verify the source files and identify the two APKs",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:37:39Z",
+          "completed_at": "2027-01-02T01:37:39Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 10,
+          "name": "Send only this API entry's debug pair to the isolated Test Lab job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:37:39Z",
+          "completed_at": "2027-01-02T01:37:41Z",
+          "duration_s": 2.0
+        },
+        {
+          "number": 11,
+          "name": "Save the APK build receipt",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:37:41Z",
+          "completed_at": "2027-01-02T01:37:42Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 19,
+          "name": "Post Load study evidence tools at this workflow revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:37:42Z",
+          "completed_at": "2027-01-02T01:37:42Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 20,
+          "name": "Post Run gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:37:42Z",
+          "completed_at": "2027-01-02T01:37:53Z",
+          "duration_s": 11.0
+        },
+        {
+          "number": 21,
+          "name": "Post Set up JDK 17",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:37:53Z",
+          "completed_at": "2027-01-02T01:37:53Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 22,
+          "name": "Post Checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:37:53Z",
+          "completed_at": "2027-01-02T01:37:53Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 23,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:37:53Z",
+          "completed_at": "2027-01-02T01:37:53Z",
+          "duration_s": 0.0
+        }
+      ]
+    },
+    {
+      "id": 164842061211,
+      "name": "MigrationCodelab / test (29)",
+      "run_id": 53230086872,
+      "run_attempt": 1,
+      "head_sha": "c1e12e4f9b3c4aae7f85adef3d3a2e9da6a403ee",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T01:36:49Z",
+      "started_at": "2027-01-02T01:36:50Z",
+      "completed_at": "2027-01-02T01:37:53Z",
+      "duration_s": 63.0,
+      "created_to_start_s": 1.0,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:36:51Z",
+          "completed_at": "2027-01-02T01:36:53Z",
+          "duration_s": 2.0
+        },
+        {
+          "number": 2,
+          "name": "Checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:36:53Z",
+          "completed_at": "2027-01-02T01:36:54Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 3,
+          "name": "Copy CI gradle.properties",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:36:54Z",
+          "completed_at": "2027-01-02T01:36:54Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 4,
+          "name": "Set up JDK 17",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:36:54Z",
+          "completed_at": "2027-01-02T01:36:58Z",
+          "duration_s": 4.0
+        },
+        {
+          "number": 5,
+          "name": "Run gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:36:58Z",
+          "completed_at": "2027-01-02T01:37:03Z",
+          "duration_s": 5.0
+        },
+        {
+          "number": 6,
+          "name": "Load study evidence tools at this workflow revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:37:03Z",
+          "completed_at": "2027-01-02T01:37:05Z",
+          "duration_s": 2.0
+        },
+        {
+          "number": 7,
+          "name": "Verify upstream workflow, revision and all androidTest files",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:37:05Z",
+          "completed_at": "2027-01-02T01:37:05Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 8,
+          "name": "Build instrumentation APKs",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:37:05Z",
+          "completed_at": "2027-01-02T01:37:40Z",
+          "duration_s": 35.0
+        },
+        {
+          "number": 9,
+          "name": "Verify the source files and identify the two APKs",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:37:40Z",
+          "completed_at": "2027-01-02T01:37:40Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 10,
+          "name": "Send only this API entry's debug pair to the isolated Test Lab job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:37:40Z",
+          "completed_at": "2027-01-02T01:37:41Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 11,
+          "name": "Save the APK build receipt",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:37:41Z",
+          "completed_at": "2027-01-02T01:37:42Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 19,
+          "name": "Post Load study evidence tools at this workflow revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:37:42Z",
+          "completed_at": "2027-01-02T01:37:42Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 20,
+          "name": "Post Run gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:37:42Z",
+          "completed_at": "2027-01-02T01:37:51Z",
+          "duration_s": 9.0
+        },
+        {
+          "number": 21,
+          "name": "Post Set up JDK 17",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:37:51Z",
+          "completed_at": "2027-01-02T01:37:51Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 22,
+          "name": "Post Checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:37:51Z",
+          "completed_at": "2027-01-02T01:37:51Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 23,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:37:51Z",
+          "completed_at": "2027-01-02T01:37:51Z",
+          "duration_s": 0.0
+        }
+      ]
+    },
+    {
+      "id": 164842439917,
+      "name": "Firebase (29)",
+      "run_id": 53230086872,
+      "run_attempt": 1,
+      "head_sha": "c1e12e4f9b3c4aae7f85adef3d3a2e9da6a403ee",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T01:37:56Z",
+      "started_at": "2027-01-02T01:37:57Z",
+      "completed_at": "2027-01-02T01:39:17Z",
+      "duration_s": 80.0,
+      "created_to_start_s": 1.0,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:37:58Z",
+          "completed_at": "2027-01-02T01:37:59Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 2,
+          "name": "Check out only the trusted study scripts",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:37:59Z",
+          "completed_at": "2027-01-02T01:38:00Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 3,
+          "name": "Validate the repository variable JSS_FTL_CONFIG",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:38:00Z",
+          "completed_at": "2027-01-02T01:38:00Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 4,
+          "name": "Download this run's APK pair without running project code",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:38:00Z",
+          "completed_at": "2027-01-02T01:38:01Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 5,
+          "name": "Set up Google Cloud CLI",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:38:01Z",
+          "completed_at": "2027-01-02T01:38:05Z",
+          "duration_s": 4.0
+        },
+        {
+          "number": 6,
+          "name": "Authenticate with a short-lived Google token",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:38:05Z",
+          "completed_at": "2027-01-02T01:38:06Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 7,
+          "name": "Verify Firebase access, device availability and any APK pair",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:38:06Z",
+          "completed_at": "2027-01-02T01:38:07Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 8,
+          "name": "Reserve this repetition once",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:38:07Z",
+          "completed_at": "2027-01-02T01:38:09Z",
+          "duration_s": 2.0
+        },
+        {
+          "number": 9,
+          "name": "Run instrumentation tests",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:38:09Z",
+          "completed_at": "2027-01-02T01:39:12Z",
+          "duration_s": 63.0
+        },
+        {
+          "number": 10,
+          "name": "Check matrix identity, case IDs and aggregate outcome",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:39:12Z",
+          "completed_at": "2027-01-02T01:39:12Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 11,
+          "name": "Save redacted build and matrix evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:39:12Z",
+          "completed_at": "2027-01-02T01:39:13Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 21,
+          "name": "Post Authenticate with a short-lived Google token",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:39:13Z",
+          "completed_at": "2027-01-02T01:39:13Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 22,
+          "name": "Post Check out only the trusted study scripts",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:39:13Z",
+          "completed_at": "2027-01-02T01:39:13Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 23,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:39:13Z",
+          "completed_at": "2027-01-02T01:39:13Z",
+          "duration_s": 0.0
+        }
+      ]
+    },
+    {
+      "id": 164842439945,
+      "name": "Firebase (26)",
+      "run_id": 53230086872,
+      "run_attempt": 1,
+      "head_sha": "c1e12e4f9b3c4aae7f85adef3d3a2e9da6a403ee",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T01:37:56Z",
+      "started_at": "2027-01-02T01:38:06Z",
+      "completed_at": "2027-01-02T01:39:54Z",
+      "duration_s": 108.0,
+      "created_to_start_s": 10.0,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:38:07Z",
+          "completed_at": "2027-01-02T01:38:09Z",
+          "duration_s": 2.0
+        },
+        {
+          "number": 2,
+          "name": "Check out only the trusted study scripts",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:38:09Z",
+          "completed_at": "2027-01-02T01:38:10Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 3,
+          "name": "Validate the repository variable JSS_FTL_CONFIG",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:38:10Z",
+          "completed_at": "2027-01-02T01:38:11Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 4,
+          "name": "Download this run's APK pair without running project code",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:38:11Z",
+          "completed_at": "2027-01-02T01:38:15Z",
+          "duration_s": 4.0
+        },
+        {
+          "number": 5,
+          "name": "Set up Google Cloud CLI",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:38:15Z",
+          "completed_at": "2027-01-02T01:38:19Z",
+          "duration_s": 4.0
+        },
+        {
+          "number": 6,
+          "name": "Authenticate with a short-lived Google token",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:38:19Z",
+          "completed_at": "2027-01-02T01:38:19Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 7,
+          "name": "Verify Firebase access, device availability and any APK pair",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:38:19Z",
+          "completed_at": "2027-01-02T01:38:21Z",
+          "duration_s": 2.0
+        },
+        {
+          "number": 8,
+          "name": "Reserve this repetition once",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:38:21Z",
+          "completed_at": "2027-01-02T01:38:22Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 9,
+          "name": "Run instrumentation tests",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:38:22Z",
+          "completed_at": "2027-01-02T01:39:49Z",
+          "duration_s": 87.0
+        },
+        {
+          "number": 10,
+          "name": "Check matrix identity, case IDs and aggregate outcome",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:39:49Z",
+          "completed_at": "2027-01-02T01:39:49Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 11,
+          "name": "Save redacted build and matrix evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:39:49Z",
+          "completed_at": "2027-01-02T01:39:51Z",
+          "duration_s": 2.0
+        },
+        {
+          "number": 21,
+          "name": "Post Authenticate with a short-lived Google token",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:39:51Z",
+          "completed_at": "2027-01-02T01:39:51Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 22,
+          "name": "Post Check out only the trusted study scripts",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:39:51Z",
+          "completed_at": "2027-01-02T01:39:51Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 23,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:39:51Z",
+          "completed_at": "2027-01-02T01:39:51Z",
+          "duration_s": 0.0
+        }
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 18438645006,
+      "name": "upstream-apks-29-53230086872",
+      "digest": "sha256:2e3993913f3ba83101df54eca1ccdaf246c20633991d73dae664dcf3f76848e7",
+      "size_in_bytes": 24608177,
+      "created_at": "2027-01-02T01:37:41Z",
+      "expires_at": "2027-01-03T01:37:40Z",
+      "expired": false
+    },
+    {
+      "id": 18438610999,
+      "name": "upstream-apks-26-53230086872",
+      "digest": "sha256:520af2c7f16689e1d751fc5a37081657b98c7b122c2e5f6d6a5ab964a743f06b",
+      "size_in_bytes": 24608177,
+      "created_at": "2027-01-02T01:37:41Z",
+      "expires_at": "2027-01-03T01:37:40Z",
+      "expired": false
+    },
+    {
+      "id": 18438560178,
+      "name": "upstream-source-29-53230086872",
+      "digest": "sha256:8d3c1bf41ee584a66885036f7c9993b041ea14a076953763bdd66e9ad215e0f8",
+      "size_in_bytes": 447,
+      "created_at": "2027-01-02T01:37:42Z",
+      "expires_at": "2027-02-01T01:37:41Z",
+      "expired": false
+    },
+    {
+      "id": 18438017459,
+      "name": "build-outputs",
+      "digest": "sha256:962b32b093aa0138bdd92abfe08d031bf0a0aa77414ff2fc1e99cb57fb4dff54",
+      "size_in_bytes": 17331631,
+      "created_at": "2027-01-02T01:36:34Z",
+      "expires_at": "2027-04-02T01:33:22Z",
+      "expired": false
+    },
+    {
+      "id": 18437587662,
+      "name": "build-reports",
+      "digest": "sha256:2f0227d6ef89bab9adccfe4685338f4690e924c66adc060d07743ac59ad53a2c",
+      "size_in_bytes": 51007,
+      "created_at": "2027-01-02T01:36:35Z",
+      "expires_at": "2027-04-02T01:33:22Z",
+      "expired": false
+    },
+    {
+      "id": 18437273763,
+      "name": "upstream-migration-matrix-api-29-R1-53230086872",
+      "digest": "sha256:6c7643584a80d914bfaae296dbf735d2d75143a15af00ad2246f59663cc97033",
+      "size_in_bytes": 1716,
+      "created_at": "2027-01-02T01:39:13Z",
+      "expires_at": "2027-02-01T01:39:12Z",
+      "expired": false
+    },
+    {
+      "id": 18437258663,
+      "name": "upstream-source-26-53230086872",
+      "digest": "sha256:2578acb2ed793e8fadaa7ea1b16ed68ede2c77643942581701192b583cbdfae7",
+      "size_in_bytes": 447,
+      "created_at": "2027-01-02T01:37:42Z",
+      "expires_at": "2027-02-01T01:37:41Z",
+      "expired": false
+    },
+    {
+      "id": 18436659805,
+      "name": "upstream-migration-matrix-api-26-R1-53230086872",
+      "digest": "sha256:8b19db775c019cfbeb53feff9440783cac2702db230a75210e08de385788299c",
+      "size_in_bytes": 1703,
+      "created_at": "2027-01-02T01:39:50Z",
+      "expires_at": "2027-02-01T01:39:49Z",
+      "expired": false
+    }
+  ],
+  "timing": {
+    "created_to_start_s": 0.0,
+    "run_s": 394.0,
+    "before_job_s": 3.0,
+    "job_s": 390.0,
+    "after_job_s": 1.0,
+    "by_api": {
+      "26": {
+        "preparation_job_id": 164842061190,
+        "invocation_job_id": 164842439945,
+        "invocation_job_s": 108.0,
+        "pre_s": 301.0,
+        "window_s": 87.0,
+        "post_s": 6.0,
+        "within_job_pre_s": 16.0,
+        "within_job_post_s": 5.0,
+        "implementation_s": 164.0,
+        "kvm_to_invocation_end_s": null,
+        "assembly_s": 34.0,
+        "handoff_s": 11.0
+      },
+      "29": {
+        "preparation_job_id": 164842061211,
+        "invocation_job_id": 164842439917,
+        "invocation_job_s": 80.0,
+        "pre_s": 288.0,
+        "window_s": 63.0,
+        "post_s": 43.0,
+        "within_job_pre_s": 12.0,
+        "within_job_post_s": 5.0,
+        "implementation_s": 127.0,
+        "kvm_to_invocation_end_s": null,
+        "assembly_s": 35.0,
+        "handoff_s": 4.0
+      }
+    }
+  }
+}
