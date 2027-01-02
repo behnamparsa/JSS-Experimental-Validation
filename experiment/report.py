@@ -470,7 +470,12 @@ def report(root, incoming=None):
              f"**{len(complete)} of {len(planned)} planned workflow slots** have one completed snapshot. "
              f"GitHub reported {counts['success']} successful workflows. "
              f"**{counts['verified']}** also passed all evidence checks. "
-             f"Verified instrumentation outcomes cover **{counts['entries']} of 36** planned API entries.", '',
+             f"Verified passing instrumentation outcomes cover **{counts['entries']} of 36** planned API entries.", '',
+             f"**{sum(d['source_verified'] and d['workload_match'] and not d['excluded'] for d in devices)} of 36** API entries matched the source and expected test methods. "
+             "A matching test set can still produce a failure. Keep the failed and unstarted entries in the denominator for reliability analyses.", '',
+             "[Success-only registry on main](https://github.com/behnamparsa/JSS-Experimental-Validation/blob/main/data/run_registry.csv) · "
+             "[Inclusion rules](https://github.com/behnamparsa/JSS-Experimental-Validation/blob/main/data/README.md) · "
+             "[Workflow changes](https://github.com/behnamparsa/JSS-Experimental-Validation/tree/main/experiment/upstream)", '',
              'Each workflow is one dispatch. MigrationCodelab targets API 26 and 29 in parallel. '
              'Aegis targets API 31, with an independent build that can fail even when instrumentation passes. '
              'Compare MigrationCodelab on API 29. Report API 26 separately, with its GMD job treated as a compatibility probe. '

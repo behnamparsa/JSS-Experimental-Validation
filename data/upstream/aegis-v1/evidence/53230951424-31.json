@@ -1,0 +1,155 @@
+{
+  "project": "aegis",
+  "repetition": "R3",
+  "style": "Community",
+  "run_id": 53230951424,
+  "api": "31",
+  "controller_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf",
+  "source_sha": "d5b5246efee1fa2c0cf2466e3df87a4f8b33a2f8",
+  "artifacts": [
+    {
+      "id": 18440814944,
+      "name": "upstream-aegis-Community-R3-api-31-53230951424",
+      "digest": "sha256:05663390b58276860419b5cb7e9b19594c6ca21b164d3571c6931296a2e95dda",
+      "size_in_bytes": 2328,
+      "created_at": "2027-01-02T03:11:49Z",
+      "expires_at": "2027-02-01T03:11:48Z",
+      "expired": false
+    }
+  ],
+  "issues": [],
+  "source_verified": true,
+  "workload_match": true,
+  "cases": [
+    {
+      "id": "com.beemdevelopment.aegis.BackupExportTest#testPlainVaultExportPlainTxt",
+      "status": "passed",
+      "reported_seconds": 7.16
+    },
+    {
+      "id": "com.beemdevelopment.aegis.BackupExportTest#testChangePasswordHavingBackupPassword",
+      "status": "passed",
+      "reported_seconds": 21.424
+    },
+    {
+      "id": "com.beemdevelopment.aegis.BackupExportTest#testChangeBackupPassword",
+      "status": "passed",
+      "reported_seconds": 22.377
+    },
+    {
+      "id": "com.beemdevelopment.aegis.BackupExportTest#testEncryptedVaultExportPlainJson",
+      "status": "passed",
+      "reported_seconds": 5.881
+    },
+    {
+      "id": "com.beemdevelopment.aegis.BackupExportTest#testPlainVaultExportEncryptedJson",
+      "status": "passed",
+      "reported_seconds": 9.612
+    },
+    {
+      "id": "com.beemdevelopment.aegis.BackupExportTest#testPlainVaultExportPlainJson",
+      "status": "passed",
+      "reported_seconds": 5.661
+    },
+    {
+      "id": "com.beemdevelopment.aegis.BackupExportTest#testPlainVaultExportHtml",
+      "status": "passed",
+      "reported_seconds": 6.856
+    },
+    {
+      "id": "com.beemdevelopment.aegis.BackupExportTest#testSeparateExportPassword",
+      "status": "passed",
+      "reported_seconds": 13.623
+    },
+    {
+      "id": "com.beemdevelopment.aegis.BackupExportTest#testEncryptedVaultExportHtml",
+      "status": "passed",
+      "reported_seconds": 7.096
+    },
+    {
+      "id": "com.beemdevelopment.aegis.BackupExportTest#testEncryptedVaultExportEncryptedJson",
+      "status": "passed",
+      "reported_seconds": 4.119
+    },
+    {
+      "id": "com.beemdevelopment.aegis.BackupExportTest#testEncryptedVaultExportPlainTxt",
+      "status": "passed",
+      "reported_seconds": 6.939
+    },
+    {
+      "id": "com.beemdevelopment.aegis.DeepLinkTest#testDeepLinkIntent",
+      "status": "passed",
+      "reported_seconds": 7.285
+    },
+    {
+      "id": "com.beemdevelopment.aegis.DeepLinkTest#testDeepLinkIntent_Bad",
+      "status": "passed",
+      "reported_seconds": 2.31
+    },
+    {
+      "id": "com.beemdevelopment.aegis.DeepLinkTest#testDeepLinkIntent_Empty",
+      "status": "passed",
+      "reported_seconds": 1.092
+    },
+    {
+      "id": "com.beemdevelopment.aegis.EmptySecretTest#testVaultEntryEmptySecret",
+      "status": "passed",
+      "reported_seconds": 1.96
+    },
+    {
+      "id": "com.beemdevelopment.aegis.IntroTest#testIntro_Import_Encrypted",
+      "status": "passed",
+      "reported_seconds": 4.202
+    },
+    {
+      "id": "com.beemdevelopment.aegis.IntroTest#testIntro_Password",
+      "status": "passed",
+      "reported_seconds": 7.289
+    },
+    {
+      "id": "com.beemdevelopment.aegis.IntroTest#testIntro_None",
+      "status": "passed",
+      "reported_seconds": 2.952
+    },
+    {
+      "id": "com.beemdevelopment.aegis.IntroTest#testIntro_Import_Plain",
+      "status": "passed",
+      "reported_seconds": 2.084
+    },
+    {
+      "id": "com.beemdevelopment.aegis.OverallTest#testOverall",
+      "status": "passed",
+      "reported_seconds": 98.426
+    },
+    {
+      "id": "com.beemdevelopment.aegis.PanicTriggerTest#testPanicTriggerDisabled",
+      "status": "passed",
+      "reported_seconds": 5.257
+    },
+    {
+      "id": "com.beemdevelopment.aegis.PanicTriggerTest#testPanicTriggerEnabled",
+      "status": "passed",
+      "reported_seconds": 5.423
+    },
+    {
+      "id": "com.beemdevelopment.aegis.vault.VaultRepositoryTest#testToggleEncryption",
+      "status": "passed",
+      "reported_seconds": 0.235
+    }
+  ],
+  "counts": {
+    "passed": 23
+  },
+  "verdict": "passed",
+  "xml_match": true,
+  "matrix_id": "",
+  "matrix_outcome": "",
+  "abi": "x86_64",
+  "abi_basis": "workflow setting",
+  "runner_image": "20261220.41.1",
+  "fixture_targets": {
+    "app/src/test/java/com/beemdevelopment/aegis/vectors/VaultEntries.java": "290d6ff545bcbddc5d174a6ad016935002ce6383",
+    "app/src/test/resources/com/beemdevelopment/aegis/importers/aegis_encrypted.json": "39b09604334c6f939657e41a1b37be9f197772a6",
+    "app/src/test/resources/com/beemdevelopment/aegis/importers/aegis_plain.json": "d473216c742ffba8b7f87c82fe0bcd141d8ece37"
+  }
+}

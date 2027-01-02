@@ -262,13 +262,13 @@
   {
     "id": 53230915360,
     "display_title": "Upstream / aegis / R3 / Firebase",
-    "status": "in_progress",
+    "status": "completed",
     "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf",
     "path": ".github/workflows/andbible-study-firebase.yml",
     "run_attempt": 1,
     "event": "workflow_dispatch",
     "head_branch": "main",
-    "conclusion": null,
+    "conclusion": "failure",
     "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230915360",
     "created_at": "2027-01-02T01:41:05Z"
   },
@@ -288,13 +288,13 @@
   {
     "id": 53230951424,
     "display_title": "Upstream / aegis / R3 / Community",
-    "status": "pending",
+    "status": "completed",
     "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf",
     "path": ".github/workflows/Aegis-Community.yml",
     "run_attempt": 1,
     "event": "workflow_dispatch",
     "head_branch": "main",
-    "conclusion": null,
+    "conclusion": "success",
     "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230951424",
     "created_at": "2027-01-02T01:41:24Z"
   },
@@ -314,13 +314,13 @@
   {
     "id": 53230989807,
     "display_title": "Upstream / aegis / R3 / GMD",
-    "status": "pending",
+    "status": "completed",
     "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf",
     "path": ".github/workflows/Aegis-GMD.yml",
     "run_attempt": 1,
     "event": "workflow_dispatch",
     "head_branch": "main",
-    "conclusion": null,
+    "conclusion": "success",
     "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230989807",
     "created_at": "2027-01-02T01:41:45Z"
   }

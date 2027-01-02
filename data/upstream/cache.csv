@@ -55,3 +55,9 @@ aegis,R2,Community,53230759610,164863491937,build,success,primary,,ubuntu-26.04,
 aegis,R2,Community,53230759610,164863492246,test,success,primary,,ubuntu-26.04,https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230759610/job/164863492246
 aegis,R3,Custom,53230869721,164866017294,test,success,primary,,ubuntu-26.04,https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230869721/job/164866017294
 aegis,R3,Custom,53230869721,164866017472,build,failure,restored,Robolectric download failure (HTTP 429),ubuntu-26.04,https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230869721/job/164866017472
+aegis,R3,Firebase,53230915360,164868933019,Aegis / build,success,primary,,ubuntu-26.04,https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230915360/job/164868933019
+aegis,R3,Firebase,53230915360,164868933279,Aegis / test,success,primary,,ubuntu-26.04,https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230915360/job/164868933279
+aegis,R3,Community,53230951424,164871410352,build,success,primary,,ubuntu-26.04,https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230951424/job/164871410352
+aegis,R3,Community,53230951424,164871410840,test,success,primary,,ubuntu-26.04,https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230951424/job/164871410840
+aegis,R3,GMD,53230989807,164874009278,build,success,primary,,ubuntu-26.04,https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230989807/job/164874009278
+aegis,R3,GMD,53230989807,164874009760,test,success,primary,,ubuntu-26.04,https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230989807/job/164874009760
