@@ -1,0 +1,581 @@
+{
+  "project": "migration",
+  "repetition": "R1",
+  "style": "Custom",
+  "include_in_measured_repetitions": false,
+  "review": "pending",
+  "run": {
+    "id": 53230528548,
+    "workflow_id": 477316538,
+    "run_number": 1,
+    "run_attempt": 1,
+    "display_title": "Upstream / migration / R1 / Custom",
+    "path": ".github/workflows/MigrationCodelab-Custom.yml",
+    "head_branch": "main",
+    "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf",
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2027-01-02T01:37:32Z",
+    "run_started_at": "2027-01-02T01:37:32Z",
+    "updated_at": "2027-01-02T01:49:37Z",
+    "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230528548"
+  },
+  "jobs": [
+    {
+      "id": 164845255653,
+      "name": "build",
+      "run_id": 53230528548,
+      "run_attempt": 1,
+      "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T01:46:09Z",
+      "started_at": "2027-01-02T01:46:11Z",
+      "completed_at": "2027-01-02T01:46:59Z",
+      "duration_s": 48.0,
+      "created_to_start_s": 2.0,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:46:12Z",
+          "completed_at": "2027-01-02T01:46:15Z",
+          "duration_s": 3.0
+        },
+        {
+          "number": 2,
+          "name": "Checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:46:15Z",
+          "completed_at": "2027-01-02T01:46:17Z",
+          "duration_s": 2.0
+        },
+        {
+          "number": 3,
+          "name": "Copy CI gradle.properties",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:46:17Z",
+          "completed_at": "2027-01-02T01:46:17Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 4,
+          "name": "Set up JDK 17",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:46:17Z",
+          "completed_at": "2027-01-02T01:46:22Z",
+          "duration_s": 5.0
+        },
+        {
+          "number": 5,
+          "name": "Run gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:46:22Z",
+          "completed_at": "2027-01-02T01:46:28Z",
+          "duration_s": 6.0
+        },
+        {
+          "number": 6,
+          "name": "Build project",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:46:28Z",
+          "completed_at": "2027-01-02T01:46:47Z",
+          "duration_s": 19.0
+        },
+        {
+          "number": 7,
+          "name": "Upload build outputs (APKs)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:46:47Z",
+          "completed_at": "2027-01-02T01:46:49Z",
+          "duration_s": 2.0
+        },
+        {
+          "number": 8,
+          "name": "Upload build reports",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:46:49Z",
+          "completed_at": "2027-01-02T01:46:50Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 14,
+          "name": "Post Run gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:46:50Z",
+          "completed_at": "2027-01-02T01:46:56Z",
+          "duration_s": 6.0
+        },
+        {
+          "number": 15,
+          "name": "Post Set up JDK 17",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:46:56Z",
+          "completed_at": "2027-01-02T01:46:56Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 16,
+          "name": "Post Checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:46:56Z",
+          "completed_at": "2027-01-02T01:46:57Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 17,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:46:57Z",
+          "completed_at": "2027-01-02T01:46:57Z",
+          "duration_s": 0.0
+        }
+      ]
+    },
+    {
+      "id": 164845532543,
+      "name": "test (26)",
+      "run_id": 53230528548,
+      "run_attempt": 1,
+      "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T01:46:59Z",
+      "started_at": "2027-01-02T01:47:02Z",
+      "completed_at": "2027-01-02T01:49:36Z",
+      "duration_s": 154.0,
+      "created_to_start_s": 3.0,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:47:03Z",
+          "completed_at": "2027-01-02T01:47:05Z",
+          "duration_s": 2.0
+        },
+        {
+          "number": 2,
+          "name": "Enable KVM group perms",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:47:05Z",
+          "completed_at": "2027-01-02T01:47:05Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 3,
+          "name": "Checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:47:05Z",
+          "completed_at": "2027-01-02T01:47:06Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 4,
+          "name": "Copy CI gradle.properties",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:47:06Z",
+          "completed_at": "2027-01-02T01:47:06Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 5,
+          "name": "Set up JDK 17",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:47:06Z",
+          "completed_at": "2027-01-02T01:47:11Z",
+          "duration_s": 5.0
+        },
+        {
+          "number": 6,
+          "name": "Run gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:47:11Z",
+          "completed_at": "2027-01-02T01:47:19Z",
+          "duration_s": 8.0
+        },
+        {
+          "number": 7,
+          "name": "Load study evidence tools at this workflow revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:47:19Z",
+          "completed_at": "2027-01-02T01:47:20Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 8,
+          "name": "Verify upstream workflow, revision and all androidTest files",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:47:20Z",
+          "completed_at": "2027-01-02T01:47:20Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 9,
+          "name": "Run instrumentation tests",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:47:20Z",
+          "completed_at": "2027-01-02T01:49:21Z",
+          "duration_s": 121.0
+        },
+        {
+          "number": 10,
+          "name": "Upload test reports",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:49:21Z",
+          "completed_at": "2027-01-02T01:49:23Z",
+          "duration_s": 2.0
+        },
+        {
+          "number": 11,
+          "name": "Verify test sources after execution and compare JUnit method IDs",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:49:23Z",
+          "completed_at": "2027-01-02T01:49:23Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 12,
+          "name": "Preserve execution evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:49:23Z",
+          "completed_at": "2027-01-02T01:49:24Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 21,
+          "name": "Post Load study evidence tools at this workflow revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:49:24Z",
+          "completed_at": "2027-01-02T01:49:25Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 22,
+          "name": "Post Run gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:49:25Z",
+          "completed_at": "2027-01-02T01:49:33Z",
+          "duration_s": 8.0
+        },
+        {
+          "number": 23,
+          "name": "Post Set up JDK 17",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:49:33Z",
+          "completed_at": "2027-01-02T01:49:33Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 24,
+          "name": "Post Checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:49:33Z",
+          "completed_at": "2027-01-02T01:49:33Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 25,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:49:33Z",
+          "completed_at": "2027-01-02T01:49:33Z",
+          "duration_s": 0.0
+        }
+      ]
+    },
+    {
+      "id": 164845532553,
+      "name": "test (29)",
+      "run_id": 53230528548,
+      "run_attempt": 1,
+      "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T01:46:59Z",
+      "started_at": "2027-01-02T01:47:01Z",
+      "completed_at": "2027-01-02T01:48:51Z",
+      "duration_s": 110.0,
+      "created_to_start_s": 2.0,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:47:01Z",
+          "completed_at": "2027-01-02T01:47:03Z",
+          "duration_s": 2.0
+        },
+        {
+          "number": 2,
+          "name": "Enable KVM group perms",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:47:03Z",
+          "completed_at": "2027-01-02T01:47:03Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 3,
+          "name": "Checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:47:03Z",
+          "completed_at": "2027-01-02T01:47:04Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 4,
+          "name": "Copy CI gradle.properties",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:47:04Z",
+          "completed_at": "2027-01-02T01:47:04Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 5,
+          "name": "Set up JDK 17",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:47:04Z",
+          "completed_at": "2027-01-02T01:47:08Z",
+          "duration_s": 4.0
+        },
+        {
+          "number": 6,
+          "name": "Run gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:47:08Z",
+          "completed_at": "2027-01-02T01:47:13Z",
+          "duration_s": 5.0
+        },
+        {
+          "number": 7,
+          "name": "Load study evidence tools at this workflow revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:47:13Z",
+          "completed_at": "2027-01-02T01:47:15Z",
+          "duration_s": 2.0
+        },
+        {
+          "number": 8,
+          "name": "Verify upstream workflow, revision and all androidTest files",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:47:15Z",
+          "completed_at": "2027-01-02T01:47:15Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 9,
+          "name": "Run instrumentation tests",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:47:15Z",
+          "completed_at": "2027-01-02T01:48:42Z",
+          "duration_s": 87.0
+        },
+        {
+          "number": 10,
+          "name": "Upload test reports",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:48:42Z",
+          "completed_at": "2027-01-02T01:48:43Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 11,
+          "name": "Verify test sources after execution and compare JUnit method IDs",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:48:43Z",
+          "completed_at": "2027-01-02T01:48:43Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 12,
+          "name": "Preserve execution evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:48:43Z",
+          "completed_at": "2027-01-02T01:48:44Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 21,
+          "name": "Post Load study evidence tools at this workflow revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:48:44Z",
+          "completed_at": "2027-01-02T01:48:44Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 22,
+          "name": "Post Run gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:48:44Z",
+          "completed_at": "2027-01-02T01:48:49Z",
+          "duration_s": 5.0
+        },
+        {
+          "number": 23,
+          "name": "Post Set up JDK 17",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:48:49Z",
+          "completed_at": "2027-01-02T01:48:49Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 24,
+          "name": "Post Checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:48:49Z",
+          "completed_at": "2027-01-02T01:48:49Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 25,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:48:49Z",
+          "completed_at": "2027-01-02T01:48:49Z",
+          "duration_s": 0.0
+        }
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 18438936047,
+      "name": "build-reports",
+      "digest": "sha256:eba9c4336b90c87ee4c65c910c03419a979edde1a79d8e0d93a390b0e25bf1c4",
+      "size_in_bytes": 51007,
+      "created_at": "2027-01-02T01:46:50Z",
+      "expires_at": "2027-04-02T01:37:33Z",
+      "expired": false
+    },
+    {
+      "id": 18438542796,
+      "name": "upstream-migration-Custom-R1-api-26-53230528548",
+      "digest": "sha256:89d782e7c77c6dc8fe42236df414590ef1fff2de103ad0789f966e3f043b8a05",
+      "size_in_bytes": 3238,
+      "created_at": "2027-01-02T01:49:24Z",
+      "expires_at": "2027-02-01T01:49:23Z",
+      "expired": false
+    },
+    {
+      "id": 18438252553,
+      "name": "build-outputs",
+      "digest": "sha256:dd95e07ef86a7db8e4a1d61b99fd4b8fe39951fded031ec2f37061c1a66a99f8",
+      "size_in_bytes": 17331629,
+      "created_at": "2027-01-02T01:46:49Z",
+      "expires_at": "2027-04-02T01:37:33Z",
+      "expired": false
+    },
+    {
+      "id": 18438012546,
+      "name": "test-reports-migration-29",
+      "digest": "sha256:01aed0203255da42fc0c0c324e625cf959bf2993025400e186d1e5b92004e630",
+      "size_in_bytes": 13598,
+      "created_at": "2027-01-02T01:48:43Z",
+      "expires_at": "2027-04-02T01:37:33Z",
+      "expired": false
+    },
+    {
+      "id": 18437663090,
+      "name": "upstream-migration-Custom-R1-api-29-53230528548",
+      "digest": "sha256:383caf49d3179035e291872f8d05b32eea1239c959fbc43d55d21c99c2051ab8",
+      "size_in_bytes": 3227,
+      "created_at": "2027-01-02T01:48:43Z",
+      "expires_at": "2027-02-01T01:48:43Z",
+      "expired": false
+    },
+    {
+      "id": 18437274948,
+      "name": "test-reports-migration-26",
+      "digest": "sha256:fdebeb5f382e6090ac41ef81346e7e5c448a97bcd5b4a566b0b3f02e6e33aa1b",
+      "size_in_bytes": 13596,
+      "created_at": "2027-01-02T01:49:23Z",
+      "expires_at": "2027-04-02T01:37:33Z",
+      "expired": false
+    }
+  ],
+  "timing": {
+    "created_to_start_s": 0.0,
+    "run_s": 725.0,
+    "before_job_s": 519.0,
+    "job_s": 205.0,
+    "after_job_s": 1.0,
+    "by_api": {
+      "26": {
+        "preparation_job_id": 164845532543,
+        "invocation_job_id": 164845532543,
+        "invocation_job_s": 154.0,
+        "pre_s": 588.0,
+        "window_s": 121.0,
+        "post_s": 16.0,
+        "within_job_pre_s": 18.0,
+        "within_job_post_s": 15.0,
+        "implementation_s": null,
+        "kvm_to_invocation_end_s": 136.0,
+        "assembly_s": null,
+        "handoff_s": null
+      },
+      "29": {
+        "preparation_job_id": 164845532553,
+        "invocation_job_id": 164845532553,
+        "invocation_job_s": 110.0,
+        "pre_s": 583.0,
+        "window_s": 87.0,
+        "post_s": 55.0,
+        "within_job_pre_s": 14.0,
+        "within_job_post_s": 9.0,
+        "implementation_s": null,
+        "kvm_to_invocation_end_s": 99.0,
+        "assembly_s": null,
+        "handoff_s": null
+      }
+    }
+  }
+}
