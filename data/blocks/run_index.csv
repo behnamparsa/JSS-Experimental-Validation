@@ -79,3 +79,4 @@ block,project,slot,style,run_id,workflow_result,retained,started_at,waiting_s,jo
 3,transportr,R2,Custom,53283834162,success,true,2027-01-02T10:20:11Z,1526,314,283,data/blocks/transportr/53283834162.json
 3,transportr,R2,GMD,53283841560,success,true,2027-01-02T10:20:15Z,1838,221,191,data/blocks/transportr/53283841560.json
 3,transportr,R2,Community,53283850587,success,true,2027-01-02T10:20:20Z,2056,317,239,data/blocks/transportr/53283850587.json
+3,transportr,R3,Community,53283868116,success,true,2027-01-02T10:20:29Z,2384,287,218,data/blocks/transportr/53283868116.json
