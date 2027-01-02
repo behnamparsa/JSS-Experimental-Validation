@@ -1,0 +1,179 @@
+--- .github/workflows/android.yml@d891cdb107218d0a0360fbe106c364b544a4b2ae
++++ .github/workflows/PersianCalendar-Custom.yml
+@@ -1,66 +1,70 @@
+-name: Android CI
++name: PersianCalendar - Custom
++run-name: Blocks / persiancalendar / ${{ inputs.slot }} / Custom
++
++on:
++  workflow_dispatch:
++    inputs:
++      slot:
++        description: Study repetition
++        required: true
++        type: choice
++        default: R1
++        options: [R1, R2, R3]
+ 
+ permissions:
+   contents: read
+ 
+-on:
+-  push:
+-    branches:
+-      - main
+-  pull_request:
++concurrency:
++  group: jss-blocks-persiancalendar-v1
++  queue: max
+ 
+ jobs:
+   build-and-test-jvm:
++    if: github.repository == 'behnamparsa/JSS-Experimental-Validation' && github.ref == 'refs/heads/main' && github.actor_id == '66279475' && github.run_attempt == '1'
+     runs-on: ubuntu-latest
+     steps:
+       - uses: actions/checkout@v7.0.1
+         with:
++          repository: persian-calendar/persian-calendar
++          ref: d891cdb107218d0a0360fbe106c364b544a4b2ae
++          persist-credentials: false
+           submodules: true
+           fetch-depth: 1
+-
+       - uses: gradle/actions/wrapper-validation@v6.5.0
+-
+       - name: Set up JDK
+         uses: actions/setup-java@v6.3.0
+         with:
+           java-version: 21
+           distribution: temurin
+-
+       - name: Setup Gradle
+         uses: gradle/actions/setup-gradle@v6.5.0
+ 
+ #      - name: Run spotless check
+ #        run: |
+ #          ./gradlew spotlessCheck --stacktrace
+-
+       - name: Build debug APK and run JVM tests
+         run: |
+           ./gradlew assembleDebug lintDebug testDebugUnitTest :wear:testDebugUnitTest -PplatformTypeCheck --stacktrace
+-
+       - name: Run lint checks
+         run: |
+           ./gradlew lintReportDebug --stacktrace
+-
+       - name: Upload APK
+         uses: actions/upload-artifact@v7.0.2
+         with:
+           name: PersianCalendar
+           path: PersianCalendar/build/outputs/apk/**/*.apk
+-
+       - name: Upload JVM test results
+         if: ${{ always() }}
+         uses: actions/upload-artifact@v7.0.2
+         with:
+           name: jvm-test-results
+           path: "*/build/test-results/**/*.xml"
+-
+       - name: Upload lint reports
+         if: ${{ always() }}
+         uses: actions/upload-artifact@v7.0.2
+         with:
+           name: lint-reports
+           path: "*/build/reports/lint-*.html"
+-
+       - name: Archive reports for failed build
+         if: ${{ failure() }}
+         uses: actions/upload-artifact@v7.0.2
+@@ -69,23 +73,41 @@
+           path: "*/build/reports"
+ 
+   test-android:
++    if: github.repository == 'behnamparsa/JSS-Experimental-Validation' && github.ref == 'refs/heads/main' && github.actor_id == '66279475' && github.run_attempt == '1'
+     runs-on: ubuntu-latest
+     strategy:
+       fail-fast: false
+       matrix:
+         api-level: [29]
++    env:
++      PROJECT_KEY: persiancalendar
++      API_LEVEL: '29'
++      STYLE: Custom
++      SLOT: ${{ inputs.slot }}
++      ROOT: .
++      UPSTREAM: persian-calendar/persian-calendar
++      REVISION: d891cdb107218d0a0360fbe106c364b544a4b2ae
++      TEST_MODULE: PersianCalendar
++      AVD_ABI: x86
++      IMAGE_TARGET: default
++      GMD_PROFILE: Pixel 3
++      AVD_PROFILE: default
++      SDK_CHANNEL: '0'
++      AVD_FLAGS: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim
++      AVD_DISK: ''
+     steps:
+       - uses: actions/checkout@v7.0.1
+         with:
++          repository: persian-calendar/persian-calendar
++          ref: d891cdb107218d0a0360fbe106c364b544a4b2ae
++          persist-credentials: false
+           submodules: true
+           fetch-depth: 1
+-
+       - name: Set up JDK
+         uses: actions/setup-java@v6.3.0
+         with:
+           java-version: 21
+           distribution: temurin
+-
+       - uses: gradle/actions/setup-gradle@v6.5.0
+ 
+       # https://github.blog/changelog/2024-04-02-github-actions-hardware-accelerated-android-virtualization-now-available/
+@@ -95,16 +117,40 @@
+           sudo udevadm control --reload-rules
+           sudo udevadm trigger --name-match=kvm
+           ls /dev/kvm
+-
+-      - name: Run Android tests
+-        uses: reactivecircus/android-emulator-runner@v2.38.0
++      - name: Load verification tools from the study revision
++        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+         with:
+-          api-level: ${{ matrix.api-level }}
+-          script: ./gradlew :PersianCalendar:connectedDebugAndroidTest --info --full-stacktrace
+-
++          path: jss-tools
++          sparse-checkout: blocks
++          persist-credentials: false
++      - name: Verify upstream test sources
++        run: python3 jss-tools/blocks/identity.py
++      - name: Run instrumentation tests
++        shell: bash
++        run: |
++          cat > "$RUNNER_TEMP/study-invoke.sh" <<'STUDY_INVOKE'
++          ./gradlew :PersianCalendar:connectedDebugAndroidTest --info --full-stacktrace
++          STUDY_INVOKE
++          bash jss-tools/blocks/custom.sh "$RUNNER_TEMP/study-invoke.sh"
+       - name: Upload results
+         if: ${{ always() }}
+         uses: actions/upload-artifact@v7.0.2
+         with:
+           name: instrumentation-test-results ${{ matrix.api-level }}
+           path: ./**/build/reports/androidTests/connected/**
++      - name: Verify executed methods
++        if: always()
++        shell: bash
++        run: |
++          python3 jss-tools/blocks/identity.py
++          python3 jss-tools/blocks/verify.py "$PROJECT_KEY" "$TEST_MODULE/build/outputs/androidTest-results" evidence/cases.json
++      - name: Save study evidence
++        if: always()
++        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
++        with:
++          name: block-${{ env.PROJECT_KEY }}-${{ env.SLOT }}-${{ env.STYLE }}-${{ github.run_id }}
++          if-no-files-found: error
++          retention-days: 30
++          path: |
++            evidence/
++            PersianCalendar/build/outputs/androidTest-results/**/*.xml

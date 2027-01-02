@@ -1,0 +1,101 @@
+{
+  "rank": 5,
+  "repo": "nhirokinet/bluelineconsole",
+  "commit": "cce537636648c054cf8bc7627c8f553399260aa2",
+  "workflow": ".github/workflows/android-connectedcheck.yml",
+  "workflow_blob": "d3461aa3fd3d3754df0fba76f8d183198962e519",
+  "roots": {
+    "app/src/androidTest": "dc7d74b7ca91ff8591aa4a955cf71811efb431a2"
+  },
+  "files": {
+    "app/src/androidTest/java/net/nhiroki/bluelineconsole/applicationMain/CommandSearchAggregatorTest.java": "898037fb5f1edebab1b3451473e08e5d2bfa8fcb",
+    "app/src/androidTest/java/net/nhiroki/bluelineconsole/applicationMain/MainActivityTest.java": "d7231b2a05536c799d0dd37b8dea7fc9b338b921",
+    "app/src/androidTest/java/net/nhiroki/bluelineconsole/applicationMain/PreferencesActivityTest.java": "a78fd28dada2351403d2b2cd0d657f011a8e3ee7",
+    "app/src/androidTest/java/net/nhiroki/bluelineconsole/commandSearchers/SearchEngineCommandSearcherTest.java": "ec6465996f2416a5824323d66edfb1d3e5b87013",
+    "app/src/androidTest/java/net/nhiroki/bluelineconsole/dataStore/cache/ApplicationInformationCacheTest.java": "528718a06a01dce881ec5ae8a38d20b475cea070",
+    "app/src/androidTest/java/net/nhiroki/bluelineconsole/dataStore/cache/oldVersions/ApplicationInformationCache_1_2_5.java": "e21528d52053d5991afbc9039fcdcebc8ee76071",
+    "app/src/androidTest/java/net/nhiroki/bluelineconsole/dataStore/deviceLocal/WidgetsSettingTest.java": "3aea4fa635f99ad3c05488833b90b6286a0baa46",
+    "app/src/androidTest/java/net/nhiroki/bluelineconsole/dataStore/deviceLocal/oldVersions/WidgetsSetting_1_2_5.java": "34a229ab317e04f88d1130cac6cb796abce88ec8",
+    "app/src/androidTest/java/net/nhiroki/bluelineconsole/dataStore/deviceLocal/oldVersions/WidgetsSetting_1_2_8.java": "5f1f7e460c52cc49c79c8885ab58fced094d772f",
+    "app/src/androidTest/java/net/nhiroki/bluelineconsole/dataStore/persistent/HomeScreenSettingTest.java": "721c985c52d293d0bbe9c8c6442aaa4e4a90725c",
+    "app/src/androidTest/java/net/nhiroki/bluelineconsole/dataStore/persistent/URLPreferencesTest.java": "f981afc17abdcf556b522d57f1199bf4f34d8cdb",
+    "app/src/androidTest/java/net/nhiroki/bluelineconsole/dataStore/persistent/oldVersions/HomeScreenSetting_1_2_5.java": "1bf5781a944e1bfd4ad9731d87a31b7c58326a8b",
+    "app/src/androidTest/java/net/nhiroki/bluelineconsole/dataStore/persistent/oldVersions/URLPreferences_1_2_5.java": "16fbd6bd38804b75fe487a6a711e8fd4c3e8b621",
+    "app/src/androidTest/java/net/nhiroki/bluelineconsole/lib/StringValidatorTest.java": "91533de654b686fa7bd3027769d80cf6a2784570",
+    "app/src/androidTest/java/net/nhiroki/bluelineconsole/wrapperForAndroid/AppWidgetsHostManagerTest.java": "a91220bb6e0d99c25add7244118bb80db1eee75f"
+  },
+  "cases": [
+    "net.nhiroki.bluelineconsole.applicationMain.CommandSearchAggregatorTest#commandSearchAggregatorLeastBasicFunctionTest",
+    "net.nhiroki.bluelineconsole.applicationMain.MainActivityTest#testBasic",
+    "net.nhiroki.bluelineconsole.applicationMain.MainActivityTest#testBasicJapanese",
+    "net.nhiroki.bluelineconsole.applicationMain.MainActivityTest#testStartUpHelp",
+    "net.nhiroki.bluelineconsole.applicationMain.PreferencesActivityTest#testBasic",
+    "net.nhiroki.bluelineconsole.commandSearchers.SearchEngineCommandSearcherTest#commandSearchAggregatorLeastBasicFunctionTest",
+    "net.nhiroki.bluelineconsole.dataStore.cache.ApplicationInformationCacheTest#applicationInformationCacheBasicFunctionTest",
+    "net.nhiroki.bluelineconsole.dataStore.cache.ApplicationInformationCacheTest#applicationInformationCacheUpgradeFrom_1_2_5_Test",
+    "net.nhiroki.bluelineconsole.dataStore.deviceLocal.WidgetsSettingTest#widgetSettingBasicFunctionTest",
+    "net.nhiroki.bluelineconsole.dataStore.deviceLocal.WidgetsSettingTest#widgetSettingUpgradeFrom_1_2_5_Test",
+    "net.nhiroki.bluelineconsole.dataStore.deviceLocal.WidgetsSettingTest#widgetSettingUpgradeFrom_1_2_8_Test",
+    "net.nhiroki.bluelineconsole.dataStore.persistent.HomeScreenSettingTest#homeScreenSettingBasicFunctionTest",
+    "net.nhiroki.bluelineconsole.dataStore.persistent.HomeScreenSettingTest#homeScreenSettingUpgradeFrom_1_2_5_Test",
+    "net.nhiroki.bluelineconsole.dataStore.persistent.URLPreferencesTest#urlPreferencesBasicFunctionTest",
+    "net.nhiroki.bluelineconsole.dataStore.persistent.URLPreferencesTest#urlPreferencesUpgradeFrom_1_2_5_Test",
+    "net.nhiroki.bluelineconsole.lib.StringValidatorTest#urlValidationTest",
+    "net.nhiroki.bluelineconsole.wrapperForAndroid.AppWidgetsHostManagerTest#garbageCollectForAppWidgetIdsTest"
+  ],
+  "case_basis": "pinned_test_sources_and_upstream_log_count",
+  "case_count": 17,
+  "skipped_cases": [],
+  "notes": [
+    "No upstream report artifact. The API 36 job logs 17 tests started and finished. IDs are inferred from pinned source declarations.",
+    "API 23 logs 17 started, one skipped (testBasicJapanese) and 18 finished. Review that entry separately. The counter does not demonstrate 18 distinct methods."
+  ],
+  "original_run": "https://github.com/nhirokinet/bluelineconsole/actions/runs/41219733811",
+  "original_job": "https://github.com/nhirokinet/bluelineconsole/actions/runs/41219733811/job/124591599590",
+  "original_job_name": "Android connectedCheck (36)",
+  "workflow_url": "https://github.com/nhirokinet/bluelineconsole/blob/cce537636648c054cf8bc7627c8f553399260aa2/.github/workflows/android-connectedcheck.yml",
+  "module": "app",
+  "module_path": ":app",
+  "variant": "debug",
+  "test_runner": "androidx.test.runner.AndroidJUnitRunner",
+  "submodules": {},
+  "gradle": "9.5.0",
+  "build_files": {
+    "app/build.gradle": "0eb28610a9a837a7f28a7a09940e2a1139486be4",
+    "build.gradle": "6ee2e67b18877b2d7101bf201a359f715d8ecfa2",
+    "gradle/wrapper/gradle-wrapper.properties": "1a704683a00238cd4d05f55dd79bdc7614d90f4c",
+    "settings.gradle": "e7b4def49cb53d9aa04228dd3edb14c9e635e003"
+  },
+  "matrix_jobs": [
+    {
+      "id": 124591599590,
+      "name": "Android connectedCheck (36)",
+      "conclusion": "success"
+    },
+    {
+      "id": 124591599731,
+      "name": "Android connectedCheck (23)",
+      "conclusion": "success"
+    }
+  ],
+  "agp": "9.3.3",
+  "api_levels": [
+    23,
+    36
+  ],
+  "reference_api": 36,
+  "abi": "x86_64",
+  "target": "default",
+  "jdk": "Runner default",
+  "namespace": "net.nhiroki.bluelineconsole",
+  "application_id": "net.nhiroki.bluelineconsole",
+  "test_task": "connectedCheck",
+  "api_specific_skips": {
+    "23": [
+      "net.nhiroki.bluelineconsole.applicationMain.MainActivityTest#testBasicJapanese"
+    ]
+  },
+  "executed_ids_reported": false,
+  "upstream_finished_count": 17,
+  "skipped_count": 0
+}

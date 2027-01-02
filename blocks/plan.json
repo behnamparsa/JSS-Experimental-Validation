@@ -1,0 +1,155 @@
+{
+  "persiancalendar": {
+    "rank": 4,
+    "block": 1,
+    "name": "PersianCalendar",
+    "key": "persiancalendar",
+    "repo": "persian-calendar/persian-calendar",
+    "commit": "d891cdb107218d0a0360fbe106c364b544a4b2ae",
+    "workflow": ".github/workflows/android.yml",
+    "workflow_blob": "155ca9f769a56c151aa1b2440039e7227f53166d",
+    "source": "https://github.com/persian-calendar/persian-calendar/blob/d891cdb107218d0a0360fbe106c364b544a4b2ae/.github/workflows/android.yml",
+    "reference_job": "https://github.com/persian-calendar/persian-calendar/actions/runs/53153124839/job/164596612513",
+    "job": "test-android",
+    "api": 29,
+    "abi": "x86",
+    "image": "default",
+    "module": "PersianCalendar",
+    "root": ".",
+    "variant": "Debug",
+    "case_count": 76,
+    "skipped": [],
+    "case_basis": "upstream_connected_android_html_report",
+    "flags": " --info --full-stacktrace",
+    "avd_flags": "-no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim",
+    "ftl_flags": "--no-use-orchestrator",
+    "styles": [
+      "Community",
+      "Custom",
+      "GMD",
+      "Firebase"
+    ],
+    "orders": [
+      [
+        "Community",
+        "Custom",
+        "Third-Party",
+        "GMD"
+      ],
+      [
+        "Community",
+        "GMD",
+        "Custom",
+        "Third-Party"
+      ],
+      [
+        "Third-Party",
+        "Community",
+        "GMD",
+        "Custom"
+      ]
+    ]
+  },
+  "bluelineconsole": {
+    "rank": 5,
+    "block": 1,
+    "name": "BlueLineConsole",
+    "key": "bluelineconsole",
+    "repo": "nhirokinet/bluelineconsole",
+    "commit": "cce537636648c054cf8bc7627c8f553399260aa2",
+    "workflow": ".github/workflows/android-connectedcheck.yml",
+    "workflow_blob": "d3461aa3fd3d3754df0fba76f8d183198962e519",
+    "source": "https://github.com/nhirokinet/bluelineconsole/blob/cce537636648c054cf8bc7627c8f553399260aa2/.github/workflows/android-connectedcheck.yml",
+    "reference_job": "https://github.com/nhirokinet/bluelineconsole/actions/runs/41219733811/job/124591599590",
+    "job": "test",
+    "api": 36,
+    "abi": "x86_64",
+    "image": "default",
+    "module": "app",
+    "root": ".",
+    "variant": "Debug",
+    "case_count": 17,
+    "skipped": [],
+    "case_basis": "pinned_test_sources_and_upstream_log_count",
+    "flags": "",
+    "avd_flags": "-no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim",
+    "ftl_flags": "--no-use-orchestrator",
+    "styles": [
+      "Community",
+      "Custom",
+      "GMD",
+      "Firebase"
+    ],
+    "orders": [
+      [
+        "GMD",
+        "Custom",
+        "Third-Party",
+        "Community"
+      ],
+      [
+        "Custom",
+        "Third-Party",
+        "Community",
+        "GMD"
+      ],
+      [
+        "Custom",
+        "Third-Party",
+        "Community",
+        "GMD"
+      ]
+    ]
+  },
+  "privacyfriendlytodolist": {
+    "rank": 6,
+    "block": 1,
+    "name": "PrivacyFriendlyTodoList",
+    "key": "privacyfriendlytodolist",
+    "repo": "SecUSo/privacy-friendly-todo-list",
+    "commit": "09ddc74a74628775b593fac5480efd31cc9f6f40",
+    "workflow": ".github/workflows/android-test.yml",
+    "workflow_blob": "e499e2f5d497ae606dc57388c4e348f49afde115",
+    "source": "https://github.com/SecUSo/privacy-friendly-todo-list/blob/09ddc74a74628775b593fac5480efd31cc9f6f40/.github/workflows/android-test.yml",
+    "reference_job": "https://github.com/SecUSo/privacy-friendly-todo-list/actions/runs/52723666798/job/163175563241",
+    "job": "test",
+    "api": 36,
+    "abi": "x86_64",
+    "image": "google_apis",
+    "module": "app",
+    "root": ".",
+    "variant": "Debug",
+    "case_count": 3,
+    "skipped": [],
+    "case_basis": "pinned_test_sources_and_upstream_log_count",
+    "flags": " --stacktrace",
+    "avd_flags": "-no-snapshot-save -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none",
+    "ftl_flags": "--no-use-orchestrator",
+    "styles": [
+      "Community",
+      "Custom",
+      "GMD",
+      "Firebase"
+    ],
+    "orders": [
+      [
+        "Custom",
+        "Third-Party",
+        "Community",
+        "GMD"
+      ],
+      [
+        "GMD",
+        "Custom",
+        "Third-Party",
+        "Community"
+      ],
+      [
+        "Community",
+        "GMD",
+        "Custom",
+        "Third-Party"
+      ]
+    ]
+  }
+}

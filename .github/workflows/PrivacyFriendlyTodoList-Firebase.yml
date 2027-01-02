@@ -1,0 +1,119 @@
+name: PrivacyFriendlyTodoList - Firebase
+
+on:
+  workflow_call:
+    inputs:
+      slot:
+        description: Study repetition
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  check-if-tests-exist:
+    if: github.repository == 'behnamparsa/JSS-Experimental-Validation' && github.ref == 'refs/heads/main' && github.actor_id == '66279475' && github.run_attempt == '1'
+    runs-on: ubuntu-latest
+    outputs:
+      status: ${{ steps.check-androidTest.outputs.NOT_EMPTY }}
+      min-sdk-version: ${{ steps.get-sdk-version.outputs.MIN_SDK_VERSION }}
+      target-sdk-version: ${{ steps.get-sdk-version.outputs.TARGET_SDK_VERSION }}
+      app-id: ${{ steps.get-app-id.outputs.APP_ID }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          repository: SecUSo/privacy-friendly-todo-list
+          ref: 09ddc74a74628775b593fac5480efd31cc9f6f40
+          persist-credentials: false
+          submodules: "recursive"
+      - name: Check if androidTest folder is not empty
+        run: |
+          echo "NOT_EMPTY=$([ "$(ls -A app/src/androidTest)" ] && echo 'true' || echo 'false')"
+          echo "NOT_EMPTY=$([ "$(ls -A app/src/androidTest)" ] && echo 'true' || echo 'false')" >> $GITHUB_OUTPUT
+        id: check-androidTest
+      - name: Get min and target sdk
+        if: steps.check-androidTest.outputs.NOT_EMPTY == 'true'
+        id: get-sdk-version
+        run: |
+            echo "MIN_SDK_VERSION=$(cat app/build.gradle | grep minSdkVersion | rev | cut -d' ' -f 1 | rev)" >> $GITHUB_OUTPUT
+            echo "TARGET_SDK_VERSION=$(cat app/build.gradle | grep targetSdkVersion | rev | cut -d' ' -f 1 | rev)" >> $GITHUB_OUTPUT
+      - name: Get app ID
+        id: get-app-id
+        run: |
+            echo "APP_ID=$(cat app/build.gradle | grep applicationId | rev | cut -d' ' -f 1 | rev | tr -d '"')" >> $GITHUB_OUTPUT
+
+  test:
+    needs: check-if-tests-exist
+    if: github.repository == 'behnamparsa/JSS-Experimental-Validation' && github.ref == 'refs/heads/main' && github.actor_id == '66279475' && github.run_attempt == '1' && (needs.check-if-tests-exist.outputs.status == 'true')
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        api-level: [36]
+    env:
+      PROJECT_KEY: privacyfriendlytodolist
+      API_LEVEL: '36'
+      STYLE: Firebase
+      SLOT: ${{ inputs.slot }}
+      ROOT: .
+      UPSTREAM: SecUSo/privacy-friendly-todo-list
+      REVISION: 09ddc74a74628775b593fac5480efd31cc9f6f40
+      TEST_MODULE: app
+      AVD_ABI: x86_64
+      IMAGE_TARGET: google_apis
+      GMD_PROFILE: Pixel 3
+      AVD_PROFILE: default
+      SDK_CHANNEL: '0'
+      AVD_FLAGS: -no-snapshot-save -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim
+        -camera-back none
+      AVD_DISK: ''
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          repository: SecUSo/privacy-friendly-todo-list
+          ref: 09ddc74a74628775b593fac5480efd31cc9f6f40
+          persist-credentials: false
+          submodules: 'recursive'
+      - name: Gradle cache
+        uses: gradle/gradle-build-action@v3
+      - name: Set up JDK environment
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'zulu'
+          java-version: 17
+      - name: Load verification tools from the study revision
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          path: jss-tools
+          sparse-checkout: blocks
+          persist-credentials: false
+      - name: Verify upstream test sources
+        run: python3 jss-tools/blocks/identity.py
+      - name: Build instrumentation APKs
+        shell: bash
+        run: |
+          ./gradlew :app:assembleDebug :app:assembleDebugAndroidTest --stacktrace
+      - name: Verify APK source identity
+        shell: bash
+        run: |
+          python3 jss-tools/blocks/identity.py
+          python3 jss-tools/blocks/package_apks.py
+      - name: Stage one debug pair for isolated submission
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: block-apks-${{ github.run_id }}
+          path: ${{ runner.temp }}/ftl-apks/
+          retention-days: 1
+          if-no-files-found: error
+          compression-level: 0
+      - name: Save study evidence
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: block-${{ env.PROJECT_KEY }}-${{ env.SLOT }}-${{ env.STYLE }}-${{ github.run_id }}
+          if-no-files-found: error
+          retention-days: 30
+          path: |
+            evidence/

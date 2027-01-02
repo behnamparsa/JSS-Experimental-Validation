@@ -1,0 +1,59 @@
+name: Record project block telemetry
+
+on:
+  workflow_run:
+    workflows:
+      - 'PersianCalendar - Community'
+      - 'PersianCalendar - Custom'
+      - 'PersianCalendar - GMD'
+      - 'BlueLineConsole - Community'
+      - 'BlueLineConsole - Custom'
+      - 'BlueLineConsole - GMD'
+      - 'PrivacyFriendlyTodoList - Community'
+      - 'PrivacyFriendlyTodoList - Custom'
+      - 'PrivacyFriendlyTodoList - GMD'
+      - 'JSS - Firebase'
+    types: [completed]
+    branches: [main]
+
+# Serialize creates on the results branch, including runs from different projects.
+concurrency:
+  group: project-block-telemetry-v1
+  queue: max
+
+permissions: {}
+
+jobs:
+  archive:
+    if: >-
+      github.repository == 'behnamparsa/JSS-Experimental-Validation' &&
+      github.repository_id == '1520753923' && github.ref == 'refs/heads/main' &&
+      github.event.workflow_run.event == 'workflow_dispatch' &&
+      github.event.workflow_run.actor.id == 66279475 &&
+      github.event.workflow_run.run_attempt == 1 &&
+      github.event.workflow_run.head_repository.id == 1520753923 &&
+      startsWith(github.event.workflow_run.display_title, 'Blocks / ') &&
+      contains(github.event.workflow_run.display_title, ' / R')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: read
+      contents: write
+    steps:
+      - name: Check out the trusted recorder from the default branch event commit
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          sparse-checkout: |
+            experiment/registry_feed.py
+            blocks/plan.json
+            blocks/archive_block.py
+            blocks/retain.py
+          sparse-checkout-cone-mode: false
+
+      - name: Archive the attempt and retain eligible results in the study registry
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MEASURED_RUN: ${{ github.event.workflow_run.id }}
+        run: python3 -I blocks/archive_block.py

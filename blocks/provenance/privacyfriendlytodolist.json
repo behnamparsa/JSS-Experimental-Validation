@@ -1,0 +1,94 @@
+{
+  "rank": 6,
+  "repo": "SecUSo/privacy-friendly-todo-list",
+  "commit": "09ddc74a74628775b593fac5480efd31cc9f6f40",
+  "workflow": ".github/workflows/android-test.yml",
+  "workflow_blob": "e499e2f5d497ae606dc57388c4e348f49afde115",
+  "roots": {
+    "app/src/androidTest": "ddef051ee0d66306fdc7aca898ed7dd7c5012972"
+  },
+  "files": {
+    "app/src/androidTest/java/org/secuso/privacyfriendlytodolist/androidtest/ApplicationTest.kt": "d5b0fe5976690f08bc23cfc8db5d8e5b18ae39a7",
+    "app/src/androidTest/java/org/secuso/privacyfriendlytodolist/androidtest/DBMigrationTest.kt": "3829bf8e9d14c1bb6e2e060800d0e8f23970948f"
+  },
+  "cases": [
+    "org.secuso.privacyfriendlytodolist.androidtest.ApplicationTest#testInstrumentationTest",
+    "org.secuso.privacyfriendlytodolist.androidtest.DBMigrationTest#allMigrationsTest",
+    "org.secuso.privacyfriendlytodolist.androidtest.DBMigrationTest#specificMigrationErrorTest"
+  ],
+  "case_basis": "pinned_test_sources_and_upstream_log_count",
+  "case_count": 3,
+  "skipped_cases": [],
+  "notes": [
+    "No upstream report artifact. Each API job logs three tests started and finished. IDs are inferred from pinned source declarations.",
+    "The API matrix resolves to 34, minSdkVersion 21 and targetSdkVersion 36. Checkout initializes the libs submodule recursively. Keep app/schemas test assets and package resets."
+  ],
+  "original_run": "https://github.com/SecUSo/privacy-friendly-todo-list/actions/runs/52723666798",
+  "original_job": "https://github.com/SecUSo/privacy-friendly-todo-list/actions/runs/52723666798/job/163175563241",
+  "original_job_name": "test (36)",
+  "workflow_url": "https://github.com/SecUSo/privacy-friendly-todo-list/blob/09ddc74a74628775b593fac5480efd31cc9f6f40/.github/workflows/android-test.yml",
+  "module": "app",
+  "module_path": ":app",
+  "variant": "debug",
+  "test_runner": "androidx.test.runner.AndroidJUnitRunner",
+  "submodules": {
+    "libs": "14ee29f59bc7c3fbaa765cb1be0fcaab4f948b88"
+  },
+  "gradle": "8.13",
+  "build_files": {
+    "app/build.gradle": "e5f269ac642e5c2cbcfd5577ab55212af12a487e",
+    "build.gradle": "f28cdb460704ff6b89fe6259f05e861e3b0480de",
+    "gradle/wrapper/gradle-wrapper.properties": "f40050cd927884ef23c585586f5adafa7426f5ea",
+    "settings.gradle": "bd5c618d49e845e99e1f786571bd58b99978153b"
+  },
+  "matrix_jobs": [
+    {
+      "id": 163175563241,
+      "name": "test (36)",
+      "conclusion": "success"
+    },
+    {
+      "id": 163175563277,
+      "name": "test (34)",
+      "conclusion": "success"
+    },
+    {
+      "id": 163175563294,
+      "name": "test (21)",
+      "conclusion": "success"
+    }
+  ],
+  "agp": "8.13.2",
+  "api_levels": [
+    34,
+    21,
+    36
+  ],
+  "reference_api": 36,
+  "abi": "x86_64",
+  "target": "google_apis",
+  "targets_by_api": {
+    "21": "default",
+    "34": "google_apis",
+    "36": "google_apis"
+  },
+  "jdk": "Zulu 17 with JVM toolchain 21",
+  "namespace": "org.secuso.privacyfriendlytodolist",
+  "application_id": "org.secuso.privacyfriendlytodolist",
+  "test_task": ":app:connectedCheck",
+  "gradle_args": [
+    "--stacktrace"
+  ],
+  "fixture_roots": {
+    "app/schemas": "56669df0fe42cf486b2c4189fbb173379257813d"
+  },
+  "fixture_files": {
+    "app/schemas/org.secuso.privacyfriendlytodolist.model.database.TodoListDatabase/1.json": "db45ce47a129996bd3df7d7e671ff2395c536310",
+    "app/schemas/org.secuso.privacyfriendlytodolist.model.database.TodoListDatabase/2.json": "b9545d46a38504280cc285ce3a1041076a93b360",
+    "app/schemas/org.secuso.privacyfriendlytodolist.model.database.TodoListDatabase/3.json": "2e98aba251165787e5f920f5c381301651e0432e",
+    "app/schemas/org.secuso.privacyfriendlytodolist.model.database.TodoListDatabase/4.json": "bf67b59bb68ac9cd636ed86f6f3592c47aa887cd"
+  },
+  "executed_ids_reported": false,
+  "upstream_finished_count": 3,
+  "skipped_count": 0
+}

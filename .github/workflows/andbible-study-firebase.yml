@@ -1,5 +1,5 @@
 name: JSS - Firebase
-run-name: ${{ inputs.study_project == 'andbible' && format('AndBible / Firebase / {0}', inputs.slot) || format('Upstream / {0} / {1} / Firebase', inputs.study_project, inputs.slot) }}
+run-name: ${{ inputs.study_project == 'andbible' && format('AndBible / Firebase / {0}', inputs.slot) || ((inputs.study_project == 'migration' || inputs.study_project == 'aegis') && format('Upstream / {0} / {1} / Firebase', inputs.study_project, inputs.slot)) || format('Blocks / {0} / {1} / Firebase', inputs.study_project, inputs.slot) }}
 
 on:
   workflow_dispatch:
@@ -9,9 +9,9 @@ on:
         description: Project-specific Firebase workflow
         required: true
         default: migration
-        options: [migration, aegis, andbible]
+        options: [migration, aegis, andbible, persiancalendar, bluelineconsole, privacyfriendlytodolist]
       slot:
-        description: 'Check submits no tests. R1–R3 submit 2 virtual devices for migration or 1 for aegis or andbible. Usage can be billed.'
+        description: 'Check submits no tests. R1–R3 submit 2 virtual devices for migration or 1 for any other project. Usage can be billed.'
         required: true
         type: choice
         default: check
@@ -21,7 +21,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: ${{ inputs.study_project == 'andbible' && 'jss-andbible-study-v1' || format('jss-upstream-{0}-v1', inputs.study_project) }}
+  group: ${{ (inputs.study_project != 'migration' && inputs.study_project != 'aegis' && inputs.study_project != 'andbible') && format('jss-blocks-{0}-v1', inputs.study_project) || inputs.study_project == 'andbible' && 'jss-andbible-study-v1' || format('jss-upstream-{0}-v1', inputs.study_project) }}
   queue: max
 
 env:
@@ -429,4 +429,155 @@ jobs:
           name: upstream-${{ inputs.study_project }}-matrix-api-${{ matrix.api }}-${{ inputs.slot }}-${{ github.run_id }}
           path: evidence/
           if-no-files-found: warn
+          retention-days: 30
+
+  b_persiancalendar:
+    name: PersianCalendar
+    if: inputs.study_project == 'persiancalendar' && inputs.slot != 'check'
+    uses: ./.github/workflows/PersianCalendar-Firebase.yml
+    with:
+      slot: ${{ inputs.slot }}
+
+  b_bluelineconsole:
+    name: BlueLineConsole
+    if: inputs.study_project == 'bluelineconsole' && inputs.slot != 'check'
+    uses: ./.github/workflows/BlueLineConsole-Firebase.yml
+    with:
+      slot: ${{ inputs.slot }}
+
+  b_privacyfriendlytodolist:
+    name: PrivacyFriendlyTodoList
+    if: inputs.study_project == 'privacyfriendlytodolist' && inputs.slot != 'check'
+    uses: ./.github/workflows/PrivacyFriendlyTodoList-Firebase.yml
+    with:
+      slot: ${{ inputs.slot }}
+
+  block-device:
+    name: Test Lab - ${{ inputs.study_project }}
+    needs: [b_persiancalendar, b_bluelineconsole, b_privacyfriendlytodolist]
+    if: >-
+      !cancelled() && github.repository == 'behnamparsa/JSS-Experimental-Validation' && github.ref == 'refs/heads/main' && github.actor_id == '66279475' && github.run_attempt == '1' &&
+      ((inputs.study_project == 'persiancalendar' && (inputs.slot == 'check' || needs.b_persiancalendar.result == 'success' || needs.b_persiancalendar.result == 'failure')) ||
+       (inputs.study_project == 'bluelineconsole' && (inputs.slot == 'check' || needs.b_bluelineconsole.result == 'success' || needs.b_bluelineconsole.result == 'failure')) ||
+       (inputs.study_project == 'privacyfriendlytodolist' && (inputs.slot == 'check' || needs.b_privacyfriendlytodolist.result == 'success' || needs.b_privacyfriendlytodolist.result == 'failure')))
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      id-token: write
+    env:
+      PROJECT_KEY: ${{ inputs.study_project }}
+      SLOT: ${{ inputs.slot }}
+      CLOUDSDK_CORE_DISABLE_PROMPTS: '1'
+    steps:
+      - name: Check out only the trusted study scripts
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+          sparse-checkout: blocks
+
+      - name: Validate the repository variable JSS_FTL_CONFIG
+        env:
+          CONFIG: ${{ vars.JSS_FTL_CONFIG }}
+        run: |
+          python3 - <<'PYCODE'
+          import json, os, re
+          raw = os.environ["CONFIG"]
+          if not raw:
+              raise SystemExit("Set the JSS_FTL_CONFIG repository variable from the Cloud Shell setup.")
+          cfg = json.loads(raw)
+          project, number, bucket = (cfg[k] for k in ("project_id", "project_number", "bucket"))
+          if not (re.fullmatch(r"[a-z][a-z0-9-]{4,28}[a-z0-9]", project)
+                  and re.fullmatch(r"[0-9]+", number) and bucket == f"jss-ftl-{number}-andbible-v1"):
+              raise SystemExit("Check JSS_FTL_CONFIG")
+          with open(os.environ["GITHUB_ENV"], "a") as f:
+              print(f"PROJECT={project}\nNUMBER={number}\nBUCKET={bucket}", file=f)
+              cfg = json.load(open("blocks/plan.json"))[os.environ["PROJECT_KEY"]]
+              api = int(cfg["api"])
+              result = "results/{}/blocks-v1/api-{}/{}/{}-1".format(cfg["key"],api,os.environ["SLOT"],os.environ["GITHUB_RUN_ID"])
+              print(f"API_LEVEL={api}\nRESULTS_DIR={result}", file=f)
+          PYCODE
+
+      - name: Download this run's APK pair without running project code
+        if: inputs.slot != 'check'
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: block-apks-${{ github.run_id }}
+          path: ${{ runner.temp }}/pair
+          digest-mismatch: error
+
+      - name: Set up Google Cloud CLI
+        uses: google-github-actions/setup-gcloud@aa5489c8933f4cc7a4f7d45035b3b1440c9c10db # v3.0.1
+
+      - name: Authenticate with a short-lived Google token
+        id: auth
+        uses: google-github-actions/auth@9f7340860df7cdfaba9f643d21e26ff0024a5e77 # v3.1.0
+        with:
+          project_id: ${{ env.PROJECT }}
+          workload_identity_provider: projects/${{ env.NUMBER }}/locations/global/workloadIdentityPools/jss-github-ftl-v1/providers/github-oidc
+          service_account: jss-andbible-ftl@${{ env.PROJECT }}.iam.gserviceaccount.com
+          token_format: access_token
+          access_token_lifetime: 1800s
+          create_credentials_file: false
+          export_environment_variables: false
+
+      - name: Verify Firebase access, device availability and any APK pair
+        env:
+          CLOUDSDK_AUTH_ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
+        run: |
+          gcloud version
+          python3 blocks/firebase.py check
+
+      - name: Reserve this repetition once
+        if: inputs.slot != 'check'
+        env:
+          CLOUDSDK_AUTH_ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
+        run: |
+          set -euo pipefail
+          gcloud storage cp --if-generation-match=0 --project="$PROJECT" evidence/build.json \
+            "gs://$BUCKET/locks/$PROJECT_KEY/blocks-v1/api-$API_LEVEL/$SLOT.json" || {
+            echo "::error::Reservation failed. Check for a previous run or a storage permission issue."
+            exit 1
+          }
+
+      - name: Run instrumentation tests
+        id: remote
+        if: inputs.slot != 'check'
+        shell: bash
+        env:
+          CLOUDSDK_AUTH_ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
+        run: |
+          set -uo pipefail
+          case "$PROJECT_KEY" in
+            persiancalendar) options=(--timeout=10m --no-use-orchestrator) ;;
+            bluelineconsole) options=(--timeout=10m --no-use-orchestrator) ;;
+            privacyfriendlytodolist) options=(--timeout=10m --no-use-orchestrator) ;;
+            *) exit 2 ;;
+          esac
+          set +e
+          gcloud firebase test android run --project="$PROJECT" --type=instrumentation \
+            --app="$RUNNER_TEMP/pair/app.apk" --test="$RUNNER_TEMP/pair/test.apk" \
+            --device=model=MediumPhone.arm,version=$API_LEVEL,locale=en,orientation=portrait \
+            "${options[@]}" --num-flaky-test-attempts=0 --no-auto-google-login \
+            --no-record-video --no-performance-metrics \
+            --client-details="matrixLabel=$PROJECT_KEY-blocks-v1-api-$API_LEVEL-$SLOT-$GITHUB_RUN_ID" \
+            --results-bucket="gs://$BUCKET" --results-dir="$RESULTS_DIR" 2>&1 | tee "$RUNNER_TEMP/ftl.log"
+          rc=${PIPESTATUS[0]}
+          echo "rc=$rc" >> "$GITHUB_OUTPUT"
+          exit "$rc"
+
+      - name: Verify executed methods
+        if: always() && steps.remote.outputs.rc != ''
+        env:
+          CLOUDSDK_AUTH_ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
+          TEST_RC: ${{ steps.remote.outputs.rc }}
+        run: python3 blocks/firebase.py review
+
+      - name: Save cloud evidence
+        if: always() && inputs.slot != 'check'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: block-cloud-${{ inputs.study_project }}-${{ inputs.slot }}-${{ github.run_id }}
+          path: evidence/
+          if-no-files-found: error
           retention-days: 30
