@@ -1,6 +1,6 @@
 # Instrumentation runs by project
 
-**12 archived attempts · 10 retained · 2 excluded**
+**13 archived attempts · 11 retained · 2 excluded**
 
 Each link opens a first attempt on GitHub. A dash means no audit has arrived yet. Check [Actions](https://github.com/behnamparsa/JSS-Experimental-Validation/actions) before interpreting a dash. An excluded attempt still counts toward the three planned repetitions.
 
@@ -13,7 +13,7 @@ Each link opens a first attempt on GitHub. A dash means no audit has arrived yet
 | 1 | [PersianCalendar](https://github.com/persian-calendar/persian-calendar/blob/d891cdb107218d0a0360fbe106c364b544a4b2ae/.github/workflows/android.yml) | 29 | GMD | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53243490006) | — | — |
 | 1 | [PersianCalendar](https://github.com/persian-calendar/persian-calendar/blob/d891cdb107218d0a0360fbe106c364b544a4b2ae/.github/workflows/android.yml) | 29 | Firebase | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53243434431) | — | — |
 | 1 | [BlueLineConsole](https://github.com/nhirokinet/bluelineconsole/blob/cce537636648c054cf8bc7627c8f553399260aa2/.github/workflows/android-connectedcheck.yml) | 36 | Community | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53243493633) | — | — |
-| 1 | [BlueLineConsole](https://github.com/nhirokinet/bluelineconsole/blob/cce537636648c054cf8bc7627c8f553399260aa2/.github/workflows/android-connectedcheck.yml) | 36 | Custom | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53243065416) | — | — |
+| 1 | [BlueLineConsole](https://github.com/nhirokinet/bluelineconsole/blob/cce537636648c054cf8bc7627c8f553399260aa2/.github/workflows/android-connectedcheck.yml) | 36 | Custom | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53243065416) | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53246775992) | — |
 | 1 | [BlueLineConsole](https://github.com/nhirokinet/bluelineconsole/blob/cce537636648c054cf8bc7627c8f553399260aa2/.github/workflows/android-connectedcheck.yml) | 36 | GMD | [failure](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53243060595) | — | — |
 | 1 | [BlueLineConsole](https://github.com/nhirokinet/bluelineconsole/blob/cce537636648c054cf8bc7627c8f553399260aa2/.github/workflows/android-connectedcheck.yml) | 36 | Firebase | [failure](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53243481523) | — | — |
 | 1 | [PrivacyFriendlyTodoList](https://github.com/SecUSo/privacy-friendly-todo-list/blob/09ddc74a74628775b593fac5480efd31cc9f6f40/.github/workflows/android-test.yml) | 36 | Community | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53243486477) | — | — |

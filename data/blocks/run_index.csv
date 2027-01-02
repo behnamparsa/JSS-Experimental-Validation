@@ -11,3 +11,4 @@ block,project,slot,style,run_id,workflow_result,retained,started_at,waiting_s,jo
 1,privacyfriendlytodolist,R1,GMD,53243497393,success,true,2027-01-02T03:41:39Z,780,260,226,data/blocks/privacyfriendlytodolist/53243497393.json
 1,persiancalendar,R1,Firebase,53243434431,success,true,2027-01-02T03:41:03Z,648,697,121,data/blocks/persiancalendar/53243434431.json
 1,persiancalendar,R1,GMD,53243490006,success,true,2027-01-02T03:41:34Z,1316,458,276,data/blocks/persiancalendar/53243490006.json
+1,bluelineconsole,R2,Custom,53246775992,success,true,2027-01-02T04:14:13Z,3,273,264,data/blocks/bluelineconsole/53246775992.json
