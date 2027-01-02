@@ -181,3 +181,4 @@ block,project,slot,style,run_id,workflow_result,retained,started_at,waiting_s,jo
 6,geto,R2,Community,53343451218,success,true,2027-01-02T19:02:41Z,170,162,105,data/blocks/geto/53343451218.json
 6,kfswatch,R2,Community,53343416223,success,true,2027-01-02T19:02:24Z,246,139,86,data/blocks/kfswatch/53343416223.json
 5,shioriandroidclient,R3,Community,53341582368,success,true,2027-01-02T18:46:59Z,935,387,355,data/blocks/shioriandroidclient/53341582368.json
+6,geto,R2,Custom,53343462318,success,true,2027-01-02T19:02:46Z,345,139,94,data/blocks/geto/53343462318.json
