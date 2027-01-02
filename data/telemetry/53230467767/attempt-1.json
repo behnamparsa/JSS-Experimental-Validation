@@ -1,0 +1,371 @@
+{
+  "schema_version": 2,
+  "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+  "source_repository": "beemdevelopment/Aegis",
+  "source_commit": "d5b5246efee1fa2c0cf2466e3df87a4f8b33a2f8",
+  "style": "Community",
+  "phase": "study",
+  "repetition": "R1",
+  "include_in_measured_repetitions": true,
+  "attempt_api_url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/runs/53230467767/attempts/1",
+  "jobs_api_url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/runs/53230467767/attempts/1/jobs",
+  "run": {
+    "id": 53230467767,
+    "workflow_id": 477316531,
+    "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230467767",
+    "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf",
+    "head_branch": "main",
+    "event": "workflow_dispatch",
+    "run_number": 1,
+    "run_attempt": 1,
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2027-01-02T01:36:58Z",
+    "run_started_at": "2027-01-02T01:36:58Z",
+    "updated_at": "2027-01-02T01:57:37Z",
+    "path": ".github/workflows/Aegis-Community.yml",
+    "display_title": "Upstream / aegis / R1 / Community",
+    "name": "Aegis - Community"
+  },
+  "jobs": [
+    {
+      "id": 164845959729,
+      "name": "build",
+      "run_id": 53230467767,
+      "run_attempt": 1,
+      "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T01:48:16Z",
+      "started_at": "2027-01-02T01:48:17Z",
+      "completed_at": "2027-01-02T01:52:40Z",
+      "duration_s": 263.0,
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230467767/job/164845959729",
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:48:18Z",
+          "completed_at": "2027-01-02T01:48:19Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 2,
+          "name": "Checkout the code",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:48:19Z",
+          "completed_at": "2027-01-02T01:48:20Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 3,
+          "name": "Validate Gradle wrapper",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:48:20Z",
+          "completed_at": "2027-01-02T01:48:22Z",
+          "duration_s": 2.0
+        },
+        {
+          "number": 4,
+          "name": "Run actions/setup-java@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:48:22Z",
+          "completed_at": "2027-01-02T01:48:29Z",
+          "duration_s": 7.0
+        },
+        {
+          "number": 5,
+          "name": "Build the app",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:48:29Z",
+          "completed_at": "2027-01-02T01:52:36Z",
+          "duration_s": 247.0
+        },
+        {
+          "number": 6,
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:52:36Z",
+          "completed_at": "2027-01-02T01:52:38Z",
+          "duration_s": 2.0
+        },
+        {
+          "number": 11,
+          "name": "Post Run actions/setup-java@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:52:38Z",
+          "completed_at": "2027-01-02T01:52:39Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 12,
+          "name": "Post Checkout the code",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:52:39Z",
+          "completed_at": "2027-01-02T01:52:39Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 13,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:52:39Z",
+          "completed_at": "2027-01-02T01:52:39Z",
+          "duration_s": 0.0
+        }
+      ]
+    },
+    {
+      "id": 164845959941,
+      "name": "test",
+      "run_id": 53230467767,
+      "run_attempt": 1,
+      "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T01:48:16Z",
+      "started_at": "2027-01-02T01:48:18Z",
+      "completed_at": "2027-01-02T01:57:37Z",
+      "duration_s": 559.0,
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230467767/job/164845959941",
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:48:18Z",
+          "completed_at": "2027-01-02T01:48:20Z",
+          "duration_s": 2.0
+        },
+        {
+          "number": 2,
+          "name": "Checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:48:20Z",
+          "completed_at": "2027-01-02T01:48:21Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 3,
+          "name": "Run actions/setup-java@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:48:21Z",
+          "completed_at": "2027-01-02T01:48:26Z",
+          "duration_s": 5.0
+        },
+        {
+          "number": 4,
+          "name": "Enable KVM group perms",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:48:26Z",
+          "completed_at": "2027-01-02T01:48:27Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 5,
+          "name": "Load study evidence tools at this workflow revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:48:27Z",
+          "completed_at": "2027-01-02T01:48:27Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 6,
+          "name": "Verify upstream workflow, revision and all androidTest files",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:48:27Z",
+          "completed_at": "2027-01-02T01:48:27Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 7,
+          "name": "Tests",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:48:27Z",
+          "completed_at": "2027-01-02T01:57:33Z",
+          "duration_s": 546.0
+        },
+        {
+          "number": 8,
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:57:33Z",
+          "completed_at": "2027-01-02T01:57:34Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 9,
+          "name": "Verify test sources after execution and compare JUnit method IDs",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:57:34Z",
+          "completed_at": "2027-01-02T01:57:34Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 10,
+          "name": "Preserve execution evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:57:34Z",
+          "completed_at": "2027-01-02T01:57:35Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 18,
+          "name": "Post Load study evidence tools at this workflow revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:57:35Z",
+          "completed_at": "2027-01-02T01:57:35Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 19,
+          "name": "Post Run actions/setup-java@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:57:35Z",
+          "completed_at": "2027-01-02T01:57:35Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 20,
+          "name": "Post Checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:57:35Z",
+          "completed_at": "2027-01-02T01:57:36Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 21,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T01:57:36Z",
+          "completed_at": "2027-01-02T01:57:36Z",
+          "duration_s": 0.0
+        }
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 18437219884,
+      "name": "upstream-aegis-Community-R1-api-31-53230467767",
+      "digest": "sha256:52d1be3273f943df58b673d5188bbff1449470dc29d1a87a0d05c931f2611939",
+      "size_in_bytes": 2319,
+      "created_at": "2027-01-02T01:57:35Z",
+      "expires_at": "2027-02-01T01:57:34Z",
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230467767/artifacts/18437219884"
+    }
+  ],
+  "timing": {
+    "created_to_start_s": 0.0,
+    "run_s": 1239.0,
+    "before_job_s": 679.0,
+    "job_s": 560.0,
+    "after_job_s": 0.0
+  },
+  "instrumentation": {
+    "job_ids": [
+      164845959941
+    ],
+    "by_api": {
+      "31": {
+        "preparation_job_id": 164845959941,
+        "invocation_job_id": 164845959941,
+        "invocation_job_s": 559.0,
+        "pre_s": 689.0,
+        "window_s": 546.0,
+        "post_s": 4.0,
+        "within_job_pre_s": 9.0,
+        "within_job_post_s": 4.0,
+        "implementation_s": 547.0,
+        "kvm_to_invocation_end_s": null,
+        "assembly_s": null,
+        "handoff_s": null,
+        "invocation_start": {
+          "job_id": 164845959941,
+          "step_number": 7,
+          "at": "2027-01-02T01:48:27Z"
+        },
+        "invocation_end": {
+          "job_id": 164845959941,
+          "step_number": 7,
+          "at": "2027-01-02T01:57:33Z"
+        },
+        "api_job_span_s": 559.0,
+        "artifact_ids": [
+          18437219884
+        ],
+        "offline_review_path": "data/upstream/aegis-v1/evidence/53230467767-31.json"
+      }
+    }
+  },
+  "configuration": {
+    "api_levels": [
+      "31"
+    ],
+    "upstream_workflow": "https://github.com/beemdevelopment/Aegis/blob/d5b5246efee1fa2c0cf2466e3df87a4f8b33a2f8/.github/workflows/build-app-workflow.yaml",
+    "workflow_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/blob/1a1ba9c27f6f9372b870a6e54ea71667422db2cf/.github/workflows/Aegis-Community.yml"
+  },
+  "test_report": {
+    "basis": "Successful pinned CI verification steps and GitHub artifact metadata",
+    "offline_review_branch": "study/upstream-measurements-v1",
+    "snapshot_path": "data/upstream/aegis-v1/telemetry/53230467767.json",
+    "artifact_contents_reviewed_by_collector": false
+  },
+  "registry": {
+    "source_repository": "beemdevelopment/Aegis",
+    "style": "Community",
+    "phase": "study",
+    "repetition": "R1",
+    "include_in_measured_repetitions": "true",
+    "run_id": "53230467767",
+    "run_attempt": "1",
+    "run_conclusion": "success",
+    "run_started_at": "2027-01-02T01:36:58Z",
+    "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+    "workflow_id": "477316531",
+    "workflow_path": ".github/workflows/Aegis-Community.yml",
+    "workflow_commit": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf",
+    "source_commit": "d5b5246efee1fa2c0cf2466e3df87a4f8b33a2f8",
+    "event": "workflow_dispatch",
+    "job_id": "164845959729|164845959941",
+    "artifact_id": "18437219884",
+    "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230467767",
+    "telemetry_path": "data/telemetry/53230467767/attempt-1.json"
+  },
+  "in_historical_dataset": false,
+  "inclusion": {
+    "scope": "within-project",
+    "technical_review": "CI verification passed",
+    "in_historical_dataset": false,
+    "pooled_inference": "pending study review"
+  },
+  "provenance": {
+    "series": "upstream-v1",
+    "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+    "source_job": "https://github.com/beemdevelopment/Aegis/actions/runs/45998586114/job/140504146930"
+  }
+}
