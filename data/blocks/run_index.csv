@@ -38,3 +38,4 @@ block,project,slot,style,run_id,workflow_result,retained,started_at,waiting_s,jo
 2,twire,R1,GMD,53254319645,failure,false,2027-01-02T05:29:15Z,3,341,186,data/blocks/twire/53254319645.json
 2,twire,R1,Custom,53254329693,failure,false,2027-01-02T05:29:21Z,340,143,14,data/blocks/twire/53254329693.json
 2,catima,R1,Firebase,53254313072,success,true,2027-01-02T05:29:10Z,4,691,93,data/blocks/catima/53254313072.json
+2,twire,R1,Firebase,53254338834,success,true,2027-01-02T05:29:28Z,479,383,63,data/blocks/twire/53254338834.json
