@@ -1,0 +1,326 @@
+{
+  "project": "aegis",
+  "repetition": "R3",
+  "style": "GMD",
+  "include_in_measured_repetitions": false,
+  "review": "pending",
+  "run": {
+    "id": 53230989807,
+    "workflow_id": 477316536,
+    "run_number": 4,
+    "run_attempt": 1,
+    "display_title": "Upstream / aegis / R3 / GMD",
+    "path": ".github/workflows/Aegis-GMD.yml",
+    "head_branch": "main",
+    "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf",
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2027-01-02T01:41:45Z",
+    "run_started_at": "2027-01-02T01:41:45Z",
+    "updated_at": "2027-01-02T03:19:36Z",
+    "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53230989807"
+  },
+  "jobs": [
+    {
+      "id": 164874009278,
+      "name": "build",
+      "run_id": 53230989807,
+      "run_attempt": 1,
+      "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T03:11:53Z",
+      "started_at": "2027-01-02T03:12:07Z",
+      "completed_at": "2027-01-02T03:15:06Z",
+      "duration_s": 179.0,
+      "created_to_start_s": 14.0,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:12:08Z",
+          "completed_at": "2027-01-02T03:12:10Z",
+          "duration_s": 2.0
+        },
+        {
+          "number": 2,
+          "name": "Checkout the code",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:12:10Z",
+          "completed_at": "2027-01-02T03:12:11Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 3,
+          "name": "Validate Gradle wrapper",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:12:11Z",
+          "completed_at": "2027-01-02T03:12:13Z",
+          "duration_s": 2.0
+        },
+        {
+          "number": 4,
+          "name": "Run actions/setup-java@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:12:13Z",
+          "completed_at": "2027-01-02T03:12:22Z",
+          "duration_s": 9.0
+        },
+        {
+          "number": 5,
+          "name": "Build the app",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:12:22Z",
+          "completed_at": "2027-01-02T03:15:00Z",
+          "duration_s": 158.0
+        },
+        {
+          "number": 6,
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:15:00Z",
+          "completed_at": "2027-01-02T03:15:03Z",
+          "duration_s": 3.0
+        },
+        {
+          "number": 11,
+          "name": "Post Run actions/setup-java@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:15:03Z",
+          "completed_at": "2027-01-02T03:15:03Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 12,
+          "name": "Post Checkout the code",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:15:03Z",
+          "completed_at": "2027-01-02T03:15:03Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 13,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:15:03Z",
+          "completed_at": "2027-01-02T03:15:03Z",
+          "duration_s": 0.0
+        }
+      ]
+    },
+    {
+      "id": 164874009760,
+      "name": "test",
+      "run_id": 53230989807,
+      "run_attempt": 1,
+      "head_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T03:11:53Z",
+      "started_at": "2027-01-02T03:11:54Z",
+      "completed_at": "2027-01-02T03:19:35Z",
+      "duration_s": 461.0,
+      "created_to_start_s": 1.0,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:11:55Z",
+          "completed_at": "2027-01-02T03:11:56Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 2,
+          "name": "Checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:11:56Z",
+          "completed_at": "2027-01-02T03:11:57Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 3,
+          "name": "Run actions/setup-java@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:11:57Z",
+          "completed_at": "2027-01-02T03:12:03Z",
+          "duration_s": 6.0
+        },
+        {
+          "number": 4,
+          "name": "Enable KVM group perms",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:12:03Z",
+          "completed_at": "2027-01-02T03:12:03Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 5,
+          "name": "Load study evidence tools at this workflow revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:12:03Z",
+          "completed_at": "2027-01-02T03:12:05Z",
+          "duration_s": 2.0
+        },
+        {
+          "number": 6,
+          "name": "Verify upstream workflow, revision and all androidTest files",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:12:05Z",
+          "completed_at": "2027-01-02T03:12:05Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 7,
+          "name": "Tests",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:12:05Z",
+          "completed_at": "2027-01-02T03:19:29Z",
+          "duration_s": 444.0
+        },
+        {
+          "number": 8,
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:19:29Z",
+          "completed_at": "2027-01-02T03:19:30Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 9,
+          "name": "Record the selected Gradle device image if available",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:19:30Z",
+          "completed_at": "2027-01-02T03:19:32Z",
+          "duration_s": 2.0
+        },
+        {
+          "number": 10,
+          "name": "Verify test sources after execution and compare JUnit method IDs",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:19:32Z",
+          "completed_at": "2027-01-02T03:19:32Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 11,
+          "name": "Preserve execution evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:19:32Z",
+          "completed_at": "2027-01-02T03:19:33Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 20,
+          "name": "Post Load study evidence tools at this workflow revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:19:33Z",
+          "completed_at": "2027-01-02T03:19:33Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 21,
+          "name": "Post Run actions/setup-java@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:19:33Z",
+          "completed_at": "2027-01-02T03:19:33Z",
+          "duration_s": 0.0
+        },
+        {
+          "number": 22,
+          "name": "Post Checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:19:33Z",
+          "completed_at": "2027-01-02T03:19:34Z",
+          "duration_s": 1.0
+        },
+        {
+          "number": 23,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:19:34Z",
+          "completed_at": "2027-01-02T03:19:34Z",
+          "duration_s": 0.0
+        }
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 18442716614,
+      "name": "apk",
+      "digest": "sha256:210ed03b050ddff5f97f37d355d1aea58c2029ea8bef3546d3fa36eb1b5e81c4",
+      "size_in_bytes": 15799365,
+      "created_at": "2027-01-02T03:15:03Z",
+      "expires_at": "2027-04-02T01:41:46Z",
+      "expired": false
+    },
+    {
+      "id": 18442068184,
+      "name": "instrumented-test-report",
+      "digest": "sha256:c7daccc0f98de3b845ed8fd0c2f722b49f632801e0037c955e1816ff0019b85c",
+      "size_in_bytes": 24308,
+      "created_at": "2027-01-02T03:19:30Z",
+      "expires_at": "2027-04-02T01:41:46Z",
+      "expired": false
+    },
+    {
+      "id": 18441938548,
+      "name": "upstream-aegis-GMD-R3-api-31-53230989807",
+      "digest": "sha256:ddd4ab16b56982cd01ddd7e3c292fcc8dd1f1d9bdb76e46671558079c19c1f5e",
+      "size_in_bytes": 2738,
+      "created_at": "2027-01-02T03:19:33Z",
+      "expires_at": "2027-02-01T03:19:32Z",
+      "expired": false
+    }
+  ],
+  "timing": {
+    "created_to_start_s": 0.0,
+    "run_s": 5871.0,
+    "before_job_s": 5409.0,
+    "job_s": 461.0,
+    "after_job_s": 1.0,
+    "by_api": {
+      "31": {
+        "preparation_job_id": 164874009760,
+        "invocation_job_id": 164874009760,
+        "invocation_job_s": 461.0,
+        "pre_s": 5420.0,
+        "window_s": 444.0,
+        "post_s": 7.0,
+        "within_job_pre_s": 11.0,
+        "within_job_post_s": 6.0,
+        "implementation_s": 446.0,
+        "kvm_to_invocation_end_s": null,
+        "assembly_s": null,
+        "handoff_s": null
+      }
+    }
+  }
+}
