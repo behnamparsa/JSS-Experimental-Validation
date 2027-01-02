@@ -1,0 +1,229 @@
+{
+  "schema_version": 3,
+  "project": "exiferaser",
+  "source_repository": "Tommy-Geenexus/exif-eraser",
+  "source_commit": "d4db3783adcc879039d8747afba706fd5932d811",
+  "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+  "phase": "study",
+  "repetition": "R1",
+  "style": "GMD",
+  "include_in_measured_repetitions": true,
+  "run": {
+    "id": 53291208587,
+    "workflow_id": 477411718,
+    "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53291208587",
+    "head_sha": "919b084affdb59dc717f2ee3b951d0ab8baf062c",
+    "head_branch": "main",
+    "event": "workflow_dispatch",
+    "run_number": 1,
+    "run_attempt": 1,
+    "name": "exiferaser / R1 / GMD",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2027-01-02T11:30:41Z",
+    "run_started_at": "2027-01-02T11:30:41Z",
+    "updated_at": "2027-01-02T11:38:31Z",
+    "path": ".github/workflows/ExifEraser-GMD.yml",
+    "display_title": "exiferaser / R1 / GMD"
+  },
+  "jobs": [
+    {
+      "id": 165037519414,
+      "name": "instrumentation-tests (29)",
+      "run_id": 53291208587,
+      "run_attempt": 1,
+      "head_sha": "919b084affdb59dc717f2ee3b951d0ab8baf062c",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T11:35:40Z",
+      "started_at": "2027-01-02T11:35:41Z",
+      "completed_at": "2027-01-02T11:38:30Z",
+      "duration_s": 169,
+      "created_to_start_s": 1,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:35:42Z",
+          "completed_at": "2027-01-02T11:35:45Z",
+          "duration_s": 3
+        },
+        {
+          "number": 2,
+          "name": "Checkout code",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:35:45Z",
+          "completed_at": "2027-01-02T11:35:46Z",
+          "duration_s": 1
+        },
+        {
+          "number": 3,
+          "name": "Setup JDK 17",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:35:46Z",
+          "completed_at": "2027-01-02T11:35:50Z",
+          "duration_s": 4
+        },
+        {
+          "number": 4,
+          "name": "Enable KVM",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:35:50Z",
+          "completed_at": "2027-01-02T11:35:51Z",
+          "duration_s": 1
+        },
+        {
+          "number": 5,
+          "name": "Gradle cache",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:35:51Z",
+          "completed_at": "2027-01-02T11:36:05Z",
+          "duration_s": 14
+        },
+        {
+          "number": 6,
+          "name": "Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:36:05Z",
+          "completed_at": "2027-01-02T11:36:08Z",
+          "duration_s": 3
+        },
+        {
+          "number": 7,
+          "name": "Verify upstream test sources",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:36:08Z",
+          "completed_at": "2027-01-02T11:36:08Z",
+          "duration_s": 0
+        },
+        {
+          "number": 8,
+          "name": "Run instrumentation tests",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:36:08Z",
+          "completed_at": "2027-01-02T11:38:00Z",
+          "duration_s": 112
+        },
+        {
+          "number": 9,
+          "name": "Verify executed methods",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:38:00Z",
+          "completed_at": "2027-01-02T11:38:00Z",
+          "duration_s": 0
+        },
+        {
+          "number": 10,
+          "name": "Save study evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:38:00Z",
+          "completed_at": "2027-01-02T11:38:02Z",
+          "duration_s": 2
+        },
+        {
+          "number": 17,
+          "name": "Post Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:38:02Z",
+          "completed_at": "2027-01-02T11:38:02Z",
+          "duration_s": 0
+        },
+        {
+          "number": 18,
+          "name": "Post Gradle cache",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:38:02Z",
+          "completed_at": "2027-01-02T11:38:27Z",
+          "duration_s": 25
+        },
+        {
+          "number": 19,
+          "name": "Post Setup JDK 17",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:38:27Z",
+          "completed_at": "2027-01-02T11:38:27Z",
+          "duration_s": 0
+        },
+        {
+          "number": 20,
+          "name": "Post Checkout code",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:38:27Z",
+          "completed_at": "2027-01-02T11:38:27Z",
+          "duration_s": 0
+        },
+        {
+          "number": 21,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:38:27Z",
+          "completed_at": "2027-01-02T11:38:27Z",
+          "duration_s": 0
+        }
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 18462473397,
+      "name": "block-exiferaser-R1-GMD-53291208587",
+      "digest": "sha256:f4e1b62712e0eb255ec18bb2202c8dd7a14f676863a2265d2ed5b569ba086392",
+      "size_in_bytes": 1889,
+      "created_at": "2027-01-02T11:38:02Z",
+      "expires_at": "2027-02-01T11:38:01Z",
+      "expired": false
+    }
+  ],
+  "timing": {
+    "created_to_start_s": 0,
+    "run_s": 470,
+    "before_job_s": 300,
+    "job_s": 169,
+    "after_job_s": 1,
+    "by_api": {
+      "29": {
+        "preparation_job_id": 165037519414,
+        "invocation_job_id": 165037519414,
+        "invocation_job_s": 169,
+        "api_job_span_s": 169,
+        "api_job_pre_s": 27,
+        "api_job_post_s": 30,
+        "pre_s": 327,
+        "window_s": 112,
+        "post_s": 31,
+        "within_job_pre_s": 27,
+        "within_job_post_s": 30,
+        "assembly_s": null,
+        "handoff_s": null,
+        "implementation_s": null,
+        "invocation_start": {
+          "job_id": 165037519414,
+          "step_number": 8,
+          "at": "2027-01-02T11:36:08Z"
+        },
+        "invocation_end": {
+          "job_id": 165037519414,
+          "step_number": 8,
+          "at": "2027-01-02T11:38:00Z"
+        }
+      }
+    }
+  },
+  "issues": []
+}
