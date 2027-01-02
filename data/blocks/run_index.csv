@@ -57,3 +57,4 @@ block,project,slot,style,run_id,workflow_result,retained,started_at,waiting_s,jo
 2,catima,R2,GMD,53261204116,success,true,2027-01-02T06:38:02Z,1170,556,203,data/blocks/catima/53261204116.json
 2,diaguard,R2,GMD,53261196763,success,true,2027-01-02T06:37:58Z,853,1180,851,data/blocks/diaguard/53261196763.json
 2,catima,R2,Custom,53261216291,success,true,2027-01-02T06:38:09Z,1722,704,236,data/blocks/catima/53261216291.json
+2,diaguard,R2,Custom,53261208274,success,true,2027-01-02T06:38:05Z,2028,842,580,data/blocks/diaguard/53261208274.json
