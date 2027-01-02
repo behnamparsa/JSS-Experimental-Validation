@@ -1,0 +1,55 @@
+// Invocation-scoped Gradle init script, run from the selected Android project root.
+// Only the primary app gets a device. Leave its test runner and arguments untouched.
+def key = System.getenv('PROJECT_KEY')
+def api = System.getenv('API_LEVEL')
+if (key == 'aegis' && api == null) api = '31'
+if ((key == 'migration' && !(api in ['26', '29'])) || (key == 'aegis' && api != '31')) {
+    throw new GradleException('Unexpected Android API for this project')
+}
+def spec = [
+    migration: [device: 'Pixel 3', require64: false,
+                namespace: 'com.google.samples.apps.sunflower',
+                runner: 'androidx.test.runner.AndroidJUnitRunner'],
+    aegis: [device: 'Pixel 3a', require64: true,
+            namespace: 'com.beemdevelopment.aegis',
+            runner: 'com.beemdevelopment.aegis.AegisTestRunner']
+][key]
+if (spec == null) throw new GradleException('Unknown JSS project')
+def evidence = new File(System.getenv('GITHUB_WORKSPACE'), 'evidence')
+gradle.beforeProject { p ->
+    if (p.gradle.parent != null || p.path != ':app') return
+    p.pluginManager.withPlugin('com.android.application') {
+        def components = p.extensions.getByName('androidComponents')
+        components.finalizeDsl({ dsl ->
+            def opts = dsl.testOptions
+            def cfg = dsl.defaultConfig
+            if (dsl.namespace != spec.namespace || cfg.testInstrumentationRunner != spec.runner) {
+                throw new GradleException('Unexpected app namespace or test runner')
+            }
+            if (key == 'aegis') {
+                def execution = opts.execution.toString()
+                def clear = cfg.testInstrumentationRunnerArguments['clearPackageData']?.toString()
+                println("Aegis execution=${execution}, clearPackageData=${clear}")
+                def normalized = execution.replaceAll('[^a-zA-Z0-9]', '').toUpperCase(Locale.ROOT)
+                if (normalized != 'ANDROIDXTESTORCHESTRATOR' || clear != 'true') {
+                    throw new GradleException('Aegis requires orchestration and package data reset')
+                }
+            }
+            def avd = opts.managedDevices.localDevices.create('jssDevice')
+            avd.device = spec.device
+            avd.apiLevel = api.toInteger()
+            avd.systemImageSource = 'aosp'
+            // false prefers x86 on this host but permits an x86_64 fallback in AGP.
+            avd.require64Bit = spec.require64
+            opts.animationsDisabled = true
+            def details = [
+                project: key, device: avd.device, api_level: avd.apiLevel,
+                system_image_source: avd.systemImageSource, require64Bit: avd.require64Bit,
+                animationsDisabled: opts.animationsDisabled, runner: cfg.testInstrumentationRunner
+            ].collect { k, v -> "${k}=${v}" }.join('\n')
+            println(details)
+            evidence.mkdirs()
+            new File(evidence, 'gmd-configured.txt').text = details + '\n'
+        } as org.gradle.api.Action)
+    }
+}

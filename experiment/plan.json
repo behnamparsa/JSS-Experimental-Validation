@@ -1,0 +1,67 @@
+{
+  "migration": {
+    "source": "android/codelab-android-compose",
+    "revision": "11b4c9d97d6bb0b2676b1fed6f0a8f2653a6a18c",
+    "upstream": "https://github.com/android/codelab-android-compose/blob/11b4c9d97d6bb0b2676b1fed6f0a8f2653a6a18c/.github/workflows/MigrationCodelab.yaml",
+    "upstream_job": "https://github.com/android/codelab-android-compose/actions/runs/47298734664/job/144926138083",
+    "root": "MigrationCodelab",
+    "jdk": "17",
+    "distribution": "zulu",
+    "rounds": {
+      "R1": [
+        "Firebase",
+        "GMD",
+        "Community",
+        "Custom"
+      ],
+      "R2": [
+        "Custom",
+        "Firebase",
+        "Community",
+        "GMD"
+      ],
+      "R3": [
+        "GMD",
+        "Custom",
+        "Firebase",
+        "Community"
+      ]
+    },
+    "api_levels": [
+      "26",
+      "29"
+    ]
+  },
+  "aegis": {
+    "source": "beemdevelopment/Aegis",
+    "revision": "d5b5246efee1fa2c0cf2466e3df87a4f8b33a2f8",
+    "upstream": "https://github.com/beemdevelopment/Aegis/blob/d5b5246efee1fa2c0cf2466e3df87a4f8b33a2f8/.github/workflows/build-app-workflow.yaml",
+    "upstream_job": "https://github.com/beemdevelopment/Aegis/actions/runs/45998586114/job/140504146930",
+    "root": ".",
+    "jdk": "21",
+    "distribution": "temurin",
+    "rounds": {
+      "R1": [
+        "GMD",
+        "Community",
+        "Custom",
+        "Firebase"
+      ],
+      "R2": [
+        "GMD",
+        "Custom",
+        "Firebase",
+        "Community"
+      ],
+      "R3": [
+        "Custom",
+        "Firebase",
+        "Community",
+        "GMD"
+      ]
+    },
+    "api_levels": [
+      "31"
+    ]
+  }
+}

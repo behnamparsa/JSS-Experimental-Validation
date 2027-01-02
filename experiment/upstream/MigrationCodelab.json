@@ -1,0 +1,84 @@
+{
+  "project": "migration",
+  "upstream": "android/codelab-android-compose",
+  "commit": "11b4c9d97d6bb0b2676b1fed6f0a8f2653a6a18c",
+  "original_run": "https://github.com/android/codelab-android-compose/actions/runs/47298734664",
+  "original_job": "https://github.com/android/codelab-android-compose/actions/runs/47298734664/job/144926138083",
+  "event": "push",
+  "head_branch": "main",
+  "workflow": ".github/workflows/MigrationCodelab.yaml",
+  "workflow_blob": "a9e6ca0e6a129a8ec6a7046ffecc6acfd496254a",
+  "workflow_url": "https://github.com/android/codelab-android-compose/blob/11b4c9d97d6bb0b2676b1fed6f0a8f2653a6a18c/.github/workflows/MigrationCodelab.yaml",
+  "source_root": "MigrationCodelab/app/src/androidTest",
+  "test_tree_sha": "2b2ae8bce4299c9c98bc5bab7358736c0bb92e0a",
+  "source_url": "https://github.com/android/codelab-android-compose/tree/11b4c9d97d6bb0b2676b1fed6f0a8f2653a6a18c/MigrationCodelab/app/src/androidTest",
+  "report": {
+    "name": "test-reports-migration-29",
+    "id": 15823885713,
+    "digest": "sha256:f1d252048045b4602684caedb4835b3bdf928c0b1cdff35ce9b952731d82ee5a",
+    "url": "https://github.com/android/codelab-android-compose/actions/runs/47298734664/artifacts/15823885713"
+  },
+  "files": [
+    {
+      "path": "MigrationCodelab/app/src/androidTest/java/com/google/samples/apps/sunflower/GardenActivityTest.kt",
+      "blob_sha": "c2d6c413cdf902679bff327e808b0112d9f941c8",
+      "ids": [
+        "com.google.samples.apps.sunflower.GardenActivityTest#clickAddPlant_OpensPlantList"
+      ]
+    },
+    {
+      "path": "MigrationCodelab/app/src/androidTest/java/com/google/samples/apps/sunflower/PlantDetailFragmentTest.kt",
+      "blob_sha": "57f97d210d8a8fdac5124058f7189b7ab8930fc1",
+      "ids": [
+        "com.google.samples.apps.sunflower.PlantDetailFragmentTest#testPlantName",
+        "com.google.samples.apps.sunflower.PlantDetailFragmentTest#testShareTextIntent"
+      ]
+    },
+    {
+      "path": "MigrationCodelab/app/src/androidTest/java/com/google/samples/apps/sunflower/data/GardenPlantingDaoTest.kt",
+      "blob_sha": "57e209d2f8c6c6ae1da4be6090de5f3ce8d29e4f",
+      "ids": [
+        "com.google.samples.apps.sunflower.data.GardenPlantingDaoTest#testGetGardenPlantings",
+        "com.google.samples.apps.sunflower.data.GardenPlantingDaoTest#testDeleteGardenPlanting",
+        "com.google.samples.apps.sunflower.data.GardenPlantingDaoTest#testGetGardenPlantingForPlant",
+        "com.google.samples.apps.sunflower.data.GardenPlantingDaoTest#testGetGardenPlantingForPlant_notFound",
+        "com.google.samples.apps.sunflower.data.GardenPlantingDaoTest#testGetPlantAndGardenPlantings"
+      ]
+    },
+    {
+      "path": "MigrationCodelab/app/src/androidTest/java/com/google/samples/apps/sunflower/data/PlantDaoTest.kt",
+      "blob_sha": "1843049e251c787a63d5ebb5762ffe690cc5af99",
+      "ids": [
+        "com.google.samples.apps.sunflower.data.PlantDaoTest#testGetPlants",
+        "com.google.samples.apps.sunflower.data.PlantDaoTest#testGetPlantsWithGrowZoneNumber",
+        "com.google.samples.apps.sunflower.data.PlantDaoTest#testGetPlant"
+      ]
+    },
+    {
+      "path": "MigrationCodelab/app/src/androidTest/java/com/google/samples/apps/sunflower/utilities/TestUtils.kt",
+      "blob_sha": "5b0037de23ae0bf2ae68c6384aa02ed81cac5187",
+      "ids": []
+    },
+    {
+      "path": "MigrationCodelab/app/src/androidTest/java/com/google/samples/apps/sunflower/viewmodels/PlantDetailViewModelTest.kt",
+      "blob_sha": "fd9062efa030efbe82ef902a7572a16625179361",
+      "ids": [
+        "com.google.samples.apps.sunflower.viewmodels.PlantDetailViewModelTest#testDefaultValues"
+      ]
+    },
+    {
+      "path": "MigrationCodelab/app/src/androidTest/java/com/google/samples/apps/sunflower/worker/RefreshMainDataWorkTest.kt",
+      "blob_sha": "fe527030a05efecd36e455a78275a8a7b11e4ca8",
+      "ids": [
+        "com.google.samples.apps.sunflower.worker.RefreshMainDataWorkTest#testRefreshMainDataWork"
+      ]
+    }
+  ],
+  "report_api26": {
+    "id": 15822778127,
+    "name": "test-reports-migration-26",
+    "digest": "sha256:033b31f097fffb720103e16a7459670e28d34979c6806174437fbee7f63c8411",
+    "url": "https://github.com/android/codelab-android-compose/actions/runs/47298734664/artifacts/15822778127",
+    "job": "https://github.com/android/codelab-android-compose/actions/runs/47298734664/job/144926138129"
+  }
+}

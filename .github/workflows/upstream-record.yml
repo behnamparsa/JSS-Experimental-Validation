@@ -1,0 +1,52 @@
+name: Record upstream experiment telemetry
+
+on:
+  workflow_run:
+    workflows:
+      - 'MigrationCodelab - Community'
+      - 'MigrationCodelab - GMD'
+      - 'MigrationCodelab - Custom'
+      - 'Aegis - Community'
+      - 'Aegis - GMD'
+      - 'Aegis - Custom'
+      - 'JSS - Firebase'
+    types: [completed]
+    branches: [main]
+
+# Serialize creates on the results branch, including runs from different projects.
+concurrency:
+  group: upstream-telemetry-archive-v1
+  queue: max
+
+permissions: {}
+
+jobs:
+  archive:
+    if: >-
+      github.repository == 'behnamparsa/JSS-Experimental-Validation' &&
+      github.repository_id == '1520753923' && github.ref == 'refs/heads/main' &&
+      github.event.workflow_run.event == 'workflow_dispatch' &&
+      github.event.workflow_run.actor.id == 66279475 &&
+      github.event.workflow_run.run_attempt == 1 &&
+      github.event.workflow_run.head_repository.id == 1520753923 &&
+      startsWith(github.event.workflow_run.display_title, 'Upstream / ') &&
+      contains(github.event.workflow_run.display_title, ' / R')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: read
+      contents: write
+    steps:
+      - name: Check out the trusted recorder from the default branch event commit
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          sparse-checkout: experiment/archive.py
+          sparse-checkout-cone-mode: false
+
+      - name: Create a run snapshot on the results branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MEASURED_RUN: ${{ github.event.workflow_run.id }}
+        run: python3 -I experiment/archive.py

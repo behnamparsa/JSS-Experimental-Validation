@@ -1,0 +1,104 @@
+name: Aegis - Custom
+run-name: Upstream / aegis / ${{ inputs.slot }} / Custom
+
+on:
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: Fresh upstream repetition
+        type: choice
+        required: true
+        default: R1
+        options: [R1, R2, R3]
+
+concurrency:
+  group: jss-upstream-aegis-v1
+  queue: max
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    if: github.repository == 'behnamparsa/JSS-Experimental-Validation' && github.ref == 'refs/heads/main' && github.actor_id == '66279475' && github.run_attempt == '1'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout the code
+        uses: actions/checkout@v4
+        with:
+          repository: beemdevelopment/Aegis
+          ref: d5b5246efee1fa2c0cf2466e3df87a4f8b33a2f8
+          persist-credentials: false
+      - name: Validate Gradle wrapper
+        uses: gradle/wrapper-validation-action@699bb18358f12c5b78b37bb0111d3a0e2276e0e2
+      - uses: actions/setup-java@v4
+        with:
+          java-version: '21'
+          distribution: 'temurin'
+          cache: 'gradle'
+      - name: Build the app
+        run: ./gradlew build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: apk
+          path: app/build/outputs/apk/debug/app-debug.apk
+  test:
+    if: github.repository == 'behnamparsa/JSS-Experimental-Validation' && github.ref == 'refs/heads/main' && github.actor_id == '66279475' && github.run_attempt == '1'
+    runs-on: ubuntu-latest
+    env:
+      PROJECT_KEY: aegis
+      API_LEVEL: '31'
+      ROOT: '.'
+      SLOT: ${{ inputs.slot }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          repository: beemdevelopment/Aegis
+          ref: d5b5246efee1fa2c0cf2466e3df87a4f8b33a2f8
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          java-version: '21'
+          distribution: 'temurin'
+          cache: 'gradle'
+      - name: Enable KVM group perms
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Load study evidence tools at this workflow revision
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          path: jss-tools
+          sparse-checkout: experiment
+          persist-credentials: false
+      - name: Verify upstream workflow, revision and all androidTest files
+        run: python3 jss-tools/experiment/identity.py
+      - name: Tests
+        working-directory: ${{ env.ROOT }}
+        shell: bash
+        run: bash "$GITHUB_WORKSPACE/jss-tools/experiment/custom.sh"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: instrumented-test-report
+          path: |
+            artifacts/report/
+          if-no-files-found: ignore
+
+      - name: Verify test sources after execution and compare JUnit method IDs
+        if: always()
+        run: |
+          python3 jss-tools/experiment/identity.py
+          python3 jss-tools/experiment/verify.py "$PROJECT_KEY" "$ROOT/app/build/outputs/androidTest-results" evidence/cases.json
+      - name: Preserve execution evidence
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: upstream-${{ env.PROJECT_KEY }}-Custom-${{ env.SLOT }}-api-${{ env.API_LEVEL }}-${{ github.run_id }}
+          retention-days: 30
+          if-no-files-found: error
+          path: |
+            evidence/
+            app/build/outputs/androidTest-results/**/*.xml

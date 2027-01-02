@@ -1,0 +1,140 @@
+name: MigrationCodelab - Custom
+run-name: Upstream / migration / ${{ inputs.slot }} / Custom
+
+on:
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: Fresh upstream repetition
+        type: choice
+        required: true
+        default: R1
+        options: [R1, R2, R3]
+
+concurrency:
+  group: jss-upstream-migration-v1
+  queue: max
+
+permissions:
+  contents: read
+
+env:
+  SAMPLE_PATH: MigrationCodelab
+
+jobs:
+  build:
+    if: github.repository == 'behnamparsa/JSS-Experimental-Validation' && github.ref == 'refs/heads/main' && github.actor_id == '66279475' && github.run_attempt == '1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: android/codelab-android-compose
+          ref: 11b4c9d97d6bb0b2676b1fed6f0a8f2653a6a18c
+          persist-credentials: false
+
+      - name: Copy CI gradle.properties
+        run: mkdir -p ~/.gradle ; cp .github/ci-gradle.properties ~/.gradle/gradle.properties
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: 'zulu'
+          java-version: 17
+
+      - uses: gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c # v6.4.1
+
+      - name: Build project
+        working-directory: ${{ env.SAMPLE_PATH }}
+        run: ./gradlew assembleDebug lintDebug --stacktrace
+
+      - name: Upload build outputs (APKs)
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: build-outputs
+          path: ${{ env.SAMPLE_PATH }}/app/build/outputs
+
+      - name: Upload build reports
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: build-reports
+          path: ${{ env.SAMPLE_PATH }}/app/build/reports
+
+  test:
+    if: github.repository == 'behnamparsa/JSS-Experimental-Validation' && github.ref == 'refs/heads/main' && github.actor_id == '66279475' && github.run_attempt == '1'
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      matrix:
+        api-level: [26, 29]
+
+    env:
+      PROJECT_KEY: migration
+      API_LEVEL: ${{ matrix.api-level }}
+      ROOT: 'MigrationCodelab'
+      SLOT: ${{ inputs.slot }}
+    steps:
+      # https://github.blog/changelog/2023-02-23-hardware-accelerated-android-virtualization-on-actions-windows-and-linux-larger-hosted-runners
+      - name: Enable KVM group perms
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+          ls /dev/kvm
+
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: android/codelab-android-compose
+          ref: 11b4c9d97d6bb0b2676b1fed6f0a8f2653a6a18c
+          persist-credentials: false
+
+      - name: Copy CI gradle.properties
+        run: mkdir -p ~/.gradle ; cp .github/ci-gradle.properties ~/.gradle/gradle.properties
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: 'zulu'
+          java-version: 17
+
+      - uses: gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c # v6.4.1
+
+      - name: Load study evidence tools at this workflow revision
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          path: jss-tools
+          sparse-checkout: experiment
+          persist-credentials: false
+      - name: Verify upstream workflow, revision and all androidTest files
+        run: python3 jss-tools/experiment/identity.py
+      - name: Run instrumentation tests
+        working-directory: ${{ env.ROOT }}
+        shell: bash
+        run: bash "$GITHUB_WORKSPACE/jss-tools/experiment/custom.sh"
+      - name: Upload test reports
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: test-reports-migration-${{ matrix.api-level }}
+          path: ${{ env.SAMPLE_PATH }}/app/build/reports
+
+      - name: Verify test sources after execution and compare JUnit method IDs
+        if: always()
+        run: |
+          python3 jss-tools/experiment/identity.py
+          python3 jss-tools/experiment/verify.py "$PROJECT_KEY" "$ROOT/app/build/outputs/androidTest-results" evidence/cases.json
+      - name: Preserve execution evidence
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: upstream-${{ env.PROJECT_KEY }}-Custom-${{ env.SLOT }}-api-${{ env.API_LEVEL }}-${{ github.run_id }}
+          retention-days: 30
+          if-no-files-found: error
+          path: |
+            evidence/
+            MigrationCodelab/app/build/outputs/androidTest-results/**/*.xml

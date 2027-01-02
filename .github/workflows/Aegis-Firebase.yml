@@ -1,0 +1,89 @@
+name: Aegis - Firebase
+
+on:
+  workflow_call:
+    inputs:
+      slot:
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    if: github.repository == 'behnamparsa/JSS-Experimental-Validation' && github.ref == 'refs/heads/main' && github.actor_id == '66279475' && github.run_attempt == '1'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout the code
+        uses: actions/checkout@v4
+        with:
+          repository: beemdevelopment/Aegis
+          ref: d5b5246efee1fa2c0cf2466e3df87a4f8b33a2f8
+          persist-credentials: false
+      - name: Validate Gradle wrapper
+        uses: gradle/wrapper-validation-action@699bb18358f12c5b78b37bb0111d3a0e2276e0e2
+      - uses: actions/setup-java@v4
+        with:
+          java-version: '21'
+          distribution: 'temurin'
+          cache: 'gradle'
+      - name: Build the app
+        run: ./gradlew build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: apk
+          path: app/build/outputs/apk/debug/app-debug.apk
+  test:
+    if: github.repository == 'behnamparsa/JSS-Experimental-Validation' && github.ref == 'refs/heads/main' && github.actor_id == '66279475' && github.run_attempt == '1'
+    runs-on: ubuntu-latest
+    env:
+      PROJECT_KEY: aegis
+      API_LEVEL: '31'
+      ROOT: '.'
+      SLOT: ${{ inputs.slot }}
+      REVISION: d5b5246efee1fa2c0cf2466e3df87a4f8b33a2f8
+      UPSTREAM: beemdevelopment/Aegis
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          repository: beemdevelopment/Aegis
+          ref: d5b5246efee1fa2c0cf2466e3df87a4f8b33a2f8
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          java-version: '21'
+          distribution: 'temurin'
+          cache: 'gradle'
+      - name: Load study evidence tools at this workflow revision
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          path: jss-tools
+          sparse-checkout: experiment
+          persist-credentials: false
+      - name: Verify upstream workflow, revision and all androidTest files
+        run: python3 jss-tools/experiment/identity.py
+      - name: Build instrumentation APKs
+        working-directory: ${{ env.ROOT }}
+        run: ./gradlew :app:assembleDebug :app:assembleDebugAndroidTest --stacktrace
+      - name: Verify the source files and identify the two APKs
+        run: |
+          python3 jss-tools/experiment/identity.py
+          python3 jss-tools/experiment/package_apks.py
+          cp evidence/identity.json "$RUNNER_TEMP/ftl-apks/"
+      - name: Send only this API entry's debug pair to the isolated Test Lab job
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: upstream-apks-${{ env.API_LEVEL }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/ftl-apks/
+          retention-days: 1
+          if-no-files-found: error
+          compression-level: 0
+      - name: Save the APK build receipt
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: upstream-source-${{ env.API_LEVEL }}-${{ github.run_id }}
+          path: evidence/identity.json
+          retention-days: 30
