@@ -1,0 +1,256 @@
+{
+  "schema_version": 3,
+  "project": "kfswatch",
+  "source_repository": "irgaly/kfswatch",
+  "source_commit": "5ca5cfee96626076fe2b8444b7b5666ece14b2ae",
+  "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+  "phase": "study",
+  "repetition": "R2",
+  "style": "Custom",
+  "include_in_measured_repetitions": true,
+  "run": {
+    "id": 53343394423,
+    "workflow_id": 477411735,
+    "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53343394423",
+    "head_sha": "63b97fc2b3679b1789b2b19c8f65484386a45f49",
+    "head_branch": "main",
+    "event": "workflow_dispatch",
+    "run_number": 2,
+    "run_attempt": 1,
+    "name": "kfswatch / R2 / Custom",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2027-01-02T19:02:13Z",
+    "run_started_at": "2027-01-02T19:02:13Z",
+    "updated_at": "2027-01-02T19:04:07Z",
+    "path": ".github/workflows/Kfswatch-Custom.yml",
+    "display_title": "kfswatch / R2 / Custom"
+  },
+  "jobs": [
+    {
+      "id": 165200937816,
+      "name": "test (ubuntu-latest)",
+      "run_id": 53343394423,
+      "run_attempt": 1,
+      "head_sha": "63b97fc2b3679b1789b2b19c8f65484386a45f49",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T19:02:15Z",
+      "started_at": "2027-01-02T19:02:16Z",
+      "completed_at": "2027-01-02T19:04:06Z",
+      "duration_s": 110,
+      "created_to_start_s": 1,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T19:02:17Z",
+          "completed_at": "2027-01-02T19:02:18Z",
+          "duration_s": 1
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v7",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T19:02:18Z",
+          "completed_at": "2027-01-02T19:02:19Z",
+          "duration_s": 1
+        },
+        {
+          "number": 3,
+          "name": "Run actions/setup-java@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T19:02:19Z",
+          "completed_at": "2027-01-02T19:02:19Z",
+          "duration_s": 0
+        },
+        {
+          "number": 4,
+          "name": "Run ./.github/actions/gradle-cache",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T19:02:19Z",
+          "completed_at": "2027-01-02T19:02:28Z",
+          "duration_s": 9
+        },
+        {
+          "number": 5,
+          "name": "Android Build",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T19:02:28Z",
+          "completed_at": "2027-01-02T19:02:45Z",
+          "duration_s": 17
+        },
+        {
+          "number": 6,
+          "name": "Enable KVM group for Android Emulator",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T19:02:45Z",
+          "completed_at": "2027-01-02T19:02:45Z",
+          "duration_s": 0
+        },
+        {
+          "number": 7,
+          "name": "Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T19:02:45Z",
+          "completed_at": "2027-01-02T19:02:46Z",
+          "duration_s": 1
+        },
+        {
+          "number": 8,
+          "name": "Verify upstream test sources",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T19:02:46Z",
+          "completed_at": "2027-01-02T19:02:46Z",
+          "duration_s": 0
+        },
+        {
+          "number": 9,
+          "name": "Run instrumentation tests",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T19:02:46Z",
+          "completed_at": "2027-01-02T19:03:58Z",
+          "duration_s": 72
+        },
+        {
+          "number": 10,
+          "name": "Run actions/upload-artifact@v7",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T19:03:58Z",
+          "completed_at": "2027-01-02T19:03:59Z",
+          "duration_s": 1
+        },
+        {
+          "number": 11,
+          "name": "Verify executed methods",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T19:03:59Z",
+          "completed_at": "2027-01-02T19:03:59Z",
+          "duration_s": 0
+        },
+        {
+          "number": 12,
+          "name": "Save study evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T19:03:59Z",
+          "completed_at": "2027-01-02T19:04:00Z",
+          "duration_s": 1
+        },
+        {
+          "number": 21,
+          "name": "Post Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T19:04:00Z",
+          "completed_at": "2027-01-02T19:04:00Z",
+          "duration_s": 0
+        },
+        {
+          "number": 22,
+          "name": "Post Run ./.github/actions/gradle-cache",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T19:04:00Z",
+          "completed_at": "2027-01-02T19:04:04Z",
+          "duration_s": 4
+        },
+        {
+          "number": 23,
+          "name": "Post Run actions/setup-java@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T19:04:04Z",
+          "completed_at": "2027-01-02T19:04:04Z",
+          "duration_s": 0
+        },
+        {
+          "number": 24,
+          "name": "Post Run actions/checkout@v7",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T19:04:04Z",
+          "completed_at": "2027-01-02T19:04:04Z",
+          "duration_s": 0
+        },
+        {
+          "number": 25,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T19:04:04Z",
+          "completed_at": "2027-01-02T19:04:04Z",
+          "duration_s": 0
+        }
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 18483958043,
+      "name": "block-kfswatch-R2-Custom-53343394423",
+      "digest": "sha256:0e5d149642817b3cae7c11acad25344ebcea359b155b13e6d7f32f860ef53d40",
+      "size_in_bytes": 2950,
+      "created_at": "2027-01-02T19:04:00Z",
+      "expires_at": "2027-02-01T19:03:59Z",
+      "expired": false
+    },
+    {
+      "id": 18483554408,
+      "name": "test-results-linux",
+      "digest": "sha256:cad2b69da30120a338104ad3dcb45dc10f623e890f983351d4b7867cd2e96f7e",
+      "size_in_bytes": 5714,
+      "created_at": "2027-01-02T19:03:59Z",
+      "expires_at": "2027-04-02T19:02:14Z",
+      "expired": false
+    }
+  ],
+  "timing": {
+    "created_to_start_s": 0,
+    "run_s": 114,
+    "before_job_s": 3,
+    "job_s": 110,
+    "after_job_s": 1,
+    "by_api": {
+      "29": {
+        "preparation_job_id": 165200937816,
+        "invocation_job_id": 165200937816,
+        "invocation_job_s": 110,
+        "api_job_span_s": 110,
+        "api_job_pre_s": 30,
+        "api_job_post_s": 8,
+        "pre_s": 33,
+        "window_s": 72,
+        "post_s": 9,
+        "within_job_pre_s": 30,
+        "within_job_post_s": 8,
+        "assembly_s": null,
+        "handoff_s": null,
+        "implementation_s": null,
+        "invocation_start": {
+          "job_id": 165200937816,
+          "step_number": 9,
+          "at": "2027-01-02T19:02:46Z"
+        },
+        "invocation_end": {
+          "job_id": 165200937816,
+          "step_number": 9,
+          "at": "2027-01-02T19:03:58Z"
+        }
+      }
+    }
+  },
+  "issues": []
+}
