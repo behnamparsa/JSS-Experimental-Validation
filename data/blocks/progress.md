@@ -1,8 +1,8 @@
 # Instrumentation runs by project
 
-**12 of 20 projects complete** · 146 of 204 attempts archived
+**13 of 20 projects complete** · 147 of 204 attempts archived
 
-133 retained · 13 excluded
+134 retained · 13 excluded
 
 Each link opens a first attempt on GitHub. A dash means no audit has arrived yet. Check [Actions](https://github.com/behnamparsa/JSS-Experimental-Validation/actions) before interpreting a dash. An excluded attempt still counts toward the three planned repetitions.
 
@@ -58,7 +58,7 @@ Each link opens a first attempt on GitHub. A dash means no audit has arrived yet
 | 4 | [AntennaPod](https://github.com/AntennaPod/AntennaPod/blob/0c6697b26fb599ce3a8a4dc014bd86ceb0bec6a2/.github/workflows/checks.yml) | 36 | Firebase | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53314450802) | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53320085873) | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53323583051) |
 | 5 | [AmazeFileManager](https://github.com/TeamAmaze/AmazeFileManager/blob/26d5d9df14163bb74b57bb927a44d60098d6394f/.github/workflows/android-main.yml) | 28 | Community | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53314365321) | [cancelled](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53320193236) | [cancelled](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53325223124) |
 | 5 | [AmazeFileManager](https://github.com/TeamAmaze/AmazeFileManager/blob/26d5d9df14163bb74b57bb927a44d60098d6394f/.github/workflows/android-main.yml) | 28 | Custom | [failure](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53314273724) | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53320169912) | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53323653167) |
-| 5 | [AmazeFileManager](https://github.com/TeamAmaze/AmazeFileManager/blob/26d5d9df14163bb74b57bb927a44d60098d6394f/.github/workflows/android-main.yml) | 28 | GMD | [failure](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53314131973) | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53320218482) | — |
+| 5 | [AmazeFileManager](https://github.com/TeamAmaze/AmazeFileManager/blob/26d5d9df14163bb74b57bb927a44d60098d6394f/.github/workflows/android-main.yml) | 28 | GMD | [failure](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53314131973) | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53320218482) | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53326415960) |
 | 5 | [JodaTimeAndroid](https://github.com/dlew/joda-time-android/blob/4b646f8cc5557004d4a5f8100424e692f9b5e1ae/.github/workflows/ci.yml) | 30 | Community | — | — | — |
 | 5 | [JodaTimeAndroid](https://github.com/dlew/joda-time-android/blob/4b646f8cc5557004d4a5f8100424e692f9b5e1ae/.github/workflows/ci.yml) | 30 | Custom | — | — | — |
 | 5 | [JodaTimeAndroid](https://github.com/dlew/joda-time-android/blob/4b646f8cc5557004d4a5f8100424e692f9b5e1ae/.github/workflows/ci.yml) | 30 | GMD | — | — | — |

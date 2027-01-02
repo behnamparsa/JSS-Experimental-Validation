@@ -145,3 +145,4 @@ block,project,slot,style,run_id,workflow_result,retained,started_at,waiting_s,jo
 5,amazefilemanager,R3,Custom,53323653167,success,true,2027-01-02T16:19:17Z,1206,553,494,data/blocks/amazefilemanager/53323653167.json
 4,antennapod,R3,Custom,53323629268,success,true,2027-01-02T16:19:06Z,1388,441,209,data/blocks/antennapod/53323629268.json
 5,amazefilemanager,R3,Community,53325223124,cancelled,false,2027-01-02T16:32:09Z,989,1804,1695,data/blocks/amazefilemanager/53325223124.json
+5,amazefilemanager,R3,GMD,53326415960,success,true,2027-01-02T16:41:54Z,2210,500,432,data/blocks/amazefilemanager/53326415960.json
