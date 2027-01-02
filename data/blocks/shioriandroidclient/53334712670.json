@@ -1,0 +1,229 @@
+{
+  "schema_version": 3,
+  "project": "shioriandroidclient",
+  "source_repository": "DesarrolloAntonio/Shiori-Android-Client",
+  "source_commit": "8038dac00c40e8d356eb11c0d873213670b69fd3",
+  "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+  "phase": "study",
+  "repetition": "R1",
+  "style": "Community",
+  "include_in_measured_repetitions": true,
+  "run": {
+    "id": 53334712670,
+    "workflow_id": 477411739,
+    "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53334712670",
+    "head_sha": "6f7c621f335d47d60f78045525941917db0ced91",
+    "head_branch": "main",
+    "event": "workflow_dispatch",
+    "run_number": 1,
+    "run_attempt": 1,
+    "name": "shioriandroidclient / R1 / Community",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2027-01-02T17:50:43Z",
+    "run_started_at": "2027-01-02T17:50:43Z",
+    "updated_at": "2027-01-02T18:19:53Z",
+    "path": ".github/workflows/ShioriAndroidClient-Community.yml",
+    "display_title": "shioriandroidclient / R1 / Community"
+  },
+  "jobs": [
+    {
+      "id": 165181043300,
+      "name": "android_tests",
+      "run_id": 53334712670,
+      "run_attempt": 1,
+      "head_sha": "6f7c621f335d47d60f78045525941917db0ced91",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T18:11:10Z",
+      "started_at": "2027-01-02T18:11:12Z",
+      "completed_at": "2027-01-02T18:19:52Z",
+      "duration_s": 520,
+      "created_to_start_s": 2,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:11:12Z",
+          "completed_at": "2027-01-02T18:11:15Z",
+          "duration_s": 3
+        },
+        {
+          "number": 2,
+          "name": "Checkout code",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:11:15Z",
+          "completed_at": "2027-01-02T18:11:16Z",
+          "duration_s": 1
+        },
+        {
+          "number": 3,
+          "name": "Set up JDK 21",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:11:16Z",
+          "completed_at": "2027-01-02T18:11:16Z",
+          "duration_s": 0
+        },
+        {
+          "number": 4,
+          "name": "Setup Gradle",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:11:16Z",
+          "completed_at": "2027-01-02T18:11:26Z",
+          "duration_s": 10
+        },
+        {
+          "number": 5,
+          "name": "Enable KVM",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:11:26Z",
+          "completed_at": "2027-01-02T18:11:26Z",
+          "duration_s": 0
+        },
+        {
+          "number": 6,
+          "name": "Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:11:26Z",
+          "completed_at": "2027-01-02T18:11:27Z",
+          "duration_s": 1
+        },
+        {
+          "number": 7,
+          "name": "Verify upstream test sources",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:11:27Z",
+          "completed_at": "2027-01-02T18:11:27Z",
+          "duration_s": 0
+        },
+        {
+          "number": 8,
+          "name": "Run instrumentation tests",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:11:27Z",
+          "completed_at": "2027-01-02T18:19:25Z",
+          "duration_s": 478
+        },
+        {
+          "number": 9,
+          "name": "Verify executed methods",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:19:25Z",
+          "completed_at": "2027-01-02T18:19:25Z",
+          "duration_s": 0
+        },
+        {
+          "number": 10,
+          "name": "Save study evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:19:25Z",
+          "completed_at": "2027-01-02T18:19:26Z",
+          "duration_s": 1
+        },
+        {
+          "number": 17,
+          "name": "Post Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:19:26Z",
+          "completed_at": "2027-01-02T18:19:26Z",
+          "duration_s": 0
+        },
+        {
+          "number": 18,
+          "name": "Post Setup Gradle",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:19:26Z",
+          "completed_at": "2027-01-02T18:19:50Z",
+          "duration_s": 24
+        },
+        {
+          "number": 19,
+          "name": "Post Set up JDK 21",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:19:50Z",
+          "completed_at": "2027-01-02T18:19:51Z",
+          "duration_s": 1
+        },
+        {
+          "number": 20,
+          "name": "Post Checkout code",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:19:51Z",
+          "completed_at": "2027-01-02T18:19:51Z",
+          "duration_s": 0
+        },
+        {
+          "number": 21,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T18:19:51Z",
+          "completed_at": "2027-01-02T18:19:51Z",
+          "duration_s": 0
+        }
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 18481454450,
+      "name": "block-shioriandroidclient-R1-Community-53334712670",
+      "digest": "sha256:c94fa0e0655071ba23dc731a08d20768b59c9503dec20362aa77add52197c31d",
+      "size_in_bytes": 12691,
+      "created_at": "2027-01-02T18:19:26Z",
+      "expires_at": "2027-02-01T18:19:25Z",
+      "expired": false
+    }
+  ],
+  "timing": {
+    "created_to_start_s": 0,
+    "run_s": 1750,
+    "before_job_s": 1229,
+    "job_s": 520,
+    "after_job_s": 1,
+    "by_api": {
+      "29": {
+        "preparation_job_id": 165181043300,
+        "invocation_job_id": 165181043300,
+        "invocation_job_s": 520,
+        "api_job_span_s": 520,
+        "api_job_pre_s": 15,
+        "api_job_post_s": 27,
+        "pre_s": 1244,
+        "window_s": 478,
+        "post_s": 28,
+        "within_job_pre_s": 15,
+        "within_job_post_s": 27,
+        "assembly_s": null,
+        "handoff_s": null,
+        "implementation_s": null,
+        "invocation_start": {
+          "job_id": 165181043300,
+          "step_number": 8,
+          "at": "2027-01-02T18:11:27Z"
+        },
+        "invocation_end": {
+          "job_id": 165181043300,
+          "step_number": 8,
+          "at": "2027-01-02T18:19:25Z"
+        }
+      }
+    }
+  },
+  "issues": []
+}
