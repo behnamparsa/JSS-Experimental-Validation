@@ -1,0 +1,116 @@
+name: AndroidGifSearch - Custom
+run-name: Blocks / androidgifsearch / ${{ inputs.slot }} / Custom
+
+on:
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: Study repetition
+        required: true
+        type: choice
+        default: R1
+        options: [R1, R2, R3]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: jss-blocks-androidgifsearch-v1
+  queue: max
+
+env:
+  JAVA_VERSION: '25'
+  ANDROID_API_LEVEL: '37.1'
+
+jobs:
+  instrumentation:
+    if: github.repository == 'behnamparsa/JSS-Experimental-Validation' && github.ref == 'refs/heads/main' && github.actor_id == '66279475' && github.run_attempt == '1'
+    name: Instrumentation Tests
+    runs-on: ubuntu-latest
+
+    env:
+      PROJECT_KEY: androidgifsearch
+      API_LEVEL: '37'
+      STYLE: Custom
+      SLOT: ${{ inputs.slot }}
+      ROOT: .
+      UPSTREAM: jaredsburrows/android-gif-search
+      REVISION: d2dbe07c6fca013aad2f781896c846b916f096bb
+      TEST_MODULE: app
+      AVD_ABI: x86_64
+      IMAGE_TARGET: google_apis_ps16k
+      GMD_PROFILE: Pixel 3
+      AVD_PROFILE: default
+      SDK_CHANNEL: '0'
+      AVD_FLAGS: -no-snapshot -no-metrics -no-window -gpu swiftshader_indirect -noaudio
+        -no-boot-anim -camera-back none
+      AVD_DISK: 8192M
+    steps:
+      - name: Checkout Project
+        uses: actions/checkout@v7.0.1
+        with:
+          repository: jaredsburrows/android-gif-search
+          ref: d2dbe07c6fca013aad2f781896c846b916f096bb
+          persist-credentials: false
+      - name: Configure JDK ${{ env.JAVA_VERSION }}
+        uses: actions/setup-java@v6.3.0
+        with:
+          distribution: temurin
+          java-version: ${{ env.JAVA_VERSION }}
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v6
+
+      # The runner ships an outdated avdmanager that writes target=android-0 into the
+      # AVD config for minor-versioned packages (android-37.x), so the emulator clamps
+      # to API 3 and boots misconfigured. Update cmdline-tools so avdmanager parses it.
+      # See https://github.com/ReactiveCircus/android-emulator-runner/issues/482
+      - name: Update SDK cmdline-tools
+        id: cmdline-tools
+        run: |
+          SDK="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-/usr/local/lib/android/sdk}}"
+          yes | "$SDK/cmdline-tools/latest/bin/sdkmanager" --install "cmdline-tools;latest" > /dev/null
+          # sdkmanager won't overwrite the preinstalled dir, so it installs to latest-2.
+          if [ -d "$SDK/cmdline-tools/latest-2" ]; then
+            rm -rf "$SDK/cmdline-tools/latest"
+            mv "$SDK/cmdline-tools/latest-2" "$SDK/cmdline-tools/latest"
+          fi
+          echo "version=$("$SDK/cmdline-tools/latest/bin/sdkmanager" --version 2>/dev/null | grep -Eo '^[0-9][0-9.]*' | head -1)" >> "$GITHUB_OUTPUT"
+      - name: Enable KVM group perms
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Load verification tools from the study revision
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          path: jss-tools
+          sparse-checkout: blocks
+          persist-credentials: false
+      - name: Verify upstream test sources
+        run: python3 jss-tools/blocks/identity.py
+      - name: Run instrumentation tests
+        shell: bash
+        run: |
+          cat > "$RUNNER_TEMP/study-invoke.sh" <<'STUDY_INVOKE'
+          test "$(adb shell getprop ro.build.version.sdk | tr -d '\r')" = 37
+          test "$(adb shell getconf PAGE_SIZE | tr -d '\r')" = 16384
+          adb shell settings put secure spell_checker_enabled 0
+          ./gradlew connectedDebugAndroidTest -s
+          STUDY_INVOKE
+          bash jss-tools/blocks/custom-minor.sh "$RUNNER_TEMP/study-invoke.sh"
+      - name: Verify executed methods
+        if: always()
+        shell: bash
+        run: |
+          python3 jss-tools/blocks/identity.py
+          python3 jss-tools/blocks/verify.py "$PROJECT_KEY" "$TEST_MODULE/build/outputs/androidTest-results" evidence/cases.json
+      - name: Save study evidence
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: block-${{ env.PROJECT_KEY }}-${{ env.SLOT }}-${{ env.STYLE }}-${{ github.run_id }}
+          if-no-files-found: error
+          retention-days: 30
+          path: |
+            evidence/
+            app/build/outputs/androidTest-results/**/*.xml

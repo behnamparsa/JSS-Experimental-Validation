@@ -1,0 +1,79 @@
+{
+  "rank": 20,
+  "repo": "irgaly/kfswatch",
+  "commit": "5ca5cfee96626076fe2b8444b7b5666ece14b2ae",
+  "workflow": ".github/workflows/build-test.yml",
+  "workflow_blob": "661be7efd6ffaef3ab7d89204ccca251d67b2862",
+  "roots": {
+    "kfswatch/src/androidDeviceTest": "16810acb6070ef70042516de674fe1970172b3f5",
+    "kfswatch/src/commonTest": "fbdd63b42b36794d502e8802ec76da9be5ad7034"
+  },
+  "files": {
+    "kfswatch/src/androidDeviceTest/kotlin/io/github/irgaly/kfswatch/AndroidTest.kt": "ba03c7649d03499bddc0f40419eb856d0b8e26d8",
+    "kfswatch/src/commonTest/kotlin/io/github/irgaly/kfswatch/KfswatchSpec.kt": "1bd8e5fb96242620ef9e657729295fe9cfdbb7e1"
+  },
+  "cases": [
+    "io.github.irgaly.kfswatch.AndroidTest#commonTest"
+  ],
+  "case_basis": "upstream_connected_android_html_report",
+  "case_count": 1,
+  "skipped_cases": [],
+  "original_run": "https://github.com/irgaly/kfswatch/actions/runs/53132976634",
+  "original_job": "https://github.com/irgaly/kfswatch/actions/runs/53132976634/job/164533439094",
+  "original_job_name": "test (ubuntu-latest)",
+  "workflow_url": "https://github.com/irgaly/kfswatch/blob/5ca5cfee96626076fe2b8444b7b5666ece14b2ae/.github/workflows/build-test.yml",
+  "module_path": ":kfswatch",
+  "submodules": {},
+  "gradle": "9.9.4",
+  "build_files": {
+    "build.gradle.kts": "6abf382cd932ce7243d1f0e5c58531ee287526af",
+    "gradle/libs.versions.toml": "1cd368cad1da2fc944e2edb3a2ebd2a1db6dc7ff",
+    "gradle/wrapper/gradle-wrapper.properties": "403ae4badc2b68a8d91970cc68ebbe0d147b552c",
+    "kfswatch/build.gradle.kts": "00cc8fab397eefb6c068c1089f39caa3e76c50c6",
+    "settings.gradle.kts": "846e32c20b12b229515438b62c88d7606626eb5c"
+  },
+  "support_files": {},
+  "agp": "9.4.1",
+  "api_levels": [
+    29
+  ],
+  "namespace": "io.github.irgaly.kfswatch",
+  "gradle_invocation": "./gradlew :kfswatch:connectedAndroidDeviceTest",
+  "required_secrets": [],
+  "optional_secrets": [],
+  "unsupported_styles": [],
+  "module": "kfswatch",
+  "module_type": "Kotlin Multiplatform Android library",
+  "variant": "androidDeviceTest",
+  "reference_api": 29,
+  "abi": "x86",
+  "target": "default",
+  "jdk": "Temurin 21",
+  "test_task": ":kfswatch:connectedAndroidDeviceTest",
+  "gradle_args": [],
+  "exclude_scopes": [
+    "non-Android target tests",
+    "publication"
+  ],
+  "feasibility": "library with nested Kotest suite",
+  "style_limits": {
+    "GMD": "Declared managed devices use other APIs. Require a matching API 29 configuration.",
+    "Third-Party": "Validate library test host, x86 and inner Kotest completion evidence."
+  },
+  "notes": [
+    "The HTML report lists one Android wrapper, AndroidTest#commonTest. The original log separately reports 20 successful Kotest tests.",
+    "Include both androidDeviceTest and commonTest source trees. Check the inner suite completion separately before asserting equivalent work."
+  ],
+  "inner_test_count": 20,
+  "listed": 1,
+  "failed": 0,
+  "skipped": 0,
+  "report": {
+    "id": 18399576547,
+    "name": "test-results-linux",
+    "digest": "sha256:d79a6811ce433a01a2aa9106fd4c23f78b40689a601d7062ff0c3fcf479e0f6e",
+    "url": "https://github.com/irgaly/kfswatch/actions/runs/53132976634/artifacts/18399576547"
+  },
+  "executed_ids_reported": true,
+  "skipped_count": 0
+}

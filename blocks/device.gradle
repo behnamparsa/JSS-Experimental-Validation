@@ -21,7 +21,7 @@ gradle.beforeProject { p ->
                 }
                 avd.device=System.getenv('GMD_PROFILE')
                 avd.apiLevel=api
-                avd.systemImageSource=(image=='default' ? 'aosp' : image=='google_apis' ? 'google' : image)
+                avd.systemImageSource=(image=='default' ? 'aosp' : image=='google_apis' ? 'google' : image=='aosp_atd' ? 'aosp-atd' : image)
                 if (avd.hasProperty('require64Bit')) avd.require64Bit=(abi=='x86_64')
                 opts.animationsDisabled=true
                 def receipt="api=${api}\ndevice=${avd.device}\nsource=${avd.systemImageSource}\nmodule=${p.path}\nrunner=${dsl.defaultConfig.testInstrumentationRunner}\n"

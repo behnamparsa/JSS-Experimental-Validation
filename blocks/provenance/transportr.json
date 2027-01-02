@@ -1,0 +1,119 @@
+{
+  "rank": 10,
+  "repo": "grote/Transportr",
+  "commit": "35bbbd6fd7f948f879595d90a4f249118727bbd1",
+  "workflow": ".github/workflows/build.yml",
+  "workflow_blob": "cdca7ae9da47c1a60be6e3232d3429392d14061b",
+  "roots": {
+    "app/src/androidTest": "4b7becb5bda55e0afd9429fb9315ffe1d6731cb5"
+  },
+  "files": {
+    "app/src/androidTest/java/de/grobox/transportr/MockTestRunner.kt": "bff3f1f8201af5116c79c604eda00fd30d895363",
+    "app/src/androidTest/java/de/grobox/transportr/ScreengrabTest.kt": "d4c1201d126f7b2971db3f7396632400ec8a075d",
+    "app/src/androidTest/java/de/grobox/transportr/TestApplication.java": "c5d4d324529ad8e857a5fa74eadc33d79eb26e86",
+    "app/src/androidTest/java/de/grobox/transportr/TestComponent.java": "b585d97152a58e9aa9f8c7202d627a11fbcc5b49",
+    "app/src/androidTest/java/de/grobox/transportr/TestModule.kt": "776d93c7639616e0cfcdbeb058bb863ec34592bf",
+    "app/src/androidTest/java/de/grobox/transportr/data/DbTest.java": "25e6a3a791e79d93f9faa98c0978dbc8a073cab2",
+    "app/src/androidTest/java/de/grobox/transportr/data/TestDbModule.java": "b8913e0fa3d36bfa40176d1bad894346aa8e6faa",
+    "app/src/androidTest/java/de/grobox/transportr/data/locations/FavoriteLocationTest.java": "32b1419ca8aaa267da789bf675b41685bbf23281",
+    "app/src/androidTest/java/de/grobox/transportr/data/locations/HomeLocationTest.java": "224e40a982d70f0a90d197c527d6c6d45c1adeef",
+    "app/src/androidTest/java/de/grobox/transportr/data/locations/WorkLocationTest.java": "412672f9a6f5db36d655bcebc5b8a45da6e38596",
+    "app/src/androidTest/java/de/grobox/transportr/data/searches/StoredSearchTest.java": "cd54a35b4745810af6053644cccdf43453b1bc72",
+    "app/src/androidTest/java/de/grobox/transportr/map/MapActivityTest.kt": "25ddc53b28add77e52f4a45945a924ee3093659d",
+    "app/src/androidTest/java/de/grobox/transportr/networks/PickTransportNetworkActivityTest.kt": "fae507025f7126eef9fa6f2f48f01dc71fe23937",
+    "app/src/androidTest/java/de/grobox/transportr/trips/TripsTest.kt": "8c19d037dd9548fc0df7d793f61ab5990b535da6",
+    "app/src/androidTest/java/de/grobox/transportr/waitForId.kt": "94ce45d93d806e2b71b5e499e162ff3542c4020d"
+  },
+  "cases": [
+    "de.grobox.transportr.data.locations.FavoriteLocationTest#getFavoriteLocationByUid",
+    "de.grobox.transportr.data.locations.FavoriteLocationTest#getFavoriteLocationByValues",
+    "de.grobox.transportr.data.locations.FavoriteLocationTest#insertFavoriteLocation",
+    "de.grobox.transportr.data.locations.FavoriteLocationTest#replaceFavoriteLocation",
+    "de.grobox.transportr.data.locations.FavoriteLocationTest#twoLocationsWithSameId",
+    "de.grobox.transportr.data.locations.FavoriteLocationTest#twoLocationsWithSameIdDifferentNetworks",
+    "de.grobox.transportr.data.locations.FavoriteLocationTest#twoLocationsWithoutId",
+    "de.grobox.transportr.data.locations.HomeLocationTest#insertHomeLocation",
+    "de.grobox.transportr.data.locations.WorkLocationTest#insertWorkLocation",
+    "de.grobox.transportr.data.searches.StoredSearchTest#delete",
+    "de.grobox.transportr.data.searches.StoredSearchTest#getStoredSearch",
+    "de.grobox.transportr.data.searches.StoredSearchTest#getStoredSearches",
+    "de.grobox.transportr.data.searches.StoredSearchTest#increaseCount",
+    "de.grobox.transportr.data.searches.StoredSearchTest#setFavorite",
+    "de.grobox.transportr.data.searches.StoredSearchTest#updatedSearch"
+  ],
+  "case_basis": "pinned_test_sources_and_upstream_log_count",
+  "case_count": 15,
+  "skipped_cases": [],
+  "notes": [
+    "All three upstream API jobs report 15 tests finished. The 15 method IDs are source declarations after applying the workflow's LargeTest exclusion.",
+    "The source command also builds the project. Preserve -PbuildServer, the annotation exclusion, MockTestRunner, Nexus 6 and API-based architecture selection."
+  ],
+  "original_run": "https://github.com/grote/Transportr/actions/runs/41106785928",
+  "original_job": "https://github.com/grote/Transportr/actions/runs/41106785928/job/124238585440",
+  "original_job_name": "build (29)",
+  "workflow_url": "https://github.com/grote/Transportr/blob/35bbbd6fd7f948f879595d90a4f249118727bbd1/.github/workflows/build.yml",
+  "module": "app",
+  "module_path": ":app",
+  "variant": "debug",
+  "test_runner": "de.grobox.transportr.MockTestRunner",
+  "submodules": {},
+  "gradle": "8.14.5",
+  "build_files": {
+    ".github/actions/get-avd-arch/action.yml": "12b53c30dfd661cc1111fb38d779fc73091c378d",
+    "app/build.gradle": "b6f1cc8641f59a907efaf387a8fe4a0ca6e98454",
+    "build.gradle": "44317535c2bab9873764d9e1c070c8d92d9f2708",
+    "gradle/wrapper/gradle-wrapper.properties": "e0d349ce98728538e611d38aa815480e525e84c3",
+    "settings.gradle": "e7b4def49cb53d9aa04228dd3edb14c9e635e003"
+  },
+  "matrix_jobs": [
+    {
+      "id": 124238585440,
+      "name": "build (29)",
+      "conclusion": "success"
+    },
+    {
+      "id": 124238585816,
+      "name": "build (34)",
+      "conclusion": "success"
+    },
+    {
+      "id": 124238586213,
+      "name": "build (24)",
+      "conclusion": "success"
+    }
+  ],
+  "agp": "8.13.2",
+  "api_levels": [
+    24,
+    29,
+    34
+  ],
+  "reference_api": 29,
+  "abi": "x86",
+  "abi_by_api": {
+    "24": "x86",
+    "29": "x86",
+    "34": "x86_64"
+  },
+  "target": "default",
+  "device_profile": "Nexus 6",
+  "jdk": "Temurin 17",
+  "namespace": "de.grobox.transportr",
+  "application_id": "de.grobox.liberario.debug",
+  "test_task": "connectedCheck",
+  "gradle_args": [
+    "build",
+    "connectedCheck",
+    "-PbuildServer",
+    "-Pandroid.testInstrumentationRunnerArguments.notAnnotation=androidx.test.filters.LargeTest",
+    "--stacktrace"
+  ],
+  "excluded_classes": [
+    "de.grobox.transportr.map.MapActivityTest",
+    "de.grobox.transportr.networks.PickTransportNetworkActivityTest",
+    "de.grobox.transportr.trips.TripsTest"
+  ],
+  "executed_ids_reported": false,
+  "upstream_finished_count": 15,
+  "skipped_count": 0
+}

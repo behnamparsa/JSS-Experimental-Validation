@@ -1,0 +1,64 @@
+{
+  "rank": 9,
+  "repo": "twireapp/Twire",
+  "commit": "76a18e27ad73f4f75c41fc77562b86b70fc7d867",
+  "workflow": ".github/workflows/ci.yml",
+  "workflow_blob": "d49b409b82cb3398a0cf188a57ce5b2bae95352d",
+  "roots": {
+    "app/src/androidTest": "c4dad68e9b5d72ab3534d5e77870322b802bfd0e"
+  },
+  "files": {
+    "app/src/androidTest/java/com/perflyst/twire/ModelParcelableTest.kt": "aa4e1e146c5dfecbf230411abd902828fa5ddb72"
+  },
+  "cases": [
+    "com.perflyst.twire.ModelParcelableTest#channelInfo",
+    "com.perflyst.twire.ModelParcelableTest#game",
+    "com.perflyst.twire.ModelParcelableTest#streamInfo",
+    "com.perflyst.twire.ModelParcelableTest#userInfo",
+    "com.perflyst.twire.ModelParcelableTest#videoOnDemand"
+  ],
+  "case_basis": "pinned_test_sources_and_upstream_log_count",
+  "case_count": 5,
+  "skipped_cases": [],
+  "notes": [
+    "No successful-job test report. The upstream job logs five tests started and finished. The five IDs are pinned Kotlin declarations.",
+    "The AOSP automated test device uses x86 and the canary channel. The upstream action builds a cache snapshot on misses. The APK filename is customized."
+  ],
+  "original_run": "https://github.com/twireapp/Twire/actions/runs/46204727503",
+  "original_job": "https://github.com/twireapp/Twire/actions/runs/46204727503/job/141164656088",
+  "original_job_name": "test",
+  "workflow_url": "https://github.com/twireapp/Twire/blob/76a18e27ad73f4f75c41fc77562b86b70fc7d867/.github/workflows/ci.yml",
+  "module": "app",
+  "module_path": ":app",
+  "variant": "debug",
+  "test_runner": "androidx.test.runner.AndroidJUnitRunner",
+  "submodules": {},
+  "gradle": "8.11.1",
+  "build_files": {
+    "app/build.gradle.kts": "33e383c88635fadb7bd2f0c7a9c3f86180afb456",
+    "build.gradle.kts": "2b28315919c0865a6edb3ab654c0a62368c88a49",
+    "gradle/wrapper/gradle-wrapper.properties": "81aa1c0448a219c604f9ecd164af437de0fed21a",
+    "settings.gradle": "9d495b34f861c6ed05009b95cf15aaf24f76ebc0"
+  },
+  "matrix_jobs": [
+    {
+      "id": 141164656088,
+      "name": "test",
+      "conclusion": "success"
+    }
+  ],
+  "agp": "8.9.1",
+  "api_levels": [
+    30
+  ],
+  "reference_api": 30,
+  "abi": "x86",
+  "target": "aosp_atd",
+  "jdk": "Temurin 17",
+  "namespace": "com.perflyst.twire",
+  "application_id": "com.perflyst.twire.debug",
+  "test_task": "connectedCheck",
+  "executed_ids_reported": false,
+  "upstream_finished_count": 5,
+  "skipped_count": 0
+}

@@ -1,0 +1,81 @@
+{
+  "rank": 23,
+  "repo": "zoff99/ToxAndroidRefImpl",
+  "commit": "11b2a1d6734b5d82dea4a3a1c69f32628c01acc8",
+  "workflow": ".github/workflows/info_test_linux.yml",
+  "workflow_blob": "efebdb4f2e815360eeb1bde096623b872ca3aac5",
+  "roots": {
+    "android-refimpl-app/app/src/androidTest": "c20fc3952fafce70ea73dc2de30a062adc8f6c38"
+  },
+  "files": {
+    "android-refimpl-app/app/src/androidTest/java/com/zoffcc/applications/trifa/JavaFriendTester.java": "67941e29289a168f32f1dfa18f2fa02b10525f0c",
+    "android-refimpl-app/app/src/androidTest/java/com/zoffcc/applications/trifa/ShowMaintenanceInfo.java": "52d7f5749feb0a23f9a935682c6071345e118d72",
+    "android-refimpl-app/app/src/androidTest/java/com/zoffcc/applications/trifa/ShowNetprof.java": "ab0ad15a63043edb959fde8e953f62a19976af36",
+    "android-refimpl-app/app/src/androidTest/java/com/zoffcc/applications/trifa/StartExportImportTest.java": "2ffeefb573ea3d99497f0514801cabd3e737ec01",
+    "android-refimpl-app/app/src/androidTest/java/com/zoffcc/applications/trifa/StartMainActivityWrapperTest.java": "f49f09cebc166a8c3c98041de518b6c4376da244"
+  },
+  "cases": [
+    "com.zoffcc.applications.trifa.ShowMaintenanceInfo#Test_Startup"
+  ],
+  "case_basis": "upstream_device_log_method_completion",
+  "case_count": 1,
+  "skipped_cases": [],
+  "declared_count": 1,
+  "original_run": "https://github.com/zoff99/ToxAndroidRefImpl/actions/runs/53123394509",
+  "original_job": "https://github.com/zoff99/ToxAndroidRefImpl/actions/runs/53123394509/job/164503521445",
+  "original_job_name": "android-linux-test_info (29)",
+  "workflow_url": "https://github.com/zoff99/ToxAndroidRefImpl/blob/11b2a1d6734b5d82dea4a3a1c69f32628c01acc8/.github/workflows/info_test_linux.yml",
+  "module_path": ":app",
+  "test_runner": "androidx.test.runner.AndroidJUnitRunner",
+  "submodules": {},
+  "gradle": "8.7",
+  "build_files": {
+    "android-refimpl-app/app/build.gradle": "6c50110954d6ccec4b6f4d3bf38d201bb692df6a",
+    "android-refimpl-app/build.gradle": "acd44dacb0839ad8f201fe414f302b76464a6dc8",
+    "android-refimpl-app/gradle/wrapper/gradle-wrapper.properties": "f05034e3460dda5b2de79f89663bcf84ff5b9db9",
+    "android-refimpl-app/settings.gradle": "50cf1a57b35f6bfe3336b3ff4097591bad20ac13"
+  },
+  "support_files": {},
+  "api_levels": [
+    29
+  ],
+  "namespace": "com.zoffcc.applications.trifa",
+  "application_id": "com.zoffcc.applications.trifa",
+  "gradle_invocation": "./gradlew app:connectedAndroidTest -Pandroid.testInstrumentationRunnerArguments.class=com.zoffcc.applications.trifa.ShowMaintenanceInfo",
+  "required_secrets": [],
+  "optional_secrets": [],
+  "unsupported_styles": [],
+  "module": "app",
+  "module_type": "application",
+  "project_root": "android-refimpl-app",
+  "variant": "debug",
+  "reference_api": 29,
+  "abi": "x86_64",
+  "target": "default",
+  "jdk": "Temurin 17",
+  "test_task": "app:connectedAndroidTest",
+  "gradle_args": [
+    "-Pandroid.testInstrumentationRunnerArguments.class=com.zoffcc.applications.trifa.ShowMaintenanceInfo"
+  ],
+  "exclude_scopes": [
+    "dependency verification bypass",
+    "masked Gradle exits",
+    "nightly release uploads",
+    "screen capture publication",
+    "contents: write"
+  ],
+  "feasibility": "filtered media test with guarded invocation",
+  "style_limits": {
+    "Third-Party": "Require class filtering, Test Storage Service and equivalent camera and media support."
+  },
+  "notes": [
+    "The log records start and completion of ShowMaintenanceInfo#Test_Startup only. No XML result was recovered. Completion alone is insufficient to verify pass status.",
+    "Keep the Nexus 6 virtualscene rear and webcam0 front settings. Preserve dependency verification, propagate the Gradle exit status and avoid the original release writes."
+  ],
+  "log_counts": {
+    "started": 1,
+    "finished": 1
+  },
+  "executed_ids_reported": true,
+  "skipped_count": 0
+}

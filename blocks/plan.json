@@ -151,5 +151,1090 @@
         "Third-Party"
       ]
     ]
+  },
+  "catima": {
+    "rank": 7,
+    "block": 2,
+    "name": "Catima",
+    "key": "catima",
+    "repo": "CatimaLoyalty/Android",
+    "commit": "0b48c776ac3e737f1eb277f13078dca6f7425b43",
+    "workflow": ".github/workflows/android.yml",
+    "workflow_blob": "f81ef196232af118327ad1f7ad03b29f41bb3410",
+    "source": "https://github.com/CatimaLoyalty/Android/blob/0b48c776ac3e737f1eb277f13078dca6f7425b43/.github/workflows/android.yml",
+    "reference_job": "https://github.com/CatimaLoyalty/Android/actions/runs/53144318463/job/164568918058",
+    "job": "build",
+    "api": 35,
+    "abi": "x86_64",
+    "image": "default",
+    "module": "app",
+    "root": ".",
+    "variant": "GplayDebug",
+    "case_count": 5,
+    "skipped": [],
+    "case_basis": "upstream_connected_android_html_report",
+    "flags": "",
+    "avd_flags": "-no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim",
+    "ftl_flags": "--no-use-orchestrator",
+    "styles": [
+      "Community",
+      "Custom",
+      "GMD",
+      "Firebase"
+    ],
+    "orders": [
+      [
+        "Third-Party",
+        "Community",
+        "GMD",
+        "Custom"
+      ],
+      [
+        "Third-Party",
+        "Community",
+        "GMD",
+        "Custom"
+      ],
+      [
+        "GMD",
+        "Custom",
+        "Third-Party",
+        "Community"
+      ]
+    ]
+  },
+  "diaguard": {
+    "rank": 8,
+    "block": 2,
+    "name": "Diaguard",
+    "key": "diaguard",
+    "repo": "Faltenreich/Diaguard",
+    "commit": "132438a83bb77aa1d9ee0ebcfb675cb7b5b6cb52",
+    "workflow": ".github/workflows/verify.yml",
+    "workflow_blob": "051b72665bfa8ab2e0e03bc3e37651afd7695c50",
+    "source": "https://github.com/Faltenreich/Diaguard/blob/132438a83bb77aa1d9ee0ebcfb675cb7b5b6cb52/.github/workflows/verify.yml",
+    "reference_job": "https://github.com/Faltenreich/Diaguard/actions/runs/43731919355/job/132866036693",
+    "job": "android",
+    "api": 36,
+    "abi": "x86_64",
+    "image": "google_apis",
+    "module": "app",
+    "root": ".",
+    "variant": "BetaDebug",
+    "case_count": 102,
+    "skipped": [
+      "com.faltenreich.diaguard.feature.entry.edit.EntryEditDatePickerTest#pickingDate_shouldApplyToForm",
+      "com.faltenreich.diaguard.feature.entry.edit.EntryEditTagTest#creatingTagViaKeyboardInput_shouldAppendToList",
+      "com.faltenreich.diaguard.feature.entry.edit.EntryEditTimePickerTest#pickingTime_shouldApplyToForm",
+      "com.faltenreich.diaguard.feature.export.ExportCategoryTest#unselectingBloodSugar_shouldDisableCheckboxForHighlightLimits",
+      "com.faltenreich.diaguard.feature.export.ExportDatePickerTest#pickingDateRange_shouldApplyToForm"
+    ],
+    "case_basis": "upstream_connected_android_html_report",
+    "flags": "",
+    "avd_flags": "-no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim",
+    "ftl_flags": "--use-orchestrator --environment-variables=clearPackageData=true",
+    "styles": [
+      "Community",
+      "Custom",
+      "GMD",
+      "Firebase"
+    ],
+    "orders": [
+      [
+        "Community",
+        "GMD",
+        "Custom",
+        "Third-Party"
+      ],
+      [
+        "Community",
+        "GMD",
+        "Custom",
+        "Third-Party"
+      ],
+      [
+        "Third-Party",
+        "Community",
+        "GMD",
+        "Custom"
+      ]
+    ]
+  },
+  "twire": {
+    "rank": 9,
+    "block": 2,
+    "name": "Twire",
+    "key": "twire",
+    "repo": "twireapp/Twire",
+    "commit": "76a18e27ad73f4f75c41fc77562b86b70fc7d867",
+    "workflow": ".github/workflows/ci.yml",
+    "workflow_blob": "d49b409b82cb3398a0cf188a57ce5b2bae95352d",
+    "source": "https://github.com/twireapp/Twire/blob/76a18e27ad73f4f75c41fc77562b86b70fc7d867/.github/workflows/ci.yml",
+    "reference_job": "https://github.com/twireapp/Twire/actions/runs/46204727503/job/141164656088",
+    "job": "test",
+    "api": 30,
+    "abi": "x86",
+    "image": "aosp_atd",
+    "module": "app",
+    "root": ".",
+    "variant": "Debug",
+    "case_count": 5,
+    "skipped": [],
+    "case_basis": "pinned_test_sources_and_upstream_log_count",
+    "flags": "",
+    "avd_flags": "-no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim",
+    "ftl_flags": "--no-use-orchestrator",
+    "styles": [
+      "Community",
+      "Custom",
+      "GMD",
+      "Firebase"
+    ],
+    "orders": [
+      [
+        "GMD",
+        "Custom",
+        "Third-Party",
+        "Community"
+      ],
+      [
+        "Custom",
+        "GMD",
+        "Community",
+        "Third-Party"
+      ],
+      [
+        "Third-Party",
+        "GMD",
+        "Community",
+        "Custom"
+      ]
+    ],
+    "channel": "3"
+  },
+  "transportr": {
+    "rank": 10,
+    "block": 3,
+    "name": "Transportr",
+    "key": "transportr",
+    "repo": "grote/Transportr",
+    "commit": "35bbbd6fd7f948f879595d90a4f249118727bbd1",
+    "workflow": ".github/workflows/build.yml",
+    "workflow_blob": "cdca7ae9da47c1a60be6e3232d3429392d14061b",
+    "source": "https://github.com/grote/Transportr/blob/35bbbd6fd7f948f879595d90a4f249118727bbd1/.github/workflows/build.yml",
+    "reference_job": "https://github.com/grote/Transportr/actions/runs/41106785928/job/124238585440",
+    "job": "build",
+    "api": 29,
+    "abi": "x86",
+    "image": "default",
+    "module": "app",
+    "root": ".",
+    "variant": "Debug",
+    "case_count": 15,
+    "skipped": [],
+    "case_basis": "pinned_test_sources_and_upstream_log_count",
+    "flags": " -PbuildServer -Pandroid.testInstrumentationRunnerArguments.notAnnotation=androidx.test.filters.LargeTest --stacktrace",
+    "avd_flags": "-no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -no-metrics -camera-back none",
+    "ftl_flags": "--no-use-orchestrator --environment-variables=notAnnotation=androidx.test.filters.LargeTest",
+    "styles": [
+      "Community",
+      "Custom",
+      "GMD",
+      "Firebase"
+    ],
+    "orders": [
+      [
+        "Custom",
+        "Third-Party",
+        "Community",
+        "GMD"
+      ],
+      [
+        "Third-Party",
+        "Custom",
+        "GMD",
+        "Community"
+      ],
+      [
+        "Community",
+        "Custom",
+        "Third-Party",
+        "GMD"
+      ]
+    ],
+    "profile": "Nexus 6"
+  },
+  "exiferaser": {
+    "rank": 11,
+    "block": 3,
+    "name": "ExifEraser",
+    "key": "exiferaser",
+    "repo": "Tommy-Geenexus/exif-eraser",
+    "commit": "d4db3783adcc879039d8747afba706fd5932d811",
+    "workflow": ".github/workflows/tests_instrumented.yml",
+    "workflow_blob": "5e0224a2fed157e9c6162070aba2120dfc130f5c",
+    "source": "https://github.com/Tommy-Geenexus/exif-eraser/blob/d4db3783adcc879039d8747afba706fd5932d811/.github/workflows/tests_instrumented.yml",
+    "reference_job": "https://github.com/Tommy-Geenexus/exif-eraser/actions/runs/44060988269/job/133962500826",
+    "job": "instrumentation-tests",
+    "api": 29,
+    "abi": "x86",
+    "image": "default",
+    "module": "app",
+    "root": ".",
+    "variant": "Debug",
+    "case_count": 5,
+    "skipped": [],
+    "case_basis": "pinned_test_sources_and_upstream_log_count",
+    "flags": "",
+    "avd_flags": "-no-snapshot-save -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none",
+    "ftl_flags": "--no-use-orchestrator",
+    "styles": [
+      "Community",
+      "Custom",
+      "GMD",
+      "Firebase"
+    ],
+    "orders": [
+      [
+        "Community",
+        "GMD",
+        "Custom",
+        "Third-Party"
+      ],
+      [
+        "GMD",
+        "Community",
+        "Third-Party",
+        "Custom"
+      ],
+      [
+        "GMD",
+        "Community",
+        "Custom",
+        "Third-Party"
+      ]
+    ]
+  },
+  "datepickertimeline": {
+    "rank": 12,
+    "block": 3,
+    "name": "DatePickerTimeline",
+    "key": "datepickertimeline",
+    "repo": "rafsanjani/datepickertimeline",
+    "commit": "6d5880c6a67e8df389c5705ad1c32ce8b1bfe811",
+    "workflow": ".github/workflows/android.yml",
+    "workflow_blob": "05a8c4f7d9101fdb6756f9521edf45213aea93b0",
+    "source": "https://github.com/rafsanjani/datepickertimeline/blob/6d5880c6a67e8df389c5705ad1c32ce8b1bfe811/.github/workflows/android.yml",
+    "reference_job": "https://github.com/rafsanjani/datepickertimeline/actions/runs/48648133720/job/149520557107",
+    "job": "Automation",
+    "api": 29,
+    "abi": "x86",
+    "image": "default",
+    "module": "app",
+    "root": ".",
+    "variant": "Debug",
+    "case_count": 5,
+    "skipped": [],
+    "case_basis": "pinned_test_sources_and_upstream_log_count",
+    "flags": "",
+    "avd_flags": "-no-snapshot-save -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none",
+    "ftl_flags": "--no-use-orchestrator",
+    "styles": [
+      "Community",
+      "Custom",
+      "GMD",
+      "Firebase"
+    ],
+    "orders": [
+      [
+        "Third-Party",
+        "Community",
+        "GMD",
+        "Custom"
+      ],
+      [
+        "Community",
+        "Third-Party",
+        "Custom",
+        "GMD"
+      ],
+      [
+        "Custom",
+        "Third-Party",
+        "GMD",
+        "Community"
+      ]
+    ]
+  },
+  "androidgifsearch": {
+    "rank": 13,
+    "block": 4,
+    "name": "AndroidGifSearch",
+    "key": "androidgifsearch",
+    "repo": "jaredsburrows/android-gif-search",
+    "commit": "d2dbe07c6fca013aad2f781896c846b916f096bb",
+    "workflow": ".github/workflows/build.yml",
+    "workflow_blob": "7ed05a07fb7965f182e14479a482afdf118e26e9",
+    "source": "https://github.com/jaredsburrows/android-gif-search/blob/d2dbe07c6fca013aad2f781896c846b916f096bb/.github/workflows/build.yml",
+    "reference_job": "https://github.com/jaredsburrows/android-gif-search/actions/runs/50473110323/job/155738454604",
+    "job": "instrumentation",
+    "api": 37,
+    "abi": "x86_64",
+    "image": "google_apis_ps16k",
+    "module": "app",
+    "root": ".",
+    "variant": "Debug",
+    "case_count": 10,
+    "skipped": [],
+    "case_basis": "upstream_connected_android_junit_xml",
+    "flags": "",
+    "avd_flags": "-no-snapshot -no-metrics -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none",
+    "ftl_flags": "--no-use-orchestrator",
+    "styles": [
+      "Community",
+      "Custom"
+    ],
+    "orders": [
+      [
+        "Community",
+        "Custom"
+      ],
+      [
+        "Community",
+        "Custom"
+      ],
+      [
+        "Custom",
+        "Community"
+      ]
+    ],
+    "excluded_styles": {
+      "GMD": "Cannot select 37.1 google_apis_ps16k using the integer managed-device API.",
+      "Firebase": "No equivalent 37.1 Google APIs 16 KB image in the current device configuration."
+    },
+    "sdk_package": "37.1",
+    "original_orders": [
+      [
+        "Third-Party",
+        "Community",
+        "GMD",
+        "Custom"
+      ],
+      [
+        "Third-Party",
+        "Community",
+        "GMD",
+        "Custom"
+      ],
+      [
+        "Custom",
+        "Community",
+        "Third-Party",
+        "GMD"
+      ]
+    ],
+    "disk": "8192M"
+  },
+  "connectbot": {
+    "rank": 14,
+    "block": 4,
+    "name": "ConnectBot",
+    "key": "connectbot",
+    "repo": "connectbot/connectbot",
+    "commit": "aa42e3bfce0d6eb22cdbe75ca45c94bed81c2153",
+    "workflow": ".github/workflows/ci.yml",
+    "workflow_blob": "04ebdab1dda41381fb6fdad37aca5f4cfb21f2d7",
+    "source": "https://github.com/connectbot/connectbot/blob/aa42e3bfce0d6eb22cdbe75ca45c94bed81c2153/.github/workflows/ci.yml",
+    "reference_job": "https://github.com/connectbot/connectbot/actions/runs/53104928744/job/164445889800",
+    "job": "instrumentation",
+    "api": 29,
+    "abi": "x86_64",
+    "image": "default",
+    "module": "app",
+    "root": ".",
+    "variant": "GoogleDebug",
+    "case_count": 29,
+    "skipped": [],
+    "case_basis": "upstream_connected_android_junit_xml",
+    "flags": "",
+    "avd_flags": "-no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim",
+    "ftl_flags": "--use-orchestrator --environment-variables=clearPackageData=true,useTestStorageService=true",
+    "styles": [
+      "Community",
+      "Custom",
+      "GMD",
+      "Firebase"
+    ],
+    "orders": [
+      [
+        "Custom",
+        "Third-Party",
+        "Community",
+        "GMD"
+      ],
+      [
+        "Community",
+        "GMD",
+        "Custom",
+        "Third-Party"
+      ],
+      [
+        "Third-Party",
+        "GMD",
+        "Custom",
+        "Community"
+      ]
+    ],
+    "excluded_styles": {},
+    "delegated_workflow": ".github/workflows/ci-build.yml",
+    "runner_substitution": "blacksmith-4vcpu-ubuntu-2604 to ubuntu-latest",
+    "profile": "Nexus 6",
+    "disk": "2G"
+  },
+  "antennapod": {
+    "rank": 15,
+    "block": 4,
+    "name": "AntennaPod",
+    "key": "antennapod",
+    "repo": "AntennaPod/AntennaPod",
+    "commit": "0c6697b26fb599ce3a8a4dc014bd86ceb0bec6a2",
+    "workflow": ".github/workflows/checks.yml",
+    "workflow_blob": "74c04a1c307d6f09b3677fa3b0a67c9e512501b1",
+    "source": "https://github.com/AntennaPod/AntennaPod/blob/0c6697b26fb599ce3a8a4dc014bd86ceb0bec6a2/.github/workflows/checks.yml",
+    "reference_job": "https://github.com/AntennaPod/AntennaPod/actions/runs/52974342535/job/164020201330",
+    "job": "emulator-test",
+    "api": 36,
+    "abi": "x86_64",
+    "image": "aosp_atd",
+    "module": "app",
+    "root": ".",
+    "variant": "PlayRelease",
+    "case_count": 59,
+    "skipped": [
+      "de.test.antennapod.ui.PreferencesTest#testBluetoothReconnect",
+      "de.test.antennapod.ui.PreferencesTest#testEnablePersistentPlaybackControls",
+      "de.test.antennapod.ui.PreferencesTest#testHeadPhonesReconnect"
+    ],
+    "case_basis": "pinned_test_sources_and_upstream_log_count",
+    "flags": " -PtestBuildType=release",
+    "avd_flags": "-no-snapshot-save -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none",
+    "ftl_flags": "--no-use-orchestrator",
+    "styles": [
+      "Community",
+      "Custom",
+      "GMD",
+      "Firebase"
+    ],
+    "orders": [
+      [
+        "Community",
+        "GMD",
+        "Custom",
+        "Third-Party"
+      ],
+      [
+        "GMD",
+        "Custom",
+        "Third-Party",
+        "Community"
+      ],
+      [
+        "Community",
+        "Third-Party",
+        "GMD",
+        "Custom"
+      ]
+    ],
+    "excluded_styles": {},
+    "channel": "3"
+  },
+  "amazefilemanager": {
+    "rank": 16,
+    "block": 5,
+    "name": "AmazeFileManager",
+    "key": "amazefilemanager",
+    "repo": "TeamAmaze/AmazeFileManager",
+    "commit": "26d5d9df14163bb74b57bb927a44d60098d6394f",
+    "workflow": ".github/workflows/android-main.yml",
+    "workflow_blob": "ba212901b88a6fd8da6f168d6fb38059a9aa1606",
+    "source": "https://github.com/TeamAmaze/AmazeFileManager/blob/26d5d9df14163bb74b57bb927a44d60098d6394f/.github/workflows/android-main.yml",
+    "reference_job": "https://github.com/TeamAmaze/AmazeFileManager/actions/runs/53002763261/job/164112827516",
+    "job": "test_emulator",
+    "api": 28,
+    "abi": "x86_64",
+    "image": "default",
+    "module": "app",
+    "root": ".",
+    "variant": "FdroidDebug|PlayDebug",
+    "case_count": 53,
+    "skipped": [],
+    "case_basis": "pinned_test_sources_and_upstream_log_count",
+    "flags": "",
+    "avd_flags": "-no-snapshot-save -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none",
+    "ftl_flags": "--no-use-orchestrator",
+    "styles": [
+      "Community",
+      "Custom",
+      "GMD"
+    ],
+    "orders": [
+      [
+        "GMD",
+        "Custom",
+        "Community"
+      ],
+      [
+        "Custom",
+        "Community",
+        "GMD"
+      ],
+      [
+        "GMD",
+        "Custom",
+        "Community"
+      ]
+    ],
+    "excluded_styles": {
+      "Firebase": "Requires two independently verified APK pairs per slot."
+    },
+    "original_orders": [
+      [
+        "GMD",
+        "Custom",
+        "Third-Party",
+        "Community"
+      ],
+      [
+        "Custom",
+        "Third-Party",
+        "Community",
+        "GMD"
+      ],
+      [
+        "GMD",
+        "Custom",
+        "Community",
+        "Third-Party"
+      ]
+    ],
+    "test_groups": {
+      "app": [
+        "FdroidDebug",
+        "PlayDebug"
+      ]
+    },
+    "execution_count": 106,
+    "channel": "3"
+  },
+  "jodatimeandroid": {
+    "rank": 17,
+    "block": 5,
+    "name": "JodaTimeAndroid",
+    "key": "jodatimeandroid",
+    "repo": "dlew/joda-time-android",
+    "commit": "4b646f8cc5557004d4a5f8100424e692f9b5e1ae",
+    "workflow": ".github/workflows/ci.yml",
+    "workflow_blob": "13bffd9b79fd47187fd9d798646d779aee9888f2",
+    "source": "https://github.com/dlew/joda-time-android/blob/4b646f8cc5557004d4a5f8100424e692f9b5e1ae/.github/workflows/ci.yml",
+    "reference_job": "https://github.com/dlew/joda-time-android/actions/runs/40927977213/job/123638497157",
+    "job": "build",
+    "api": 30,
+    "abi": "x86",
+    "image": "aosp_atd",
+    "module": "library|sample",
+    "root": ".",
+    "variant": "Debug",
+    "case_count": 56,
+    "skipped": [],
+    "case_basis": "pinned_test_sources_and_upstream_log_count",
+    "flags": "",
+    "avd_flags": "-no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim",
+    "ftl_flags": "--no-use-orchestrator",
+    "styles": [
+      "Community",
+      "Custom",
+      "GMD"
+    ],
+    "orders": [
+      [
+        "Community",
+        "GMD",
+        "Custom"
+      ],
+      [
+        "GMD",
+        "Community",
+        "Custom"
+      ],
+      [
+        "Custom",
+        "Community",
+        "GMD"
+      ]
+    ],
+    "excluded_styles": {
+      "Firebase": "The library test host and sample app require independent submissions."
+    },
+    "original_orders": [
+      [
+        "Community",
+        "GMD",
+        "Third-Party",
+        "Custom"
+      ],
+      [
+        "Third-Party",
+        "GMD",
+        "Community",
+        "Custom"
+      ],
+      [
+        "Custom",
+        "Third-Party",
+        "Community",
+        "GMD"
+      ]
+    ],
+    "test_groups": {
+      "library": [
+        "Debug"
+      ],
+      "sample": [
+        "Debug"
+      ]
+    },
+    "execution_count": 56
+  },
+  "shioriandroidclient": {
+    "rank": 18,
+    "block": 5,
+    "name": "ShioriAndroidClient",
+    "key": "shioriandroidclient",
+    "repo": "DesarrolloAntonio/Shiori-Android-Client",
+    "commit": "8038dac00c40e8d356eb11c0d873213670b69fd3",
+    "workflow": ".github/workflows/ci.yml",
+    "workflow_blob": "7c4a2ddcf825c0e583eb0d554d755d10f7496f6f",
+    "source": "https://github.com/DesarrolloAntonio/Shiori-Android-Client/blob/8038dac00c40e8d356eb11c0d873213670b69fd3/.github/workflows/ci.yml",
+    "reference_job": "https://github.com/DesarrolloAntonio/Shiori-Android-Client/actions/runs/51951203030/job/160623310597",
+    "job": "android_tests",
+    "api": 29,
+    "abi": "x86_64",
+    "image": "default",
+    "module": "data|presentation",
+    "root": ".",
+    "variant": "Debug|ProductionDebug|StagingDebug",
+    "case_count": 116,
+    "skipped": [],
+    "case_basis": "pinned_test_sources_and_upstream_log_count",
+    "flags": "",
+    "avd_flags": "-no-snapshot -no-window -gpu swiftshader_indirect",
+    "ftl_flags": "--no-use-orchestrator",
+    "styles": [
+      "Community",
+      "Custom",
+      "GMD"
+    ],
+    "orders": [
+      [
+        "GMD",
+        "Custom",
+        "Community"
+      ],
+      [
+        "GMD",
+        "Community",
+        "Custom"
+      ],
+      [
+        "Community",
+        "GMD",
+        "Custom"
+      ]
+    ],
+    "excluded_styles": {
+      "Firebase": "Requires a library test host and both application flavor pairs."
+    },
+    "original_orders": [
+      [
+        "GMD",
+        "Third-Party",
+        "Custom",
+        "Community"
+      ],
+      [
+        "GMD",
+        "Community",
+        "Custom",
+        "Third-Party"
+      ],
+      [
+        "Third-Party",
+        "Community",
+        "GMD",
+        "Custom"
+      ]
+    ],
+    "test_groups": {
+      "data": [
+        "Debug"
+      ],
+      "presentation": [
+        "ProductionDebug",
+        "StagingDebug"
+      ]
+    },
+    "execution_count": 203,
+    "profile": "Nexus 6"
+  },
+  "wire": {
+    "rank": 19,
+    "block": 6,
+    "name": "Wire",
+    "key": "wire",
+    "repo": "square/wire",
+    "commit": "a898bbe7e14eeba2292917d39d7e857b06721d77",
+    "workflow": ".github/workflows/build.yml",
+    "workflow_blob": "500a56c4c7315608d4403a64361d4818146a650b",
+    "source": "https://github.com/square/wire/blob/a898bbe7e14eeba2292917d39d7e857b06721d77/.github/workflows/build.yml",
+    "reference_job": "https://github.com/square/wire/actions/runs/52752412431/job/163272401331",
+    "job": "android",
+    "api": 24,
+    "abi": "x86",
+    "image": "default",
+    "module": "samples/android-app-kotlin-minsdk-sample",
+    "root": ".",
+    "variant": "Debug",
+    "case_count": 1,
+    "skipped": [],
+    "case_basis": "pinned_test_sources_and_upstream_log_count",
+    "flags": " --stacktrace -Pswift=false",
+    "avd_flags": "-no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim",
+    "ftl_flags": "--no-use-orchestrator",
+    "styles": [
+      "Community",
+      "Custom"
+    ],
+    "original_orders": [
+      [
+        "Custom",
+        "Community",
+        "GMD",
+        "Third-Party"
+      ],
+      [
+        "Community",
+        "Custom",
+        "Third-Party",
+        "GMD"
+      ],
+      [
+        "GMD",
+        "Custom",
+        "Third-Party",
+        "Community"
+      ]
+    ],
+    "excluded_styles": {
+      "GMD": "API 24 is below the managed-device baseline. Preserve the API 24 workload.",
+      "Firebase": "MediumPhone.arm reported API 26\u201336 in study job 164853247081. No API 24."
+    },
+    "orders": [
+      [
+        "Custom",
+        "Community"
+      ],
+      [
+        "Community",
+        "Custom"
+      ],
+      [
+        "Custom",
+        "Community"
+      ]
+    ]
+  },
+  "kfswatch": {
+    "rank": 20,
+    "block": 6,
+    "name": "Kfswatch",
+    "key": "kfswatch",
+    "repo": "irgaly/kfswatch",
+    "commit": "5ca5cfee96626076fe2b8444b7b5666ece14b2ae",
+    "workflow": ".github/workflows/build-test.yml",
+    "workflow_blob": "661be7efd6ffaef3ab7d89204ccca251d67b2862",
+    "source": "https://github.com/irgaly/kfswatch/blob/5ca5cfee96626076fe2b8444b7b5666ece14b2ae/.github/workflows/build-test.yml",
+    "reference_job": "https://github.com/irgaly/kfswatch/actions/runs/53132976634/job/164533439094",
+    "job": "test",
+    "api": 29,
+    "abi": "x86",
+    "image": "default",
+    "module": "kfswatch",
+    "root": ".",
+    "variant": "AndroidDeviceTest",
+    "case_count": 1,
+    "skipped": [],
+    "case_basis": "upstream_connected_android_html_report",
+    "flags": "",
+    "avd_flags": "-no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim",
+    "ftl_flags": "--no-use-orchestrator",
+    "styles": [
+      "Community",
+      "Custom",
+      "GMD"
+    ],
+    "original_orders": [
+      [
+        "Third-Party",
+        "Custom",
+        "Community",
+        "GMD"
+      ],
+      [
+        "Custom",
+        "Third-Party",
+        "GMD",
+        "Community"
+      ],
+      [
+        "Community",
+        "GMD",
+        "Custom",
+        "Third-Party"
+      ]
+    ],
+    "excluded_styles": {
+      "Firebase": "KMP library produces a standalone device test APK. No app pair or Android Kotest log collector in the cloud path."
+    },
+    "orders": [
+      [
+        "Custom",
+        "Community",
+        "GMD"
+      ],
+      [
+        "Custom",
+        "GMD",
+        "Community"
+      ],
+      [
+        "Community",
+        "GMD",
+        "Custom"
+      ]
+    ],
+    "inner_test_count": 20,
+    "gmd_profile": "Pixel 6",
+    "inner_evidence": "Require the Android wrapper summary Total 20, Failure 0. The upstream 20-pass console summary comes from linuxX64Test. Android inner names are not reported."
+  },
+  "geto": {
+    "rank": 21,
+    "block": 6,
+    "name": "Geto",
+    "key": "geto",
+    "repo": "T31n/Geto",
+    "commit": "5242167692c14f79d9e097ee180a748c9583a1ba",
+    "workflow": ".github/workflows/Build.yml",
+    "workflow_blob": "97c2791142bd4c3e947cc804a07461f037e074f4",
+    "source": "https://github.com/T31n/Geto/blob/5242167692c14f79d9e097ee180a748c9583a1ba/.github/workflows/Build.yml",
+    "reference_job": "https://github.com/T31n/Geto/actions/runs/45343906334/job/138273757377",
+    "job": "android-test",
+    "api": 35,
+    "abi": "x86_64",
+    "image": "default",
+    "module": "data/room",
+    "root": ".",
+    "variant": "Debug",
+    "case_count": 1,
+    "skipped": [],
+    "case_basis": "upstream_connected_android_html_report",
+    "flags": "",
+    "avd_flags": "-no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim",
+    "ftl_flags": "--no-use-orchestrator",
+    "styles": [
+      "Community",
+      "Custom",
+      "GMD"
+    ],
+    "original_orders": [
+      [
+        "GMD",
+        "Custom",
+        "Community",
+        "Third-Party"
+      ],
+      [
+        "GMD",
+        "Third-Party",
+        "Community",
+        "Custom"
+      ],
+      [
+        "Custom",
+        "Third-Party",
+        "Community",
+        "GMD"
+      ]
+    ],
+    "excluded_styles": {
+      "Firebase": "Room is a library with test schema assets. The empty app suite is not its test host."
+    },
+    "orders": [
+      [
+        "GMD",
+        "Custom",
+        "Community"
+      ],
+      [
+        "GMD",
+        "Community",
+        "Custom"
+      ],
+      [
+        "Custom",
+        "Community",
+        "GMD"
+      ]
+    ],
+    "disk": "6000M",
+    "heap": "600M"
+  },
+  "srtdroid": {
+    "rank": 22,
+    "block": 7,
+    "name": "Srtdroid",
+    "key": "srtdroid",
+    "repo": "ThibaultBee/srtdroid",
+    "commit": "f3fb22d2672e68748939694cbb4774a23fa562fd",
+    "workflow": ".github/workflows/test.yml",
+    "workflow_blob": "46c04fb21931fa215fc5100aa5144b1a2a1c36b5",
+    "source": "https://github.com/ThibaultBee/srtdroid/blob/f3fb22d2672e68748939694cbb4774a23fa562fd/.github/workflows/test.yml",
+    "reference_job": "https://github.com/ThibaultBee/srtdroid/actions/runs/45024830464/job/137215469117",
+    "job": "instrumented-tests",
+    "api": 34,
+    "abi": "x86_64",
+    "image": "default",
+    "module": "srtdroid-core",
+    "root": ".",
+    "variant": "Debug",
+    "case_count": 89,
+    "skipped": [],
+    "case_basis": "upstream_connected_android_html_report",
+    "flags": "",
+    "avd_flags": "-no-snapshot -no-window -no-boot-anim -camera-back emulated -camera-front emulated -gpu swiftshader_indirect",
+    "ftl_flags": "--no-use-orchestrator",
+    "styles": [
+      "Community",
+      "Custom",
+      "GMD"
+    ],
+    "original_orders": [
+      [
+        "Custom",
+        "Community",
+        "Third-Party",
+        "GMD"
+      ],
+      [
+        "Community",
+        "Custom",
+        "GMD",
+        "Third-Party"
+      ],
+      [
+        "Community",
+        "GMD",
+        "Custom",
+        "Third-Party"
+      ]
+    ],
+    "excluded_styles": {
+      "Firebase": "The native SRT library has no matching app APK for the current two-APK submission."
+    },
+    "orders": [
+      [
+        "Custom",
+        "Community",
+        "GMD"
+      ],
+      [
+        "Community",
+        "Custom",
+        "GMD"
+      ],
+      [
+        "Community",
+        "GMD",
+        "Custom"
+      ]
+    ]
+  },
+  "toxandroidrefimpl": {
+    "rank": 23,
+    "block": 7,
+    "name": "ToxAndroidRefImpl",
+    "key": "toxandroidrefimpl",
+    "repo": "zoff99/ToxAndroidRefImpl",
+    "commit": "11b2a1d6734b5d82dea4a3a1c69f32628c01acc8",
+    "workflow": ".github/workflows/info_test_linux.yml",
+    "workflow_blob": "efebdb4f2e815360eeb1bde096623b872ca3aac5",
+    "source": "https://github.com/zoff99/ToxAndroidRefImpl/blob/11b2a1d6734b5d82dea4a3a1c69f32628c01acc8/.github/workflows/info_test_linux.yml",
+    "reference_job": "https://github.com/zoff99/ToxAndroidRefImpl/actions/runs/53123394509/job/164503521445",
+    "job": "android-linux-test_info",
+    "api": 29,
+    "abi": "x86_64",
+    "image": "default",
+    "module": "app",
+    "root": "android-refimpl-app",
+    "variant": "Debug",
+    "case_count": 1,
+    "skipped": [],
+    "case_basis": "upstream_device_log_method_completion",
+    "flags": " -Pandroid.testInstrumentationRunnerArguments.class=com.zoffcc.applications.trifa.ShowMaintenanceInfo",
+    "avd_flags": "-no-snapshot-save -skin 1080x2220 -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back virtualscene -camera-front webcam0",
+    "ftl_flags": "--no-use-orchestrator",
+    "styles": [
+      "Community",
+      "Custom"
+    ],
+    "original_orders": [
+      [
+        "Third-Party",
+        "GMD",
+        "Custom",
+        "Community"
+      ],
+      [
+        "Custom",
+        "GMD",
+        "Third-Party",
+        "Community"
+      ],
+      [
+        "Third-Party",
+        "Community",
+        "GMD",
+        "Custom"
+      ]
+    ],
+    "excluded_styles": {
+      "GMD": "Managed devices cannot reproduce the custom camera and immersive-mode setup here.",
+      "Firebase": "No verified equivalent for the Nexus 6 camera flags, interactive settings and Test Storage Service."
+    },
+    "orders": [
+      [
+        "Custom",
+        "Community"
+      ],
+      [
+        "Custom",
+        "Community"
+      ],
+      [
+        "Community",
+        "Custom"
+      ]
+    ],
+    "profile": "Nexus 6",
+    "filter_class": "com.zoffcc.applications.trifa.ShowMaintenanceInfo"
   }
 }

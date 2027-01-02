@@ -1,0 +1,91 @@
+name: ShioriAndroidClient - Custom
+run-name: Blocks / shioriandroidclient / ${{ inputs.slot }} / Custom
+
+on:
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: Study repetition
+        required: true
+        type: choice
+        default: R1
+        options: [R1, R2, R3]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: jss-blocks-shioriandroidclient-v1
+  queue: max
+
+jobs:
+  android_tests:
+    if: github.repository == 'behnamparsa/JSS-Experimental-Validation' && github.ref == 'refs/heads/main' && github.actor_id == '66279475' && github.run_attempt == '1'
+    runs-on: ubuntu-latest
+    env:
+      PROJECT_KEY: shioriandroidclient
+      API_LEVEL: '29'
+      STYLE: Custom
+      SLOT: ${{ inputs.slot }}
+      ROOT: .
+      UPSTREAM: DesarrolloAntonio/Shiori-Android-Client
+      REVISION: 8038dac00c40e8d356eb11c0d873213670b69fd3
+      TEST_MODULE: data|presentation
+      AVD_ABI: x86_64
+      IMAGE_TARGET: default
+      GMD_PROFILE: Nexus 6
+      AVD_PROFILE: Nexus 6
+      SDK_CHANNEL: '0'
+      AVD_FLAGS: -no-snapshot -no-window -gpu swiftshader_indirect
+      AVD_DISK: ''
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+        with:
+          repository: DesarrolloAntonio/Shiori-Android-Client
+          ref: 8038dac00c40e8d356eb11c0d873213670b69fd3
+          persist-credentials: false
+      - name: Set up JDK 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: 21
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v4
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666"' | sudo tee /etc/udev/rules.d/99-kvm.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Load verification tools from the study revision
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          path: jss-tools
+          sparse-checkout: blocks
+          persist-credentials: false
+      - name: Verify upstream test sources
+        run: python3 jss-tools/blocks/identity.py
+      - name: Run instrumentation tests
+        shell: bash
+        run: |
+          cat > "$RUNNER_TEMP/study-invoke.sh" <<'STUDY_INVOKE'
+          ./gradlew connectedCheck
+          STUDY_INVOKE
+          bash jss-tools/blocks/custom.sh "$RUNNER_TEMP/study-invoke.sh"
+      - name: Verify executed methods
+        if: always()
+        shell: bash
+        run: |
+          python3 jss-tools/blocks/identity.py
+          python3 jss-tools/blocks/mid_verify.py
+      - name: Save study evidence
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: block-${{ env.PROJECT_KEY }}-${{ env.SLOT }}-${{ env.STYLE }}-${{ github.run_id }}
+          if-no-files-found: error
+          retention-days: 30
+          path: |
+            evidence/
+            data/build/outputs/androidTest-results/**/*.xml
+            presentation/build/outputs/androidTest-results/**/*.xml

@@ -1,0 +1,103 @@
+name: Geto - GMD
+run-name: Blocks / geto / ${{ inputs.slot }} / GMD
+
+on:
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: Study repetition
+        required: true
+        type: choice
+        default: R1
+        options: [R1, R2, R3]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: jss-blocks-geto-v1
+  queue: max
+
+jobs:
+  android-test:
+    if: github.repository == 'behnamparsa/JSS-Experimental-Validation' && github.ref == 'refs/heads/main' && github.actor_id == '66279475' && github.run_attempt == '1'
+    name: "Android Test"
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    permissions:
+      contents: read
+
+    env:
+      PROJECT_KEY: geto
+      API_LEVEL: '35'
+      STYLE: GMD
+      SLOT: ${{ inputs.slot }}
+      ROOT: .
+      UPSTREAM: T31n/Geto
+      REVISION: 5242167692c14f79d9e097ee180a748c9583a1ba
+      TEST_MODULE: data/room
+      AVD_ABI: x86_64
+      IMAGE_TARGET: default
+      GMD_PROFILE: Pixel 3
+      AVD_PROFILE: default
+      SDK_CHANNEL: '0'
+      AVD_FLAGS: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim
+      AVD_DISK: 6000M
+    steps:
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+          ls /dev/kvm
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          repository: T31n/Geto
+          ref: 5242167692c14f79d9e097ee180a748c9583a1ba
+          persist-credentials: false
+      - name: Make Gradle wrapper executable
+        run: chmod +x ./gradlew
+      - name: Apply CI Gradle properties
+        run: mkdir -p ~/.gradle ; cp .github/ci-gradle.properties ~/.gradle/gradle.properties
+      - name: Set up JDK 17
+        uses: actions/setup-java@v6
+        with:
+          distribution: 'zulu'
+          java-version: 17
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v5
+      - name: Load verification tools from the study revision
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          path: jss-tools
+          sparse-checkout: blocks
+          persist-credentials: false
+      - name: Verify upstream test sources
+        run: python3 jss-tools/blocks/identity.py
+      - name: Run instrumentation tests
+        shell: bash
+        run: |
+          ./gradlew :data:room:jssDeviceDebugAndroidTest --no-configuration-cache --init-script "$GITHUB_WORKSPACE/jss-tools/blocks/device.gradle" -Pandroid.testoptions.manageddevices.emulator.gpu=swiftshader_indirect
+      - name: Upload test reports
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: test-reports-api-35
+          path: '**/build/reports/androidTests'
+      - name: Verify executed methods
+        if: always()
+        shell: bash
+        run: |
+          python3 jss-tools/blocks/identity.py
+          python3 jss-tools/blocks/verify.py "$PROJECT_KEY" "$TEST_MODULE/build/outputs/androidTest-results" evidence/cases.json
+      - name: Save study evidence
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: block-${{ env.PROJECT_KEY }}-${{ env.SLOT }}-${{ env.STYLE }}-${{ github.run_id }}
+          if-no-files-found: error
+          retention-days: 30
+          path: |
+            evidence/
+            data/room/build/outputs/androidTest-results/**/*.xml

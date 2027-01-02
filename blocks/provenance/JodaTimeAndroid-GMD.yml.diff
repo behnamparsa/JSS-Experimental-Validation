@@ -1,0 +1,111 @@
+--- .github/workflows/ci.yml@4b646f8cc5557004d4a5f8100424e692f9b5e1ae
++++ .github/workflows/JodaTimeAndroid-GMD.yml
+@@ -1,42 +1,92 @@
+-name: Android CI
++name: JodaTimeAndroid - GMD
++run-name: Blocks / jodatimeandroid / ${{ inputs.slot }} / GMD
+ 
+ on:
+-  push:
+-    branches:
+-      - main
+-  pull_request:
++  workflow_dispatch:
++    inputs:
++      slot:
++        description: Study repetition
++        required: true
++        type: choice
++        default: R1
++        options: [R1, R2, R3]
++
++permissions:
++  contents: read
++
++concurrency:
++  group: jss-blocks-jodatimeandroid-v1
++  queue: max
+ 
+ jobs:
+   build:
++    if: github.repository == 'behnamparsa/JSS-Experimental-Validation' && github.ref == 'refs/heads/main' && github.actor_id == '66279475' && github.run_attempt == '1'
+ 
+     runs-on: ubuntu-latest
+ 
++    env:
++      PROJECT_KEY: jodatimeandroid
++      API_LEVEL: '30'
++      STYLE: GMD
++      SLOT: ${{ inputs.slot }}
++      ROOT: .
++      UPSTREAM: dlew/joda-time-android
++      REVISION: 4b646f8cc5557004d4a5f8100424e692f9b5e1ae
++      TEST_MODULE: library|sample
++      AVD_ABI: x86
++      IMAGE_TARGET: aosp_atd
++      GMD_PROFILE: Pixel 3
++      AVD_PROFILE: default
++      SDK_CHANNEL: '0'
++      AVD_FLAGS: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim
++      AVD_DISK: ''
+     steps:
+       - uses: actions/checkout@v6
+-
++        with:
++          repository: dlew/joda-time-android
++          ref: 4b646f8cc5557004d4a5f8100424e692f9b5e1ae
++          persist-credentials: false
+       - name: Set up JDK
+         uses: actions/setup-java@v5
+         with:
+           java-version: '25'
+           distribution: 'temurin'
+           cache: gradle
+-
+       - name: Grant execute permission for gradlew
+         run: chmod +x gradlew
+-
+       - name: Build with Gradle
+         run: ./gradlew build
+-
+       - name: Enable KVM group perms
+         run: |
+           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+           sudo udevadm control --reload-rules
+           sudo udevadm trigger --name-match=kvm
+-
+-      - name: Run tests on emulator
+-        uses: reactivecircus/android-emulator-runner@v2
++      - name: Load verification tools from the study revision
++        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+         with:
+-          api-level: 30
+-          arch: x86
+-          target: aosp_atd
+-          script: ./gradlew connectedCheck
++          path: jss-tools
++          sparse-checkout: blocks
++          persist-credentials: false
++      - name: Verify upstream test sources
++        run: python3 jss-tools/blocks/identity.py
++      - name: Run instrumentation tests
++        shell: bash
++        run: |
++          ./gradlew :library:jssDeviceDebugAndroidTest :sample:jssDeviceDebugAndroidTest --no-configuration-cache --init-script "$GITHUB_WORKSPACE/jss-tools/blocks/device-groups.gradle" -Pandroid.testoptions.manageddevices.emulator.gpu=swiftshader_indirect
++      - name: Verify executed methods
++        if: always()
++        shell: bash
++        run: |
++          python3 jss-tools/blocks/identity.py
++          python3 jss-tools/blocks/mid_verify.py
++      - name: Save study evidence
++        if: always()
++        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
++        with:
++          name: block-${{ env.PROJECT_KEY }}-${{ env.SLOT }}-${{ env.STYLE }}-${{ github.run_id }}
++          if-no-files-found: error
++          retention-days: 30
++          path: |
++            evidence/
++            library/build/outputs/androidTest-results/**/*.xml
++            sample/build/outputs/androidTest-results/**/*.xml

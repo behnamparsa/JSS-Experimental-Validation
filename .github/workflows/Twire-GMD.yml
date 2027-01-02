@@ -1,0 +1,131 @@
+name: Twire - GMD
+run-name: Blocks / twire / ${{ inputs.slot }} / GMD
+
+on:
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: Study repetition
+        required: true
+        type: choice
+        default: R1
+        options: [R1, R2, R3]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: jss-blocks-twire-v1
+  queue: max
+
+jobs:
+  build:
+    if: github.repository == 'behnamparsa/JSS-Experimental-Validation' && github.ref == 'refs/heads/main' && github.actor_id == '66279475' && github.run_attempt == '1'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: twireapp/Twire
+          ref: 76a18e27ad73f4f75c41fc77562b86b70fc7d867
+          persist-credentials: false
+      - uses: gradle/actions/wrapper-validation@v3
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          java-version: '17'
+          distribution: 'temurin'
+      - name: Cache Gradle packages
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.gradle/caches
+            ~/.gradle/wrapper
+          key: ${{ runner.os }}-gradle-${{ hashFiles('**/*.gradle*', '**/gradle-wrapper.properties') }}
+          restore-keys: |
+            ${{ runner.os }}-gradle-
+      - name: Build APK
+        run: ./gradlew assembleDebug lintDebug --stacktrace
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: app
+          path: app/build/outputs/apk/debug/*.apk
+      - name: Cleanup Gradle Cache
+        # Remove some files from the Gradle cache, so they aren't cached by GitHub Actions.
+        # Restoring these files from a GitHub Actions cache might cause problems for future builds.
+        run: |
+          rm -f ~/.gradle/caches/modules-2/modules-2.lock
+          rm -f ~/.gradle/caches/modules-2/gc.properties
+
+  test:
+    if: github.repository == 'behnamparsa/JSS-Experimental-Validation' && github.ref == 'refs/heads/main' && github.actor_id == '66279475' && github.run_attempt == '1'
+    runs-on: ubuntu-latest
+    env:
+      PROJECT_KEY: twire
+      API_LEVEL: '30'
+      STYLE: GMD
+      SLOT: ${{ inputs.slot }}
+      ROOT: .
+      UPSTREAM: twireapp/Twire
+      REVISION: 76a18e27ad73f4f75c41fc77562b86b70fc7d867
+      TEST_MODULE: app
+      AVD_ABI: x86
+      IMAGE_TARGET: aosp_atd
+      GMD_PROFILE: Pixel 3
+      AVD_PROFILE: default
+      SDK_CHANNEL: '3'
+      AVD_FLAGS: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim
+      AVD_DISK: ''
+    steps:
+      - name: checkout
+        uses: actions/checkout@v4
+        with:
+          repository: twireapp/Twire
+          ref: 76a18e27ad73f4f75c41fc77562b86b70fc7d867
+          persist-credentials: false
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          java-version: '17'
+          distribution: 'temurin'
+      - name: Gradle cache
+        uses: gradle/actions/setup-gradle@v3
+      - name: Load verification tools from the study revision
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          path: jss-tools
+          sparse-checkout: blocks
+          persist-credentials: false
+      - name: Verify upstream test sources
+        run: python3 jss-tools/blocks/identity.py
+      - name: Run instrumentation tests
+        shell: bash
+        run: |
+          ./gradlew :app:jssDeviceDebugAndroidTest --no-configuration-cache --init-script "$GITHUB_WORKSPACE/jss-tools/blocks/device.gradle" -Pandroid.testoptions.manageddevices.emulator.gpu=swiftshader_indirect
+      - name: Upload test report
+        uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: test-report
+          path: app/build/reports/androidTests/managedDevice/**
+      - name: Verify executed methods
+        if: always()
+        shell: bash
+        run: |
+          python3 jss-tools/blocks/identity.py
+          python3 jss-tools/blocks/verify.py "$PROJECT_KEY" "$TEST_MODULE/build/outputs/androidTest-results" evidence/cases.json
+      - name: Save study evidence
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: block-${{ env.PROJECT_KEY }}-${{ env.SLOT }}-${{ env.STYLE }}-${{ github.run_id }}
+          if-no-files-found: error
+          retention-days: 30
+          path: |
+            evidence/
+            app/build/outputs/androidTest-results/**/*.xml

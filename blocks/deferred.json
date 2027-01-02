@@ -1,0 +1,29 @@
+[
+  {
+    "rank": 24,
+    "project": "cgeo/cgeo",
+    "source": "https://github.com/cgeo/cgeo/blob/5a14b20f1771f77748b48f416284c77570dce7a5/.github/workflows/watchdog.yml",
+    "job": "https://github.com/cgeo/cgeo/actions/runs/53098139668/job/164424804213",
+    "sha": "5a14b20f1771f77748b48f416284c77570dce7a5",
+    "eligibility": "deferred",
+    "reason": "The watchdog checks require service, mapping, signing and login credentials. No equivalent authorized fixtures were established."
+  },
+  {
+    "rank": 25,
+    "project": "pytorch/executorch",
+    "source": "https://github.com/pytorch/executorch/blob/7899b1abb3600f9cde714508b4146264a5907e77/.github/workflows/pull.yml",
+    "job": "https://github.com/pytorch/executorch/actions/runs/53019220191/job/164172620288",
+    "sha": "7899b1abb3600f9cde714508b4146264a5907e77",
+    "eligibility": "deferred",
+    "reason": "The native Android job depends on compiled artifacts and models. Of 141 announced tests the reference log contains only 113 completions and two explicit failures. A complete reference workload remains unverified."
+  },
+  {
+    "rank": 26,
+    "project": "simpledotorg/simple-android",
+    "source": "https://github.com/simpledotorg/simple-android/blob/b667394996ca1783327fd87f78000a849dfac112/.github/workflows/benchmark_suite.yml",
+    "job": "https://github.com/simpledotorg/simple-android/actions/runs/49754556102/job/153274022774",
+    "sha": "b667394996ca1783327fd87f78000a849dfac112",
+    "eligibility": "deferred",
+    "reason": "The selected workload is a rooted performance benchmark with locked clocks and a configured endpoint. It falls outside ordinary functional instrumentation comparisons."
+  }
+]

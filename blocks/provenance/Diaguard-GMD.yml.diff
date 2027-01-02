@@ -1,0 +1,142 @@
+--- .github/workflows/verify.yml@132438a83bb77aa1d9ee0ebcfb675cb7b5b6cb52
++++ .github/workflows/Diaguard-GMD.yml
+@@ -1,18 +1,26 @@
+-name: verify
++name: Diaguard - GMD
++run-name: Blocks / diaguard / ${{ inputs.slot }} / GMD
+ 
+ on:
+-  push:
+-    branches:
+-      - develop
+-  pull_request:
+   workflow_dispatch:
++    inputs:
++      slot:
++        description: Study repetition
++        required: true
++        type: choice
++        default: R1
++        options: [R1, R2, R3]
++
++permissions:
++  contents: read
+ 
+ concurrency:
+-  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+-  cancel-in-progress: true
++  group: jss-blocks-diaguard-v1
++  queue: max
+ 
+ jobs:
+   android:
++    if: github.repository == 'behnamparsa/JSS-Experimental-Validation' && github.ref == 'refs/heads/main' && github.actor_id == '66279475' && github.run_attempt == '1'
+     runs-on: ubuntu-latest
+     timeout-minutes: 60
+     strategy:
+@@ -21,26 +29,41 @@
+         api-level:
+           - 36
+ 
++    env:
++      PROJECT_KEY: diaguard
++      API_LEVEL: '36'
++      STYLE: GMD
++      SLOT: ${{ inputs.slot }}
++      ROOT: .
++      UPSTREAM: Faltenreich/Diaguard
++      REVISION: 132438a83bb77aa1d9ee0ebcfb675cb7b5b6cb52
++      TEST_MODULE: app
++      AVD_ABI: x86_64
++      IMAGE_TARGET: google_apis
++      GMD_PROFILE: Pixel 3
++      AVD_PROFILE: default
++      SDK_CHANNEL: '0'
++      AVD_FLAGS: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim
++      AVD_DISK: ''
+     steps:
+     - name: Checkout
+       uses: actions/checkout@v7
+-
++      with:
++        repository: Faltenreich/Diaguard
++        ref: 132438a83bb77aa1d9ee0ebcfb675cb7b5b6cb52
++        persist-credentials: false
+     - name: Set up JDK
+       uses: actions/setup-java@v6
+       with:
+         distribution: zulu
+         java-version: 21
+         cache: gradle
+-
+     - name: Set up Android SDK
+       uses: android-actions/setup-android@v4
+-
+     - name: Validate Gradle wrapper
+       uses: gradle/actions/wrapper-validation@v6
+-
+     - name: Grant execute permission for Gradle wrapper
+       run: chmod +x gradlew
+-
+     - name: Cache Gradle dependencies
+       uses: actions/cache@v6
+       with:
+@@ -51,27 +74,27 @@
+         key: ${{ runner.os }}-gradle-${{ hashFiles('**/*.gradle*') }}
+         restore-keys: |
+           ${{ runner.os }}-gradle-
+-
+     - name: Build
+       run: ./gradlew build --no-daemon
+-
+     - name: Run unit tests
+       run: ./gradlew testBetaDebugUnitTest
+-
+     - name: Enable KVM group permissions
+       run: |
+         echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+         sudo udevadm control --reload-rules
+         sudo udevadm trigger --name-match=kvm
+-
++    - name: Load verification tools from the study revision
++      uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
++      with:
++        path: jss-tools
++        sparse-checkout: blocks
++        persist-credentials: false
++    - name: Verify upstream test sources
++      run: python3 jss-tools/blocks/identity.py
+     - name: Run instrumentation tests
+-      uses: reactivecircus/android-emulator-runner@v2
+-      with:
+-        api-level: ${{ matrix.api-level }}
+-        target: google_apis
+-        arch: x86_64
+-        script: ./gradlew connectedBetaDebugAndroidTest
+-
++      shell: bash
++      run: |
++        ./gradlew :app:jssDeviceBetaDebugAndroidTest --no-configuration-cache --init-script "$GITHUB_WORKSPACE/jss-tools/blocks/device.gradle" -Pandroid.testoptions.manageddevices.emulator.gpu=swiftshader_indirect
+     - name: Upload test reports
+       uses: actions/upload-artifact@v7
+       with:
+@@ -79,3 +102,19 @@
+         path: app/build/reports
+         overwrite: true
+       if: always()
++    - name: Verify executed methods
++      if: always()
++      shell: bash
++      run: |
++        python3 jss-tools/blocks/identity.py
++        python3 jss-tools/blocks/verify.py "$PROJECT_KEY" "$TEST_MODULE/build/outputs/androidTest-results" evidence/cases.json
++    - name: Save study evidence
++      if: always()
++      uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
++      with:
++        name: block-${{ env.PROJECT_KEY }}-${{ env.SLOT }}-${{ env.STYLE }}-${{ github.run_id }}
++        if-no-files-found: error
++        retention-days: 30
++        path: |
++          evidence/
++          app/build/outputs/androidTest-results/**/*.xml

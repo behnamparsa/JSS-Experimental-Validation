@@ -1,0 +1,101 @@
+name: Transportr - Custom
+run-name: Blocks / transportr / ${{ inputs.slot }} / Custom
+
+on:
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: Study repetition
+        required: true
+        type: choice
+        default: R1
+        options: [R1, R2, R3]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: jss-blocks-transportr-v1
+  queue: max
+
+jobs:
+  build:
+    if: github.repository == 'behnamparsa/JSS-Experimental-Validation' && github.ref == 'refs/heads/main' && github.actor_id == '66279475' && github.run_attempt == '1'
+    runs-on: ubuntu-latest
+    
+    strategy:
+      fail-fast: false
+      matrix:
+        api-level: [29]
+
+    env:
+      PROJECT_KEY: transportr
+      API_LEVEL: '29'
+      STYLE: Custom
+      SLOT: ${{ inputs.slot }}
+      ROOT: .
+      UPSTREAM: grote/Transportr
+      REVISION: 35bbbd6fd7f948f879595d90a4f249118727bbd1
+      TEST_MODULE: app
+      AVD_ABI: x86
+      IMAGE_TARGET: default
+      GMD_PROFILE: Nexus 6
+      AVD_PROFILE: Nexus 6
+      SDK_CHANNEL: '0'
+      AVD_FLAGS: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -no-metrics
+        -camera-back none
+      AVD_DISK: ''
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          repository: grote/Transportr
+          ref: 35bbbd6fd7f948f879595d90a4f249118727bbd1
+          persist-credentials: false
+      - uses: actions/setup-java@v5
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+      # see https://github.com/marketplace/actions/android-emulator-runner
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Gradle cache
+        uses: gradle/actions/setup-gradle@v5
+      - name: Get AVD arch
+        uses: ./.github/actions/get-avd-arch
+        id: avd-arch
+        with:
+          api-level: ${{ matrix.api-level }}
+      - name: Load verification tools from the study revision
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          path: jss-tools
+          sparse-checkout: blocks
+          persist-credentials: false
+      - name: Verify upstream test sources
+        run: python3 jss-tools/blocks/identity.py
+      - name: Run instrumentation tests
+        shell: bash
+        run: |
+          cat > "$RUNNER_TEMP/study-invoke.sh" <<'STUDY_INVOKE'
+          ./gradlew build connectedCheck -PbuildServer -Pandroid.testInstrumentationRunnerArguments.notAnnotation=androidx.test.filters.LargeTest --stacktrace
+          STUDY_INVOKE
+          bash jss-tools/blocks/custom.sh "$RUNNER_TEMP/study-invoke.sh"
+      - name: Verify executed methods
+        if: always()
+        shell: bash
+        run: |
+          python3 jss-tools/blocks/identity.py
+          python3 jss-tools/blocks/verify.py "$PROJECT_KEY" "$TEST_MODULE/build/outputs/androidTest-results" evidence/cases.json
+      - name: Save study evidence
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: block-${{ env.PROJECT_KEY }}-${{ env.SLOT }}-${{ env.STYLE }}-${{ github.run_id }}
+          if-no-files-found: error
+          retention-days: 30
+          path: |
+            evidence/
+            app/build/outputs/androidTest-results/**/*.xml

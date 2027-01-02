@@ -1,0 +1,116 @@
+name: Catima - Firebase
+
+on:
+  workflow_call:
+    inputs:
+      slot:
+        description: Study repetition
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+env:
+  JAVA_HOME: /usr/lib/jvm/java-25-openjdk-amd64
+
+jobs:
+  build:
+    if: github.repository == 'behnamparsa/JSS-Experimental-Validation' && github.ref == 'refs/heads/main' && github.actor_id == '66279475' && github.run_attempt == '1'
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        flavor: [gplay]
+    env:
+      PROJECT_KEY: catima
+      API_LEVEL: '35'
+      STYLE: Firebase
+      SLOT: ${{ inputs.slot }}
+      ROOT: .
+      UPSTREAM: CatimaLoyalty/Android
+      REVISION: 0b48c776ac3e737f1eb277f13078dca6f7425b43
+      TEST_MODULE: app
+      AVD_ABI: x86_64
+      IMAGE_TARGET: default
+      GMD_PROFILE: Pixel 3
+      AVD_PROFILE: default
+      SDK_CHANNEL: '0'
+      AVD_FLAGS: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim
+      AVD_DISK: ''
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: CatimaLoyalty/Android
+          ref: 0b48c776ac3e737f1eb277f13078dca6f7425b43
+          persist-credentials: false
+      - name: Ensure sentence-cased flavor variables
+        run: |
+          flavor="$(echo ${{ matrix.flavor }})"
+          echo "sentenceCasedFlavor=${flavor^}" >> "$GITHUB_ENV"
+      - uses: gradle/actions/wrapper-validation@v6.5.0
+      - name: set up OpenJDK 25
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y openjdk-25-jdk-headless
+          sudo update-alternatives --auto java
+      - name: Build
+        run: ./gradlew assemble${sentenceCasedFlavor}Release
+      - name: Check for non-free libraries
+        run: |
+          # Get Katastima APK scanner
+          wget -q https://codeberg.org/Katastima/apkscanner/releases/download/v0.0.9/apk-scanner_v0.0.9.jar
+          # Print pretty result
+          java -jar apk-scanner_v0.0.9.jar scan-apk "$(echo 'app/build/outputs/apk/${{ matrix.flavor }}/release/app-${{ matrix.flavor }}-release-unsigned.apk')"
+          # Check for offending libraries
+          # Exit code 4 = no result, which is what we want
+          set +e
+          java -jar apk-scanner_v0.0.9.jar scan-apk --json=yes "$(echo 'app/build/outputs/apk/${{ matrix.flavor }}/release/app-${{ matrix.flavor }}-release-unsigned.apk')" | jq --exit-status '.libraryCheckResult.offendingLibraries[] | select((.libraryId == "/org/acra" and .license == "Apache-2.0")|not)'
+          if [ "$?" -ne 4 ]; then
+            echo "Bad libraries found!"
+            exit 1
+          fi
+          set -e
+      - name: Check lint
+        run: ./gradlew lint${sentenceCasedFlavor}Release
+      - name: Run unit tests
+        run: timeout 5m ./gradlew test${sentenceCasedFlavor}DebugUnitTest || { ./gradlew --stop && timeout 5m ./gradlew test${sentenceCasedFlavor}DebugUnitTest; }
+      - name: Load verification tools from the study revision
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          path: jss-tools
+          sparse-checkout: blocks
+          persist-credentials: false
+      - name: Verify upstream test sources
+        run: python3 jss-tools/blocks/identity.py
+      - name: Build instrumentation APKs
+        shell: bash
+        run: |
+          ./gradlew :app:assembleGplayDebug :app:assembleGplayDebugAndroidTest
+      - name: Verify APK source identity
+        shell: bash
+        run: |
+          python3 jss-tools/blocks/identity.py
+          python3 jss-tools/blocks/package_apks.py
+      - name: Stage one debug pair for isolated submission
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: block-apks-${{ github.run_id }}
+          path: ${{ runner.temp }}/ftl-apks/
+          retention-days: 1
+          if-no-files-found: error
+          compression-level: 0
+      - name: Archive test results
+        if: always()
+        uses: actions/upload-artifact@v7.0.2
+        with:
+          name: test-results-flavor-${{ matrix.flavor }}
+          path: app/build/reports
+      - name: Save study evidence
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: block-${{ env.PROJECT_KEY }}-${{ env.SLOT }}-${{ env.STYLE }}-${{ github.run_id }}
+          if-no-files-found: error
+          retention-days: 30
+          path: |
+            evidence/

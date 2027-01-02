@@ -6,6 +6,7 @@ import io, json, os, re, sys, time
 HERE=Path(__file__).resolve().parent
 sys.path[:0]=[str(HERE),str(HERE.parent/"experiment")]
 from retain import make_record, REPOSITORY
+from admission import progress
 from registry_feed import append_csv, read_text, rest, REGISTRY, require
 
 INDEX="data/blocks/run_index.csv"
@@ -69,6 +70,7 @@ def publish(data):
         return True
     def dump(x):return json.dumps(x,indent=2,allow_nan=False)+'\n'
     files={dest:dump(audit),INDEX:add_line(read_text(INDEX,parent),idx)}
+    files["data/blocks/progress.md"]=progress(json.loads(read_text("blocks/plan.json",parent)),files[INDEX])
     if row:
         require(read_text(row['telemetry_path'],parent) is None,"Existing telemetry")
         files[REGISTRY]=append_csv(read_text(REGISTRY,parent),row)

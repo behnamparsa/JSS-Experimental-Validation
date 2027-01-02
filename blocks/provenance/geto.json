@@ -1,0 +1,78 @@
+{
+  "rank": 21,
+  "repo": "T31n/Geto",
+  "commit": "5242167692c14f79d9e097ee180a748c9583a1ba",
+  "workflow": ".github/workflows/Build.yml",
+  "workflow_blob": "97c2791142bd4c3e947cc804a07461f037e074f4",
+  "roots": {
+    "data/room/src/androidTest": "27f168241e2a453461b889689df3b1543c58f5e0"
+  },
+  "files": {
+    "data/room/src/androidTest/kotlin/com/android/geto/data/room/Migration8To9Test.kt": "4464395194277bd35e031f06f47a1e433610da35"
+  },
+  "cases": [
+    "com.android.geto.data.room.Migration8To9Test#migrate8To9"
+  ],
+  "case_basis": "upstream_connected_android_html_report",
+  "case_count": 1,
+  "skipped_cases": [],
+  "original_run": "https://github.com/T31n/Geto/actions/runs/45343906334",
+  "original_job": "https://github.com/T31n/Geto/actions/runs/45343906334/job/138273757377",
+  "original_job_name": "Android Test",
+  "workflow_url": "https://github.com/T31n/Geto/blob/5242167692c14f79d9e097ee180a748c9583a1ba/.github/workflows/Build.yml",
+  "module_path": ":data:room",
+  "test_runner": "androidx.test.runner.AndroidJUnitRunner",
+  "submodules": {},
+  "gradle": "9.3.1",
+  "build_files": {
+    "build.gradle.kts": "20ea8951f7a6c510a35fd9b788beed6465f3f694",
+    "data/room/build.gradle.kts": "d2044c697656ba6601b71dc16ca4d30c7ef2d53b",
+    "gradle/libs.versions.toml": "6759a6b7eddaed148afb8195a51d2b1cfa7d2d44",
+    "gradle/wrapper/gradle-wrapper.properties": "cf18bb7927a8390af6b167ccb4634f82bf0985ca",
+    "settings.gradle.kts": "dd5a020601df211f1a7b5c1d84ecd17ddfb90684"
+  },
+  "support_files": {},
+  "agp": "9.1.0",
+  "api_levels": [
+    35
+  ],
+  "namespace": "com.android.geto.data.room",
+  "gradle_invocation": "./gradlew connectedDebugAndroidTest",
+  "required_secrets": [],
+  "optional_secrets": [
+    "GRADLE_ENCRYPTION_KEY"
+  ],
+  "unsupported_styles": [],
+  "module": "data/room",
+  "module_type": "library",
+  "variant": "debug",
+  "reference_api": 35,
+  "abi": "x86_64",
+  "target": "default",
+  "jdk": "Zulu 17",
+  "test_task": "connectedDebugAndroidTest",
+  "gradle_args": [],
+  "exclude_scopes": [
+    "PR writes",
+    "empty app report",
+    "release"
+  ],
+  "feasibility": "single library test host",
+  "style_limits": {
+    "Third-Party": "Confirm a library-compatible host and exported Room schema assets."
+  },
+  "notes": [
+    "The report contains one migration test in :data:room. The empty app report contributes no methods. Preserve Room schema fixtures and the original root task."
+  ],
+  "listed": 1,
+  "failed": 0,
+  "skipped": 0,
+  "report": {
+    "id": 14897631137,
+    "name": "test-reports-api-35",
+    "digest": "sha256:e0fbcbe53ab36415476da72b5227036329e5b5a38c603a20cb8809c6d5de1593",
+    "url": "https://github.com/T31n/Geto/actions/runs/45343906334/artifacts/14897631137"
+  },
+  "executed_ids_reported": true,
+  "skipped_count": 0
+}

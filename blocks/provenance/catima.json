@@ -1,0 +1,103 @@
+{
+  "rank": 7,
+  "repo": "CatimaLoyalty/Android",
+  "commit": "0b48c776ac3e737f1eb277f13078dca6f7425b43",
+  "workflow": ".github/workflows/android.yml",
+  "workflow_blob": "f81ef196232af118327ad1f7ad03b29f41bb3410",
+  "roots": {
+    "app/src/androidTest": "e1970d604a8e2b7eb37893355da1f1c3aa3eacfe"
+  },
+  "files": {
+    "app/src/androidTest/java/protect/card_locker/AboutActivityTest.kt": "7555fa5a9882dcd0a55cdf03eb2708c49d191762",
+    "app/src/androidTest/java/protect/card_locker/MainActivitySearchViewTest.java": "6ca306a1d68ca76390804cb3c617def6345a1c92"
+  },
+  "cases": [
+    "protect.card_locker.AboutActivityTest#testDonateAndGoogleCardHidden",
+    "protect.card_locker.AboutActivityTest#testDonateAndGoogleCardVisible",
+    "protect.card_locker.AboutActivityTest#testInitialState",
+    "protect.card_locker.MainActivitySearchViewTest#whenSearchViewIsExpandedAndBackIsPressedThenMenuItemShouldNotBeCollapsed",
+    "protect.card_locker.MainActivitySearchViewTest#whenSearchViewIsExpandedThenItShouldOnlyBeCollapsedWhenBackIsPressedTwice"
+  ],
+  "case_basis": "upstream_connected_android_html_report",
+  "case_count": 5,
+  "skipped_cases": [],
+  "notes": [
+    "The selected job is gplay. API 23 and 35 write to the same report path. The 13:32:46 report timestamp falls in the API 35 step. The API 23 method list cannot be independently verified from this archive.",
+    "Keep per-API reports separate. The upstream job retries JVM tests only. The other two flavors are distinct build jobs."
+  ],
+  "original_run": "https://github.com/CatimaLoyalty/Android/actions/runs/53144318463",
+  "original_job": "https://github.com/CatimaLoyalty/Android/actions/runs/53144318463/job/164568918058",
+  "original_job_name": "build (gplay)",
+  "workflow_url": "https://github.com/CatimaLoyalty/Android/blob/0b48c776ac3e737f1eb277f13078dca6f7425b43/.github/workflows/android.yml",
+  "module": "app",
+  "module_path": ":app",
+  "variant": "gplayDebug",
+  "test_runner": "androidx.test.runner.AndroidJUnitRunner",
+  "submodules": {},
+  "gradle": "9.9.0",
+  "build_files": {
+    "app/build.gradle.kts": "524f90c8a584e9b9917f1e73125f591dde0d7630",
+    "build.gradle.kts": "929fcc46bd39649112f215a26543cd76169d614c",
+    "gradle/libs.versions.toml": "3b5504c11f7e4605092339a776251b6dc04068f0",
+    "gradle/wrapper/gradle-wrapper.properties": "0bb71f34684b271bc9169b790c7e1ccc3a7f7ba4",
+    "settings.gradle.kts": "5fe9fde053ad37b8983a632061c32821aba8e5b8"
+  },
+  "matrix_jobs": [
+    {
+      "id": 164568918058,
+      "name": "build (gplay)",
+      "conclusion": "success"
+    },
+    {
+      "id": 164568918416,
+      "name": "build (foss)",
+      "conclusion": "success"
+    },
+    {
+      "id": 164568918443,
+      "name": "build (fdroidLegacy)",
+      "conclusion": "success"
+    }
+  ],
+  "agp": "9.4.1",
+  "api_levels": [
+    23,
+    35
+  ],
+  "reference_api": 35,
+  "abi": "x86_64",
+  "target": "default",
+  "jdk": "OpenJDK 25 with JVM toolchain 21",
+  "namespace": "protect.card_locker",
+  "application_id": "me.hackerchick.catima.debug",
+  "flavor": "gplay",
+  "upstream_flavors": [
+    "fdroidLegacy",
+    "foss",
+    "gplay"
+  ],
+  "test_task": "connectedGplayDebugAndroidTest",
+  "report_index": "androidTests/connected/debug/flavors/gplay/index.html",
+  "listed": 5,
+  "failed": 0,
+  "skipped": 0,
+  "report": {
+    "id": 18403657935,
+    "name": "test-results-flavor-gplay",
+    "digest": "sha256:6b675a18d163105e46ce2d8956a268e63df83f62f78b7eb37021b59669b92c50",
+    "url": "https://github.com/CatimaLoyalty/Android/actions/runs/53144318463/artifacts/18403657935",
+    "generated_at_runner_local": "2027-01-01T13:32:46",
+    "invocation_utc": {
+      "23": [
+        "2027-01-01T13:27:15Z",
+        "2027-01-01T13:31:38Z"
+      ],
+      "35": [
+        "2027-01-01T13:31:38Z",
+        "2027-01-01T13:32:48Z"
+      ]
+    }
+  },
+  "executed_ids_reported": true,
+  "skipped_count": 0
+}

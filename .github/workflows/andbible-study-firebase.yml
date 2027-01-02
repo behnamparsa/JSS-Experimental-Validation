@@ -9,7 +9,7 @@ on:
         description: Project-specific Firebase workflow
         required: true
         default: migration
-        options: [migration, aegis, andbible, persiancalendar, bluelineconsole, privacyfriendlytodolist]
+        options: [migration, aegis, andbible, persiancalendar, bluelineconsole, privacyfriendlytodolist, catima, diaguard, twire, transportr, exiferaser, datepickertimeline, connectbot, antennapod]
       slot:
         description: 'Check submits no tests. R1–R3 submit 2 virtual devices for migration or 1 for any other project. Usage can be billed.'
         required: true
@@ -452,14 +452,78 @@ jobs:
     with:
       slot: ${{ inputs.slot }}
 
+  b_catima:
+    name: Catima
+    if: inputs.study_project == 'catima' && inputs.slot != 'check'
+    uses: ./.github/workflows/Catima-Firebase.yml
+    with:
+      slot: ${{ inputs.slot }}
+
+  b_diaguard:
+    name: Diaguard
+    if: inputs.study_project == 'diaguard' && inputs.slot != 'check'
+    uses: ./.github/workflows/Diaguard-Firebase.yml
+    with:
+      slot: ${{ inputs.slot }}
+
+  b_twire:
+    name: Twire
+    if: inputs.study_project == 'twire' && inputs.slot != 'check'
+    uses: ./.github/workflows/Twire-Firebase.yml
+    with:
+      slot: ${{ inputs.slot }}
+
+  b_transportr:
+    name: Transportr
+    if: inputs.study_project == 'transportr' && inputs.slot != 'check'
+    uses: ./.github/workflows/Transportr-Firebase.yml
+    with:
+      slot: ${{ inputs.slot }}
+
+  b_exiferaser:
+    name: ExifEraser
+    if: inputs.study_project == 'exiferaser' && inputs.slot != 'check'
+    uses: ./.github/workflows/ExifEraser-Firebase.yml
+    with:
+      slot: ${{ inputs.slot }}
+
+  b_datepickertimeline:
+    name: DatePickerTimeline
+    if: inputs.study_project == 'datepickertimeline' && inputs.slot != 'check'
+    uses: ./.github/workflows/DatePickerTimeline-Firebase.yml
+    with:
+      slot: ${{ inputs.slot }}
+
+  b_connectbot:
+    name: ConnectBot
+    if: inputs.study_project == 'connectbot' && inputs.slot != 'check'
+    uses: ./.github/workflows/ConnectBot-Firebase.yml
+    with:
+      slot: ${{ inputs.slot }}
+
+  b_antennapod:
+    name: AntennaPod
+    if: inputs.study_project == 'antennapod' && inputs.slot != 'check'
+    uses: ./.github/workflows/AntennaPod-Firebase.yml
+    with:
+      slot: ${{ inputs.slot }}
+
   block-device:
     name: Test Lab - ${{ inputs.study_project }}
-    needs: [b_persiancalendar, b_bluelineconsole, b_privacyfriendlytodolist]
+    needs: [b_persiancalendar, b_bluelineconsole, b_privacyfriendlytodolist, b_catima, b_diaguard, b_twire, b_transportr, b_exiferaser, b_datepickertimeline, b_connectbot, b_antennapod]
     if: >-
       !cancelled() && github.repository == 'behnamparsa/JSS-Experimental-Validation' && github.ref == 'refs/heads/main' && github.actor_id == '66279475' && github.run_attempt == '1' &&
       ((inputs.study_project == 'persiancalendar' && (inputs.slot == 'check' || needs.b_persiancalendar.result == 'success' || needs.b_persiancalendar.result == 'failure')) ||
        (inputs.study_project == 'bluelineconsole' && (inputs.slot == 'check' || needs.b_bluelineconsole.result == 'success' || needs.b_bluelineconsole.result == 'failure')) ||
-       (inputs.study_project == 'privacyfriendlytodolist' && (inputs.slot == 'check' || needs.b_privacyfriendlytodolist.result == 'success' || needs.b_privacyfriendlytodolist.result == 'failure')))
+       (inputs.study_project == 'privacyfriendlytodolist' && (inputs.slot == 'check' || needs.b_privacyfriendlytodolist.result == 'success' || needs.b_privacyfriendlytodolist.result == 'failure')) ||
+       (inputs.study_project == 'catima' && (inputs.slot == 'check' || needs.b_catima.result == 'success' || needs.b_catima.result == 'failure')) ||
+       (inputs.study_project == 'diaguard' && (inputs.slot == 'check' || needs.b_diaguard.result == 'success' || needs.b_diaguard.result == 'failure')) ||
+       (inputs.study_project == 'twire' && (inputs.slot == 'check' || needs.b_twire.result == 'success' || needs.b_twire.result == 'failure')) ||
+       (inputs.study_project == 'transportr' && (inputs.slot == 'check' || needs.b_transportr.result == 'success' || needs.b_transportr.result == 'failure')) ||
+       (inputs.study_project == 'exiferaser' && (inputs.slot == 'check' || needs.b_exiferaser.result == 'success' || needs.b_exiferaser.result == 'failure')) ||
+       (inputs.study_project == 'datepickertimeline' && (inputs.slot == 'check' || needs.b_datepickertimeline.result == 'success' || needs.b_datepickertimeline.result == 'failure')) ||
+       (inputs.study_project == 'connectbot' && (inputs.slot == 'check' || needs.b_connectbot.result == 'success' || needs.b_connectbot.result == 'failure')) ||
+       (inputs.study_project == 'antennapod' && (inputs.slot == 'check' || needs.b_antennapod.result == 'success' || needs.b_antennapod.result == 'failure')))
     runs-on: ubuntu-latest
     timeout-minutes: 30
     permissions:
@@ -552,6 +616,14 @@ jobs:
             persiancalendar) options=(--timeout=10m --no-use-orchestrator) ;;
             bluelineconsole) options=(--timeout=10m --no-use-orchestrator) ;;
             privacyfriendlytodolist) options=(--timeout=10m --no-use-orchestrator) ;;
+            catima) options=(--timeout=10m --no-use-orchestrator) ;;
+            diaguard) options=(--timeout=10m --use-orchestrator --environment-variables=clearPackageData=true) ;;
+            twire) options=(--timeout=10m --no-use-orchestrator) ;;
+            transportr) options=(--timeout=10m --no-use-orchestrator --environment-variables=notAnnotation=androidx.test.filters.LargeTest) ;;
+            exiferaser) options=(--timeout=10m --no-use-orchestrator) ;;
+            datepickertimeline) options=(--timeout=10m --no-use-orchestrator) ;;
+            connectbot) options=(--timeout=10m --use-orchestrator --environment-variables=clearPackageData=true,useTestStorageService=true) ;;
+            antennapod) options=(--timeout=10m --no-use-orchestrator) ;;
             *) exit 2 ;;
           esac
           set +e

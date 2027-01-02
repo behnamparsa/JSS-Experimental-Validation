@@ -1,0 +1,63 @@
+"""Check batch boundaries, individual admissions and registry consistency."""
+import unittest
+import json
+from admission import HERE, index, next_runs, progress, schedule
+
+PLAN = json.loads((HERE/"plan.json").read_text())
+HEADER = "block,project,slot,style,run_id,workflow_result,retained\n"
+REG = "run_id,source_repository,source_commit,repetition,style,run_attempt,run_conclusion,include_in_measured_repetitions,telemetry_path\n"
+
+def run(cell, i, end=True):
+    k, slot, s = cell
+    filename = "andbible-study-firebase" if s=="Firebase" else PLAN[k]["name"]+"-"+s
+    return dict(id=i,display_title="Blocks / "+" / ".join(cell),head_branch="main",
+                status="completed" if end else "pending",conclusion="failure" if end else None,
+                run_attempt=1,event="workflow_dispatch",actor={"id":66279475},
+                path=".github/workflows/"+filename+".yml")
+
+class Admission(unittest.TestCase):
+    def test_full_series(self):
+        data, runs = HEADER, []
+        for b, s, cells in schedule(PLAN):
+            answer = next_runs(PLAN, data, REG, runs)
+            self.assertEqual((b,s,cells), (answer["block"], answer["slot"], answer["candidates"]))
+            self.assertLessEqual(len(cells), 12)
+            self.assertLessEqual(len(set(c[0] for c in cells)), 3)
+            for cell in cells:
+                rid = len(runs)+1
+                runs.append(run(cell, rid))
+                data += str(b)+","+",".join(cell)+f",{rid},failure,false\n"
+        self.assertTrue(next_runs(PLAN, data, REG, runs)["all_planned_attempts_archived"])
+        self.assertEqual(progress(PLAN,data).count("[failure]"),len(runs))
+
+    def test_live_or_late_recorder(self):
+        _,_,cells = next(schedule(PLAN))
+        for status in [True, False]:
+            self.assertFalse(next_runs(PLAN, HEADER, REG, [run(cells[0], 77, status)])["candidates"])
+        a = run(cells[0], 77, False)
+        a["display_title"]="Blocks / persiancalendar / check / Firebase"
+        self.assertFalse(next_runs(PLAN, HEADER, REG, [a])["candidates"])
+        a["status"]="completed"
+        self.assertEqual(next_runs(PLAN, HEADER, REG, [a])["candidates"],cells)
+
+    def test_no_duplicate_and_no_missing_pages(self):
+        _,_,cells = next(schedule(PLAN))
+        item = run(cells[0], 101)
+        data = HEADER+"1,"+",".join(cells[0])+",101,failure,false\n"
+        for group in ([], [item,item], [item,run(cells[0],102)], [dict(item,run_attempt=2)]):
+            with self.assertRaises(ValueError):
+                next_runs(PLAN, data, REG, group)
+        self.assertEqual(next_runs(PLAN, data, REG, [item])["candidates"],cells[1:])
+
+    def test_registry_match(self):
+        k = "persiancalendar"
+        p = PLAN[k]
+        data = HEADER+"1,persiancalendar,R1,Firebase,22,success,true\n"
+        record = f"22,{p['repo']},{p['commit']},R1,Third-Party,1,success,true,data/telemetry/22/attempt-1.json\n"
+        self.assertEqual(len(index(PLAN,data,REG+record)),1)
+        for registry in (REG,REG+record.replace("R1","R3")):
+            with self.assertRaises(ValueError):
+                index(PLAN,data,registry)
+
+if __name__ == "__main__":
+    unittest.main()

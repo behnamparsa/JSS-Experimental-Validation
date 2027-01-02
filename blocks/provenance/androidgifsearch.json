@@ -1,0 +1,102 @@
+{
+  "rank": 13,
+  "repo": "jaredsburrows/android-gif-search",
+  "commit": "d2dbe07c6fca013aad2f781896c846b916f096bb",
+  "workflow": ".github/workflows/build.yml",
+  "workflow_blob": "7ed05a07fb7965f182e14479a482afdf118e26e9",
+  "roots": {
+    "app/src/androidTest": "3844191b3d16826823b8b1fa111f0a93e881effb"
+  },
+  "files": {
+    "app/src/androidTest/AndroidManifest.xml": "588c053e37cecd15d97c8f949b91c29f6edec989",
+    "app/src/androidTest/java/com/burrowsapps/gif/search/di/TestApiConfigModule.kt": "a54f65057caac89bf4522ba90f81580db449158e",
+    "app/src/androidTest/java/com/burrowsapps/gif/search/di/TestAppConfigModule.kt": "73cf51f8b6232e24ea666d980486b3c44561257c",
+    "app/src/androidTest/java/com/burrowsapps/gif/search/di/TestDatabaseModule.kt": "6924e77f01c171e067b946302366cfdc8186d041",
+    "app/src/androidTest/java/com/burrowsapps/gif/search/test/CustomTestRunner.kt": "dd1d964c3037d7aa5d4d4b14d92f22857b5683f4",
+    "app/src/androidTest/java/com/burrowsapps/gif/search/test/Extensions.kt": "f658ed04c9a07e94c068e5baaa481bac8e269ed1",
+    "app/src/androidTest/java/com/burrowsapps/gif/search/ui/giflist/GifScreenTest.kt": "aa09b3315736f7b342e965824af2a7619f4b0d99",
+    "app/src/androidTest/java/com/burrowsapps/gif/search/ui/license/LicenseScreenTest.kt": "e5a612b9a39c1567586865c71e0bcc54cd45b26a",
+    "app/src/androidTest/res/values/strings.xml": "0b33fec90f9b1c60413df1933fe009015b585412"
+  },
+  "cases": [
+    "com.burrowsapps.gif.search.ui.giflist.GifScreenTest#testGifActivityTitleIsShowing",
+    "com.burrowsapps.gif.search.ui.giflist.GifScreenTest#testSaveGifToGalleryReturnsFalseWhenDownloadFails",
+    "com.burrowsapps.gif.search.ui.giflist.GifScreenTest#testSaveGifToGalleryReturnsTrueOnSuccess",
+    "com.burrowsapps.gif.search.ui.giflist.GifScreenTest#testSearchAndCancelByClickingClear",
+    "com.burrowsapps.gif.search.ui.giflist.GifScreenTest#testSearchAndCancelViaHardwareBackButton",
+    "com.burrowsapps.gif.search.ui.giflist.GifScreenTest#testTrendingThenClickOpenDialog",
+    "com.burrowsapps.gif.search.ui.giflist.GifScreenTest#testTrendingThenClickOpenDialogAndCopyLink",
+    "com.burrowsapps.gif.search.ui.license.LicenseScreenTest#testGoBackViaClickMenuBackButton",
+    "com.burrowsapps.gif.search.ui.license.LicenseScreenTest#testGoBackViaHardwareBackButton",
+    "com.burrowsapps.gif.search.ui.license.LicenseScreenTest#testLicenseScreenTitleIsShowing"
+  ],
+  "case_basis": "upstream_connected_android_junit_xml",
+  "case_count": 10,
+  "skipped_cases": [],
+  "original_run": "https://github.com/jaredsburrows/android-gif-search/actions/runs/50473110323",
+  "original_job": "https://github.com/jaredsburrows/android-gif-search/actions/runs/50473110323/job/155738454604",
+  "original_job_name": "Instrumentation Tests",
+  "workflow_url": "https://github.com/jaredsburrows/android-gif-search/blob/d2dbe07c6fca013aad2f781896c846b916f096bb/.github/workflows/build.yml",
+  "module_path": ":app",
+  "test_runner": "com.burrowsapps.gif.search.test.CustomTestRunner",
+  "submodules": {},
+  "gradle": "9.9.4",
+  "build_files": {
+    "app/build.gradle.kts": "6d27a26529f7f123d24d69b5f58c065068cc0ca7",
+    "build.gradle.kts": "7b7b5dc00fbd84b4080d7d3846387d77d55fb3eb",
+    "gradle/libs.versions.toml": "b3978b3586ebefda89c42bc0a221e2d966b9e539",
+    "gradle/wrapper/gradle-wrapper.properties": "88babecb1b7e9598c5d26249a7dbbc5611a98039",
+    "settings.gradle.kts": "56cd9c7dc92de4dc72172efbfc617a9a85734a69"
+  },
+  "support_files": {},
+  "agp": "9.5.3",
+  "api_levels": [
+    "37.1"
+  ],
+  "namespace": "com.burrowsapps.gif.search",
+  "application_id": "com.burrowsapps.gif.search.debug",
+  "gradle_invocation": "./gradlew connectedDebugAndroidTest -s",
+  "required_secrets": [],
+  "optional_secrets": [
+    "GRADLE_ENCRYPTION_KEY"
+  ],
+  "unsupported_styles": [],
+  "module": "app",
+  "module_type": "application",
+  "variant": "debug",
+  "reference_api": "37.1",
+  "abi": "x86_64",
+  "target": "google_apis_ps16k",
+  "jdk": "Temurin 25",
+  "test_task": "connectedDebugAndroidTest",
+  "gradle_args": [
+    "-s"
+  ],
+  "exclude_scopes": [
+    "automatic retry",
+    "publishing",
+    "PR comments",
+    "release APKs"
+  ],
+  "feasibility": "image preflight required",
+  "style_limits": {
+    "GMD": "Verify exact minor API level and 16 KB image compatibility.",
+    "Third-Party": "Check for an exact 37.1 device with the required page size."
+  },
+  "notes": [
+    "Keep the minor version 37.1 and the 16 KB Google APIs system image. The action updates SDK tools and caches AVD snapshots.",
+    "Record the cache state and run the Gradle command once. The original fallback repeats a failed invocation.",
+    "The XML reports ten app cases. Other tasks without tests add no cases."
+  ],
+  "listed": 10,
+  "failed": 0,
+  "skipped": 0,
+  "report": {
+    "id": 17304605198,
+    "name": "com.burrowsapps.gif.search-androidTest-reports-build-50473110323",
+    "digest": "sha256:9430fc139fa9f3e1017ff7242efbc8f1bded9e97030b6af0981af1e863596741",
+    "url": "https://github.com/jaredsburrows/android-gif-search/actions/runs/50473110323/artifacts/17304605198"
+  },
+  "executed_ids_reported": true,
+  "skipped_count": 0
+}

@@ -1,0 +1,33 @@
+// Register a device on the target module only. No edits to project or tests.
+def module = System.getenv('TEST_MODULE')
+def api = System.getenv('API_LEVEL').toInteger()
+def image = System.getenv('IMAGE_TARGET')
+def abi = System.getenv('AVD_ABI')
+def projectPaths = module.tokenize('|').collect { ':' + it.replace('/', ':') }
+gradle.beforeProject { p ->
+    if (p.gradle.parent != null || !projectPaths.contains(p.path)) return
+    ['com.android.application','com.android.library'].each { plugin ->
+        p.pluginManager.withPlugin(plugin) {
+            def components = p.extensions.getByName('androidComponents')
+            components.finalizeDsl({ dsl ->
+                def opts=dsl.testOptions
+                def devices=opts.managedDevices
+                def avd
+                try {
+                    avd=devices.localDevices.create('jssDevice')
+                } catch (MissingPropertyException ignored) {
+                    def klass=dsl.class.classLoader.loadClass('com.android.build.api.dsl.ManagedVirtualDevice')
+                    avd=devices.devices.create('jssDevice',klass)
+                }
+                avd.device=System.getenv('GMD_PROFILE')
+                avd.apiLevel=api
+                avd.systemImageSource=(image=='default' ? 'aosp' : image=='google_apis' ? 'google' : image=='aosp_atd' ? 'aosp-atd' : image)
+                if (avd.hasProperty('require64Bit')) avd.require64Bit=(abi=='x86_64')
+                opts.animationsDisabled=true
+                def receipt="api=${api}\ndevice=${avd.device}\nsource=${avd.systemImageSource}\nmodule=${p.path}\nrunner=${dsl.defaultConfig.testInstrumentationRunner}\n"
+                println(receipt)
+                new File(System.getenv('GITHUB_WORKSPACE'),"evidence/gmd-${p.name}.txt").text=receipt
+            } as org.gradle.api.Action)
+        }
+    }
+}

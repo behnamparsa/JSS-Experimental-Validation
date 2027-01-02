@@ -1,0 +1,124 @@
+{
+  "rank": 14,
+  "repo": "connectbot/connectbot",
+  "commit": "aa42e3bfce0d6eb22cdbe75ca45c94bed81c2153",
+  "workflow": ".github/workflows/ci.yml",
+  "workflow_blob": "04ebdab1dda41381fb6fdad37aca5f4cfb21f2d7",
+  "roots": {
+    "app/src/androidTest": "ad0f22ecc4755a2a90d46accc38ea246478b342d"
+  },
+  "files": {
+    "app/src/androidTest/java/org/connectbot/ConsoleMenuImeTest.kt": "e5d6f5bcbcc3c81ec47d74e467d1c24021ae98e2",
+    "app/src/androidTest/java/org/connectbot/data/migration/UuidMigrationDeviceTest.kt": "7e2dcfe1bd84a05a2b9af25c60e285b960325e8b",
+    "app/src/androidTest/java/org/connectbot/HiltTestRunner.kt": "c9809e28988aba4d034d3ce9b8d825e40b3b8299",
+    "app/src/androidTest/java/org/connectbot/MainActivityTest.kt": "88202b6fac77ebbebeec56bbf09c564840336412",
+    "app/src/androidTest/java/org/connectbot/service/TerminalBridgeWriteSerializationTest.kt": "f48794ab797799f73926e7e742c23ee8c6c8b129",
+    "app/src/androidTest/java/org/connectbot/util/TestExtensions.kt": "7acb70586b0070b5690e68acd0ccc2ee310f5a62",
+    "app/src/androidTest/java/org/connectbot/util/TestUriBuilder.kt": "8ea30ab105f2fd936cd830ef6104b026a2e1ba3a"
+  },
+  "cases": [
+    "org.connectbot.ConsoleMenuImeTest#keyboardKey_doesNotExtendTitleBarAutoHide",
+    "org.connectbot.ConsoleMenuImeTest#menuDismissal_keepsUserDismissedKeyboardHidden",
+    "org.connectbot.ConsoleMenuImeTest#menuDismissal_restoresVisibleKeyboard_withoutResizingTerminal",
+    "org.connectbot.ConsoleMenuImeTest#menuItemDismissal_restoresVisibleKeyboard",
+    "org.connectbot.ConsoleMenuImeTest#openMenu_preventsTitleBarAutoHide",
+    "org.connectbot.ConsoleMenuImeTest#textInputDialog_allowsTitleBarAutoHide",
+    "org.connectbot.MainActivityTest#mainActivity_handlesDisconnectAction",
+    "org.connectbot.MainActivityTest#shortcut_localUri_launchesCorrectly",
+    "org.connectbot.data.migration.UuidMigrationDeviceTest#allDaosCanReadMigratedEntities",
+    "org.connectbot.data.migration.UuidMigrationDeviceTest#cascadeDeletesStillWork",
+    "org.connectbot.data.migration.UuidMigrationDeviceTest#encryptedPasswordRemainsDecryptableAfterProductionStartup",
+    "org.connectbot.data.migration.UuidMigrationDeviceTest#everyHistoricalUpgradePreservesData",
+    "org.connectbot.data.migration.UuidMigrationDeviceTest#failureAfterDropRollsBackAndRetries",
+    "org.connectbot.data.migration.UuidMigrationDeviceTest#failureDuringCopyRollsBackAndRetries",
+    "org.connectbot.data.migration.UuidMigrationDeviceTest#failureDuringRenameRollsBackAndRetries",
+    "org.connectbot.data.migration.UuidMigrationDeviceTest#populatedProductionUpgradePreservesDataAndSurvivesReopen",
+    "org.connectbot.service.TerminalBridgeWriteSerializationTest#changedAddressDisconnectsImmediately",
+    "org.connectbot.service.TerminalBridgeWriteSerializationTest#concurrentPasteAndKeystrokeLoseCharactersAtTransport",
+    "org.connectbot.service.TerminalBridgeWriteSerializationTest#configuredKeysAndMacrosCannotMoveToReplacementTransport",
+    "org.connectbot.service.TerminalBridgeWriteSerializationTest#delayedSemanticCallbacksStayOnTheirCapturedConnection",
+    "org.connectbot.service.TerminalBridgeWriteSerializationTest#disconnectEndsGracePeriodBeforeReconnect",
+    "org.connectbot.service.TerminalBridgeWriteSerializationTest#disconnectInvalidatesQueuedInputEvenWhenTransportObjectIsReused",
+    "org.connectbot.service.TerminalBridgeWriteSerializationTest#newSshTransportUsesExistingTerminalDimensions",
+    "org.connectbot.service.TerminalBridgeWriteSerializationTest#queuedInputDoesNotMoveToReplacementTransport",
+    "org.connectbot.service.TerminalBridgeWriteSerializationTest#restoredNetworkInvalidatesPendingExpiry",
+    "org.connectbot.service.TerminalBridgeWriteSerializationTest#secondNetworkLossRestartsFullGracePeriod",
+    "org.connectbot.service.TerminalBridgeWriteSerializationTest#staleExpiryCannotDisconnectReconnectedSession",
+    "org.connectbot.service.TerminalBridgeWriteSerializationTest#staleExpiryCannotEndReplacementGracePeriod",
+    "org.connectbot.service.TerminalBridgeWriteSerializationTest#telnetBridgeQueuesEnterAndPasteAndDrainsRemoteOutput"
+  ],
+  "case_basis": "upstream_connected_android_junit_xml",
+  "case_count": 29,
+  "skipped_cases": [],
+  "original_run": "https://github.com/connectbot/connectbot/actions/runs/53104928744",
+  "original_job": "https://github.com/connectbot/connectbot/actions/runs/53104928744/job/164445889800",
+  "original_job_name": "CI / Instrumentation google",
+  "workflow_url": "https://github.com/connectbot/connectbot/blob/aa42e3bfce0d6eb22cdbe75ca45c94bed81c2153/.github/workflows/ci.yml",
+  "module_path": ":app",
+  "test_runner": "org.connectbot.HiltTestRunner",
+  "submodules": {},
+  "gradle": "9.9.4",
+  "build_files": {
+    "app/build.gradle.kts": "5d391a209b1a9955e6cc33210cdfd39e1e6e67a4",
+    "build.gradle.kts": "f0d70db946a2f60bcfc4ceba3587cf9bcae22656",
+    "gradle/libs.versions.toml": "bbf42ba9a3aa140ec1fa9df33bc70d93306c6786",
+    "gradle/wrapper/gradle-wrapper.properties": "a18c29b695870a112d62f1c34c2a43b0e8bcac71",
+    "settings.gradle.kts": "eafa02831822ca3354a9c293049e0ec3e2a2ef87"
+  },
+  "support_files": {
+    ".github/workflows/ci-build.yml": "d1143bfbbb8c77cbf6e9f86568ea94d92f50a6b8",
+    ".github/scripts/run_instrumentation_tests.sh": "09a9d27c48cb29616c1e924e7cbf438f62f95f0b"
+  },
+  "agp": "9.5.3",
+  "api_levels": [
+    29
+  ],
+  "namespace": "org.connectbot",
+  "application_id": "org.connectbot.debug",
+  "gradle_invocation": "./gradlew --profile --info :app:connectedGoogleDebugAndroidTest --rerun",
+  "required_secrets": [],
+  "optional_secrets": [
+    "GRADLE_CACHE_ENCRYPTION_KEY"
+  ],
+  "unsupported_styles": [],
+  "module": "app",
+  "module_type": "application",
+  "variant": "googleDebug",
+  "reference_api": 29,
+  "abi": "x86_64",
+  "target": "default",
+  "jdk": "Zulu 17",
+  "test_task": ":app:connectedGoogleDebugAndroidTest",
+  "gradle_args": [
+    "--profile",
+    "--info",
+    "--rerun"
+  ],
+  "exclude_scopes": [
+    "OSS flavor",
+    "API 24 UUID migration job",
+    "Sonar",
+    "release",
+    "coverage publication"
+  ],
+  "feasibility": "preflight Android Test Orchestrator and dynamic feature",
+  "style_limits": {
+    "Third-Party": "Verify split delivery, compatible signing, Android Test Orchestrator and Test Storage Service before comparing."
+  },
+  "notes": [
+    "The CI caller delegates to ci-build.yml and the Google instrumentation script. Keep the Nexus 6 profile, Hilt runner, Orchestrator, clearPackageData=true and useTestStorageService=true.",
+    "The app declares the :mosh dynamic feature. Build the app and test APKs together with matching signatures and guard against zero test discovery.",
+    "The original runner is blacksmith-4vcpu-ubuntu-2604. Record any substitution. Coverage generation after testing excludes the test task and is outside the device invocation."
+  ],
+  "listed": 29,
+  "failed": 0,
+  "skipped": 0,
+  "report": {
+    "id": 18387323514,
+    "name": "android-test-results-google",
+    "digest": "sha256:c62ef6c5bf7f16a23d02238822e21ac95bb70c6a19c3505a512712e8f5aa3101",
+    "url": "https://github.com/connectbot/connectbot/actions/runs/53104928744/artifacts/18387323514"
+  },
+  "executed_ids_reported": true,
+  "skipped_count": 0
+}

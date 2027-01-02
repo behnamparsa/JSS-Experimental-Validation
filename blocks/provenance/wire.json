@@ -1,0 +1,82 @@
+{
+  "rank": 19,
+  "repo": "square/wire",
+  "commit": "a898bbe7e14eeba2292917d39d7e857b06721d77",
+  "workflow": ".github/workflows/build.yml",
+  "workflow_blob": "500a56c4c7315608d4403a64361d4818146a650b",
+  "roots": {
+    "samples/android-app-kotlin-minsdk-sample/src/androidTest": "0d357da5ed776bc2effd6367cad153ece19de922"
+  },
+  "files": {
+    "samples/android-app-kotlin-minsdk-sample/src/androidTest/java/com/squareup/wire/android/app/kotlin/minsdk/DeserializeTest.kt": "c06bbad1ee37882ccbeb6b318d4d3e96b6adc8d9"
+  },
+  "cases": [
+    "com.squareup.wire.android.app.kotlin.minsdk.DeserializeTest#deserialize"
+  ],
+  "case_basis": "pinned_test_sources_and_upstream_log_count",
+  "case_count": 1,
+  "skipped_cases": [],
+  "declared_count": 1,
+  "original_run": "https://github.com/square/wire/actions/runs/52752412431",
+  "original_job": "https://github.com/square/wire/actions/runs/52752412431/job/163272401331",
+  "original_job_name": "android (24)",
+  "workflow_url": "https://github.com/square/wire/blob/a898bbe7e14eeba2292917d39d7e857b06721d77/.github/workflows/build.yml",
+  "module_path": ":samples:android-app-kotlin-minsdk-sample",
+  "test_runner": "androidx.test.runner.AndroidJUnitRunner",
+  "submodules": {},
+  "gradle": "9.7.1",
+  "build_files": {
+    "build.gradle.kts": "e56629636eb73f4676c8120d28c03ad3f56d6800",
+    "gradle/libs.versions.toml": "fb7f63655d6a41cba1bb48cc0502b3e0b71b3bda",
+    "gradle/wrapper/gradle-wrapper.properties": "ad7845be3062ed90f3a53dd7dc4a279d74a239ef",
+    "samples/android-app-kotlin-minsdk-sample/build.gradle.kts": "5067369cfa3b624170fc9c48caa61635e89ce984",
+    "settings.gradle.kts": "339d9d4307522dca1a3408c0acb41cbf2c8a42b3"
+  },
+  "support_files": {
+    ".github/workflows/.java-version": "6f4247a6255c99f420d1df558d68745592862ff7"
+  },
+  "agp": "9.3.2",
+  "api_levels": [
+    24
+  ],
+  "namespace": "com.squareup.wire.android.app.kotlin.minsdk",
+  "application_id": "com.squareup.wire.android.app.kotlin.minsdk",
+  "gradle_invocation": "./gradlew --stacktrace -Pswift=false connectedCheck",
+  "required_secrets": [],
+  "optional_secrets": [],
+  "unsupported_styles": [
+    "GMD"
+  ],
+  "module": "samples/android-app-kotlin-minsdk-sample",
+  "module_type": "application",
+  "variant": "debug",
+  "reference_api": 24,
+  "abi": "x86",
+  "target": "default",
+  "jdk": "Zulu 26",
+  "test_task": "connectedCheck",
+  "gradle_args": [
+    "--stacktrace",
+    "-Pswift=false"
+  ],
+  "exclude_scopes": [
+    "API 21, 26 and 29 jobs",
+    "Swift",
+    "native and JS builds",
+    "deployment"
+  ],
+  "feasibility": "legacy API baseline",
+  "style_limits": {
+    "GMD": "Standard managed devices require a higher API level. Do not move this API 24 baseline.",
+    "Third-Party": "Check device availability for API 24 and x86."
+  },
+  "notes": [
+    "Only the Kotlin minSDK sample reports a device case under the root connectedCheck. Preserve the root command and API 24.",
+    "The pinned source has one DeserializeTest method. Other empty Android tasks add no cases."
+  ],
+  "log_counts": {
+    "debug": 1
+  },
+  "executed_ids_reported": false,
+  "skipped_count": 0
+}

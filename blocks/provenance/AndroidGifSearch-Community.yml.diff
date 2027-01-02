@@ -1,0 +1,260 @@
+--- .github/workflows/build.yml@d2dbe07c6fca013aad2f781896c846b916f096bb
++++ .github/workflows/AndroidGifSearch-Community.yml
+@@ -1,101 +1,64 @@
+-name: build
++name: AndroidGifSearch - Community
++run-name: Blocks / androidgifsearch / ${{ inputs.slot }} / Community
+ 
+ on:
+-  push:
+-    branches:
+-      - master
+-  pull_request:
+-    types: [ opened, labeled, unlabeled, synchronize ]
++  workflow_dispatch:
++    inputs:
++      slot:
++        description: Study repetition
++        required: true
++        type: choice
++        default: R1
++        options: [R1, R2, R3]
+ 
+-# Cancel superseded runs for the same PR/branch (saves runner minutes on rapid pushes, e.g.
+-# Renovate, and gives faster feedback on the latest commit); let master runs finish.
++permissions:
++  contents: read
++
+ concurrency:
+-  group: ${{ github.workflow }}-${{ github.ref }}
+-  cancel-in-progress: ${{ github.ref != 'refs/heads/master' }}
++  group: jss-blocks-androidgifsearch-v1
++  queue: max
+ 
+ env:
+-  JAVA_VERSION: 25
+-  ANDROID_API_LEVEL: "37.1"
+-
+-permissions:
+-  checks: write
+-  pull-requests: write
++  JAVA_VERSION: '25'
++  ANDROID_API_LEVEL: '37.1'
+ 
+ jobs:
+-  checks:
+-    name: Checks
++  instrumentation:
++    if: github.repository == 'behnamparsa/JSS-Experimental-Validation' && github.ref == 'refs/heads/main' && github.actor_id == '66279475' && github.run_attempt == '1'
++    name: Instrumentation Tests
+     runs-on: ubuntu-latest
+ 
++    env:
++      PROJECT_KEY: androidgifsearch
++      API_LEVEL: '37'
++      STYLE: Community
++      SLOT: ${{ inputs.slot }}
++      ROOT: .
++      UPSTREAM: jaredsburrows/android-gif-search
++      REVISION: d2dbe07c6fca013aad2f781896c846b916f096bb
++      TEST_MODULE: app
++      AVD_ABI: x86_64
++      IMAGE_TARGET: google_apis_ps16k
++      GMD_PROFILE: Pixel 3
++      AVD_PROFILE: default
++      SDK_CHANNEL: '0'
++      AVD_FLAGS: -no-snapshot -no-metrics -no-window -gpu swiftshader_indirect -noaudio
++        -no-boot-anim -camera-back none
++      AVD_DISK: 8192M
+     steps:
+       - name: Checkout Project
+         uses: actions/checkout@v7.0.1
+-
++        with:
++          repository: jaredsburrows/android-gif-search
++          ref: d2dbe07c6fca013aad2f781896c846b916f096bb
++          persist-credentials: false
+       - name: Configure JDK ${{ env.JAVA_VERSION }}
+         uses: actions/setup-java@v6.3.0
+         with:
+           distribution: temurin
+           java-version: ${{ env.JAVA_VERSION }}
+-
+       - name: Setup Gradle
+         uses: gradle/actions/setup-gradle@v6
+-        with:
+-          cache-encryption-key: ${{ secrets.GRADLE_ENCRYPTION_KEY }}
+-
+-      - name: Cache Robolectric android-all jars
+-        uses: actions/cache@v6.1.0
+-        with:
+-          path: ~/.m2/repository/org/robolectric
+-          key: robolectric-${{ hashFiles('gradle/libs.versions.toml') }}
+-          restore-keys: |
+-            robolectric-
+-
+-      - name: Ktlint, Assemble, Lint, Unit Tests
+-        run: ./gradlew ktlintCheck assembleDebug lintDebug testDebug -s --continue
+-
+-      - name: Publish Unit Test Report
+-        uses: EnricoMi/publish-unit-test-result-action@v2.26.0
+-        if: always()
+-        with:
+-          comment_mode: off
+-          check_name: "Unit Test Results"
+-          action_fail_on_inconclusive: true
+-          files: |
+-            app/build/test-results/**/TEST-*.xml
+-
+-      - name: Upload Reports
+-        if: github.repository == 'jaredsburrows/android-gif-search' && github.ref == 'refs/heads/master'
+-        uses: actions/upload-artifact@v7.0.2
+-        with:
+-          name: com.burrowsapps.gif.search-reports-${{ github.workflow }}-${{ github.run_id }}
+-          path: |
+-            app/build/reports
+-            app/build/test-results
+-
+-      - name: Upload Debug APK artifact
+-        if: github.repository == 'jaredsburrows/android-gif-search' && github.ref == 'refs/heads/master'
+-        uses: actions/upload-artifact@v7.0.2
+-        with:
+-          name: com.burrowsapps.gif.search-debug-${{ github.workflow }}-${{ github.run_id }}.apk
+-          path: app/build/outputs/apk/debug/app-debug.apk
+-
+-  instrumentation:
+-    name: Instrumentation Tests
+-    runs-on: ubuntu-latest
+-
+-    steps:
+-      - name: Checkout Project
+-        uses: actions/checkout@v7.0.1
+-
+-      - name: Configure JDK ${{ env.JAVA_VERSION }}
+-        uses: actions/setup-java@v6.3.0
+-        with:
+-          distribution: temurin
+-          java-version: ${{ env.JAVA_VERSION }}
+-
+-      - name: Setup Gradle
+-        uses: gradle/actions/setup-gradle@v6
+-        with:
+-          cache-encryption-key: ${{ secrets.GRADLE_ENCRYPTION_KEY }}
+ 
+       # The runner ships an outdated avdmanager that writes target=android-0 into the
+       # AVD config for minor-versioned packages (android-37.x), so the emulator clamps
+@@ -112,13 +75,11 @@
+             mv "$SDK/cmdline-tools/latest-2" "$SDK/cmdline-tools/latest"
+           fi
+           echo "version=$("$SDK/cmdline-tools/latest/bin/sdkmanager" --version 2>/dev/null | grep -Eo '^[0-9][0-9.]*' | head -1)" >> "$GITHUB_OUTPUT"
+-
+       - name: Enable KVM group perms
+         run: |
+           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+           sudo udevadm control --reload-rules
+           sudo udevadm trigger --name-match=kvm
+-
+       - name: Cache AVD
+         uses: actions/cache@v6.1.0
+         id: avd-cache
+@@ -128,10 +89,9 @@
+             ~/.android/adb*
+           # Include cmdline-tools version so AVDs created by the old broken avdmanager
+           # are automatically invalidated when the tools are updated.
+-          key: avd-${{ runner.os }}-api${{ env.ANDROID_API_LEVEL }}-tools${{ steps.cmdline-tools.outputs.version }}-v1
++          key: blocks-androidgifsearch-avd-${{ runner.os }}-api${{ env.ANDROID_API_LEVEL }}-tools${{ steps.cmdline-tools.outputs.version }}-v1
+           restore-keys: |
+-            avd-${{ runner.os }}-api${{ env.ANDROID_API_LEVEL }}-tools${{ steps.cmdline-tools.outputs.version }}-
+-
++            blocks-androidgifsearch-avd-${{ runner.os }}-api${{ env.ANDROID_API_LEVEL }}-tools${{ steps.cmdline-tools.outputs.version }}-
+       - name: Create AVD and generate snapshot for caching
+         if: steps.avd-cache.outputs.cache-hit != 'true'
+         uses: reactivecircus/android-emulator-runner@v2.38.0
+@@ -145,8 +105,15 @@
+           disable-spellchecker: true
+           disk-size: 8192M
+           script: echo "Generated AVD snapshot for caching."
+-
+-      - name: Run Debug Instrumentation Tests (Ran up to 2 times)
++      - name: Load verification tools from the study revision
++        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
++        with:
++          path: jss-tools
++          sparse-checkout: blocks
++          persist-credentials: false
++      - name: Verify upstream test sources
++        run: python3 jss-tools/blocks/identity.py
++      - name: Run instrumentation tests
+         uses: reactivecircus/android-emulator-runner@v2.38.0
+         with:
+           api-level: ${{ env.ANDROID_API_LEVEL }}
+@@ -157,51 +124,24 @@
+           emulator-options: -no-snapshot -no-metrics -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
+           disable-animations: true
+           disable-spellchecker: true
+-          script: ./gradlew connectedDebugAndroidTest -s || ./gradlew connectedDebugAndroidTest -s
+-
+-      - name: Publish Integration Test Report
+-        uses: EnricoMi/publish-unit-test-result-action@v2.26.0
++          script: |
++            test "$(adb shell getprop ro.build.version.sdk | tr -d '\r')" = 37
++            test "$(adb shell getconf PAGE_SIZE | tr -d '\r')" = 16384
++            adb shell settings put secure spell_checker_enabled 0
++            ./gradlew connectedDebugAndroidTest -s
++      - name: Verify executed methods
+         if: always()
++        shell: bash
++        run: |
++          python3 jss-tools/blocks/identity.py
++          python3 jss-tools/blocks/verify.py "$PROJECT_KEY" "$TEST_MODULE/build/outputs/androidTest-results" evidence/cases.json
++      - name: Save study evidence
++        if: always()
++        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+         with:
+-          comment_mode: off
+-          check_name: "Integration Test Results"
+-          action_fail_on_inconclusive: true
+-          files: |
+-            app/build/outputs/androidTest-results/**/TEST-*.xml
+-
+-      - name: Upload Integration Reports
+-        if: github.repository == 'jaredsburrows/android-gif-search' && github.ref == 'refs/heads/master'
+-        uses: actions/upload-artifact@v7.0.2
+-        with:
+-          name: com.burrowsapps.gif.search-androidTest-reports-${{ github.workflow }}-${{ github.run_id }}
++          name: block-${{ env.PROJECT_KEY }}-${{ env.SLOT }}-${{ env.STYLE }}-${{ github.run_id }}
++          if-no-files-found: error
++          retention-days: 30
+           path: |
+-            app/build/outputs/androidTest-results
+-
+-  release:
+-    name: Release Build (R8 smoke test)
+-    runs-on: ubuntu-latest
+-
+-    steps:
+-      - name: Checkout Project
+-        uses: actions/checkout@v7.0.1
+-
+-      - name: Configure JDK ${{ env.JAVA_VERSION }}
+-        uses: actions/setup-java@v6.3.0
+-        with:
+-          distribution: temurin
+-          java-version: ${{ env.JAVA_VERSION }}
+-
+-      - name: Setup Gradle
+-        uses: gradle/actions/setup-gradle@v6
+-        with:
+-          cache-encryption-key: ${{ secrets.GRADLE_ENCRYPTION_KEY }}
+-
+-      - name: Build Release APK
+-        run: ./gradlew assembleRelease -s
+-
+-      - name: Upload Release APK artifact
+-        if: github.repository == 'jaredsburrows/android-gif-search' && github.ref == 'refs/heads/master'
+-        uses: actions/upload-artifact@v7.0.2
+-        with:
+-          name: com.burrowsapps.gif.search-release-${{ github.workflow }}-${{ github.run_id }}.apk
+-          path: app/build/outputs/apk/release/app-release.apk
++            evidence/
++            app/build/outputs/androidTest-results/**/*.xml

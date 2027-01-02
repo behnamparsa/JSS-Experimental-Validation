@@ -1,0 +1,65 @@
+{
+  "rank": 11,
+  "repo": "Tommy-Geenexus/exif-eraser",
+  "commit": "d4db3783adcc879039d8747afba706fd5932d811",
+  "workflow": ".github/workflows/tests_instrumented.yml",
+  "workflow_blob": "5e0224a2fed157e9c6162070aba2120dfc130f5c",
+  "roots": {
+    "app/src/androidTest": "95bb7f145f8f3d53d31e1758a8cd3b783675cbdc"
+  },
+  "files": {
+    "app/src/androidTest/kotlin/com/none/tom/exiferaser/imageProcessing/ImageProcessingInstrumentedTest.kt": "d30d915d32703f42b1bd7c5fb6370d85c62d39fa"
+  },
+  "cases": [
+    "com.none.tom.exiferaser.imageProcessing.ImageProcessingInstrumentedTest#test_getExternalPicturesFileProviderUriOrNull",
+    "com.none.tom.exiferaser.imageProcessing.ImageProcessingInstrumentedTest#test_removeMetaDataBulk",
+    "com.none.tom.exiferaser.imageProcessing.ImageProcessingInstrumentedTest#test_removeMetaDataSingle",
+    "com.none.tom.exiferaser.imageProcessing.ImageProcessingInstrumentedTest#test_removeMetaDataSingleWithDisplayNameSuffix",
+    "com.none.tom.exiferaser.imageProcessing.ImageProcessingInstrumentedTest#test_removeMetaDataSingleWithRandomizeFileNamesEnabled"
+  ],
+  "case_basis": "pinned_test_sources_and_upstream_log_count",
+  "case_count": 5,
+  "skipped_cases": [],
+  "notes": [
+    "The instrumentation job logs five tests started and finished. The five IDs are pinned Kotlin declarations. No upstream report artifact.",
+    "The upstream cleanup expression can mask a Gradle failure. Require independent test evidence and account for the ten-minute job timeout."
+  ],
+  "original_run": "https://github.com/Tommy-Geenexus/exif-eraser/actions/runs/44060988269",
+  "original_job": "https://github.com/Tommy-Geenexus/exif-eraser/actions/runs/44060988269/job/133962500826",
+  "original_job_name": "instrumentation-tests (29)",
+  "workflow_url": "https://github.com/Tommy-Geenexus/exif-eraser/blob/d4db3783adcc879039d8747afba706fd5932d811/.github/workflows/tests_instrumented.yml",
+  "module": "app",
+  "module_path": ":app",
+  "variant": "debug",
+  "test_runner": "androidx.test.runner.AndroidJUnitRunner",
+  "submodules": {},
+  "gradle": "9.6.1",
+  "build_files": {
+    "app/build.gradle.kts": "dea642d7b27e552663da3d0ee7e951732747b6a4",
+    "build.gradle.kts": "72ffeb8c1472a35d862a4d293714b7a99f715edf",
+    "gradle/libs.versions.toml": "f4b64166819475bc45944d1f2e2a79245e21c4df",
+    "gradle/wrapper/gradle-wrapper.properties": "f888a5735a688d29fb4d4749fd61e97a7e334a82",
+    "settings.gradle.kts": "ce2b68b2ff9bb0451815b9319e20528bd260dda4"
+  },
+  "matrix_jobs": [
+    {
+      "id": 133962500826,
+      "name": "instrumentation-tests (29)",
+      "conclusion": "success"
+    }
+  ],
+  "agp": "9.2.1",
+  "api_levels": [
+    29
+  ],
+  "reference_api": 29,
+  "abi": "x86",
+  "target": "default",
+  "jdk": "Zulu 17",
+  "namespace": "com.none.tom.exiferaser",
+  "application_id": "com.none.tom.exiferaser",
+  "test_task": "connectedAndroidTest",
+  "executed_ids_reported": false,
+  "upstream_finished_count": 5,
+  "skipped_count": 0
+}

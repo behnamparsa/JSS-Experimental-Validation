@@ -1,0 +1,108 @@
+name: ToxAndroidRefImpl - Community
+run-name: Blocks / toxandroidrefimpl / ${{ inputs.slot }} / Community
+
+on:
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: Study repetition
+        required: true
+        type: choice
+        default: R1
+        options: [R1, R2, R3]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: jss-blocks-toxandroidrefimpl-v1
+  queue: max
+
+jobs:
+  android-linux-test_info:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        api-level: [29]
+    permissions:
+      contents: read
+    if: github.repository == 'behnamparsa/JSS-Experimental-Validation' && github.ref == 'refs/heads/main' && github.actor_id == '66279475' && github.run_attempt == '1' && (true)
+    env:
+      PROJECT_KEY: toxandroidrefimpl
+      API_LEVEL: '29'
+      STYLE: Community
+      SLOT: ${{ inputs.slot }}
+      ROOT: android-refimpl-app
+      UPSTREAM: zoff99/ToxAndroidRefImpl
+      REVISION: 11b2a1d6734b5d82dea4a3a1c69f32628c01acc8
+      TEST_MODULE: app
+      AVD_ABI: x86_64
+      IMAGE_TARGET: default
+      GMD_PROFILE: Nexus 6
+      AVD_PROFILE: Nexus 6
+      SDK_CHANNEL: '0'
+      AVD_FLAGS: -no-snapshot-save -skin 1080x2220 -no-window -gpu swiftshader_indirect
+        -noaudio -no-boot-anim -camera-back virtualscene -camera-front webcam0
+      AVD_DISK: ''
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          repository: zoff99/ToxAndroidRefImpl
+          ref: 11b2a1d6734b5d82dea4a3a1c69f32628c01acc8
+          persist-credentials: false
+      - name: Install Java
+        uses: actions/setup-java@v6
+        with:
+          distribution: 'temurin'
+          java-version: |
+            17
+      - name: Enable KVM group perms
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Load verification tools from the study revision
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          path: jss-tools
+          sparse-checkout: blocks
+          persist-credentials: false
+      - name: Verify upstream test sources
+        run: python3 jss-tools/blocks/identity.py
+      - name: Run instrumentation tests
+        timeout-minutes: 40
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: ${{ matrix.api-level }}
+          profile: Nexus 6
+          arch: x86_64
+          ndk: 21.0.6113669
+          cmake: 3.10.2.4988404
+          force-avd-creation: false
+          emulator-options: -no-snapshot-save -skin 1080x2220 -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back virtualscene -camera-front webcam0
+          disable-animations: true
+          disable-spellchecker: true
+          pre-emulator-launch-script: |
+            echo "Running pre emulator launch script. Printing the working directory now:"
+            pwd
+          script: |
+            (cd android-refimpl-app && ./gradlew :app:assembleDebug)
+            adb shell settings put secure immersive_mode_confirmations confirmed
+            (for seconds in 100 40 10 10 30; do sleep "$seconds"; adb shell settings put secure immersive_mode_confirmations confirmed; done) >/dev/null 2>&1 & watcher=$!; trap 'kill "$watcher" 2>/dev/null || :' EXIT; (cd android-refimpl-app && ./gradlew app:connectedAndroidTest -Pandroid.testInstrumentationRunnerArguments.class=com.zoffcc.applications.trifa.ShowMaintenanceInfo)
+            git diff --exit-code HEAD -- android-refimpl-app/app/witness.gradle android-refimpl-app/app/gradle_witness_ng.gradle
+      - name: Verify executed methods
+        if: always()
+        shell: bash
+        run: |
+          python3 jss-tools/blocks/identity.py
+          python3 jss-tools/blocks/verify.py "$PROJECT_KEY" "$ROOT/$TEST_MODULE/build/outputs/androidTest-results" evidence/cases.json
+      - name: Save study evidence
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: block-${{ env.PROJECT_KEY }}-${{ env.SLOT }}-${{ env.STYLE }}-${{ github.run_id }}
+          if-no-files-found: error
+          retention-days: 30
+          path: |
+            evidence/
+            android-refimpl-app/app/build/outputs/androidTest-results/**/*.xml

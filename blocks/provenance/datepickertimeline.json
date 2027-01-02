@@ -1,0 +1,69 @@
+{
+  "rank": 12,
+  "repo": "rafsanjani/datepickertimeline",
+  "commit": "6d5880c6a67e8df389c5705ad1c32ce8b1bfe811",
+  "workflow": ".github/workflows/android.yml",
+  "workflow_blob": "05a8c4f7d9101fdb6756f9521edf45213aea93b0",
+  "roots": {
+    "app/src/androidTest": "1899cb0a5698eae3e8b5ae335319f523a7c9895c"
+  },
+  "files": {
+    "app/src/androidTest/java/com/foreverrafs/datepickertimeline/BaseRobot.kt": "cc51bf351527fff88d4fe90973ada722e9fbd282",
+    "app/src/androidTest/java/com/foreverrafs/datepickertimeline/BaseTest.kt": "2e420a3a038b2ceaf5f1ebc0e674bd505ade0e67",
+    "app/src/androidTest/java/com/foreverrafs/datepickertimeline/DatePickerTimelineRobot.kt": "056642d4c84dbe410793e607c1b2298d682f9202",
+    "app/src/androidTest/java/com/foreverrafs/datepickertimeline/DatePickerTimelineTests.kt": "3c098bf352c73e42e0a2e63f11dadde195bea8c1"
+  },
+  "cases": [
+    "com.foreverrafs.datepickertimeline.DatePickerTimelineTests#verifyClickingOnTodayTextScrollsToToday",
+    "com.foreverrafs.datepickertimeline.DatePickerTimelineTests#verifyInvalidPastDateSelectsFirstDate",
+    "com.foreverrafs.datepickertimeline.DatePickerTimelineTests#verifyStateManipulationWorksAsExpected",
+    "com.foreverrafs.datepickertimeline.DatePickerTimelineTests#verifyTimeLineAppearsCorrectly",
+    "com.foreverrafs.datepickertimeline.DatePickerTimelineTests#verifyTodayScrollsToTodayAfterFlingingAway"
+  ],
+  "case_basis": "pinned_test_sources_and_upstream_log_count",
+  "case_count": 5,
+  "skipped_cases": [],
+  "notes": [
+    "The upstream job logs five tests started and finished. The five IDs are pinned Kotlin declarations. No upstream report artifact.",
+    "The source app uses the external version catalog at tag 2025.10.29. The upstream cleanup expression can mask a Gradle failure. Verify test output independently and preserve the Build prerequisite."
+  ],
+  "original_run": "https://github.com/rafsanjani/datepickertimeline/actions/runs/48648133720",
+  "original_job": "https://github.com/rafsanjani/datepickertimeline/actions/runs/48648133720/job/149520557107",
+  "original_job_name": "Automation",
+  "workflow_url": "https://github.com/rafsanjani/datepickertimeline/blob/6d5880c6a67e8df389c5705ad1c32ce8b1bfe811/.github/workflows/android.yml",
+  "module": "app",
+  "module_path": ":app",
+  "variant": "debug",
+  "test_runner": "androidx.test.runner.AndroidJUnitRunner",
+  "submodules": {},
+  "gradle": "8.14.9",
+  "build_files": {
+    "app/build.gradle.kts": "64e78ff5dde660b2f9410ea788ce488bf79cb69f",
+    "build.gradle.kts": "94d10e90d6c7cdbe7747f257ebc7f7f39be8b4c6",
+    "gradle/wrapper/gradle-wrapper.properties": "fe5674cf85da9d756b3908f9b39dec312fa168de",
+    "settings.gradle.kts": "14aeb7554c3fa8c7c580b025ab416250501c0837"
+  },
+  "matrix_jobs": [
+    {
+      "id": 149520557107,
+      "name": "Automation",
+      "conclusion": "success"
+    }
+  ],
+  "agp": "8.9.2",
+  "version_catalog": "io.github.rafsanjani:versions:2025.10.29",
+  "version_catalog_url": "https://github.com/rafsanjani/version-catalogs/blob/b74e6f4242ad7619d6b2e2a0bff266b2cbfec74d/gradle/libs.versions.toml",
+  "api_levels": [
+    29
+  ],
+  "reference_api": 29,
+  "abi": "x86",
+  "target": "default",
+  "jdk": "Zulu 17",
+  "namespace": "com.foreverrafs.datepickertimeline",
+  "application_id": "com.foreverrafs.datepickertimeline",
+  "test_task": "app:connectedCheck",
+  "executed_ids_reported": false,
+  "upstream_finished_count": 5,
+  "skipped_count": 0
+}
