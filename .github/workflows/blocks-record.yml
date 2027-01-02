@@ -82,7 +82,8 @@ jobs:
       github.event.workflow_run.head_repository.id == 1520753923 &&
       !startsWith(github.event.workflow_run.display_title, 'Upstream / ') &&
       !startsWith(github.event.workflow_run.display_title, 'AndBible / ') &&
-      (contains(github.event.workflow_run.display_title, ' / R1 / ') ||
+      (contains(github.event.workflow_run.display_title, ' / R1-fix') ||
+       contains(github.event.workflow_run.display_title, ' / R1 / ') ||
        contains(github.event.workflow_run.display_title, ' / R2 / ') ||
        contains(github.event.workflow_run.display_title, ' / R3 / '))
     runs-on: ubuntu-latest

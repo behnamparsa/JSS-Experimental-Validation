@@ -20,8 +20,10 @@ log="${RUNNER_TEMP:?}/$avd.log"
 test "$(uname -m)" = x86_64
 sdkmanager --install 'build-tools;37.0.0' platform-tools "platforms;android-$api" </dev/null
 sdkmanager --install emulator --channel="$SDK_CHANNEL" </dev/null
-sdkmanager --install "$image" --channel="$SDK_CHANNEL" </dev/null
-test -f "$sdk/$image_dir/system.img" || { echo "::error::Missing $image"; exit 1; }
+# The upstream emulator action handles the licence for this exact API 28 image.
+[[ "$image/$SDK_CHANNEL" == 'system-images;android-28;default;x86_64/3' ]]
+printf 'y\n' | sdkmanager --install "$image" --channel="$SDK_CHANNEL"
+test -s "$sdk/$image_dir/system.img" || { echo "::error::Missing $image"; exit 1; }
 avdmanager create avd --sdcard 100M --force -n "$avd" --package "$image" "${avd_args[@]}" <<< 'no'
 ini="$ANDROID_AVD_HOME/$avd.avd/config.ini"
 test -s "$ini"

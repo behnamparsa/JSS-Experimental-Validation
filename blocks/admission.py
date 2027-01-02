@@ -44,6 +44,15 @@ def study_slot(title):
     return match.groups() if match else None
 
 
+def correction_slot(title):
+    """A post-fix run links to the original attempt without becoming another primary slot."""
+    m = re.fullmatch(r"([a-z0-9]+) / (R1)-fix([1-9][0-9]*)-([1-9][0-9]{0,19}) / (Community|Custom|GMD)", title)
+    if m:
+        key, slot, revision, original, style = m.groups()
+        return (key, slot, style), original, int(revision)
+    return None
+
+
 def index(plan, data, registry=None):
     known = {cell for _, _, cells in schedule(plan) for cell in cells}
     by_id = {} if registry is None else {r["run_id"]:r for r in rows(registry)}
@@ -79,11 +88,14 @@ def next_runs(plan, data, registry, runs):
     local_paths = {f".github/workflows/{p['name']}-{s}.yml" for p in plan.values()
                    for s in p["styles"] if s != "Firebase"}
     pending, found, recent = [], {}, set()
+    corrections = set()
+    registered = {r["run_id"] for r in rows(registry)} if registry else set()
     for r in runs:
         title, rid = r["display_title"], str(r["id"])
         require(rid not in recent, "Inconsistent API pagination")
         recent.add(rid)
-        cell = study_slot(title)
+        fix = correction_slot(title)
+        cell = fix[0] if fix else study_slot(title)
         if cell is None:
             # A malformed measurement must never be offered as an unused slot.
             if not re.fullmatch(r"(?:Blocks / )?[a-z0-9]+ / check / Firebase", title):
@@ -95,12 +107,21 @@ def next_runs(plan, data, registry, runs):
             if r["status"] != "completed":
                 pending.append(rid)
             continue
-        require(cell in known and cell not in found, "Unknown or repeated dispatch " + title)
+        require(cell in known and (fix or cell not in found), "Unknown or repeated dispatch " + title)
         p = plan[cell[0]]
         wf = "andbible-study-firebase" if cell[2] == "Firebase" else p["name"]+"-"+cell[2]
         require(r["head_branch"] == "main" and r["event"] == "workflow_dispatch" and r["run_attempt"] == 1
                 and r["path"] == ".github/workflows/"+wf+".yml" and r["actor"]["id"] == 66279475,
                 "Check workflow provenance " + rid)
+        if fix:
+            original = seen.get(cell, {})
+            require(fix not in corrections and rid not in registered and
+                    original.get("run_id") == fix[1] and original["retained"] == "false",
+                    "Invalid or repeated correction " + title)
+            corrections.add(fix)
+            if r["status"] != "completed":
+                pending.append(rid)
+            continue
         found[cell] = rid
         if cell in seen:
             require(seen[cell]["run_id"] == rid and r["status"] == "completed" and

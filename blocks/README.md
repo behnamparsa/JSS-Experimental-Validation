@@ -18,6 +18,18 @@ The first three projects have an earlier record in this repository. This series 
 
 [Plan and exclusions](plan.json) records eligible styles, source links, API level, variant, module and order by repetition. [Deferred projects](deferred.json) lists ranks 24–26. Unsupported styles remain missing. Limit four-style comparisons to projects with comparable evidence. The Firebase ARM device differs from the local x86 and x86_64 emulators.
 
+## Post-fix checks
+
+A full workflow dispatched after a setup fix uses a separate choice such as
+`R1-fix1-53314131973`. The last number identifies the excluded original run.
+The new run uses the same R1 project, source revision, workload and verification
+steps. GitHub assigns a new run ID. The recorder checks the original audit and
+writes a separate [correction record](../data/blocks/corrections) with the
+job and step times, artifact digests, and verified telemetry when available.
+Compare these runs separately. They never replace a first attempt, change
+the 204-attempt denominator, or enter the primary registry. Normal admission
+never proposes a correction.
+
 ## Reproduction and limitations
 
 The unit of reproduction is the selected instrumentation job and its workload at a pinned upstream commit. [Provenance](provenance) contains the workflow blob, reference job, test source hashes, method reference and unified differences for each project. Select one upstream matrix entry and preserve the test files and filters. Project workflows keep applicable setup and build steps, isolate credentials and adapt triggering, device setup, test entry points and evidence collection. Some also retain upstream non-instrumentation work. The files do not reproduce every trigger, unrelated job or matrix entry.

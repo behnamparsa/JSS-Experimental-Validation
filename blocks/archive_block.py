@@ -6,7 +6,7 @@ import io, json, os, re, sys, time
 HERE=Path(__file__).resolve().parent
 sys.path[:0]=[str(HERE),str(HERE.parent/"experiment")]
 from retain import make_record, REPOSITORY
-from admission import progress, study_slot
+from admission import progress, study_slot, correction_slot
 from registry_feed import append_csv, read_text, rest, REGISTRY, require
 
 INDEX="data/blocks/run_index.csv"
@@ -34,7 +34,8 @@ def collect(rid):
         and r['head_branch']=='main' and r['event']=='workflow_dispatch' and r['status']=='completed'
         and all(r[k]['id']==1520753923 and r[k]['full_name']==REPOSITORY for k in ['repository','head_repository']),
         "Unexpected source")
-    cell = study_slot(r['display_title'])
+    fix = correction_slot(r['display_title'])
+    cell = fix[0] if fix else study_slot(r['display_title'])
     plan = json.loads((HERE/'plan.json').read_text())
     require(cell is not None and cell[0] in plan, "Unexpected study title")
     key,slot,style = cell
@@ -56,6 +57,24 @@ def collect(rid):
              workflow_result=r['conclusion'],retained=str(row is not None).lower(),
              started_at=r['run_started_at'],waiting_s=timing.get('before_job_s'),job_span_s=timing.get('job_s'),
              invocation_s=timing.get('by_api',{}).get(str(entry['api']),{}).get('window_s'),audit_file=dest)
+    if fix:
+        original, revision = fix[1:]
+        source = f'data/blocks/{key}/{original}.json'
+        previous = json.loads(read_text(source,r['head_sha']) or '{}')
+        require(previous.get('include_in_measured_repetitions') is False
+                and previous['run']['id']==int(original) and previous['project']==key
+                and previous['repetition']==slot and previous['style']==style
+                and previous['source_commit']==entry['commit']
+                and previous['run']['path']==r['path'], 'Wrong correction target')
+        idx.update(retained='false',audit_file=f'data/blocks/corrections/{key}/{rid}.json')
+        audit.update(phase='correction',include_in_measured_repetitions=False,
+                     original_run_id=original,original_audit=source,correction_revision=revision,
+                     verification_passed=row is not None)
+        if telemetry:
+            telemetry.update(phase='correction',include_in_measured_repetitions=False,
+                             in_historical_dataset=False,original_run_id=original)
+            audit['telemetry']=telemetry
+        return idx,audit,None,None
     if row:
         telemetry.update(registry=row,in_historical_dataset=False,
             inclusion=dict(scope='within-project',technical_review='CI verification passed',
@@ -72,8 +91,12 @@ def publish(data):
         print("Already recorded",idx['run_id'])
         return True
     def dump(x):return json.dumps(x,indent=2,allow_nan=False)+'\n'
-    files={dest:dump(audit),INDEX:add_line(read_text(INDEX,parent),idx)}
-    files["data/blocks/progress.md"]=progress(json.loads(read_text("blocks/plan.json",parent)),files[INDEX])
+    files={dest:dump(audit)}
+    if audit.get("phase") == "correction":
+        require(row is None and not audit["include_in_measured_repetitions"], "Corrections are separate")
+    else:
+        files[INDEX]=add_line(read_text(INDEX,parent),idx)
+        files["data/blocks/progress.md"]=progress(json.loads(read_text("blocks/plan.json",parent)),files[INDEX])
     if row:
         require(read_text(row['telemetry_path'],parent) is None,"Existing telemetry")
         files[REGISTRY]=append_csv(read_text(REGISTRY,parent),row)
@@ -82,6 +105,8 @@ def publish(data):
     items=[dict(path=k,mode='100644',type='blob',content=v) for k,v in files.items()]
     sha=rest("POST","git/trees",dict(base_tree=tree,tree=items),(201,))['sha']
     message=("Retain verified study run " if row else "Archive study attempt ")+idx['run_id']
+    if audit.get("phase") == "correction":
+        message=f"Archive correction {idx['run_id']} for original run {audit['original_run_id']}"
     commit=rest("POST","git/commits",dict(tree=sha,parents=[parent],message=message),(201,))['sha']
     if rest('GET','git/ref/heads/main')['object']['sha']!=parent:
         return False
