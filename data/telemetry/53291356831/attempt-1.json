@@ -1,0 +1,290 @@
+{
+  "schema_version": 3,
+  "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+  "source_repository": "Tommy-Geenexus/exif-eraser",
+  "source_commit": "d4db3783adcc879039d8747afba706fd5932d811",
+  "style": "Community",
+  "phase": "study",
+  "repetition": "R3",
+  "include_in_measured_repetitions": true,
+  "attempt_api_url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/runs/53291356831/attempts/1",
+  "jobs_api_url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/runs/53291356831/attempts/1/jobs",
+  "run": {
+    "id": 53291356831,
+    "workflow_id": 477411708,
+    "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53291356831",
+    "head_sha": "919b084affdb59dc717f2ee3b951d0ab8baf062c",
+    "head_branch": "main",
+    "event": "workflow_dispatch",
+    "run_number": 3,
+    "run_attempt": 1,
+    "name": "exiferaser / R3 / Community",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2027-01-02T11:32:01Z",
+    "run_started_at": "2027-01-02T11:32:01Z",
+    "updated_at": "2027-01-02T11:56:36Z",
+    "path": ".github/workflows/ExifEraser-Community.yml",
+    "display_title": "exiferaser / R3 / Community"
+  },
+  "jobs": [
+    {
+      "id": 165043647542,
+      "name": "instrumentation-tests (29)",
+      "run_id": 53291356831,
+      "run_attempt": 1,
+      "head_sha": "919b084affdb59dc717f2ee3b951d0ab8baf062c",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T11:54:21Z",
+      "started_at": "2027-01-02T11:54:23Z",
+      "completed_at": "2027-01-02T11:56:35Z",
+      "duration_s": 132,
+      "created_to_start_s": 2,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:54:23Z",
+          "completed_at": "2027-01-02T11:54:26Z",
+          "duration_s": 3
+        },
+        {
+          "number": 2,
+          "name": "Checkout code",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:54:26Z",
+          "completed_at": "2027-01-02T11:54:26Z",
+          "duration_s": 0
+        },
+        {
+          "number": 3,
+          "name": "Setup JDK 17",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:54:26Z",
+          "completed_at": "2027-01-02T11:54:31Z",
+          "duration_s": 5
+        },
+        {
+          "number": 4,
+          "name": "Enable KVM",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:54:31Z",
+          "completed_at": "2027-01-02T11:54:31Z",
+          "duration_s": 0
+        },
+        {
+          "number": 5,
+          "name": "Gradle cache",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:54:31Z",
+          "completed_at": "2027-01-02T11:54:53Z",
+          "duration_s": 22
+        },
+        {
+          "number": 6,
+          "name": "Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:54:53Z",
+          "completed_at": "2027-01-02T11:54:55Z",
+          "duration_s": 2
+        },
+        {
+          "number": 7,
+          "name": "Verify upstream test sources",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:54:55Z",
+          "completed_at": "2027-01-02T11:54:55Z",
+          "duration_s": 0
+        },
+        {
+          "number": 8,
+          "name": "Run instrumentation tests",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:54:55Z",
+          "completed_at": "2027-01-02T11:56:23Z",
+          "duration_s": 88
+        },
+        {
+          "number": 9,
+          "name": "Verify executed methods",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:56:23Z",
+          "completed_at": "2027-01-02T11:56:23Z",
+          "duration_s": 0
+        },
+        {
+          "number": 10,
+          "name": "Save study evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:56:23Z",
+          "completed_at": "2027-01-02T11:56:24Z",
+          "duration_s": 1
+        },
+        {
+          "number": 17,
+          "name": "Post Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:56:24Z",
+          "completed_at": "2027-01-02T11:56:24Z",
+          "duration_s": 0
+        },
+        {
+          "number": 18,
+          "name": "Post Gradle cache",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:56:24Z",
+          "completed_at": "2027-01-02T11:56:34Z",
+          "duration_s": 10
+        },
+        {
+          "number": 19,
+          "name": "Post Setup JDK 17",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:56:34Z",
+          "completed_at": "2027-01-02T11:56:34Z",
+          "duration_s": 0
+        },
+        {
+          "number": 20,
+          "name": "Post Checkout code",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:56:34Z",
+          "completed_at": "2027-01-02T11:56:34Z",
+          "duration_s": 0
+        },
+        {
+          "number": 21,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T11:56:34Z",
+          "completed_at": "2027-01-02T11:56:34Z",
+          "duration_s": 0
+        }
+      ],
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53291356831/job/165043647542"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 18463614802,
+      "name": "block-exiferaser-R3-Community-53291356831",
+      "digest": "sha256:61ce0ce9b3f5d9e815c8170138380be959525b7af81754973bdac170b96c6b32",
+      "size_in_bytes": 1680,
+      "created_at": "2027-01-02T11:56:24Z",
+      "expires_at": "2027-02-01T11:56:23Z",
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53291356831/artifacts/18463614802"
+    }
+  ],
+  "configuration": {
+    "key": "exiferaser",
+    "root": ".",
+    "module": "app",
+    "variant": "Debug",
+    "workflow_blob": "5e0224a2fed157e9c6162070aba2120dfc130f5c",
+    "api_levels": [
+      "29"
+    ],
+    "upstream_workflow": "https://github.com/Tommy-Geenexus/exif-eraser/blob/d4db3783adcc879039d8747afba706fd5932d811/.github/workflows/tests_instrumented.yml",
+    "workflow_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/blob/919b084affdb59dc717f2ee3b951d0ab8baf062c/.github/workflows/ExifEraser-Community.yml"
+  },
+  "timing": {
+    "created_to_start_s": 0,
+    "run_s": 1475,
+    "before_job_s": 1342,
+    "job_s": 132,
+    "after_job_s": 1
+  },
+  "instrumentation": {
+    "job_ids": [
+      165043647542
+    ],
+    "by_api": {
+      "29": {
+        "preparation_job_id": 165043647542,
+        "invocation_job_id": 165043647542,
+        "invocation_job_s": 132,
+        "api_job_span_s": 132,
+        "api_job_pre_s": 32,
+        "api_job_post_s": 12,
+        "pre_s": 1374,
+        "window_s": 88,
+        "post_s": 13,
+        "within_job_pre_s": 32,
+        "within_job_post_s": 12,
+        "assembly_s": null,
+        "handoff_s": null,
+        "implementation_s": null,
+        "invocation_start": {
+          "job_id": 165043647542,
+          "step_number": 8,
+          "at": "2027-01-02T11:54:55Z"
+        },
+        "invocation_end": {
+          "job_id": 165043647542,
+          "step_number": 8,
+          "at": "2027-01-02T11:56:23Z"
+        },
+        "artifact_ids": [
+          18463614802
+        ]
+      }
+    }
+  },
+  "test_report": {
+    "basis": "Successful source and method verification steps and artifact metadata",
+    "artifact_contents_reviewed_by_collector": false
+  },
+  "registry": {
+    "source_repository": "Tommy-Geenexus/exif-eraser",
+    "style": "Community",
+    "phase": "study",
+    "repetition": "R3",
+    "include_in_measured_repetitions": "true",
+    "run_id": "53291356831",
+    "run_attempt": "1",
+    "run_conclusion": "success",
+    "run_started_at": "2027-01-02T11:32:01Z",
+    "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+    "workflow_id": "477411708",
+    "workflow_path": ".github/workflows/ExifEraser-Community.yml",
+    "workflow_commit": "919b084affdb59dc717f2ee3b951d0ab8baf062c",
+    "source_commit": "d4db3783adcc879039d8747afba706fd5932d811",
+    "event": "workflow_dispatch",
+    "job_id": "165043647542",
+    "artifact_id": "18463614802",
+    "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53291356831",
+    "telemetry_path": "data/telemetry/53291356831/attempt-1.json"
+  },
+  "in_historical_dataset": false,
+  "inclusion": {
+    "scope": "within-project",
+    "technical_review": "CI verification passed",
+    "in_historical_dataset": false,
+    "pooled_inference": "pending study review"
+  },
+  "provenance": {
+    "series": "blocks-v1",
+    "block": 3,
+    "source_job": "https://github.com/Tommy-Geenexus/exif-eraser/actions/runs/44060988269/job/133962500826",
+    "case_basis": "pinned_test_sources_and_upstream_log_count",
+    "expected_methods": 5,
+    "audit": "data/blocks/exiferaser/53291356831.json"
+  }
+}
