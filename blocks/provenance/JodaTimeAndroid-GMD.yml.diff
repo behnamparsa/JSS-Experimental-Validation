@@ -3,7 +3,7 @@
 @@ -1,42 +1,92 @@
 -name: Android CI
 +name: JodaTimeAndroid - GMD
-+run-name: Blocks / jodatimeandroid / ${{ inputs.slot }} / GMD
++run-name: jodatimeandroid / ${{ inputs.slot }} / GMD
  
  on:
 -  push:

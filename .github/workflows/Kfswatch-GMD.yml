@@ -1,5 +1,5 @@
 name: Kfswatch - GMD
-run-name: Blocks / kfswatch / ${{ inputs.slot }} / GMD
+run-name: kfswatch / ${{ inputs.slot }} / GMD
 
 on:
   workflow_dispatch:

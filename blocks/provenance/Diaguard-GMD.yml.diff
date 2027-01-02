@@ -3,7 +3,7 @@
 @@ -1,18 +1,26 @@
 -name: verify
 +name: Diaguard - GMD
-+run-name: Blocks / diaguard / ${{ inputs.slot }} / GMD
++run-name: diaguard / ${{ inputs.slot }} / GMD
  
  on:
 -  push:

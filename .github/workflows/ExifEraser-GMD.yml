@@ -1,5 +1,5 @@
 name: ExifEraser - GMD
-run-name: Blocks / exiferaser / ${{ inputs.slot }} / GMD
+run-name: exiferaser / ${{ inputs.slot }} / GMD
 
 on:
   workflow_dispatch:

@@ -1,5 +1,5 @@
 name: PersianCalendar - Custom
-run-name: Blocks / persiancalendar / ${{ inputs.slot }} / Custom
+run-name: persiancalendar / ${{ inputs.slot }} / Custom
 
 on:
   workflow_dispatch:

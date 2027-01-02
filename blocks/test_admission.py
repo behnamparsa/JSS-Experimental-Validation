@@ -1,7 +1,7 @@
 """Check batch boundaries, individual admissions and registry consistency."""
 import unittest
 import json
-from admission import HERE, index, next_runs, progress, schedule
+from admission import HERE, index, next_runs, progress, schedule, study_slot
 
 PLAN = json.loads((HERE/"plan.json").read_text())
 HEADER = "block,project,slot,style,run_id,workflow_result,retained\n"
@@ -16,6 +16,36 @@ def run(cell, i, end=True):
                 path=".github/workflows/"+filename+".yml")
 
 class Admission(unittest.TestCase):
+    def test_mixed_title_history(self):
+        for _, _, cells in schedule(PLAN):
+            for cell in cells:
+                for prefix in ("Blocks / ", ""):
+                    self.assertEqual(study_slot(prefix + " / ".join(cell)), cell)
+        _, _, cells = next(schedule(PLAN))
+        old = run(cells[0], 101)
+        current = dict(old, id=102, display_title=" / ".join(cells[0]))
+        self.assertEqual(next_runs(PLAN, HEADER, REG, [current])["wait_for"], ["102"])
+        with self.assertRaisesRegex(ValueError, "repeated dispatch"):
+            next_runs(PLAN, HEADER, REG, [old, current])
+        data = HEADER + "1," + ",".join(cells[0]) + ",102,failure,false\n"
+        self.assertEqual(next_runs(PLAN, data, REG, [current])["candidates"], cells[1:])
+        for bad in ("Blocks / Blocks / " + current["display_title"], "invalid",
+                    "persiancalendar / R4 / Custom", "twire / R1 / Unknown"):
+            with self.assertRaises(ValueError):
+                next_runs(PLAN, HEADER, REG, [dict(current, display_title=bad)])
+        with self.assertRaisesRegex(ValueError, "provenance"):
+            next_runs(PLAN, HEADER, REG, [dict(current, path=run(cells[1], 200)["path"])])
+
+    def test_shared_launcher(self):
+        _, _, cells = next(schedule(PLAN))
+        item = run(("persiancalendar", "R1", "Firebase"), 301)
+        for title in ("persiancalendar / check / Firebase", "Blocks / twire / check / Firebase",
+                      "Upstream / migration / R1 / Firebase", "AndBible / Firebase / R1"):
+            skipped = dict(item, display_title=title)
+            self.assertEqual(next_runs(PLAN, HEADER, REG, [skipped])["candidates"], cells)
+        with self.assertRaises(ValueError):
+            next_runs(PLAN, HEADER, REG, [dict(item, display_title="JSS - Firebase")])
+
     def test_full_series(self):
         data, runs = HEADER, []
         for b, s, cells in schedule(PLAN):

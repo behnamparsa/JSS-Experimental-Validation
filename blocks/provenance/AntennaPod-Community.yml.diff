@@ -3,7 +3,7 @@
 @@ -1,126 +1,52 @@
 -name: Checks
 +name: AntennaPod - Community
-+run-name: Blocks / antennapod / ${{ inputs.slot }} / Community
++run-name: antennapod / ${{ inputs.slot }} / Community
  
  on:
 -  pull_request:

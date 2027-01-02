@@ -3,7 +3,7 @@
 @@ -1,33 +1,39 @@
 -name: CI
 +name: Twire - Custom
-+run-name: Blocks / twire / ${{ inputs.slot }} / Custom
++run-name: twire / ${{ inputs.slot }} / Custom
  
  on:
    workflow_dispatch:

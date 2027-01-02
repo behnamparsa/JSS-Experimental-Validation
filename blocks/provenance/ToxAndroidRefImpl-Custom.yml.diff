@@ -3,7 +3,7 @@
 @@ -1,18 +1,22 @@
 -name: Linux Info Tests
 +name: ToxAndroidRefImpl - Custom
-+run-name: Blocks / toxandroidrefimpl / ${{ inputs.slot }} / Custom
++run-name: toxandroidrefimpl / ${{ inputs.slot }} / Custom
 +
  on:
 -  push:

@@ -3,7 +3,7 @@
 @@ -1,22 +1,56 @@
 -name: Build and test
 +name: Transportr - GMD
-+run-name: Blocks / transportr / ${{ inputs.slot }} / GMD
++run-name: transportr / ${{ inputs.slot }} / GMD
  
  on:
 -  push:

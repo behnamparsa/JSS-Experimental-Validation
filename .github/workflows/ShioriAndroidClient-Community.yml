@@ -1,5 +1,5 @@
 name: ShioriAndroidClient - Community
-run-name: Blocks / shioriandroidclient / ${{ inputs.slot }} / Community
+run-name: shioriandroidclient / ${{ inputs.slot }} / Community
 
 on:
   workflow_dispatch:

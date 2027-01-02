@@ -3,7 +3,7 @@
 @@ -1,79 +1,112 @@
 -name: Android CI
 +name: DatePickerTimeline - GMD
-+run-name: Blocks / datepickertimeline / ${{ inputs.slot }} / GMD
++run-name: datepickertimeline / ${{ inputs.slot }} / GMD
  
  on:
 -  push:

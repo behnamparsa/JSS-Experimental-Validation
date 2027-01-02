@@ -3,7 +3,7 @@
 @@ -1,125 +1,108 @@
 -name: Build & Test
 +name: Kfswatch - Custom
-+run-name: Blocks / kfswatch / ${{ inputs.slot }} / Custom
++run-name: kfswatch / ${{ inputs.slot }} / Custom
 +
  on:
 -  push:

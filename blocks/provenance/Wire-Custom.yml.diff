@@ -3,7 +3,7 @@
 @@ -1,200 +1,52 @@
 -name: build
 +name: Wire - Custom
-+run-name: Blocks / wire / ${{ inputs.slot }} / Custom
++run-name: wire / ${{ inputs.slot }} / Custom
  
  on:
 -  pull_request: {}

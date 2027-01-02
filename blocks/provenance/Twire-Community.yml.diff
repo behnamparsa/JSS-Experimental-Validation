@@ -3,7 +3,7 @@
 @@ -1,33 +1,39 @@
 -name: CI
 +name: Twire - Community
-+run-name: Blocks / twire / ${{ inputs.slot }} / Community
++run-name: twire / ${{ inputs.slot }} / Community
  
  on:
    workflow_dispatch:

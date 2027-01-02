@@ -1,5 +1,5 @@
 name: Geto - Community
-run-name: Blocks / geto / ${{ inputs.slot }} / Community
+run-name: geto / ${{ inputs.slot }} / Community
 
 on:
   workflow_dispatch:

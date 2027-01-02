@@ -3,7 +3,7 @@
 @@ -1,23 +1,56 @@
 -name: Android connectedCheck
 +name: BlueLineConsole - Custom
-+run-name: Blocks / bluelineconsole / ${{ inputs.slot }} / Custom
++run-name: bluelineconsole / ${{ inputs.slot }} / Custom
  
  on:
 -  push:

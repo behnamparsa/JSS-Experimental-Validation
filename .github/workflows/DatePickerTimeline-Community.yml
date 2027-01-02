@@ -1,5 +1,5 @@
 name: DatePickerTimeline - Community
-run-name: Blocks / datepickertimeline / ${{ inputs.slot }} / Community
+run-name: datepickertimeline / ${{ inputs.slot }} / Community
 
 on:
   workflow_dispatch:

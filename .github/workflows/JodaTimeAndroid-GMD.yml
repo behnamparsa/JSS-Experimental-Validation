@@ -1,5 +1,5 @@
 name: JodaTimeAndroid - GMD
-run-name: Blocks / jodatimeandroid / ${{ inputs.slot }} / GMD
+run-name: jodatimeandroid / ${{ inputs.slot }} / GMD
 
 on:
   workflow_dispatch:

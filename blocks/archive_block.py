@@ -6,7 +6,7 @@ import io, json, os, re, sys, time
 HERE=Path(__file__).resolve().parent
 sys.path[:0]=[str(HERE),str(HERE.parent/"experiment")]
 from retain import make_record, REPOSITORY
-from admission import progress
+from admission import progress, study_slot
 from registry_feed import append_csv, read_text, rest, REGISTRY, require
 
 INDEX="data/blocks/run_index.csv"
@@ -34,8 +34,11 @@ def collect(rid):
         and r['head_branch']=='main' and r['event']=='workflow_dispatch' and r['status']=='completed'
         and all(r[k]['id']==1520753923 and r[k]['full_name']==REPOSITORY for k in ['repository','head_repository']),
         "Unexpected source")
-    key,slot,style=re.fullmatch(r'Blocks / ([a-z0-9]+) / (R[123]) / (Community|Custom|GMD|Firebase)',r['display_title']).groups()
-    entry=json.loads((HERE/'plan.json').read_text())[key]
+    cell = study_slot(r['display_title'])
+    plan = json.loads((HERE/'plan.json').read_text())
+    require(cell is not None and cell[0] in plan, "Unexpected study title")
+    key,slot,style = cell
+    entry = plan[key]
     workflow='andbible-study-firebase.yml' if style=='Firebase' else entry['name']+'-'+style+'.yml'
     require(r['path']=='.github/workflows/'+workflow and style in entry['styles'],"Workflow not in plan")
     old=json.loads(read_text('blocks/plan.json',r['head_sha']))[key]

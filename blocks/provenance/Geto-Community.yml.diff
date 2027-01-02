@@ -3,7 +3,7 @@
 @@ -1,121 +1,72 @@
 -name: Build
 +name: Geto - Community
-+run-name: Blocks / geto / ${{ inputs.slot }} / Community
++run-name: geto / ${{ inputs.slot }} / Community
  
  on:
 -  push:

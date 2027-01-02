@@ -1,5 +1,5 @@
 name: JodaTimeAndroid - Community
-run-name: Blocks / jodatimeandroid / ${{ inputs.slot }} / Community
+run-name: jodatimeandroid / ${{ inputs.slot }} / Community
 
 on:
   workflow_dispatch:

@@ -3,7 +3,7 @@
 @@ -1,22 +1,56 @@
 -name: Build and test
 +name: Transportr - Custom
-+run-name: Blocks / transportr / ${{ inputs.slot }} / Custom
++run-name: transportr / ${{ inputs.slot }} / Custom
  
  on:
 -  push:

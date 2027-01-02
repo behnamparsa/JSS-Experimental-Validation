@@ -3,7 +3,7 @@
 @@ -1,42 +1,95 @@
 -name: Android CI
 +name: JodaTimeAndroid - Custom
-+run-name: Blocks / jodatimeandroid / ${{ inputs.slot }} / Custom
++run-name: jodatimeandroid / ${{ inputs.slot }} / Custom
  
  on:
 -  push:

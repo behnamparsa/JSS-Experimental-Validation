@@ -3,7 +3,7 @@
 @@ -1,120 +1,56 @@
 -name: Android Main CI
 +name: AmazeFileManager - GMD
-+run-name: Blocks / amazefilemanager / ${{ inputs.slot }} / GMD
++run-name: amazefilemanager / ${{ inputs.slot }} / GMD
  
  on:
 -  push:

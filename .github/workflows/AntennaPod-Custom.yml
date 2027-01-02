@@ -1,5 +1,5 @@
 name: AntennaPod - Custom
-run-name: Blocks / antennapod / ${{ inputs.slot }} / Custom
+run-name: antennapod / ${{ inputs.slot }} / Custom
 
 on:
   workflow_dispatch:

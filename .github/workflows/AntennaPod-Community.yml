@@ -1,5 +1,5 @@
 name: AntennaPod - Community
-run-name: Blocks / antennapod / ${{ inputs.slot }} / Community
+run-name: antennapod / ${{ inputs.slot }} / Community
 
 on:
   workflow_dispatch:

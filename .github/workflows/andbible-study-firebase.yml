@@ -1,5 +1,5 @@
 name: JSS - Firebase
-run-name: ${{ inputs.study_project == 'andbible' && format('AndBible / Firebase / {0}', inputs.slot) || ((inputs.study_project == 'migration' || inputs.study_project == 'aegis') && format('Upstream / {0} / {1} / Firebase', inputs.study_project, inputs.slot)) || format('Blocks / {0} / {1} / Firebase', inputs.study_project, inputs.slot) }}
+run-name: ${{ inputs.study_project == 'andbible' && format('AndBible / Firebase / {0}', inputs.slot) || ((inputs.study_project == 'migration' || inputs.study_project == 'aegis') && format('Upstream / {0} / {1} / Firebase', inputs.study_project, inputs.slot)) || format('{0} / {1} / Firebase', inputs.study_project, inputs.slot) }}
 
 on:
   workflow_dispatch:

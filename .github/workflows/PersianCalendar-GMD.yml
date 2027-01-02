@@ -1,5 +1,5 @@
 name: PersianCalendar - GMD
-run-name: Blocks / persiancalendar / ${{ inputs.slot }} / GMD
+run-name: persiancalendar / ${{ inputs.slot }} / GMD
 
 on:
   workflow_dispatch:

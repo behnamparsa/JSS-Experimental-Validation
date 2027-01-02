@@ -1,5 +1,5 @@
 name: AmazeFileManager - Custom
-run-name: Blocks / amazefilemanager / ${{ inputs.slot }} / Custom
+run-name: amazefilemanager / ${{ inputs.slot }} / Custom
 
 on:
   workflow_dispatch:

@@ -3,7 +3,7 @@
 @@ -1,200 +1,52 @@
 -name: build
 +name: Wire - Community
-+run-name: Blocks / wire / ${{ inputs.slot }} / Community
++run-name: wire / ${{ inputs.slot }} / Community
  
  on:
 -  pull_request: {}

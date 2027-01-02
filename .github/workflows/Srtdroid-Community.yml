@@ -1,5 +1,5 @@
 name: Srtdroid - Community
-run-name: Blocks / srtdroid / ${{ inputs.slot }} / Community
+run-name: srtdroid / ${{ inputs.slot }} / Community
 
 on:
   workflow_dispatch:

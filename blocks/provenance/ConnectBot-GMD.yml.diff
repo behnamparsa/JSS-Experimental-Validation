@@ -3,7 +3,7 @@
 @@ -1,483 +1,109 @@
 -name: CI Build
 +name: ConnectBot - GMD
-+run-name: Blocks / connectbot / ${{ inputs.slot }} / GMD
++run-name: connectbot / ${{ inputs.slot }} / GMD
  
  on:
 -  workflow_call:

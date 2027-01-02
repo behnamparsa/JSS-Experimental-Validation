@@ -3,7 +3,7 @@
 @@ -1,55 +1,87 @@
 -name: Android CI
 +name: DatePickerTimeline - Community
-+run-name: Blocks / datepickertimeline / ${{ inputs.slot }} / Community
++run-name: datepickertimeline / ${{ inputs.slot }} / Community
  
  on:
 -  push:

@@ -3,7 +3,7 @@
 @@ -1,21 +1,50 @@
 -name: Android CI
 +name: ShioriAndroidClient - Community
-+run-name: Blocks / shioriandroidclient / ${{ inputs.slot }} / Community
++run-name: shioriandroidclient / ${{ inputs.slot }} / Community
  
  on:
 -  push:

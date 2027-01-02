@@ -3,7 +3,7 @@
 @@ -1,12 +1,26 @@
 -name: Instrumentation Tests
 +name: ExifEraser - GMD
-+run-name: Blocks / exiferaser / ${{ inputs.slot }} / GMD
++run-name: exiferaser / ${{ inputs.slot }} / GMD
 +
  on:
 -  push:

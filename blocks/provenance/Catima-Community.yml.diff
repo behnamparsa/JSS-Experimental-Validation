@@ -3,7 +3,7 @@
 @@ -1,34 +1,55 @@
 -name: Android CI
 +name: Catima - Community
-+run-name: Blocks / catima / ${{ inputs.slot }} / Community
++run-name: catima / ${{ inputs.slot }} / Community
 +
  on:
    workflow_dispatch:

@@ -1,5 +1,5 @@
 name: ExifEraser - Custom
-run-name: Blocks / exiferaser / ${{ inputs.slot }} / Custom
+run-name: exiferaser / ${{ inputs.slot }} / Custom
 
 on:
   workflow_dispatch:

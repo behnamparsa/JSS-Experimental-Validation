@@ -1,5 +1,5 @@
 name: Diaguard - Community
-run-name: Blocks / diaguard / ${{ inputs.slot }} / Community
+run-name: diaguard / ${{ inputs.slot }} / Community
 
 on:
   workflow_dispatch:

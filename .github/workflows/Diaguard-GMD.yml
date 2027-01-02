@@ -1,5 +1,5 @@
 name: Diaguard - GMD
-run-name: Blocks / diaguard / ${{ inputs.slot }} / GMD
+run-name: diaguard / ${{ inputs.slot }} / GMD
 
 on:
   workflow_dispatch:

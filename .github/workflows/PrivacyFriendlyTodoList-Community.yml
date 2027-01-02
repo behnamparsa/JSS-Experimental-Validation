@@ -1,5 +1,5 @@
 name: PrivacyFriendlyTodoList - Community
-run-name: Blocks / privacyfriendlytodolist / ${{ inputs.slot }} / Community
+run-name: privacyfriendlytodolist / ${{ inputs.slot }} / Community
 
 on:
   workflow_dispatch:

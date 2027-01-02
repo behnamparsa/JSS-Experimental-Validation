@@ -3,7 +3,7 @@
 @@ -1,21 +1,50 @@
 -name: Android CI
 +name: ShioriAndroidClient - Custom
-+run-name: Blocks / shioriandroidclient / ${{ inputs.slot }} / Custom
++run-name: shioriandroidclient / ${{ inputs.slot }} / Custom
  
  on:
 -  push:

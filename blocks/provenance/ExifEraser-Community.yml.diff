@@ -3,7 +3,7 @@
 @@ -1,12 +1,26 @@
 -name: Instrumentation Tests
 +name: ExifEraser - Community
-+run-name: Blocks / exiferaser / ${{ inputs.slot }} / Community
++run-name: exiferaser / ${{ inputs.slot }} / Community
 +
  on:
 -  push:

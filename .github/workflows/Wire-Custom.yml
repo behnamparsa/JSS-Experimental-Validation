@@ -1,5 +1,5 @@
 name: Wire - Custom
-run-name: Blocks / wire / ${{ inputs.slot }} / Custom
+run-name: wire / ${{ inputs.slot }} / Custom
 
 on:
   workflow_dispatch:

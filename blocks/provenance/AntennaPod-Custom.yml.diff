@@ -3,7 +3,7 @@
 @@ -1,126 +1,52 @@
 -name: Checks
 +name: AntennaPod - Custom
-+run-name: Blocks / antennapod / ${{ inputs.slot }} / Custom
++run-name: antennapod / ${{ inputs.slot }} / Custom
  
  on:
 -  pull_request:

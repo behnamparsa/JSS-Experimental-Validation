@@ -3,7 +3,7 @@
 @@ -1,34 +1,55 @@
 -name: Android CI
 +name: Catima - GMD
-+run-name: Blocks / catima / ${{ inputs.slot }} / GMD
++run-name: catima / ${{ inputs.slot }} / GMD
 +
  on:
    workflow_dispatch:

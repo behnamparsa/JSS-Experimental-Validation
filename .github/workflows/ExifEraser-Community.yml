@@ -1,5 +1,5 @@
 name: ExifEraser - Community
-run-name: Blocks / exiferaser / ${{ inputs.slot }} / Community
+run-name: exiferaser / ${{ inputs.slot }} / Community
 
 on:
   workflow_dispatch:

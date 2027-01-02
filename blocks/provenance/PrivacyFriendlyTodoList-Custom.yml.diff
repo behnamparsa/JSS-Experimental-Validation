@@ -4,7 +4,7 @@
 -name: Android Emulator Tests
 -on: [ push, pull_request ]
 +name: PrivacyFriendlyTodoList - Custom
-+run-name: Blocks / privacyfriendlytodolist / ${{ inputs.slot }} / Custom
++run-name: privacyfriendlytodolist / ${{ inputs.slot }} / Custom
 +
 +on:
 +  workflow_dispatch:

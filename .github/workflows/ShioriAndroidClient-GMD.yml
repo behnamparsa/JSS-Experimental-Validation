@@ -1,5 +1,5 @@
 name: ShioriAndroidClient - GMD
-run-name: Blocks / shioriandroidclient / ${{ inputs.slot }} / GMD
+run-name: shioriandroidclient / ${{ inputs.slot }} / GMD
 
 on:
   workflow_dispatch:

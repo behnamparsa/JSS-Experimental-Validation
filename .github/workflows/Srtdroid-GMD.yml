@@ -1,5 +1,5 @@
 name: Srtdroid - GMD
-run-name: Blocks / srtdroid / ${{ inputs.slot }} / GMD
+run-name: srtdroid / ${{ inputs.slot }} / GMD
 
 on:
   workflow_dispatch:

@@ -4,7 +4,7 @@
 -name: Android Emulator Tests
 -on: [ push, pull_request ]
 +name: PrivacyFriendlyTodoList - GMD
-+run-name: Blocks / privacyfriendlytodolist / ${{ inputs.slot }} / GMD
++run-name: privacyfriendlytodolist / ${{ inputs.slot }} / GMD
 +
 +on:
 +  workflow_dispatch:

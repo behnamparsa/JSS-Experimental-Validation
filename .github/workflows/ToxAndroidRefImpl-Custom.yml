@@ -1,5 +1,5 @@
 name: ToxAndroidRefImpl - Custom
-run-name: Blocks / toxandroidrefimpl / ${{ inputs.slot }} / Custom
+run-name: toxandroidrefimpl / ${{ inputs.slot }} / Custom
 
 on:
   workflow_dispatch:

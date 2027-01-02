@@ -3,7 +3,7 @@
 @@ -1,18 +1,26 @@
 -name: verify
 +name: Diaguard - Community
-+run-name: Blocks / diaguard / ${{ inputs.slot }} / Community
++run-name: diaguard / ${{ inputs.slot }} / Community
  
  on:
 -  push:

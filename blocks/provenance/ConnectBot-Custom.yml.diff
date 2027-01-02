@@ -3,7 +3,7 @@
 @@ -1,483 +1,111 @@
 -name: CI Build
 +name: ConnectBot - Custom
-+run-name: Blocks / connectbot / ${{ inputs.slot }} / Custom
++run-name: connectbot / ${{ inputs.slot }} / Custom
  
  on:
 -  workflow_call:

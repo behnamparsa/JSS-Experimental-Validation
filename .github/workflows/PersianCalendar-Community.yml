@@ -1,5 +1,5 @@
 name: PersianCalendar - Community
-run-name: Blocks / persiancalendar / ${{ inputs.slot }} / Community
+run-name: persiancalendar / ${{ inputs.slot }} / Community
 
 on:
   workflow_dispatch:

@@ -1,5 +1,5 @@
 name: BlueLineConsole - Community
-run-name: Blocks / bluelineconsole / ${{ inputs.slot }} / Community
+run-name: bluelineconsole / ${{ inputs.slot }} / Community
 
 on:
   workflow_dispatch:

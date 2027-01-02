@@ -1,5 +1,5 @@
 name: AntennaPod - GMD
-run-name: Blocks / antennapod / ${{ inputs.slot }} / GMD
+run-name: antennapod / ${{ inputs.slot }} / GMD
 
 on:
   workflow_dispatch:

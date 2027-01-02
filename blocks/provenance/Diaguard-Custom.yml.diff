@@ -3,7 +3,7 @@
 @@ -1,18 +1,26 @@
 -name: verify
 +name: Diaguard - Custom
-+run-name: Blocks / diaguard / ${{ inputs.slot }} / Custom
++run-name: diaguard / ${{ inputs.slot }} / Custom
  
  on:
 -  push:

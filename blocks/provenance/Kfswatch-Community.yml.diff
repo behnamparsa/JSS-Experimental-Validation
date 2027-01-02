@@ -3,7 +3,7 @@
 @@ -1,125 +1,108 @@
 -name: Build & Test
 +name: Kfswatch - Community
-+run-name: Blocks / kfswatch / ${{ inputs.slot }} / Community
++run-name: kfswatch / ${{ inputs.slot }} / Community
 +
  on:
 -  push:

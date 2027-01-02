@@ -1,5 +1,5 @@
 name: Catima - Custom
-run-name: Blocks / catima / ${{ inputs.slot }} / Custom
+run-name: catima / ${{ inputs.slot }} / Custom
 
 on:
   workflow_dispatch:

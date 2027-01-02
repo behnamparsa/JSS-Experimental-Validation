@@ -1,5 +1,5 @@
 name: Kfswatch - Custom
-run-name: Blocks / kfswatch / ${{ inputs.slot }} / Custom
+run-name: kfswatch / ${{ inputs.slot }} / Custom
 
 on:
   workflow_dispatch:

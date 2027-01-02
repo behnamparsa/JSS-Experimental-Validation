@@ -1,5 +1,5 @@
 name: Srtdroid - Custom
-run-name: Blocks / srtdroid / ${{ inputs.slot }} / Custom
+run-name: srtdroid / ${{ inputs.slot }} / Custom
 
 on:
   workflow_dispatch:

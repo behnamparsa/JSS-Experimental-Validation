@@ -3,7 +3,7 @@
 @@ -1,101 +1,64 @@
 -name: build
 +name: AndroidGifSearch - Custom
-+run-name: Blocks / androidgifsearch / ${{ inputs.slot }} / Custom
++run-name: androidgifsearch / ${{ inputs.slot }} / Custom
  
  on:
 -  push:

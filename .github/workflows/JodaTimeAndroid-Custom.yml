@@ -1,5 +1,5 @@
 name: JodaTimeAndroid - Custom
-run-name: Blocks / jodatimeandroid / ${{ inputs.slot }} / Custom
+run-name: jodatimeandroid / ${{ inputs.slot }} / Custom
 
 on:
   workflow_dispatch:

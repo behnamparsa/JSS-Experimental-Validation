@@ -1,5 +1,5 @@
 name: BlueLineConsole - Custom
-run-name: Blocks / bluelineconsole / ${{ inputs.slot }} / Custom
+run-name: bluelineconsole / ${{ inputs.slot }} / Custom
 
 on:
   workflow_dispatch:

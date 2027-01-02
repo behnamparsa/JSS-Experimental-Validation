@@ -1,5 +1,5 @@
 name: Transportr - Custom
-run-name: Blocks / transportr / ${{ inputs.slot }} / Custom
+run-name: transportr / ${{ inputs.slot }} / Custom
 
 on:
   workflow_dispatch:

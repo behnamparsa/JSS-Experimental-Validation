@@ -1,5 +1,5 @@
 name: Diaguard - Custom
-run-name: Blocks / diaguard / ${{ inputs.slot }} / Custom
+run-name: diaguard / ${{ inputs.slot }} / Custom
 
 on:
   workflow_dispatch:

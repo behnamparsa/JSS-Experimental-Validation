@@ -3,7 +3,7 @@
 @@ -1,156 +1,106 @@
 -name: Build
 +name: Geto - Custom
-+run-name: Blocks / geto / ${{ inputs.slot }} / Custom
++run-name: geto / ${{ inputs.slot }} / Custom
  
  on:
 -  push:

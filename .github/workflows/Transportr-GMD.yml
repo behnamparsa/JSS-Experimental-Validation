@@ -1,5 +1,5 @@
 name: Transportr - GMD
-run-name: Blocks / transportr / ${{ inputs.slot }} / GMD
+run-name: transportr / ${{ inputs.slot }} / GMD
 
 on:
   workflow_dispatch:

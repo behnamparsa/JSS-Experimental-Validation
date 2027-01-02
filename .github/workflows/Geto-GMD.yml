@@ -1,5 +1,5 @@
 name: Geto - GMD
-run-name: Blocks / geto / ${{ inputs.slot }} / GMD
+run-name: geto / ${{ inputs.slot }} / GMD
 
 on:
   workflow_dispatch:

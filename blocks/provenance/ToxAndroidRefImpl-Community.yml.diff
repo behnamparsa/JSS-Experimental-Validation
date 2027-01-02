@@ -3,7 +3,7 @@
 @@ -1,18 +1,22 @@
 -name: Linux Info Tests
 +name: ToxAndroidRefImpl - Community
-+run-name: Blocks / toxandroidrefimpl / ${{ inputs.slot }} / Community
++run-name: toxandroidrefimpl / ${{ inputs.slot }} / Community
 +
  on:
 -  push:

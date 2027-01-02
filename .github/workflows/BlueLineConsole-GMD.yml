@@ -1,5 +1,5 @@
 name: BlueLineConsole - GMD
-run-name: Blocks / bluelineconsole / ${{ inputs.slot }} / GMD
+run-name: bluelineconsole / ${{ inputs.slot }} / GMD
 
 on:
   workflow_dispatch:

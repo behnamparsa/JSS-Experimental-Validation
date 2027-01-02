@@ -3,6 +3,7 @@ import csv
 import io
 import json
 from pathlib import Path
+import re
 import sys
 
 HERE = Path(__file__).resolve().parent
@@ -34,6 +35,12 @@ def schedule(plan):
 
 def rows(text):
     return list(csv.DictReader(io.StringIO(text)))
+
+
+def study_slot(title):
+    """Map both generations of Actions titles to the same measurement."""
+    match = re.fullmatch(r"(?:Blocks / )?([a-z0-9]+) / (R[123]) / (Community|Custom|GMD|Firebase)", title)
+    return match.groups() if match else None
 
 
 def index(plan, data, registry=None):
@@ -68,16 +75,25 @@ def next_runs(plan, data, registry, runs):
     """Supply all Actions runs since the first block, across all pages, newest first."""
     seen = index(plan, data, registry)
     known = {cell for _, _, cells in schedule(plan) for cell in cells}
+    local_paths = {f".github/workflows/{p['name']}-{s}.yml" for p in plan.values()
+                   for s in p["styles"] if s != "Firebase"}
     pending, found, recent = [], {}, set()
     for r in runs:
         title, rid = r["display_title"], str(r["id"])
         require(rid not in recent, "Inconsistent API pagination")
         recent.add(rid)
-        if not title.startswith("Blocks / ") or title.endswith(" / check / Firebase"):
+        cell = study_slot(title)
+        if cell is None:
+            # A malformed measurement must never be offered as an unused slot.
+            if not re.fullmatch(r"(?:Blocks / )?[a-z0-9]+ / check / Firebase", title):
+                shared = r.get("path") == ".github/workflows/andbible-study-firebase.yml"
+                require(not title.startswith("Blocks / ") and title.partition(" / ")[0] not in plan
+                        and r.get("path") not in local_paths
+                        and (not shared or title.startswith(("AndBible / ", "Upstream / "))),
+                        "Unrecognized study title " + title)
             if r["status"] != "completed":
                 pending.append(rid)
             continue
-        cell = tuple(title.split(" / ")[1:])
         require(cell in known and cell not in found, "Unknown or repeated dispatch " + title)
         p = plan[cell[0]]
         wf = "andbible-study-firebase" if cell[2] == "Firebase" else p["name"]+"-"+cell[2]

@@ -1,5 +1,5 @@
 name: ConnectBot - GMD
-run-name: Blocks / connectbot / ${{ inputs.slot }} / GMD
+run-name: connectbot / ${{ inputs.slot }} / GMD
 
 on:
   workflow_dispatch:

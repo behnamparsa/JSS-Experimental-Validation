@@ -3,7 +3,7 @@
 @@ -1,33 +1,39 @@
 -name: CI
 +name: Twire - GMD
-+run-name: Blocks / twire / ${{ inputs.slot }} / GMD
++run-name: twire / ${{ inputs.slot }} / GMD
  
  on:
    workflow_dispatch:

@@ -1,5 +1,5 @@
 name: ToxAndroidRefImpl - Community
-run-name: Blocks / toxandroidrefimpl / ${{ inputs.slot }} / Community
+run-name: toxandroidrefimpl / ${{ inputs.slot }} / Community
 
 on:
   workflow_dispatch:

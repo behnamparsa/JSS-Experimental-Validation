@@ -1,5 +1,5 @@
 name: DatePickerTimeline - GMD
-run-name: Blocks / datepickertimeline / ${{ inputs.slot }} / GMD
+run-name: datepickertimeline / ${{ inputs.slot }} / GMD
 
 on:
   workflow_dispatch:

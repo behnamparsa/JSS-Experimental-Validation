@@ -1,5 +1,5 @@
 name: Kfswatch - Community
-run-name: Blocks / kfswatch / ${{ inputs.slot }} / Community
+run-name: kfswatch / ${{ inputs.slot }} / Community
 
 on:
   workflow_dispatch:

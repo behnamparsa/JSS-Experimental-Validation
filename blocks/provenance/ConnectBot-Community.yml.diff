@@ -3,7 +3,7 @@
 @@ -1,301 +1,92 @@
 -name: CI Build
 +name: ConnectBot - Community
-+run-name: Blocks / connectbot / ${{ inputs.slot }} / Community
++run-name: connectbot / ${{ inputs.slot }} / Community
  
  on:
 -  workflow_call:

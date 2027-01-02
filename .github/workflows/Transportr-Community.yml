@@ -1,5 +1,5 @@
 name: Transportr - Community
-run-name: Blocks / transportr / ${{ inputs.slot }} / Community
+run-name: transportr / ${{ inputs.slot }} / Community
 
 on:
   workflow_dispatch:

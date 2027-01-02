@@ -3,7 +3,7 @@
 @@ -1,101 +1,64 @@
 -name: build
 +name: AndroidGifSearch - Community
-+run-name: Blocks / androidgifsearch / ${{ inputs.slot }} / Community
++run-name: androidgifsearch / ${{ inputs.slot }} / Community
  
  on:
 -  push:
