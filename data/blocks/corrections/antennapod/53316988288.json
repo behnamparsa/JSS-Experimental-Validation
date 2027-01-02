@@ -1,0 +1,579 @@
+{
+  "schema_version": 3,
+  "project": "antennapod",
+  "source_repository": "AntennaPod/AntennaPod",
+  "source_commit": "0c6697b26fb599ce3a8a4dc014bd86ceb0bec6a2",
+  "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+  "phase": "correction",
+  "repetition": "R1",
+  "style": "Custom",
+  "include_in_measured_repetitions": false,
+  "run": {
+    "id": 53316988288,
+    "workflow_id": 477411659,
+    "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53316988288",
+    "head_sha": "c0c5f6e370afe6c3ef44e4a9fd61143481d71bed",
+    "head_branch": "main",
+    "event": "workflow_dispatch",
+    "run_number": 2,
+    "run_attempt": 1,
+    "name": "antennapod / R1-fix1-53314341595 / Custom",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2027-01-02T15:23:07Z",
+    "run_started_at": "2027-01-02T15:23:07Z",
+    "updated_at": "2027-01-02T15:39:05Z",
+    "path": ".github/workflows/AntennaPod-Custom.yml",
+    "display_title": "antennapod / R1-fix1-53314341595 / Custom"
+  },
+  "jobs": [
+    {
+      "id": 165119537069,
+      "name": "Emulator Test API 36 release",
+      "run_id": 53316988288,
+      "run_attempt": 1,
+      "head_sha": "c0c5f6e370afe6c3ef44e4a9fd61143481d71bed",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T15:30:49Z",
+      "started_at": "2027-01-02T15:30:51Z",
+      "completed_at": "2027-01-02T15:39:05Z",
+      "duration_s": 494,
+      "created_to_start_s": 2,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T15:30:51Z",
+          "completed_at": "2027-01-02T15:30:53Z",
+          "duration_s": 2
+        },
+        {
+          "number": 2,
+          "name": "Remove unused packages to save space",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T15:30:53Z",
+          "completed_at": "2027-01-02T15:31:15Z",
+          "duration_s": 22
+        },
+        {
+          "number": 3,
+          "name": "Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T15:31:15Z",
+          "completed_at": "2027-01-02T15:31:16Z",
+          "duration_s": 1
+        },
+        {
+          "number": 4,
+          "name": "Set up JDK 21",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T15:31:16Z",
+          "completed_at": "2027-01-02T15:31:16Z",
+          "duration_s": 0
+        },
+        {
+          "number": 5,
+          "name": "Set up Gradle",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T15:31:16Z",
+          "completed_at": "2027-01-02T15:31:22Z",
+          "duration_s": 6
+        },
+        {
+          "number": 6,
+          "name": "Configure parallel build",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T15:31:22Z",
+          "completed_at": "2027-01-02T15:31:22Z",
+          "duration_s": 0
+        },
+        {
+          "number": 7,
+          "name": "Create keystore for the release build",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T15:31:22Z",
+          "completed_at": "2027-01-02T15:31:23Z",
+          "duration_s": 1
+        },
+        {
+          "number": 8,
+          "name": "Build with Gradle (release)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T15:31:23Z",
+          "completed_at": "2027-01-02T15:35:00Z",
+          "duration_s": 217
+        },
+        {
+          "number": 9,
+          "name": "Enable KVM group perms",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T15:35:00Z",
+          "completed_at": "2027-01-02T15:35:00Z",
+          "duration_s": 0
+        },
+        {
+          "number": 10,
+          "name": "Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T15:35:00Z",
+          "completed_at": "2027-01-02T15:35:01Z",
+          "duration_s": 1
+        },
+        {
+          "number": 11,
+          "name": "Verify upstream test sources",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T15:35:01Z",
+          "completed_at": "2027-01-02T15:35:02Z",
+          "duration_s": 1
+        },
+        {
+          "number": 12,
+          "name": "Run instrumentation tests",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T15:35:02Z",
+          "completed_at": "2027-01-02T15:38:42Z",
+          "duration_s": 220
+        },
+        {
+          "number": 13,
+          "name": "Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2027-01-02T15:38:42Z",
+          "completed_at": "2027-01-02T15:38:42Z",
+          "duration_s": 0
+        },
+        {
+          "number": 14,
+          "name": "Verify executed methods",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T15:38:42Z",
+          "completed_at": "2027-01-02T15:38:42Z",
+          "duration_s": 0
+        },
+        {
+          "number": 15,
+          "name": "Save study evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T15:38:42Z",
+          "completed_at": "2027-01-02T15:38:43Z",
+          "duration_s": 1
+        },
+        {
+          "number": 27,
+          "name": "Post Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T15:38:43Z",
+          "completed_at": "2027-01-02T15:38:44Z",
+          "duration_s": 1
+        },
+        {
+          "number": 28,
+          "name": "Post Set up Gradle",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T15:38:44Z",
+          "completed_at": "2027-01-02T15:39:03Z",
+          "duration_s": 19
+        },
+        {
+          "number": 29,
+          "name": "Post Set up JDK 21",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T15:39:03Z",
+          "completed_at": "2027-01-02T15:39:03Z",
+          "duration_s": 0
+        },
+        {
+          "number": 30,
+          "name": "Post Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T15:39:03Z",
+          "completed_at": "2027-01-02T15:39:04Z",
+          "duration_s": 1
+        },
+        {
+          "number": 31,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T15:39:04Z",
+          "completed_at": "2027-01-02T15:39:04Z",
+          "duration_s": 0
+        }
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 18474056905,
+      "name": "block-antennapod-R1-Custom-53316988288",
+      "digest": "sha256:66e31ed602262471626de2051e1185e2826accc261b44f8f376cbf46eaac1833",
+      "size_in_bytes": 4906,
+      "created_at": "2027-01-02T15:38:43Z",
+      "expires_at": "2027-02-01T15:38:43Z",
+      "expired": false
+    }
+  ],
+  "timing": {
+    "created_to_start_s": 0,
+    "run_s": 958,
+    "before_job_s": 464,
+    "job_s": 494,
+    "after_job_s": 0,
+    "by_api": {
+      "36": {
+        "preparation_job_id": 165119537069,
+        "invocation_job_id": 165119537069,
+        "invocation_job_s": 494,
+        "api_job_span_s": 494,
+        "api_job_pre_s": 251,
+        "api_job_post_s": 23,
+        "pre_s": 715,
+        "window_s": 220,
+        "post_s": 23,
+        "within_job_pre_s": 251,
+        "within_job_post_s": 23,
+        "assembly_s": null,
+        "handoff_s": null,
+        "implementation_s": null,
+        "invocation_start": {
+          "job_id": 165119537069,
+          "step_number": 12,
+          "at": "2027-01-02T15:35:02Z"
+        },
+        "invocation_end": {
+          "job_id": 165119537069,
+          "step_number": 12,
+          "at": "2027-01-02T15:38:42Z"
+        }
+      }
+    }
+  },
+  "issues": [],
+  "original_run_id": "53314341595",
+  "original_audit": "data/blocks/antennapod/53314341595.json",
+  "correction_revision": 1,
+  "verification_passed": true,
+  "telemetry": {
+    "schema_version": 3,
+    "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+    "source_repository": "AntennaPod/AntennaPod",
+    "source_commit": "0c6697b26fb599ce3a8a4dc014bd86ceb0bec6a2",
+    "style": "Custom",
+    "phase": "correction",
+    "repetition": "R1",
+    "include_in_measured_repetitions": false,
+    "attempt_api_url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/runs/53316988288/attempts/1",
+    "jobs_api_url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/runs/53316988288/attempts/1/jobs",
+    "run": {
+      "id": 53316988288,
+      "workflow_id": 477411659,
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53316988288",
+      "head_sha": "c0c5f6e370afe6c3ef44e4a9fd61143481d71bed",
+      "head_branch": "main",
+      "event": "workflow_dispatch",
+      "run_number": 2,
+      "run_attempt": 1,
+      "name": "antennapod / R1-fix1-53314341595 / Custom",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T15:23:07Z",
+      "run_started_at": "2027-01-02T15:23:07Z",
+      "updated_at": "2027-01-02T15:39:05Z",
+      "path": ".github/workflows/AntennaPod-Custom.yml",
+      "display_title": "antennapod / R1-fix1-53314341595 / Custom"
+    },
+    "jobs": [
+      {
+        "id": 165119537069,
+        "name": "Emulator Test API 36 release",
+        "run_id": 53316988288,
+        "run_attempt": 1,
+        "head_sha": "c0c5f6e370afe6c3ef44e4a9fd61143481d71bed",
+        "status": "completed",
+        "conclusion": "success",
+        "created_at": "2027-01-02T15:30:49Z",
+        "started_at": "2027-01-02T15:30:51Z",
+        "completed_at": "2027-01-02T15:39:05Z",
+        "duration_s": 494,
+        "created_to_start_s": 2,
+        "steps": [
+          {
+            "number": 1,
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2027-01-02T15:30:51Z",
+            "completed_at": "2027-01-02T15:30:53Z",
+            "duration_s": 2
+          },
+          {
+            "number": 2,
+            "name": "Remove unused packages to save space",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2027-01-02T15:30:53Z",
+            "completed_at": "2027-01-02T15:31:15Z",
+            "duration_s": 22
+          },
+          {
+            "number": 3,
+            "name": "Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2027-01-02T15:31:15Z",
+            "completed_at": "2027-01-02T15:31:16Z",
+            "duration_s": 1
+          },
+          {
+            "number": 4,
+            "name": "Set up JDK 21",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2027-01-02T15:31:16Z",
+            "completed_at": "2027-01-02T15:31:16Z",
+            "duration_s": 0
+          },
+          {
+            "number": 5,
+            "name": "Set up Gradle",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2027-01-02T15:31:16Z",
+            "completed_at": "2027-01-02T15:31:22Z",
+            "duration_s": 6
+          },
+          {
+            "number": 6,
+            "name": "Configure parallel build",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2027-01-02T15:31:22Z",
+            "completed_at": "2027-01-02T15:31:22Z",
+            "duration_s": 0
+          },
+          {
+            "number": 7,
+            "name": "Create keystore for the release build",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2027-01-02T15:31:22Z",
+            "completed_at": "2027-01-02T15:31:23Z",
+            "duration_s": 1
+          },
+          {
+            "number": 8,
+            "name": "Build with Gradle (release)",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2027-01-02T15:31:23Z",
+            "completed_at": "2027-01-02T15:35:00Z",
+            "duration_s": 217
+          },
+          {
+            "number": 9,
+            "name": "Enable KVM group perms",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2027-01-02T15:35:00Z",
+            "completed_at": "2027-01-02T15:35:00Z",
+            "duration_s": 0
+          },
+          {
+            "number": 10,
+            "name": "Load verification tools from the study revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2027-01-02T15:35:00Z",
+            "completed_at": "2027-01-02T15:35:01Z",
+            "duration_s": 1
+          },
+          {
+            "number": 11,
+            "name": "Verify upstream test sources",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2027-01-02T15:35:01Z",
+            "completed_at": "2027-01-02T15:35:02Z",
+            "duration_s": 1
+          },
+          {
+            "number": 12,
+            "name": "Run instrumentation tests",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2027-01-02T15:35:02Z",
+            "completed_at": "2027-01-02T15:38:42Z",
+            "duration_s": 220
+          },
+          {
+            "number": 13,
+            "name": "Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+            "status": "completed",
+            "conclusion": "skipped",
+            "started_at": "2027-01-02T15:38:42Z",
+            "completed_at": "2027-01-02T15:38:42Z",
+            "duration_s": 0
+          },
+          {
+            "number": 14,
+            "name": "Verify executed methods",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2027-01-02T15:38:42Z",
+            "completed_at": "2027-01-02T15:38:42Z",
+            "duration_s": 0
+          },
+          {
+            "number": 15,
+            "name": "Save study evidence",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2027-01-02T15:38:42Z",
+            "completed_at": "2027-01-02T15:38:43Z",
+            "duration_s": 1
+          },
+          {
+            "number": 27,
+            "name": "Post Load verification tools from the study revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2027-01-02T15:38:43Z",
+            "completed_at": "2027-01-02T15:38:44Z",
+            "duration_s": 1
+          },
+          {
+            "number": 28,
+            "name": "Post Set up Gradle",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2027-01-02T15:38:44Z",
+            "completed_at": "2027-01-02T15:39:03Z",
+            "duration_s": 19
+          },
+          {
+            "number": 29,
+            "name": "Post Set up JDK 21",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2027-01-02T15:39:03Z",
+            "completed_at": "2027-01-02T15:39:03Z",
+            "duration_s": 0
+          },
+          {
+            "number": 30,
+            "name": "Post Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2027-01-02T15:39:03Z",
+            "completed_at": "2027-01-02T15:39:04Z",
+            "duration_s": 1
+          },
+          {
+            "number": 31,
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2027-01-02T15:39:04Z",
+            "completed_at": "2027-01-02T15:39:04Z",
+            "duration_s": 0
+          }
+        ],
+        "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53316988288/job/165119537069"
+      }
+    ],
+    "artifacts": [
+      {
+        "id": 18474056905,
+        "name": "block-antennapod-R1-Custom-53316988288",
+        "digest": "sha256:66e31ed602262471626de2051e1185e2826accc261b44f8f376cbf46eaac1833",
+        "size_in_bytes": 4906,
+        "created_at": "2027-01-02T15:38:43Z",
+        "expires_at": "2027-02-01T15:38:43Z",
+        "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53316988288/artifacts/18474056905"
+      }
+    ],
+    "configuration": {
+      "key": "antennapod",
+      "root": ".",
+      "module": "app",
+      "variant": "PlayRelease",
+      "workflow_blob": "74c04a1c307d6f09b3677fa3b0a67c9e512501b1",
+      "api_levels": [
+        "36"
+      ],
+      "upstream_workflow": "https://github.com/AntennaPod/AntennaPod/blob/0c6697b26fb599ce3a8a4dc014bd86ceb0bec6a2/.github/workflows/checks.yml",
+      "workflow_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/blob/c0c5f6e370afe6c3ef44e4a9fd61143481d71bed/.github/workflows/AntennaPod-Custom.yml"
+    },
+    "timing": {
+      "created_to_start_s": 0,
+      "run_s": 958,
+      "before_job_s": 464,
+      "job_s": 494,
+      "after_job_s": 0
+    },
+    "instrumentation": {
+      "job_ids": [
+        165119537069
+      ],
+      "by_api": {
+        "36": {
+          "preparation_job_id": 165119537069,
+          "invocation_job_id": 165119537069,
+          "invocation_job_s": 494,
+          "api_job_span_s": 494,
+          "api_job_pre_s": 251,
+          "api_job_post_s": 23,
+          "pre_s": 715,
+          "window_s": 220,
+          "post_s": 23,
+          "within_job_pre_s": 251,
+          "within_job_post_s": 23,
+          "assembly_s": null,
+          "handoff_s": null,
+          "implementation_s": null,
+          "invocation_start": {
+            "job_id": 165119537069,
+            "step_number": 12,
+            "at": "2027-01-02T15:35:02Z"
+          },
+          "invocation_end": {
+            "job_id": 165119537069,
+            "step_number": 12,
+            "at": "2027-01-02T15:38:42Z"
+          },
+          "artifact_ids": [
+            18474056905
+          ]
+        }
+      }
+    },
+    "test_report": {
+      "basis": "Successful source and method verification steps and artifact metadata",
+      "artifact_contents_reviewed_by_collector": false
+    },
+    "in_historical_dataset": false,
+    "original_run_id": "53314341595"
+  }
+}
