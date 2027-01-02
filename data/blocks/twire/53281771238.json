@@ -1,0 +1,747 @@
+{
+  "schema_version": 3,
+  "project": "twire",
+  "source_repository": "twireapp/Twire",
+  "source_commit": "76a18e27ad73f4f75c41fc77562b86b70fc7d867",
+  "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+  "phase": "study",
+  "repetition": "R3",
+  "style": "Third-Party",
+  "include_in_measured_repetitions": true,
+  "run": {
+    "id": 53281771238,
+    "workflow_id": 477215209,
+    "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53281771238",
+    "head_sha": "2695db2053b54f38313151bb3f79bb71072e578d",
+    "head_branch": "main",
+    "event": "workflow_dispatch",
+    "run_number": 40,
+    "run_attempt": 1,
+    "name": "twire / R3 / Firebase",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2027-01-02T10:00:46Z",
+    "run_started_at": "2027-01-02T10:00:46Z",
+    "updated_at": "2027-01-02T10:06:36Z",
+    "path": ".github/workflows/andbible-study-firebase.yml",
+    "display_title": "twire / R3 / Firebase"
+  },
+  "jobs": [
+    {
+      "id": 165005907499,
+      "name": "Twire / build",
+      "run_id": 53281771238,
+      "run_attempt": 1,
+      "head_sha": "2695db2053b54f38313151bb3f79bb71072e578d",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T10:00:48Z",
+      "started_at": "2027-01-02T10:00:49Z",
+      "completed_at": "2027-01-02T10:03:35Z",
+      "duration_s": 166,
+      "created_to_start_s": 1,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:00:50Z",
+          "completed_at": "2027-01-02T10:00:53Z",
+          "duration_s": 3
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:00:53Z",
+          "completed_at": "2027-01-02T10:00:54Z",
+          "duration_s": 1
+        },
+        {
+          "number": 3,
+          "name": "Run gradle/actions/wrapper-validation@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:00:54Z",
+          "completed_at": "2027-01-02T10:00:54Z",
+          "duration_s": 0
+        },
+        {
+          "number": 4,
+          "name": "Set up JDK 17",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:00:54Z",
+          "completed_at": "2027-01-02T10:00:54Z",
+          "duration_s": 0
+        },
+        {
+          "number": 5,
+          "name": "Cache Gradle packages",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:00:54Z",
+          "completed_at": "2027-01-02T10:01:06Z",
+          "duration_s": 12
+        },
+        {
+          "number": 6,
+          "name": "Build APK",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:01:06Z",
+          "completed_at": "2027-01-02T10:03:30Z",
+          "duration_s": 144
+        },
+        {
+          "number": 7,
+          "name": "Upload APK",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:03:30Z",
+          "completed_at": "2027-01-02T10:03:32Z",
+          "duration_s": 2
+        },
+        {
+          "number": 8,
+          "name": "Cleanup Gradle Cache",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:03:32Z",
+          "completed_at": "2027-01-02T10:03:32Z",
+          "duration_s": 0
+        },
+        {
+          "number": 14,
+          "name": "Post Cache Gradle packages",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:03:32Z",
+          "completed_at": "2027-01-02T10:03:32Z",
+          "duration_s": 0
+        },
+        {
+          "number": 15,
+          "name": "Post Set up JDK 17",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:03:32Z",
+          "completed_at": "2027-01-02T10:03:33Z",
+          "duration_s": 1
+        },
+        {
+          "number": 16,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:03:33Z",
+          "completed_at": "2027-01-02T10:03:33Z",
+          "duration_s": 0
+        },
+        {
+          "number": 17,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:03:33Z",
+          "completed_at": "2027-01-02T10:03:33Z",
+          "duration_s": 0
+        }
+      ]
+    },
+    {
+      "id": 165005907763,
+      "name": "Twire / test",
+      "run_id": 53281771238,
+      "run_attempt": 1,
+      "head_sha": "2695db2053b54f38313151bb3f79bb71072e578d",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T10:00:48Z",
+      "started_at": "2027-01-02T10:01:05Z",
+      "completed_at": "2027-01-02T10:04:53Z",
+      "duration_s": 228,
+      "created_to_start_s": 17,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:01:06Z",
+          "completed_at": "2027-01-02T10:01:09Z",
+          "duration_s": 3
+        },
+        {
+          "number": 2,
+          "name": "checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:01:09Z",
+          "completed_at": "2027-01-02T10:01:10Z",
+          "duration_s": 1
+        },
+        {
+          "number": 3,
+          "name": "Set up JDK 17",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:01:10Z",
+          "completed_at": "2027-01-02T10:01:10Z",
+          "duration_s": 0
+        },
+        {
+          "number": 4,
+          "name": "Gradle cache",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:01:10Z",
+          "completed_at": "2027-01-02T10:01:12Z",
+          "duration_s": 2
+        },
+        {
+          "number": 5,
+          "name": "Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:01:12Z",
+          "completed_at": "2027-01-02T10:01:13Z",
+          "duration_s": 1
+        },
+        {
+          "number": 6,
+          "name": "Verify upstream test sources",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:01:13Z",
+          "completed_at": "2027-01-02T10:01:13Z",
+          "duration_s": 0
+        },
+        {
+          "number": 7,
+          "name": "Build instrumentation APKs",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:01:13Z",
+          "completed_at": "2027-01-02T10:04:40Z",
+          "duration_s": 207
+        },
+        {
+          "number": 8,
+          "name": "Verify APK source identity",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:04:40Z",
+          "completed_at": "2027-01-02T10:04:41Z",
+          "duration_s": 1
+        },
+        {
+          "number": 9,
+          "name": "Stage one debug pair for isolated submission",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:04:41Z",
+          "completed_at": "2027-01-02T10:04:44Z",
+          "duration_s": 3
+        },
+        {
+          "number": 10,
+          "name": "Save study evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:04:44Z",
+          "completed_at": "2027-01-02T10:04:45Z",
+          "duration_s": 1
+        },
+        {
+          "number": 17,
+          "name": "Post Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:04:45Z",
+          "completed_at": "2027-01-02T10:04:45Z",
+          "duration_s": 0
+        },
+        {
+          "number": 18,
+          "name": "Post Gradle cache",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:04:45Z",
+          "completed_at": "2027-01-02T10:04:50Z",
+          "duration_s": 5
+        },
+        {
+          "number": 19,
+          "name": "Post Set up JDK 17",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:04:50Z",
+          "completed_at": "2027-01-02T10:04:50Z",
+          "duration_s": 0
+        },
+        {
+          "number": 20,
+          "name": "Post checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:04:50Z",
+          "completed_at": "2027-01-02T10:04:50Z",
+          "duration_s": 0
+        },
+        {
+          "number": 21,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:04:50Z",
+          "completed_at": "2027-01-02T10:04:50Z",
+          "duration_s": 0
+        }
+      ]
+    },
+    {
+      "id": 165005908691,
+      "name": "Transportr",
+      "run_id": 53281771238,
+      "run_attempt": 1,
+      "head_sha": "2695db2053b54f38313151bb3f79bb71072e578d",
+      "status": "completed",
+      "conclusion": "skipped",
+      "created_at": "2027-01-02T10:00:48Z",
+      "started_at": "2027-01-02T10:00:48Z",
+      "completed_at": "2027-01-02T10:00:47Z",
+      "duration_s": null,
+      "created_to_start_s": 0,
+      "steps": []
+    },
+    {
+      "id": 165005908798,
+      "name": "DatePickerTimeline",
+      "run_id": 53281771238,
+      "run_attempt": 1,
+      "head_sha": "2695db2053b54f38313151bb3f79bb71072e578d",
+      "status": "completed",
+      "conclusion": "skipped",
+      "created_at": "2027-01-02T10:00:48Z",
+      "started_at": "2027-01-02T10:00:48Z",
+      "completed_at": "2027-01-02T10:00:47Z",
+      "duration_s": null,
+      "created_to_start_s": 0,
+      "steps": []
+    },
+    {
+      "id": 165005908871,
+      "name": "Aegis",
+      "run_id": 53281771238,
+      "run_attempt": 1,
+      "head_sha": "2695db2053b54f38313151bb3f79bb71072e578d",
+      "status": "completed",
+      "conclusion": "skipped",
+      "created_at": "2027-01-02T10:00:48Z",
+      "started_at": "2027-01-02T10:00:48Z",
+      "completed_at": "2027-01-02T10:00:47Z",
+      "duration_s": null,
+      "created_to_start_s": 0,
+      "steps": []
+    },
+    {
+      "id": 165005908903,
+      "name": "AntennaPod",
+      "run_id": 53281771238,
+      "run_attempt": 1,
+      "head_sha": "2695db2053b54f38313151bb3f79bb71072e578d",
+      "status": "completed",
+      "conclusion": "skipped",
+      "created_at": "2027-01-02T10:00:48Z",
+      "started_at": "2027-01-02T10:00:48Z",
+      "completed_at": "2027-01-02T10:00:47Z",
+      "duration_s": null,
+      "created_to_start_s": 0,
+      "steps": []
+    },
+    {
+      "id": 165005908975,
+      "name": "PrivacyFriendlyTodoList",
+      "run_id": 53281771238,
+      "run_attempt": 1,
+      "head_sha": "2695db2053b54f38313151bb3f79bb71072e578d",
+      "status": "completed",
+      "conclusion": "skipped",
+      "created_at": "2027-01-02T10:00:48Z",
+      "started_at": "2027-01-02T10:00:48Z",
+      "completed_at": "2027-01-02T10:00:47Z",
+      "duration_s": null,
+      "created_to_start_s": 0,
+      "steps": []
+    },
+    {
+      "id": 165005909126,
+      "name": "ConnectBot",
+      "run_id": 53281771238,
+      "run_attempt": 1,
+      "head_sha": "2695db2053b54f38313151bb3f79bb71072e578d",
+      "status": "completed",
+      "conclusion": "skipped",
+      "created_at": "2027-01-02T10:00:48Z",
+      "started_at": "2027-01-02T10:00:48Z",
+      "completed_at": "2027-01-02T10:00:47Z",
+      "duration_s": null,
+      "created_to_start_s": 0,
+      "steps": []
+    },
+    {
+      "id": 165005909156,
+      "name": "ExifEraser",
+      "run_id": 53281771238,
+      "run_attempt": 1,
+      "head_sha": "2695db2053b54f38313151bb3f79bb71072e578d",
+      "status": "completed",
+      "conclusion": "skipped",
+      "created_at": "2027-01-02T10:00:48Z",
+      "started_at": "2027-01-02T10:00:48Z",
+      "completed_at": "2027-01-02T10:00:47Z",
+      "duration_s": null,
+      "created_to_start_s": 0,
+      "steps": []
+    },
+    {
+      "id": 165005909177,
+      "name": "PersianCalendar",
+      "run_id": 53281771238,
+      "run_attempt": 1,
+      "head_sha": "2695db2053b54f38313151bb3f79bb71072e578d",
+      "status": "completed",
+      "conclusion": "skipped",
+      "created_at": "2027-01-02T10:00:48Z",
+      "started_at": "2027-01-02T10:00:48Z",
+      "completed_at": "2027-01-02T10:00:47Z",
+      "duration_s": null,
+      "created_to_start_s": 0,
+      "steps": []
+    },
+    {
+      "id": 165005909259,
+      "name": "Firebase Test Lab / AndBible / API 31",
+      "run_id": 53281771238,
+      "run_attempt": 1,
+      "head_sha": "2695db2053b54f38313151bb3f79bb71072e578d",
+      "status": "completed",
+      "conclusion": "skipped",
+      "created_at": "2027-01-02T10:00:48Z",
+      "started_at": "2027-01-02T10:00:48Z",
+      "completed_at": "2027-01-02T10:00:48Z",
+      "duration_s": 0,
+      "created_to_start_s": 0,
+      "steps": []
+    },
+    {
+      "id": 165005909540,
+      "name": "Firebase (${{ matrix.api }})",
+      "run_id": 53281771238,
+      "run_attempt": 1,
+      "head_sha": "2695db2053b54f38313151bb3f79bb71072e578d",
+      "status": "completed",
+      "conclusion": "skipped",
+      "created_at": "2027-01-02T10:00:48Z",
+      "started_at": "2027-01-02T10:00:48Z",
+      "completed_at": "2027-01-02T10:00:48Z",
+      "duration_s": 0,
+      "created_to_start_s": 0,
+      "steps": []
+    },
+    {
+      "id": 165005909758,
+      "name": "BlueLineConsole",
+      "run_id": 53281771238,
+      "run_attempt": 1,
+      "head_sha": "2695db2053b54f38313151bb3f79bb71072e578d",
+      "status": "completed",
+      "conclusion": "skipped",
+      "created_at": "2027-01-02T10:00:48Z",
+      "started_at": "2027-01-02T10:00:48Z",
+      "completed_at": "2027-01-02T10:00:47Z",
+      "duration_s": null,
+      "created_to_start_s": 0,
+      "steps": []
+    },
+    {
+      "id": 165005948347,
+      "name": "Catima",
+      "run_id": 53281771238,
+      "run_attempt": 1,
+      "head_sha": "2695db2053b54f38313151bb3f79bb71072e578d",
+      "status": "completed",
+      "conclusion": "skipped",
+      "created_at": "2027-01-02T10:00:54Z",
+      "started_at": "2027-01-02T10:00:54Z",
+      "completed_at": "2027-01-02T10:00:47Z",
+      "duration_s": null,
+      "created_to_start_s": 0,
+      "steps": []
+    },
+    {
+      "id": 165005956247,
+      "name": "Diaguard",
+      "run_id": 53281771238,
+      "run_attempt": 1,
+      "head_sha": "2695db2053b54f38313151bb3f79bb71072e578d",
+      "status": "completed",
+      "conclusion": "skipped",
+      "created_at": "2027-01-02T10:00:55Z",
+      "started_at": "2027-01-02T10:00:55Z",
+      "completed_at": "2027-01-02T10:00:47Z",
+      "duration_s": null,
+      "created_to_start_s": 0,
+      "steps": []
+    },
+    {
+      "id": 165005956725,
+      "name": "Build AndBible APKs",
+      "run_id": 53281771238,
+      "run_attempt": 1,
+      "head_sha": "2695db2053b54f38313151bb3f79bb71072e578d",
+      "status": "completed",
+      "conclusion": "skipped",
+      "created_at": "2027-01-02T10:00:55Z",
+      "started_at": "2027-01-02T10:00:55Z",
+      "completed_at": "2027-01-02T10:00:47Z",
+      "duration_s": null,
+      "created_to_start_s": 0,
+      "steps": []
+    },
+    {
+      "id": 165005963385,
+      "name": "MigrationCodelab",
+      "run_id": 53281771238,
+      "run_attempt": 1,
+      "head_sha": "2695db2053b54f38313151bb3f79bb71072e578d",
+      "status": "completed",
+      "conclusion": "skipped",
+      "created_at": "2027-01-02T10:00:57Z",
+      "started_at": "2027-01-02T10:00:57Z",
+      "completed_at": "2027-01-02T10:00:47Z",
+      "duration_s": null,
+      "created_to_start_s": 0,
+      "steps": []
+    },
+    {
+      "id": 165007281790,
+      "name": "Test Lab - twire",
+      "run_id": 53281771238,
+      "run_attempt": 1,
+      "head_sha": "2695db2053b54f38313151bb3f79bb71072e578d",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T10:04:53Z",
+      "started_at": "2027-01-02T10:04:55Z",
+      "completed_at": "2027-01-02T10:06:35Z",
+      "duration_s": 100,
+      "created_to_start_s": 2,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:04:56Z",
+          "completed_at": "2027-01-02T10:04:57Z",
+          "duration_s": 1
+        },
+        {
+          "number": 2,
+          "name": "Check out only the trusted study scripts",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:04:57Z",
+          "completed_at": "2027-01-02T10:04:58Z",
+          "duration_s": 1
+        },
+        {
+          "number": 3,
+          "name": "Validate the repository variable JSS_FTL_CONFIG",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:04:58Z",
+          "completed_at": "2027-01-02T10:04:58Z",
+          "duration_s": 0
+        },
+        {
+          "number": 4,
+          "name": "Download this run's APK pair without running project code",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:04:58Z",
+          "completed_at": "2027-01-02T10:04:59Z",
+          "duration_s": 1
+        },
+        {
+          "number": 5,
+          "name": "Set up Google Cloud CLI",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:04:59Z",
+          "completed_at": "2027-01-02T10:05:03Z",
+          "duration_s": 4
+        },
+        {
+          "number": 6,
+          "name": "Authenticate with a short-lived Google token",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:05:03Z",
+          "completed_at": "2027-01-02T10:05:04Z",
+          "duration_s": 1
+        },
+        {
+          "number": 7,
+          "name": "Verify Firebase access, device availability and any APK pair",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:05:04Z",
+          "completed_at": "2027-01-02T10:05:05Z",
+          "duration_s": 1
+        },
+        {
+          "number": 8,
+          "name": "Reserve this repetition once",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:05:05Z",
+          "completed_at": "2027-01-02T10:05:07Z",
+          "duration_s": 2
+        },
+        {
+          "number": 9,
+          "name": "Run instrumentation tests",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:05:07Z",
+          "completed_at": "2027-01-02T10:06:29Z",
+          "duration_s": 82
+        },
+        {
+          "number": 10,
+          "name": "Verify executed methods",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:06:29Z",
+          "completed_at": "2027-01-02T10:06:30Z",
+          "duration_s": 1
+        },
+        {
+          "number": 11,
+          "name": "Save cloud evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:06:30Z",
+          "completed_at": "2027-01-02T10:06:31Z",
+          "duration_s": 1
+        },
+        {
+          "number": 21,
+          "name": "Post Authenticate with a short-lived Google token",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:06:31Z",
+          "completed_at": "2027-01-02T10:06:31Z",
+          "duration_s": 0
+        },
+        {
+          "number": 22,
+          "name": "Post Check out only the trusted study scripts",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:06:31Z",
+          "completed_at": "2027-01-02T10:06:31Z",
+          "duration_s": 0
+        },
+        {
+          "number": 23,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:06:31Z",
+          "completed_at": "2027-01-02T10:06:31Z",
+          "duration_s": 0
+        }
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 18459716161,
+      "name": "block-cloud-twire-R3-53281771238",
+      "digest": "sha256:96ed4a8d66979d5fdc758a529892e7f0fa0ca35fc696722655fc004aadb70378",
+      "size_in_bytes": 1482,
+      "created_at": "2027-01-02T10:06:31Z",
+      "expires_at": "2027-02-01T10:06:30Z",
+      "expired": false
+    },
+    {
+      "id": 18459322054,
+      "name": "app",
+      "digest": "sha256:9cdef4711f21df5e3d8432f44f0e017b35f95b5d5644d2b2040bdca18f9924df",
+      "size_in_bytes": 19269090,
+      "created_at": "2027-01-02T10:03:32Z",
+      "expires_at": "2027-04-02T10:00:47Z",
+      "expired": false
+    },
+    {
+      "id": 18458827883,
+      "name": "block-twire-R3-Firebase-53281771238",
+      "digest": "sha256:210cf6191093665eb60e4e56c87be5c8d6ac9b93a1df4a99fc865ef394b45c17",
+      "size_in_bytes": 487,
+      "created_at": "2027-01-02T10:04:45Z",
+      "expires_at": "2027-02-01T10:04:44Z",
+      "expired": false
+    },
+    {
+      "id": 18458129531,
+      "name": "block-apks-53281771238",
+      "digest": "sha256:8e776dfa84544f01ad348cda7a93073dff811c6568fc44ca5bdb44d79f27866b",
+      "size_in_bytes": 21077870,
+      "created_at": "2027-01-02T10:04:43Z",
+      "expires_at": "2027-01-03T10:04:41Z",
+      "expired": false
+    }
+  ],
+  "timing": {
+    "created_to_start_s": 0,
+    "run_s": 350,
+    "before_job_s": 3,
+    "job_s": 346,
+    "after_job_s": 1,
+    "by_api": {
+      "30": {
+        "preparation_job_id": 165005907763,
+        "invocation_job_id": 165007281790,
+        "invocation_job_s": 100,
+        "api_job_span_s": 330,
+        "api_job_pre_s": 242,
+        "api_job_post_s": 6,
+        "pre_s": 261,
+        "window_s": 82,
+        "post_s": 7,
+        "within_job_pre_s": 12,
+        "within_job_post_s": 6,
+        "assembly_s": 207,
+        "handoff_s": 2,
+        "implementation_s": 316,
+        "invocation_start": {
+          "job_id": 165007281790,
+          "step_number": 9,
+          "at": "2027-01-02T10:05:07Z"
+        },
+        "invocation_end": {
+          "job_id": 165007281790,
+          "step_number": 9,
+          "at": "2027-01-02T10:06:29Z"
+        }
+      }
+    }
+  },
+  "issues": []
+}
