@@ -73,3 +73,4 @@ block,project,slot,style,run_id,workflow_result,retained,started_at,waiting_s,jo
 2,catima,R3,Firebase,53282500094,success,true,2027-01-02T10:07:33Z,4,584,94,data/blocks/catima/53282500094.json
 3,transportr,R1,Custom,53283768352,success,true,2027-01-02T10:19:35Z,3,409,377,data/blocks/transportr/53283768352.json
 3,transportr,R1,Firebase,53283779809,success,true,2027-01-02T10:19:41Z,409,269,75,data/blocks/transportr/53283779809.json
+3,transportr,R1,Community,53283793775,success,true,2027-01-02T10:19:49Z,673,331,218,data/blocks/transportr/53283793775.json

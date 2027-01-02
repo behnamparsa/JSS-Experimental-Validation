@@ -1,0 +1,265 @@
+{
+  "schema_version": 3,
+  "project": "transportr",
+  "source_repository": "grote/Transportr",
+  "source_commit": "35bbbd6fd7f948f879595d90a4f249118727bbd1",
+  "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+  "phase": "study",
+  "repetition": "R1",
+  "style": "Community",
+  "include_in_measured_repetitions": true,
+  "run": {
+    "id": 53283793775,
+    "workflow_id": 477411758,
+    "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53283793775",
+    "head_sha": "dc2b90681407c4247057aa74fe16dfd9efc840fd",
+    "head_branch": "main",
+    "event": "workflow_dispatch",
+    "run_number": 1,
+    "run_attempt": 1,
+    "name": "transportr / R1 / Community",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2027-01-02T10:19:49Z",
+    "run_started_at": "2027-01-02T10:19:49Z",
+    "updated_at": "2027-01-02T10:36:33Z",
+    "path": ".github/workflows/Transportr-Community.yml",
+    "display_title": "transportr / R1 / Community"
+  },
+  "jobs": [
+    {
+      "id": 165016127036,
+      "name": "build (29)",
+      "run_id": 53283793775,
+      "run_attempt": 1,
+      "head_sha": "dc2b90681407c4247057aa74fe16dfd9efc840fd",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T10:31:00Z",
+      "started_at": "2027-01-02T10:31:02Z",
+      "completed_at": "2027-01-02T10:36:33Z",
+      "duration_s": 331,
+      "created_to_start_s": 2,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:31:02Z",
+          "completed_at": "2027-01-02T10:31:05Z",
+          "duration_s": 3
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:31:05Z",
+          "completed_at": "2027-01-02T10:31:07Z",
+          "duration_s": 2
+        },
+        {
+          "number": 3,
+          "name": "Run actions/setup-java@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:31:07Z",
+          "completed_at": "2027-01-02T10:31:07Z",
+          "duration_s": 0
+        },
+        {
+          "number": 4,
+          "name": "Enable KVM",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:31:07Z",
+          "completed_at": "2027-01-02T10:31:07Z",
+          "duration_s": 0
+        },
+        {
+          "number": 5,
+          "name": "Gradle cache",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:31:07Z",
+          "completed_at": "2027-01-02T10:31:14Z",
+          "duration_s": 7
+        },
+        {
+          "number": 6,
+          "name": "Get AVD arch",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:31:14Z",
+          "completed_at": "2027-01-02T10:31:14Z",
+          "duration_s": 0
+        },
+        {
+          "number": 7,
+          "name": "AVD cache",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:31:14Z",
+          "completed_at": "2027-01-02T10:31:14Z",
+          "duration_s": 0
+        },
+        {
+          "number": 8,
+          "name": "create AVD and generate snapshot for caching",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:31:14Z",
+          "completed_at": "2027-01-02T10:32:20Z",
+          "duration_s": 66
+        },
+        {
+          "number": 9,
+          "name": "Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:32:20Z",
+          "completed_at": "2027-01-02T10:32:21Z",
+          "duration_s": 1
+        },
+        {
+          "number": 10,
+          "name": "Verify upstream test sources",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:32:21Z",
+          "completed_at": "2027-01-02T10:32:21Z",
+          "duration_s": 0
+        },
+        {
+          "number": 11,
+          "name": "Run instrumentation tests",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:32:21Z",
+          "completed_at": "2027-01-02T10:35:59Z",
+          "duration_s": 218
+        },
+        {
+          "number": 12,
+          "name": "Verify executed methods",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:35:59Z",
+          "completed_at": "2027-01-02T10:36:00Z",
+          "duration_s": 1
+        },
+        {
+          "number": 13,
+          "name": "Save study evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:36:00Z",
+          "completed_at": "2027-01-02T10:36:01Z",
+          "duration_s": 1
+        },
+        {
+          "number": 22,
+          "name": "Post Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:36:01Z",
+          "completed_at": "2027-01-02T10:36:01Z",
+          "duration_s": 0
+        },
+        {
+          "number": 23,
+          "name": "Post AVD cache",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:36:01Z",
+          "completed_at": "2027-01-02T10:36:10Z",
+          "duration_s": 9
+        },
+        {
+          "number": 24,
+          "name": "Post Gradle cache",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:36:10Z",
+          "completed_at": "2027-01-02T10:36:30Z",
+          "duration_s": 20
+        },
+        {
+          "number": 25,
+          "name": "Post Run actions/setup-java@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:36:30Z",
+          "completed_at": "2027-01-02T10:36:30Z",
+          "duration_s": 0
+        },
+        {
+          "number": 26,
+          "name": "Post Run actions/checkout@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:36:30Z",
+          "completed_at": "2027-01-02T10:36:31Z",
+          "duration_s": 1
+        },
+        {
+          "number": 27,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T10:36:31Z",
+          "completed_at": "2027-01-02T10:36:31Z",
+          "duration_s": 0
+        }
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 18460881187,
+      "name": "block-transportr-R1-Community-53283793775",
+      "digest": "sha256:3faa10d48baeb305125590d955cb072801527742579b2286941cfb675c6a7e58",
+      "size_in_bytes": 1807,
+      "created_at": "2027-01-02T10:36:01Z",
+      "expires_at": "2027-02-01T10:36:00Z",
+      "expired": false
+    }
+  ],
+  "timing": {
+    "created_to_start_s": 0,
+    "run_s": 1004,
+    "before_job_s": 673,
+    "job_s": 331,
+    "after_job_s": 0,
+    "by_api": {
+      "29": {
+        "preparation_job_id": 165016127036,
+        "invocation_job_id": 165016127036,
+        "invocation_job_s": 331,
+        "api_job_span_s": 331,
+        "api_job_pre_s": 79,
+        "api_job_post_s": 34,
+        "pre_s": 752,
+        "window_s": 218,
+        "post_s": 34,
+        "within_job_pre_s": 79,
+        "within_job_post_s": 34,
+        "assembly_s": null,
+        "handoff_s": null,
+        "implementation_s": null,
+        "invocation_start": {
+          "job_id": 165016127036,
+          "step_number": 11,
+          "at": "2027-01-02T10:32:21Z"
+        },
+        "invocation_end": {
+          "job_id": 165016127036,
+          "step_number": 11,
+          "at": "2027-01-02T10:35:59Z"
+        }
+      }
+    }
+  },
+  "issues": []
+}
