@@ -148,3 +148,4 @@ block,project,slot,style,run_id,workflow_result,retained,started_at,waiting_s,jo
 5,amazefilemanager,R3,GMD,53326415960,success,true,2027-01-02T16:41:54Z,2210,500,432,data/blocks/amazefilemanager/53326415960.json
 5,jodatimeandroid,R1,Community,53334448336,success,true,2027-01-02T17:48:30Z,3,251,129,data/blocks/jodatimeandroid/53334448336.json
 5,jodatimeandroid,R1,GMD,53334489341,failure,false,2027-01-02T17:48:51Z,247,61,11,data/blocks/jodatimeandroid/53334489341.json
+5,jodatimeandroid,R1,Custom,53334516477,failure,false,2027-01-02T17:49:05Z,297,77,18,data/blocks/jodatimeandroid/53334516477.json
