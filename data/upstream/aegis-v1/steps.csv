@@ -93,3 +93,39 @@ aegis,R1,Custom,53230508661,164849018188,test,18,Post Load study evidence tools 
 aegis,R1,Custom,53230508661,164849018188,test,19,Post Run actions/setup-java@v4,success,1,False,completed,2027-01-02T02:05:40Z,2027-01-02T02:05:41Z
 aegis,R1,Custom,53230508661,164849018188,test,20,Post Checkout,success,0,False,completed,2027-01-02T02:05:41Z,2027-01-02T02:05:41Z
 aegis,R1,Custom,53230508661,164849018188,test,21,Complete job,success,0,False,completed,2027-01-02T02:05:41Z,2027-01-02T02:05:41Z
+aegis,R1,Firebase,53230547640,164851857078,Aegis / build,1,Set up job,success,2,False,completed,2027-01-02T02:05:58Z,2027-01-02T02:06:00Z
+aegis,R1,Firebase,53230547640,164851857078,Aegis / build,2,Checkout the code,success,1,False,completed,2027-01-02T02:06:00Z,2027-01-02T02:06:01Z
+aegis,R1,Firebase,53230547640,164851857078,Aegis / build,3,Validate Gradle wrapper,success,2,False,completed,2027-01-02T02:06:01Z,2027-01-02T02:06:03Z
+aegis,R1,Firebase,53230547640,164851857078,Aegis / build,4,Run actions/setup-java@v4,success,9,False,completed,2027-01-02T02:06:03Z,2027-01-02T02:06:12Z
+aegis,R1,Firebase,53230547640,164851857078,Aegis / build,5,Build the app,failure,137,False,completed,2027-01-02T02:06:12Z,2027-01-02T02:08:29Z
+aegis,R1,Firebase,53230547640,164851857078,Aegis / build,6,Run actions/upload-artifact@v4,skipped,0,False,completed,2027-01-02T02:08:29Z,2027-01-02T02:08:29Z
+aegis,R1,Firebase,53230547640,164851857078,Aegis / build,11,Post Run actions/setup-java@v4,success,1,False,completed,2027-01-02T02:08:29Z,2027-01-02T02:08:30Z
+aegis,R1,Firebase,53230547640,164851857078,Aegis / build,12,Post Checkout the code,success,0,False,completed,2027-01-02T02:08:30Z,2027-01-02T02:08:30Z
+aegis,R1,Firebase,53230547640,164851857078,Aegis / build,13,Complete job,success,0,False,completed,2027-01-02T02:08:30Z,2027-01-02T02:08:30Z
+aegis,R1,Firebase,53230547640,164851857400,Aegis / test,1,Set up job,success,2,False,completed,2027-01-02T02:06:03Z,2027-01-02T02:06:05Z
+aegis,R1,Firebase,53230547640,164851857400,Aegis / test,2,Checkout,success,2,False,completed,2027-01-02T02:06:05Z,2027-01-02T02:06:07Z
+aegis,R1,Firebase,53230547640,164851857400,Aegis / test,3,Run actions/setup-java@v4,success,10,False,completed,2027-01-02T02:06:07Z,2027-01-02T02:06:17Z
+aegis,R1,Firebase,53230547640,164851857400,Aegis / test,4,Load study evidence tools at this workflow revision,success,1,False,completed,2027-01-02T02:06:17Z,2027-01-02T02:06:18Z
+aegis,R1,Firebase,53230547640,164851857400,Aegis / test,5,"Verify upstream workflow, revision and all androidTest files",success,0,False,completed,2027-01-02T02:06:18Z,2027-01-02T02:06:18Z
+aegis,R1,Firebase,53230547640,164851857400,Aegis / test,6,Build instrumentation APKs,success,65,False,completed,2027-01-02T02:06:18Z,2027-01-02T02:07:23Z
+aegis,R1,Firebase,53230547640,164851857400,Aegis / test,7,Verify the source files and identify the two APKs,success,0,False,completed,2027-01-02T02:07:23Z,2027-01-02T02:07:23Z
+aegis,R1,Firebase,53230547640,164851857400,Aegis / test,8,Send only this API entry's debug pair to the isolated Test Lab job,success,3,False,completed,2027-01-02T02:07:23Z,2027-01-02T02:07:26Z
+aegis,R1,Firebase,53230547640,164851857400,Aegis / test,9,Save the APK build receipt,success,1,False,completed,2027-01-02T02:07:26Z,2027-01-02T02:07:27Z
+aegis,R1,Firebase,53230547640,164851857400,Aegis / test,16,Post Load study evidence tools at this workflow revision,success,0,False,completed,2027-01-02T02:07:27Z,2027-01-02T02:07:27Z
+aegis,R1,Firebase,53230547640,164851857400,Aegis / test,17,Post Run actions/setup-java@v4,success,0,False,completed,2027-01-02T02:07:27Z,2027-01-02T02:07:27Z
+aegis,R1,Firebase,53230547640,164851857400,Aegis / test,18,Post Checkout,success,0,False,completed,2027-01-02T02:07:27Z,2027-01-02T02:07:27Z
+aegis,R1,Firebase,53230547640,164851857400,Aegis / test,19,Complete job,success,0,False,completed,2027-01-02T02:07:27Z,2027-01-02T02:07:27Z
+aegis,R1,Firebase,53230547640,164852837967,Firebase (31),1,Set up job,success,1,False,completed,2027-01-02T02:08:36Z,2027-01-02T02:08:37Z
+aegis,R1,Firebase,53230547640,164852837967,Firebase (31),2,Check out only the trusted study scripts,success,1,False,completed,2027-01-02T02:08:37Z,2027-01-02T02:08:38Z
+aegis,R1,Firebase,53230547640,164852837967,Firebase (31),3,Validate the repository variable JSS_FTL_CONFIG,success,0,False,completed,2027-01-02T02:08:38Z,2027-01-02T02:08:38Z
+aegis,R1,Firebase,53230547640,164852837967,Firebase (31),4,Download this run's APK pair without running project code,success,2,False,completed,2027-01-02T02:08:38Z,2027-01-02T02:08:40Z
+aegis,R1,Firebase,53230547640,164852837967,Firebase (31),5,Set up Google Cloud CLI,success,4,False,completed,2027-01-02T02:08:40Z,2027-01-02T02:08:44Z
+aegis,R1,Firebase,53230547640,164852837967,Firebase (31),6,Authenticate with a short-lived Google token,success,1,False,completed,2027-01-02T02:08:44Z,2027-01-02T02:08:45Z
+aegis,R1,Firebase,53230547640,164852837967,Firebase (31),7,"Verify Firebase access, device availability and any APK pair",success,1,False,completed,2027-01-02T02:08:45Z,2027-01-02T02:08:46Z
+aegis,R1,Firebase,53230547640,164852837967,Firebase (31),8,Reserve this repetition once,success,2,False,completed,2027-01-02T02:08:46Z,2027-01-02T02:08:48Z
+aegis,R1,Firebase,53230547640,164852837967,Firebase (31),9,Tests,failure,214,False,completed,2027-01-02T02:08:48Z,2027-01-02T02:12:22Z
+aegis,R1,Firebase,53230547640,164852837967,Firebase (31),10,"Check matrix identity, case IDs and aggregate outcome",failure,0,False,completed,2027-01-02T02:12:22Z,2027-01-02T02:12:22Z
+aegis,R1,Firebase,53230547640,164852837967,Firebase (31),11,Save redacted build and matrix evidence,success,1,False,completed,2027-01-02T02:12:22Z,2027-01-02T02:12:23Z
+aegis,R1,Firebase,53230547640,164852837967,Firebase (31),21,Post Authenticate with a short-lived Google token,success,0,False,completed,2027-01-02T02:12:23Z,2027-01-02T02:12:23Z
+aegis,R1,Firebase,53230547640,164852837967,Firebase (31),22,Post Check out only the trusted study scripts,success,0,False,completed,2027-01-02T02:12:23Z,2027-01-02T02:12:23Z
+aegis,R1,Firebase,53230547640,164852837967,Firebase (31),23,Complete job,success,0,False,completed,2027-01-02T02:12:23Z,2027-01-02T02:12:23Z

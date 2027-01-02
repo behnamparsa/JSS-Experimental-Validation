@@ -1,0 +1,100 @@
+{
+  "project": "migration",
+  "repetition": "R3",
+  "style": "Community",
+  "run_id": 53230971559,
+  "api": "29",
+  "controller_sha": "1a1ba9c27f6f9372b870a6e54ea71667422db2cf",
+  "source_sha": "11b4c9d97d6bb0b2676b1fed6f0a8f2653a6a18c",
+  "artifacts": [
+    {
+      "id": 18439975964,
+      "name": "upstream-migration-Community-R3-api-29-53230971559",
+      "digest": "sha256:97497b60f97b9307e255f30bbb4a8f0f129b4f3d826e8caa12be850ecbfc83ec",
+      "size_in_bytes": 1937,
+      "created_at": "2027-01-02T02:14:16Z",
+      "expires_at": "2027-02-01T02:14:15Z",
+      "expired": false
+    }
+  ],
+  "issues": [],
+  "source_verified": true,
+  "workload_match": true,
+  "cases": [
+    {
+      "id": "com.google.samples.apps.sunflower.GardenActivityTest#clickAddPlant_OpensPlantList",
+      "status": "passed",
+      "reported_seconds": 1.179
+    },
+    {
+      "id": "com.google.samples.apps.sunflower.PlantDetailFragmentTest#testPlantName",
+      "status": "passed",
+      "reported_seconds": 0.642
+    },
+    {
+      "id": "com.google.samples.apps.sunflower.PlantDetailFragmentTest#testShareTextIntent",
+      "status": "passed",
+      "reported_seconds": 0.877
+    },
+    {
+      "id": "com.google.samples.apps.sunflower.data.GardenPlantingDaoTest#testGetGardenPlantingForPlant",
+      "status": "passed",
+      "reported_seconds": 0.013
+    },
+    {
+      "id": "com.google.samples.apps.sunflower.data.GardenPlantingDaoTest#testGetGardenPlantingForPlant_notFound",
+      "status": "passed",
+      "reported_seconds": 0.013
+    },
+    {
+      "id": "com.google.samples.apps.sunflower.data.GardenPlantingDaoTest#testDeleteGardenPlanting",
+      "status": "passed",
+      "reported_seconds": 0.016
+    },
+    {
+      "id": "com.google.samples.apps.sunflower.data.GardenPlantingDaoTest#testGetGardenPlantings",
+      "status": "passed",
+      "reported_seconds": 0.018
+    },
+    {
+      "id": "com.google.samples.apps.sunflower.data.GardenPlantingDaoTest#testGetPlantAndGardenPlantings",
+      "status": "passed",
+      "reported_seconds": 0.013
+    },
+    {
+      "id": "com.google.samples.apps.sunflower.data.PlantDaoTest#testGetPlant",
+      "status": "passed",
+      "reported_seconds": 0.008
+    },
+    {
+      "id": "com.google.samples.apps.sunflower.data.PlantDaoTest#testGetPlantsWithGrowZoneNumber",
+      "status": "passed",
+      "reported_seconds": 0.011
+    },
+    {
+      "id": "com.google.samples.apps.sunflower.data.PlantDaoTest#testGetPlants",
+      "status": "passed",
+      "reported_seconds": 0.006
+    },
+    {
+      "id": "com.google.samples.apps.sunflower.viewmodels.PlantDetailViewModelTest#testDefaultValues",
+      "status": "passed",
+      "reported_seconds": 0.001
+    },
+    {
+      "id": "com.google.samples.apps.sunflower.worker.RefreshMainDataWorkTest#testRefreshMainDataWork",
+      "status": "passed",
+      "reported_seconds": 0.006
+    }
+  ],
+  "counts": {
+    "passed": 13
+  },
+  "verdict": "passed",
+  "xml_match": true,
+  "matrix_id": "",
+  "matrix_outcome": "",
+  "abi": "x86",
+  "abi_basis": "workflow setting",
+  "runner_image": "20261214.36.1"
+}
