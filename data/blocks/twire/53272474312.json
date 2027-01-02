@@ -1,0 +1,398 @@
+{
+  "schema_version": 3,
+  "project": "twire",
+  "source_repository": "twireapp/Twire",
+  "source_commit": "76a18e27ad73f4f75c41fc77562b86b70fc7d867",
+  "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+  "phase": "study",
+  "repetition": "R3",
+  "style": "Community",
+  "include_in_measured_repetitions": true,
+  "run": {
+    "id": 53272474312,
+    "workflow_id": 477411763,
+    "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53272474312",
+    "head_sha": "79d00576163f544e35da07f6929613f0608797ca",
+    "head_branch": "main",
+    "event": "workflow_dispatch",
+    "run_number": 3,
+    "run_attempt": 1,
+    "name": "Blocks / twire / R3 / Community",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2027-01-02T08:30:10Z",
+    "run_started_at": "2027-01-02T08:30:10Z",
+    "updated_at": "2027-01-02T08:41:01Z",
+    "path": ".github/workflows/Twire-Community.yml",
+    "display_title": "Blocks / twire / R3 / Community"
+  },
+  "jobs": [
+    {
+      "id": 164977687640,
+      "name": "build",
+      "run_id": 53272474312,
+      "run_attempt": 1,
+      "head_sha": "79d00576163f544e35da07f6929613f0608797ca",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T08:34:44Z",
+      "started_at": "2027-01-02T08:34:46Z",
+      "completed_at": "2027-01-02T08:37:00Z",
+      "duration_s": 134,
+      "created_to_start_s": 2,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T08:34:47Z",
+          "completed_at": "2027-01-02T08:34:50Z",
+          "duration_s": 3
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T08:34:50Z",
+          "completed_at": "2027-01-02T08:34:51Z",
+          "duration_s": 1
+        },
+        {
+          "number": 3,
+          "name": "Run gradle/actions/wrapper-validation@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T08:34:51Z",
+          "completed_at": "2027-01-02T08:34:51Z",
+          "duration_s": 0
+        },
+        {
+          "number": 4,
+          "name": "Set up JDK 17",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T08:34:51Z",
+          "completed_at": "2027-01-02T08:34:51Z",
+          "duration_s": 0
+        },
+        {
+          "number": 5,
+          "name": "Cache Gradle packages",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T08:34:51Z",
+          "completed_at": "2027-01-02T08:35:03Z",
+          "duration_s": 12
+        },
+        {
+          "number": 6,
+          "name": "Build APK",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T08:35:03Z",
+          "completed_at": "2027-01-02T08:36:55Z",
+          "duration_s": 112
+        },
+        {
+          "number": 7,
+          "name": "Upload APK",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T08:36:55Z",
+          "completed_at": "2027-01-02T08:36:57Z",
+          "duration_s": 2
+        },
+        {
+          "number": 8,
+          "name": "Cleanup Gradle Cache",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T08:36:57Z",
+          "completed_at": "2027-01-02T08:36:57Z",
+          "duration_s": 0
+        },
+        {
+          "number": 14,
+          "name": "Post Cache Gradle packages",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T08:36:57Z",
+          "completed_at": "2027-01-02T08:36:57Z",
+          "duration_s": 0
+        },
+        {
+          "number": 15,
+          "name": "Post Set up JDK 17",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T08:36:57Z",
+          "completed_at": "2027-01-02T08:36:58Z",
+          "duration_s": 1
+        },
+        {
+          "number": 16,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T08:36:58Z",
+          "completed_at": "2027-01-02T08:36:58Z",
+          "duration_s": 0
+        },
+        {
+          "number": 17,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T08:36:58Z",
+          "completed_at": "2027-01-02T08:36:58Z",
+          "duration_s": 0
+        }
+      ]
+    },
+    {
+      "id": 164977687848,
+      "name": "test",
+      "run_id": 53272474312,
+      "run_attempt": 1,
+      "head_sha": "79d00576163f544e35da07f6929613f0608797ca",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T08:34:44Z",
+      "started_at": "2027-01-02T08:34:54Z",
+      "completed_at": "2027-01-02T08:41:01Z",
+      "duration_s": 367,
+      "created_to_start_s": 10,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T08:34:55Z",
+          "completed_at": "2027-01-02T08:34:58Z",
+          "duration_s": 3
+        },
+        {
+          "number": 2,
+          "name": "checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T08:34:58Z",
+          "completed_at": "2027-01-02T08:34:59Z",
+          "duration_s": 1
+        },
+        {
+          "number": 3,
+          "name": "Enable KVM",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T08:34:59Z",
+          "completed_at": "2027-01-02T08:34:59Z",
+          "duration_s": 0
+        },
+        {
+          "number": 4,
+          "name": "Set up JDK 17",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T08:34:59Z",
+          "completed_at": "2027-01-02T08:34:59Z",
+          "duration_s": 0
+        },
+        {
+          "number": 5,
+          "name": "Gradle cache",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T08:34:59Z",
+          "completed_at": "2027-01-02T08:35:01Z",
+          "duration_s": 2
+        },
+        {
+          "number": 6,
+          "name": "AVD cache",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T08:35:01Z",
+          "completed_at": "2027-01-02T08:35:28Z",
+          "duration_s": 27
+        },
+        {
+          "number": 7,
+          "name": "create AVD and generate snapshot for caching",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2027-01-02T08:35:28Z",
+          "completed_at": "2027-01-02T08:35:28Z",
+          "duration_s": 0
+        },
+        {
+          "number": 8,
+          "name": "Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T08:35:28Z",
+          "completed_at": "2027-01-02T08:35:29Z",
+          "duration_s": 1
+        },
+        {
+          "number": 9,
+          "name": "Verify upstream test sources",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T08:35:29Z",
+          "completed_at": "2027-01-02T08:35:30Z",
+          "duration_s": 1
+        },
+        {
+          "number": 10,
+          "name": "Run instrumentation tests",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T08:35:30Z",
+          "completed_at": "2027-01-02T08:40:50Z",
+          "duration_s": 320
+        },
+        {
+          "number": 11,
+          "name": "Upload test report",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2027-01-02T08:40:50Z",
+          "completed_at": "2027-01-02T08:40:50Z",
+          "duration_s": 0
+        },
+        {
+          "number": 12,
+          "name": "Verify executed methods",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T08:40:50Z",
+          "completed_at": "2027-01-02T08:40:50Z",
+          "duration_s": 0
+        },
+        {
+          "number": 13,
+          "name": "Save study evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T08:40:50Z",
+          "completed_at": "2027-01-02T08:40:52Z",
+          "duration_s": 2
+        },
+        {
+          "number": 22,
+          "name": "Post Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T08:40:52Z",
+          "completed_at": "2027-01-02T08:40:52Z",
+          "duration_s": 0
+        },
+        {
+          "number": 23,
+          "name": "Post AVD cache",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T08:40:52Z",
+          "completed_at": "2027-01-02T08:40:52Z",
+          "duration_s": 0
+        },
+        {
+          "number": 24,
+          "name": "Post Gradle cache",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T08:40:52Z",
+          "completed_at": "2027-01-02T08:40:57Z",
+          "duration_s": 5
+        },
+        {
+          "number": 25,
+          "name": "Post Set up JDK 17",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T08:40:57Z",
+          "completed_at": "2027-01-02T08:40:57Z",
+          "duration_s": 0
+        },
+        {
+          "number": 26,
+          "name": "Post checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T08:40:57Z",
+          "completed_at": "2027-01-02T08:40:57Z",
+          "duration_s": 0
+        },
+        {
+          "number": 27,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T08:40:57Z",
+          "completed_at": "2027-01-02T08:40:57Z",
+          "duration_s": 0
+        }
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 18456061043,
+      "name": "app",
+      "digest": "sha256:fcbf74f8f19cb969d081b395b139e207606786a2e6f981c23568a5dc072cdc4f",
+      "size_in_bytes": 19269103,
+      "created_at": "2027-01-02T08:36:57Z",
+      "expires_at": "2027-04-02T08:30:11Z",
+      "expired": false
+    },
+    {
+      "id": 18455597494,
+      "name": "block-twire-R3-Community-53272474312",
+      "digest": "sha256:69c5c8006577fd65afbf56e32badfddd77d7479dd8b9b63fa2c631d5f31f1220",
+      "size_in_bytes": 1478,
+      "created_at": "2027-01-02T08:40:52Z",
+      "expires_at": "2027-02-01T08:40:51Z",
+      "expired": false
+    }
+  ],
+  "timing": {
+    "created_to_start_s": 0,
+    "run_s": 651,
+    "before_job_s": 276,
+    "job_s": 375,
+    "after_job_s": 0,
+    "by_api": {
+      "30": {
+        "preparation_job_id": 164977687848,
+        "invocation_job_id": 164977687848,
+        "invocation_job_s": 367,
+        "api_job_span_s": 367,
+        "api_job_pre_s": 36,
+        "api_job_post_s": 11,
+        "pre_s": 320,
+        "window_s": 320,
+        "post_s": 11,
+        "within_job_pre_s": 36,
+        "within_job_post_s": 11,
+        "assembly_s": null,
+        "handoff_s": null,
+        "implementation_s": null,
+        "invocation_start": {
+          "job_id": 164977687848,
+          "step_number": 10,
+          "at": "2027-01-02T08:35:30Z"
+        },
+        "invocation_end": {
+          "job_id": 164977687848,
+          "step_number": 10,
+          "at": "2027-01-02T08:40:50Z"
+        }
+      }
+    }
+  },
+  "issues": []
+}
