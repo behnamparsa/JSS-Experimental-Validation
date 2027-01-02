@@ -1,0 +1,524 @@
+{
+  "schema_version": 3,
+  "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+  "source_repository": "SecUSo/privacy-friendly-todo-list",
+  "source_commit": "09ddc74a74628775b593fac5480efd31cc9f6f40",
+  "style": "Third-Party",
+  "phase": "study",
+  "repetition": "R1",
+  "include_in_measured_repetitions": true,
+  "attempt_api_url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/runs/53243183599/attempts/1",
+  "jobs_api_url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/runs/53243183599/attempts/1/jobs",
+  "run": {
+    "id": 53243183599,
+    "workflow_id": 477215209,
+    "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53243183599",
+    "head_sha": "36194627c8c694c4ea64ce9a6ca1527e19c0014a",
+    "head_branch": "main",
+    "event": "workflow_dispatch",
+    "run_number": 24,
+    "run_attempt": 1,
+    "name": "Blocks / privacyfriendlytodolist / R1 / Firebase",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2027-01-02T03:38:35Z",
+    "run_started_at": "2027-01-02T03:38:35Z",
+    "updated_at": "2027-01-02T03:48:47Z",
+    "path": ".github/workflows/andbible-study-firebase.yml",
+    "display_title": "Blocks / privacyfriendlytodolist / R1 / Firebase"
+  },
+  "jobs": [
+    {
+      "id": 164884570060,
+      "name": "PrivacyFriendlyTodoList / check-if-tests-exist",
+      "run_id": 53243183599,
+      "run_attempt": 1,
+      "head_sha": "36194627c8c694c4ea64ce9a6ca1527e19c0014a",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T03:43:27Z",
+      "started_at": "2027-01-02T03:43:29Z",
+      "completed_at": "2027-01-02T03:43:36Z",
+      "duration_s": 7,
+      "created_to_start_s": 2,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:43:29Z",
+          "completed_at": "2027-01-02T03:43:30Z",
+          "duration_s": 1
+        },
+        {
+          "number": 2,
+          "name": "Checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:43:30Z",
+          "completed_at": "2027-01-02T03:43:32Z",
+          "duration_s": 2
+        },
+        {
+          "number": 3,
+          "name": "Check if androidTest folder is not empty",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:43:32Z",
+          "completed_at": "2027-01-02T03:43:33Z",
+          "duration_s": 1
+        },
+        {
+          "number": 4,
+          "name": "Get min and target sdk",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:43:33Z",
+          "completed_at": "2027-01-02T03:43:33Z",
+          "duration_s": 0
+        },
+        {
+          "number": 5,
+          "name": "Get app ID",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:43:33Z",
+          "completed_at": "2027-01-02T03:43:33Z",
+          "duration_s": 0
+        },
+        {
+          "number": 10,
+          "name": "Post Checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:43:33Z",
+          "completed_at": "2027-01-02T03:43:33Z",
+          "duration_s": 0
+        },
+        {
+          "number": 11,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:43:33Z",
+          "completed_at": "2027-01-02T03:43:33Z",
+          "duration_s": 0
+        }
+      ],
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53243183599/job/164884570060"
+    },
+    {
+      "id": 164884619301,
+      "name": "PrivacyFriendlyTodoList / test (36)",
+      "run_id": 53243183599,
+      "run_attempt": 1,
+      "head_sha": "36194627c8c694c4ea64ce9a6ca1527e19c0014a",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T03:43:36Z",
+      "started_at": "2027-01-02T03:43:38Z",
+      "completed_at": "2027-01-02T03:46:43Z",
+      "duration_s": 185,
+      "created_to_start_s": 2,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:43:39Z",
+          "completed_at": "2027-01-02T03:43:42Z",
+          "duration_s": 3
+        },
+        {
+          "number": 2,
+          "name": "Checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:43:42Z",
+          "completed_at": "2027-01-02T03:43:44Z",
+          "duration_s": 2
+        },
+        {
+          "number": 3,
+          "name": "Gradle cache",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:43:44Z",
+          "completed_at": "2027-01-02T03:43:46Z",
+          "duration_s": 2
+        },
+        {
+          "number": 4,
+          "name": "Set up JDK environment",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:43:46Z",
+          "completed_at": "2027-01-02T03:43:52Z",
+          "duration_s": 6
+        },
+        {
+          "number": 5,
+          "name": "Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:43:52Z",
+          "completed_at": "2027-01-02T03:43:53Z",
+          "duration_s": 1
+        },
+        {
+          "number": 6,
+          "name": "Verify upstream test sources",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:43:53Z",
+          "completed_at": "2027-01-02T03:43:53Z",
+          "duration_s": 0
+        },
+        {
+          "number": 7,
+          "name": "Build instrumentation APKs",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:43:53Z",
+          "completed_at": "2027-01-02T03:46:26Z",
+          "duration_s": 153
+        },
+        {
+          "number": 8,
+          "name": "Verify APK source identity",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:46:26Z",
+          "completed_at": "2027-01-02T03:46:27Z",
+          "duration_s": 1
+        },
+        {
+          "number": 9,
+          "name": "Stage one debug pair for isolated submission",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:46:27Z",
+          "completed_at": "2027-01-02T03:46:29Z",
+          "duration_s": 2
+        },
+        {
+          "number": 10,
+          "name": "Save study evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:46:29Z",
+          "completed_at": "2027-01-02T03:46:31Z",
+          "duration_s": 2
+        },
+        {
+          "number": 17,
+          "name": "Post Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:46:31Z",
+          "completed_at": "2027-01-02T03:46:31Z",
+          "duration_s": 0
+        },
+        {
+          "number": 18,
+          "name": "Post Set up JDK environment",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:46:31Z",
+          "completed_at": "2027-01-02T03:46:31Z",
+          "duration_s": 0
+        },
+        {
+          "number": 19,
+          "name": "Post Gradle cache",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:46:31Z",
+          "completed_at": "2027-01-02T03:46:40Z",
+          "duration_s": 9
+        },
+        {
+          "number": 20,
+          "name": "Post Checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:46:40Z",
+          "completed_at": "2027-01-02T03:46:41Z",
+          "duration_s": 1
+        },
+        {
+          "number": 21,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:46:41Z",
+          "completed_at": "2027-01-02T03:46:41Z",
+          "duration_s": 0
+        }
+      ],
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53243183599/job/164884619301"
+    },
+    {
+      "id": 164885631016,
+      "name": "Test Lab - privacyfriendlytodolist",
+      "run_id": 53243183599,
+      "run_attempt": 1,
+      "head_sha": "36194627c8c694c4ea64ce9a6ca1527e19c0014a",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T03:46:44Z",
+      "started_at": "2027-01-02T03:47:01Z",
+      "completed_at": "2027-01-02T03:48:46Z",
+      "duration_s": 105,
+      "created_to_start_s": 17,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:47:02Z",
+          "completed_at": "2027-01-02T03:47:04Z",
+          "duration_s": 2
+        },
+        {
+          "number": 2,
+          "name": "Check out only the trusted study scripts",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:47:04Z",
+          "completed_at": "2027-01-02T03:47:05Z",
+          "duration_s": 1
+        },
+        {
+          "number": 3,
+          "name": "Validate the repository variable JSS_FTL_CONFIG",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:47:05Z",
+          "completed_at": "2027-01-02T03:47:05Z",
+          "duration_s": 0
+        },
+        {
+          "number": 4,
+          "name": "Download this run's APK pair without running project code",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:47:05Z",
+          "completed_at": "2027-01-02T03:47:08Z",
+          "duration_s": 3
+        },
+        {
+          "number": 5,
+          "name": "Set up Google Cloud CLI",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:47:08Z",
+          "completed_at": "2027-01-02T03:47:12Z",
+          "duration_s": 4
+        },
+        {
+          "number": 6,
+          "name": "Authenticate with a short-lived Google token",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:47:12Z",
+          "completed_at": "2027-01-02T03:47:12Z",
+          "duration_s": 0
+        },
+        {
+          "number": 7,
+          "name": "Verify Firebase access, device availability and any APK pair",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:47:12Z",
+          "completed_at": "2027-01-02T03:47:14Z",
+          "duration_s": 2
+        },
+        {
+          "number": 8,
+          "name": "Reserve this repetition once",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:47:14Z",
+          "completed_at": "2027-01-02T03:47:15Z",
+          "duration_s": 1
+        },
+        {
+          "number": 9,
+          "name": "Run instrumentation tests",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:47:15Z",
+          "completed_at": "2027-01-02T03:48:40Z",
+          "duration_s": 85
+        },
+        {
+          "number": 10,
+          "name": "Verify executed methods",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:48:40Z",
+          "completed_at": "2027-01-02T03:48:41Z",
+          "duration_s": 1
+        },
+        {
+          "number": 11,
+          "name": "Save cloud evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:48:41Z",
+          "completed_at": "2027-01-02T03:48:42Z",
+          "duration_s": 1
+        },
+        {
+          "number": 21,
+          "name": "Post Authenticate with a short-lived Google token",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:48:42Z",
+          "completed_at": "2027-01-02T03:48:42Z",
+          "duration_s": 0
+        },
+        {
+          "number": 22,
+          "name": "Post Check out only the trusted study scripts",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:48:42Z",
+          "completed_at": "2027-01-02T03:48:42Z",
+          "duration_s": 0
+        },
+        {
+          "number": 23,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T03:48:42Z",
+          "completed_at": "2027-01-02T03:48:42Z",
+          "duration_s": 0
+        }
+      ],
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53243183599/job/164885631016"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 18444090862,
+      "name": "block-privacyfriendlytodolist-R1-Firebase-53243183599",
+      "digest": "sha256:1ad12488b33d4883e2a2743565075961e95fc8190dd562efc6353c27f6583234",
+      "size_in_bytes": 549,
+      "created_at": "2027-01-02T03:46:30Z",
+      "expires_at": "2027-02-01T03:46:29Z",
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53243183599/artifacts/18444090862"
+    },
+    {
+      "id": 18443447770,
+      "name": "block-cloud-privacyfriendlytodolist-R1-53243183599",
+      "digest": "sha256:3a596a8f22ad28a86d7932745690168594a968f1884b26497eadb9a450182461",
+      "size_in_bytes": 1512,
+      "created_at": "2027-01-02T03:48:42Z",
+      "expires_at": "2027-02-01T03:48:41Z",
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53243183599/artifacts/18443447770"
+    }
+  ],
+  "configuration": {
+    "key": "privacyfriendlytodolist",
+    "root": ".",
+    "module": "app",
+    "variant": "Debug",
+    "workflow_blob": "e499e2f5d497ae606dc57388c4e348f49afde115",
+    "api_levels": [
+      "36"
+    ],
+    "upstream_workflow": "https://github.com/SecUSo/privacy-friendly-todo-list/blob/09ddc74a74628775b593fac5480efd31cc9f6f40/.github/workflows/android-test.yml",
+    "workflow_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/blob/36194627c8c694c4ea64ce9a6ca1527e19c0014a/.github/workflows/andbible-study-firebase.yml"
+  },
+  "timing": {
+    "created_to_start_s": 0,
+    "run_s": 612,
+    "before_job_s": 294,
+    "job_s": 317,
+    "after_job_s": 1
+  },
+  "instrumentation": {
+    "job_ids": [
+      164884619301,
+      164885631016
+    ],
+    "by_api": {
+      "36": {
+        "preparation_job_id": 164884619301,
+        "invocation_job_id": 164885631016,
+        "invocation_job_s": 105,
+        "api_job_span_s": 308,
+        "api_job_pre_s": 217,
+        "api_job_post_s": 6,
+        "pre_s": 520,
+        "window_s": 85,
+        "post_s": 7,
+        "within_job_pre_s": 14,
+        "within_job_post_s": 6,
+        "assembly_s": 153,
+        "handoff_s": 18,
+        "implementation_s": 287,
+        "invocation_start": {
+          "job_id": 164885631016,
+          "step_number": 9,
+          "at": "2027-01-02T03:47:15Z"
+        },
+        "invocation_end": {
+          "job_id": 164885631016,
+          "step_number": 9,
+          "at": "2027-01-02T03:48:40Z"
+        },
+        "artifact_ids": [
+          18444090862,
+          18443447770
+        ]
+      }
+    }
+  },
+  "test_report": {
+    "basis": "Successful source and method verification steps and artifact metadata",
+    "artifact_contents_reviewed_by_collector": false
+  },
+  "registry": {
+    "source_repository": "SecUSo/privacy-friendly-todo-list",
+    "style": "Third-Party",
+    "phase": "study",
+    "repetition": "R1",
+    "include_in_measured_repetitions": "true",
+    "run_id": "53243183599",
+    "run_attempt": "1",
+    "run_conclusion": "success",
+    "run_started_at": "2027-01-02T03:38:35Z",
+    "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+    "workflow_id": "477215209",
+    "workflow_path": ".github/workflows/andbible-study-firebase.yml",
+    "workflow_commit": "36194627c8c694c4ea64ce9a6ca1527e19c0014a",
+    "source_commit": "09ddc74a74628775b593fac5480efd31cc9f6f40",
+    "event": "workflow_dispatch",
+    "job_id": "164884570060|164884619301|164885631016",
+    "artifact_id": "18444090862|18443447770",
+    "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53243183599",
+    "telemetry_path": "data/telemetry/53243183599/attempt-1.json"
+  },
+  "in_historical_dataset": false,
+  "inclusion": {
+    "scope": "within-project",
+    "technical_review": "CI verification passed",
+    "in_historical_dataset": false,
+    "pooled_inference": "pending study review"
+  },
+  "provenance": {
+    "series": "blocks-v1",
+    "block": 1,
+    "source_job": "https://github.com/SecUSo/privacy-friendly-todo-list/actions/runs/52723666798/job/163175563241",
+    "case_basis": "pinned_test_sources_and_upstream_log_count",
+    "expected_methods": 3,
+    "audit": "data/blocks/privacyfriendlytodolist/53243183599.json"
+  }
+}
