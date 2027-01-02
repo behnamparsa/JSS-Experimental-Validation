@@ -27,3 +27,4 @@ block,project,slot,style,run_id,workflow_result,retained,started_at,waiting_s,jo
 1,privacyfriendlytodolist,R3,Community,53250748201,success,true,2027-01-02T04:53:45Z,3,298,232,data/blocks/privacyfriendlytodolist/53250748201.json
 1,privacyfriendlytodolist,R3,GMD,53250759826,success,true,2027-01-02T04:53:52Z,297,248,218,data/blocks/privacyfriendlytodolist/53250759826.json
 1,bluelineconsole,R3,Firebase,53250755856,failure,false,2027-01-02T04:53:49Z,262,288,175,data/blocks/bluelineconsole/53250755856.json
+1,persiancalendar,R3,Firebase,53250741732,success,true,2027-01-02T04:53:41Z,3,631,135,data/blocks/persiancalendar/53250741732.json
