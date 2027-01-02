@@ -76,3 +76,4 @@ block,project,slot,style,run_id,workflow_result,retained,started_at,waiting_s,jo
 3,transportr,R1,Community,53283793775,success,true,2027-01-02T10:19:49Z,673,331,218,data/blocks/transportr/53283793775.json
 3,transportr,R1,GMD,53283800868,success,true,2027-01-02T10:19:54Z,1000,191,163,data/blocks/transportr/53283800868.json
 3,transportr,R2,Firebase,53283826383,success,true,2027-01-02T10:20:07Z,1180,347,74,data/blocks/transportr/53283826383.json
+3,transportr,R2,Custom,53283834162,success,true,2027-01-02T10:20:11Z,1526,314,283,data/blocks/transportr/53283834162.json
