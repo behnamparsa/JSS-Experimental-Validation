@@ -1,0 +1,326 @@
+{
+  "schema_version": 3,
+  "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+  "source_repository": "jaredsburrows/android-gif-search",
+  "source_commit": "d2dbe07c6fca013aad2f781896c846b916f096bb",
+  "style": "Community",
+  "phase": "study",
+  "repetition": "R3",
+  "include_in_measured_repetitions": true,
+  "attempt_api_url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/runs/53310640157/attempts/1",
+  "jobs_api_url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/runs/53310640157/attempts/1/jobs",
+  "run": {
+    "id": 53310640157,
+    "workflow_id": 477411650,
+    "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53310640157",
+    "head_sha": "22c50dd7e649559f5a2e93d0844f890c4e799f94",
+    "head_branch": "main",
+    "event": "workflow_dispatch",
+    "run_number": 3,
+    "run_attempt": 1,
+    "name": "androidgifsearch / R3 / Community",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2027-01-02T14:28:35Z",
+    "run_started_at": "2027-01-02T14:28:35Z",
+    "updated_at": "2027-01-02T14:56:33Z",
+    "path": ".github/workflows/AndroidGifSearch-Community.yml",
+    "display_title": "androidgifsearch / R3 / Community"
+  },
+  "jobs": [
+    {
+      "id": 165105303049,
+      "name": "Instrumentation Tests",
+      "run_id": 53310640157,
+      "run_attempt": 1,
+      "head_sha": "22c50dd7e649559f5a2e93d0844f890c4e799f94",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T14:52:12Z",
+      "started_at": "2027-01-02T14:52:14Z",
+      "completed_at": "2027-01-02T14:56:32Z",
+      "duration_s": 258,
+      "created_to_start_s": 2,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T14:52:15Z",
+          "completed_at": "2027-01-02T14:52:17Z",
+          "duration_s": 2
+        },
+        {
+          "number": 2,
+          "name": "Checkout Project",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T14:52:17Z",
+          "completed_at": "2027-01-02T14:52:18Z",
+          "duration_s": 1
+        },
+        {
+          "number": 3,
+          "name": "Configure JDK 25",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T14:52:18Z",
+          "completed_at": "2027-01-02T14:52:18Z",
+          "duration_s": 0
+        },
+        {
+          "number": 4,
+          "name": "Setup Gradle",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T14:52:18Z",
+          "completed_at": "2027-01-02T14:52:28Z",
+          "duration_s": 10
+        },
+        {
+          "number": 5,
+          "name": "Update SDK cmdline-tools",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T14:52:28Z",
+          "completed_at": "2027-01-02T14:52:37Z",
+          "duration_s": 9
+        },
+        {
+          "number": 6,
+          "name": "Enable KVM group perms",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T14:52:37Z",
+          "completed_at": "2027-01-02T14:52:38Z",
+          "duration_s": 1
+        },
+        {
+          "number": 7,
+          "name": "Cache AVD",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T14:52:38Z",
+          "completed_at": "2027-01-02T14:53:22Z",
+          "duration_s": 44
+        },
+        {
+          "number": 8,
+          "name": "Create AVD and generate snapshot for caching",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2027-01-02T14:53:22Z",
+          "completed_at": "2027-01-02T14:53:22Z",
+          "duration_s": 0
+        },
+        {
+          "number": 9,
+          "name": "Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T14:53:22Z",
+          "completed_at": "2027-01-02T14:53:26Z",
+          "duration_s": 4
+        },
+        {
+          "number": 10,
+          "name": "Verify upstream test sources",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T14:53:26Z",
+          "completed_at": "2027-01-02T14:53:26Z",
+          "duration_s": 0
+        },
+        {
+          "number": 11,
+          "name": "Run instrumentation tests",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T14:53:26Z",
+          "completed_at": "2027-01-02T14:56:19Z",
+          "duration_s": 173
+        },
+        {
+          "number": 12,
+          "name": "Verify executed methods",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T14:56:19Z",
+          "completed_at": "2027-01-02T14:56:20Z",
+          "duration_s": 1
+        },
+        {
+          "number": 13,
+          "name": "Save study evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T14:56:20Z",
+          "completed_at": "2027-01-02T14:56:21Z",
+          "duration_s": 1
+        },
+        {
+          "number": 22,
+          "name": "Post Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T14:56:21Z",
+          "completed_at": "2027-01-02T14:56:21Z",
+          "duration_s": 0
+        },
+        {
+          "number": 23,
+          "name": "Post Cache AVD",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T14:56:21Z",
+          "completed_at": "2027-01-02T14:56:21Z",
+          "duration_s": 0
+        },
+        {
+          "number": 24,
+          "name": "Post Setup Gradle",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T14:56:21Z",
+          "completed_at": "2027-01-02T14:56:29Z",
+          "duration_s": 8
+        },
+        {
+          "number": 25,
+          "name": "Post Configure JDK 25",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T14:56:29Z",
+          "completed_at": "2027-01-02T14:56:29Z",
+          "duration_s": 0
+        },
+        {
+          "number": 26,
+          "name": "Post Checkout Project",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T14:56:29Z",
+          "completed_at": "2027-01-02T14:56:29Z",
+          "duration_s": 0
+        },
+        {
+          "number": 27,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T14:56:29Z",
+          "completed_at": "2027-01-02T14:56:29Z",
+          "duration_s": 0
+        }
+      ],
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53310640157/job/165105303049"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 18472241638,
+      "name": "block-androidgifsearch-R3-Community-53310640157",
+      "digest": "sha256:16faae2c4c01888f9d7236836ffaa71951ebc874e9987bd5d8d9cc9764c2cba3",
+      "size_in_bytes": 1895,
+      "created_at": "2027-01-02T14:56:21Z",
+      "expires_at": "2027-02-01T14:56:20Z",
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53310640157/artifacts/18472241638"
+    }
+  ],
+  "configuration": {
+    "key": "androidgifsearch",
+    "root": ".",
+    "module": "app",
+    "variant": "Debug",
+    "workflow_blob": "7ed05a07fb7965f182e14479a482afdf118e26e9",
+    "api_levels": [
+      "37"
+    ],
+    "upstream_workflow": "https://github.com/jaredsburrows/android-gif-search/blob/d2dbe07c6fca013aad2f781896c846b916f096bb/.github/workflows/build.yml",
+    "workflow_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/blob/22c50dd7e649559f5a2e93d0844f890c4e799f94/.github/workflows/AndroidGifSearch-Community.yml"
+  },
+  "timing": {
+    "created_to_start_s": 0,
+    "run_s": 1678,
+    "before_job_s": 1419,
+    "job_s": 258,
+    "after_job_s": 1
+  },
+  "instrumentation": {
+    "job_ids": [
+      165105303049
+    ],
+    "by_api": {
+      "37": {
+        "preparation_job_id": 165105303049,
+        "invocation_job_id": 165105303049,
+        "invocation_job_s": 258,
+        "api_job_span_s": 258,
+        "api_job_pre_s": 72,
+        "api_job_post_s": 13,
+        "pre_s": 1491,
+        "window_s": 173,
+        "post_s": 14,
+        "within_job_pre_s": 72,
+        "within_job_post_s": 13,
+        "assembly_s": null,
+        "handoff_s": null,
+        "implementation_s": null,
+        "invocation_start": {
+          "job_id": 165105303049,
+          "step_number": 11,
+          "at": "2027-01-02T14:53:26Z"
+        },
+        "invocation_end": {
+          "job_id": 165105303049,
+          "step_number": 11,
+          "at": "2027-01-02T14:56:19Z"
+        },
+        "artifact_ids": [
+          18472241638
+        ]
+      }
+    }
+  },
+  "test_report": {
+    "basis": "Successful source and method verification steps and artifact metadata",
+    "artifact_contents_reviewed_by_collector": false
+  },
+  "registry": {
+    "source_repository": "jaredsburrows/android-gif-search",
+    "style": "Community",
+    "phase": "study",
+    "repetition": "R3",
+    "include_in_measured_repetitions": "true",
+    "run_id": "53310640157",
+    "run_attempt": "1",
+    "run_conclusion": "success",
+    "run_started_at": "2027-01-02T14:28:35Z",
+    "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+    "workflow_id": "477411650",
+    "workflow_path": ".github/workflows/AndroidGifSearch-Community.yml",
+    "workflow_commit": "22c50dd7e649559f5a2e93d0844f890c4e799f94",
+    "source_commit": "d2dbe07c6fca013aad2f781896c846b916f096bb",
+    "event": "workflow_dispatch",
+    "job_id": "165105303049",
+    "artifact_id": "18472241638",
+    "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53310640157",
+    "telemetry_path": "data/telemetry/53310640157/attempt-1.json"
+  },
+  "in_historical_dataset": false,
+  "inclusion": {
+    "scope": "within-project",
+    "technical_review": "CI verification passed",
+    "in_historical_dataset": false,
+    "pooled_inference": "pending study review"
+  },
+  "provenance": {
+    "series": "blocks-v1",
+    "block": 4,
+    "source_job": "https://github.com/jaredsburrows/android-gif-search/actions/runs/50473110323/job/155738454604",
+    "case_basis": "upstream_connected_android_junit_xml",
+    "expected_methods": 10,
+    "audit": "data/blocks/androidgifsearch/53310640157.json"
+  }
+}
