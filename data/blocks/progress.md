@@ -1,6 +1,6 @@
 # Instrumentation runs by project
 
-**11 archived attempts · 9 retained · 2 excluded**
+**12 archived attempts · 10 retained · 2 excluded**
 
 Each link opens a first attempt on GitHub. A dash means no audit has arrived yet. Check [Actions](https://github.com/behnamparsa/JSS-Experimental-Validation/actions) before interpreting a dash. An excluded attempt still counts toward the three planned repetitions.
 
@@ -10,7 +10,7 @@ Each link opens a first attempt on GitHub. A dash means no audit has arrived yet
 |---:|---|---:|---|---|---|---|
 | 1 | [PersianCalendar](https://github.com/persian-calendar/persian-calendar/blob/d891cdb107218d0a0360fbe106c364b544a4b2ae/.github/workflows/android.yml) | 29 | Community | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53243014754) | — | — |
 | 1 | [PersianCalendar](https://github.com/persian-calendar/persian-calendar/blob/d891cdb107218d0a0360fbe106c364b544a4b2ae/.github/workflows/android.yml) | 29 | Custom | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53243065378) | — | — |
-| 1 | [PersianCalendar](https://github.com/persian-calendar/persian-calendar/blob/d891cdb107218d0a0360fbe106c364b544a4b2ae/.github/workflows/android.yml) | 29 | GMD | — | — | — |
+| 1 | [PersianCalendar](https://github.com/persian-calendar/persian-calendar/blob/d891cdb107218d0a0360fbe106c364b544a4b2ae/.github/workflows/android.yml) | 29 | GMD | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53243490006) | — | — |
 | 1 | [PersianCalendar](https://github.com/persian-calendar/persian-calendar/blob/d891cdb107218d0a0360fbe106c364b544a4b2ae/.github/workflows/android.yml) | 29 | Firebase | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53243434431) | — | — |
 | 1 | [BlueLineConsole](https://github.com/nhirokinet/bluelineconsole/blob/cce537636648c054cf8bc7627c8f553399260aa2/.github/workflows/android-connectedcheck.yml) | 36 | Community | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53243493633) | — | — |
 | 1 | [BlueLineConsole](https://github.com/nhirokinet/bluelineconsole/blob/cce537636648c054cf8bc7627c8f553399260aa2/.github/workflows/android-connectedcheck.yml) | 36 | Custom | [retained](https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53243065416) | — | — |
