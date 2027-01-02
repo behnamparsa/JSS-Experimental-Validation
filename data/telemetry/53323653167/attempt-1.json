@@ -1,0 +1,326 @@
+{
+  "schema_version": 3,
+  "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+  "source_repository": "TeamAmaze/AmazeFileManager",
+  "source_commit": "26d5d9df14163bb74b57bb927a44d60098d6394f",
+  "style": "Custom",
+  "phase": "study",
+  "repetition": "R3",
+  "include_in_measured_repetitions": true,
+  "attempt_api_url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/runs/53323653167/attempts/1",
+  "jobs_api_url": "https://api.github.com/repos/behnamparsa/JSS-Experimental-Validation/actions/runs/53323653167/attempts/1/jobs",
+  "run": {
+    "id": 53323653167,
+    "workflow_id": 477411646,
+    "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53323653167",
+    "head_sha": "60ba9d6bb7e0e42c07ae160395776270ee0a36f4",
+    "head_branch": "main",
+    "event": "workflow_dispatch",
+    "run_number": 5,
+    "run_attempt": 1,
+    "name": "amazefilemanager / R3 / Custom",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2027-01-02T16:19:17Z",
+    "run_started_at": "2027-01-02T16:19:17Z",
+    "updated_at": "2027-01-02T16:48:36Z",
+    "path": ".github/workflows/AmazeFileManager-Custom.yml",
+    "display_title": "amazefilemanager / R3 / Custom"
+  },
+  "jobs": [
+    {
+      "id": 165145664806,
+      "name": "test_emulator (28)",
+      "run_id": 53323653167,
+      "run_attempt": 1,
+      "head_sha": "60ba9d6bb7e0e42c07ae160395776270ee0a36f4",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T16:39:21Z",
+      "started_at": "2027-01-02T16:39:23Z",
+      "completed_at": "2027-01-02T16:48:36Z",
+      "duration_s": 553,
+      "created_to_start_s": 2,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:39:24Z",
+          "completed_at": "2027-01-02T16:39:25Z",
+          "duration_s": 1
+        },
+        {
+          "number": 2,
+          "name": "checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:39:25Z",
+          "completed_at": "2027-01-02T16:39:27Z",
+          "duration_s": 2
+        },
+        {
+          "number": 3,
+          "name": "Java 21",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:39:27Z",
+          "completed_at": "2027-01-02T16:39:27Z",
+          "duration_s": 0
+        },
+        {
+          "number": 4,
+          "name": "Set up NDK",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:39:27Z",
+          "completed_at": "2027-01-02T16:39:53Z",
+          "duration_s": 26
+        },
+        {
+          "number": 5,
+          "name": "Install Rust",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:39:53Z",
+          "completed_at": "2027-01-02T16:40:03Z",
+          "duration_s": 10
+        },
+        {
+          "number": 6,
+          "name": "Cache Rust dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:40:03Z",
+          "completed_at": "2027-01-02T16:40:05Z",
+          "duration_s": 2
+        },
+        {
+          "number": 7,
+          "name": "Setup Rust for Android",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:40:05Z",
+          "completed_at": "2027-01-02T16:40:14Z",
+          "duration_s": 9
+        },
+        {
+          "number": 8,
+          "name": "Verify Rust setup",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:40:14Z",
+          "completed_at": "2027-01-02T16:40:14Z",
+          "duration_s": 0
+        },
+        {
+          "number": 9,
+          "name": "Enable KVM",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:40:14Z",
+          "completed_at": "2027-01-02T16:40:14Z",
+          "duration_s": 0
+        },
+        {
+          "number": 10,
+          "name": "Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:40:14Z",
+          "completed_at": "2027-01-02T16:40:15Z",
+          "duration_s": 1
+        },
+        {
+          "number": 11,
+          "name": "Verify upstream test sources",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:40:15Z",
+          "completed_at": "2027-01-02T16:40:15Z",
+          "duration_s": 0
+        },
+        {
+          "number": 12,
+          "name": "Run instrumentation tests",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:40:15Z",
+          "completed_at": "2027-01-02T16:48:29Z",
+          "duration_s": 494
+        },
+        {
+          "number": 13,
+          "name": "Verify executed methods",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:48:29Z",
+          "completed_at": "2027-01-02T16:48:29Z",
+          "duration_s": 0
+        },
+        {
+          "number": 14,
+          "name": "Save study evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:48:29Z",
+          "completed_at": "2027-01-02T16:48:31Z",
+          "duration_s": 2
+        },
+        {
+          "number": 25,
+          "name": "Post Load verification tools from the study revision",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:48:31Z",
+          "completed_at": "2027-01-02T16:48:31Z",
+          "duration_s": 0
+        },
+        {
+          "number": 26,
+          "name": "Post Cache Rust dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:48:31Z",
+          "completed_at": "2027-01-02T16:48:33Z",
+          "duration_s": 2
+        },
+        {
+          "number": 27,
+          "name": "Post Java 21",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:48:33Z",
+          "completed_at": "2027-01-02T16:48:33Z",
+          "duration_s": 0
+        },
+        {
+          "number": 28,
+          "name": "Post checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:48:33Z",
+          "completed_at": "2027-01-02T16:48:33Z",
+          "duration_s": 0
+        },
+        {
+          "number": 29,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-02T16:48:33Z",
+          "completed_at": "2027-01-02T16:48:33Z",
+          "duration_s": 0
+        }
+      ],
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53323653167/job/165145664806"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 18477316866,
+      "name": "block-amazefilemanager-R3-Custom-53323653167",
+      "digest": "sha256:94c399ec9235be3c34035936a75ea33e79ee058e1da66faa62e23d7c6467e1cc",
+      "size_in_bytes": 6773,
+      "created_at": "2027-01-02T16:48:31Z",
+      "expires_at": "2027-02-01T16:48:30Z",
+      "html_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53323653167/artifacts/18477316866"
+    }
+  ],
+  "configuration": {
+    "key": "amazefilemanager",
+    "root": ".",
+    "module": "app",
+    "variant": "FdroidDebug|PlayDebug",
+    "workflow_blob": "ba212901b88a6fd8da6f168d6fb38059a9aa1606",
+    "api_levels": [
+      "28"
+    ],
+    "upstream_workflow": "https://github.com/TeamAmaze/AmazeFileManager/blob/26d5d9df14163bb74b57bb927a44d60098d6394f/.github/workflows/android-main.yml",
+    "workflow_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/blob/60ba9d6bb7e0e42c07ae160395776270ee0a36f4/.github/workflows/AmazeFileManager-Custom.yml"
+  },
+  "timing": {
+    "created_to_start_s": 0,
+    "run_s": 1759,
+    "before_job_s": 1206,
+    "job_s": 553,
+    "after_job_s": 0
+  },
+  "instrumentation": {
+    "job_ids": [
+      165145664806
+    ],
+    "by_api": {
+      "28": {
+        "preparation_job_id": 165145664806,
+        "invocation_job_id": 165145664806,
+        "invocation_job_s": 553,
+        "api_job_span_s": 553,
+        "api_job_pre_s": 52,
+        "api_job_post_s": 7,
+        "pre_s": 1258,
+        "window_s": 494,
+        "post_s": 7,
+        "within_job_pre_s": 52,
+        "within_job_post_s": 7,
+        "assembly_s": null,
+        "handoff_s": null,
+        "implementation_s": null,
+        "invocation_start": {
+          "job_id": 165145664806,
+          "step_number": 12,
+          "at": "2027-01-02T16:40:15Z"
+        },
+        "invocation_end": {
+          "job_id": 165145664806,
+          "step_number": 12,
+          "at": "2027-01-02T16:48:29Z"
+        },
+        "artifact_ids": [
+          18477316866
+        ]
+      }
+    }
+  },
+  "test_report": {
+    "basis": "Successful source and method verification steps and artifact metadata",
+    "artifact_contents_reviewed_by_collector": false
+  },
+  "registry": {
+    "source_repository": "TeamAmaze/AmazeFileManager",
+    "style": "Custom",
+    "phase": "study",
+    "repetition": "R3",
+    "include_in_measured_repetitions": "true",
+    "run_id": "53323653167",
+    "run_attempt": "1",
+    "run_conclusion": "success",
+    "run_started_at": "2027-01-02T16:19:17Z",
+    "workflow_repository": "behnamparsa/JSS-Experimental-Validation",
+    "workflow_id": "477411646",
+    "workflow_path": ".github/workflows/AmazeFileManager-Custom.yml",
+    "workflow_commit": "60ba9d6bb7e0e42c07ae160395776270ee0a36f4",
+    "source_commit": "26d5d9df14163bb74b57bb927a44d60098d6394f",
+    "event": "workflow_dispatch",
+    "job_id": "165145664806",
+    "artifact_id": "18477316866",
+    "run_url": "https://github.com/behnamparsa/JSS-Experimental-Validation/actions/runs/53323653167",
+    "telemetry_path": "data/telemetry/53323653167/attempt-1.json"
+  },
+  "in_historical_dataset": false,
+  "inclusion": {
+    "scope": "within-project",
+    "technical_review": "CI verification passed",
+    "in_historical_dataset": false,
+    "pooled_inference": "pending study review"
+  },
+  "provenance": {
+    "series": "blocks-v1",
+    "block": 5,
+    "source_job": "https://github.com/TeamAmaze/AmazeFileManager/actions/runs/53002763261/job/164112827516",
+    "case_basis": "pinned_test_sources_and_upstream_log_count",
+    "expected_methods": 53,
+    "audit": "data/blocks/amazefilemanager/53323653167.json"
+  }
+}
