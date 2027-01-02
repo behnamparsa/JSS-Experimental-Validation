@@ -9,7 +9,7 @@ on:
         required: true
         type: choice
         default: R1
-        options: [R1, R2, R3]
+        options: [R1, R2, R3, R1-fix1-53314341595]
 
 permissions:
   contents: read
@@ -34,7 +34,7 @@ jobs:
       PROJECT_KEY: antennapod
       API_LEVEL: '36'
       STYLE: Custom
-      SLOT: ${{ inputs.slot }}
+      SLOT: ${{ inputs.slot == 'R1-fix1-53314341595' && 'R1' || inputs.slot }}
       ROOT: .
       UPSTREAM: AntennaPod/AntennaPod
       REVISION: 0c6697b26fb599ce3a8a4dc014bd86ceb0bec6a2

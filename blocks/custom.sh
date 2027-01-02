@@ -19,9 +19,18 @@ serial=emulator-5554
 log="${RUNNER_TEMP:?}/$avd.log"
 test "$(uname -m)" = x86_64
 sdkmanager --install 'build-tools;37.0.0' platform-tools "platforms;android-$api" </dev/null
-sdkmanager --install emulator --channel="$SDK_CHANNEL" </dev/null
-sdkmanager --install "$image" --channel="$SDK_CHANNEL" </dev/null
-test -f "$sdk/$image_dir/system.img" || { echo "::error::Missing $image"; exit 1; }
+if [[ "$PROJECT_KEY" == antennapod ]]; then
+  # Match AntennaPod's upstream canary channel. A skipped licence can still return 0.
+  [[ "$image/$SDK_CHANNEL" == 'system-images;android-36;aosp_atd;x86_64/3' ]]
+  printf 'y\n' | sdkmanager --install emulator --channel="$SDK_CHANNEL"
+  test -x "$sdk/emulator/emulator" || { echo "::error::Missing Android emulator"; exit 1; }
+  printf 'y\n' | sdkmanager --install "$image" --channel="$SDK_CHANNEL"
+  test -s "$sdk/$image_dir/system.img" || { echo "::error::Missing or empty $image"; exit 1; }
+else
+  sdkmanager --install emulator --channel="$SDK_CHANNEL" </dev/null
+  sdkmanager --install "$image" --channel="$SDK_CHANNEL" </dev/null
+  test -f "$sdk/$image_dir/system.img" || { echo "::error::Missing $image"; exit 1; }
+fi
 avdmanager create avd --force -n "$avd" --package "$image" "${avd_args[@]}" <<< 'no'
 ini="$ANDROID_AVD_HOME/$avd.avd/config.ini"
 test -s "$ini"
